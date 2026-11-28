@@ -100,3 +100,27 @@ La revue indépendante a confronté les descriptions, l’index et les procédur
 | Rapport Python sur les dimensions et doublons des textures | `evoria-python-automation` |
 
 Cette livraison valide la bibliothèque et ses procédures de sélection. Les mesures dans le Player et les captures de The First Valley relèvent de la production des prochains jalons. Le comportement de sélection implicite peut être observé lors de ces premières tâches.
+
+## Compétence avancée des fluides
+
+Contrôles du 28 novembre 2026 sur Windows avec Unity `6000.6.2f1`. HDRP, Shader Graph et Visual Effect Graph sont résolus en `17.6.0` dans le lock du projet. Le [guide d’intégration](../.agents/skills/evoria-advanced-fluid-engineering/references/hdrp-integration.md) indique les fonctions et limites du package.
+
+| Vérification | Résultat | Reproduction ou preuve |
+|---|---|---|
+| Format et ressources | Réussi | `quick_validate.py` de `skill-creator` a accepté le dossier. Les 29 références demandées sont présentes et accessibles depuis le `SKILL.md`. Les 223 liens locaux contrôlés se résolvent et l’index contient les 29 compétences du dépôt. |
+| Découverte dans Codex | Réussi | `skills/list` avec `forceReload` dans `codex app-server` 0.166.0 a renvoyé les compétences avancée et eau actives à la racine et depuis `Assets/_Project/`. |
+| Sélection sur deux demandes | Réussi | La revue indépendante a dirigé le bilan de pluie et le débit autour d’obstacles vers la compétence avancée et le réglage d’un bassin calme vers le guide eau. Le chemin par réservoir ou par tronçon est explicité avant le recours à une grille locale. |
+| Scripts Python | 24 essais réussis | Python 3.14.7, profils des quatre modèles rhéologiques pris en charge, bornes et valeurs non finies, CSV de référence, tolérances et rejet d’une fuite transitoire même si le bilan final se ferme. |
+| Projet Unity en EditMode | 2 tests réussis | Mode batch sans rendu, avec `OpensTheStartupSceneWithIntactReferences` et `UsesHdrpAndReproducibleProjectSettings`. Relancer la [suite EditMode](#reproduire-les-tests-par-ligne-de-commande). Résultats locaux dans `Logs/fluid-skill-validation/EditMode.xml`. |
+
+Depuis la racine, les deux commandes de référence utilisent uniquement la bibliothèque standard Python.
+
+```powershell
+$skill = '.agents/skills/evoria-advanced-fluid-engineering'
+python "$skill/scripts/validate_fluid_profile.py" "$skill/assets/templates/fluid-profile.json"
+python "$skill/scripts/check_mass_balance.py" "$skill/assets/templates/fluid-mass-balance.csv" --absolute-kg 0.001 --relative 0.001
+```
+
+Pour vérifier les refus, utiliser des copies des exemples. Une rugosité à 1,1 doit être rejetée. Dans le CSV, changer la masse du relevé à `t = 1 s` de 12 à 11,9 kg doit déclencher un échec malgré un bilan final correct.
+
+Les 20 scénarios du futur [Fluid Laboratory](../.agents/skills/evoria-advanced-fluid-engineering/references/validation-benchmarks.md) définissent les essais à réaliser une fois les scènes construites. Leur rendu, leurs performances et leur comportement sous Metal restent à mesurer.

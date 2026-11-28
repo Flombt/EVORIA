@@ -1,0 +1,33 @@
+# Familles de fluides et profils Unity
+
+## Classer par phénomène dominant
+
+| Famille | Exemples | Paramètres ou distinction à conserver |
+|---|---|---|
+| Aqueux | Eau douce ou salée, pluie, source, eau souterraine, stagnante, glaciale, thermale, minérale, polluée, boueuse ou riche en micro-organismes | Examiner salinité et température pour la masse volumique. Traiter couleur, turbidité ou agrégats comme propriétés optiques observées. Un bassin immobile et une rivière claire peuvent partager le profil liquide. |
+| Biologiques et organiques | Sève, résine, nectar, miel, latex, huiles végétales, jus, mucus et sécrétions animales | Choisir selon l’intervalle de température, le taux de cisaillement, l’adhésion et le vieillissement observés. Prévoir des apparences distinctes pour les films, gouttes et matières durcies. |
+| Visqueux | Gel, sirop, goudron, bitume, pétrole, huile épaisse, cire fondue, argile, boue dense, matière organique décomposée et pâte | Distinguer viscosité élevée, élasticité et seuil d’écoulement. Un matériau peut combiner plusieurs de ces effets. |
+| Minéraux et thermiques | Lave, roche ou métal fondu, verre, eau géothermale, saumure, solution minérale particulaire | Lien de la rhéologie avec température ou fraction solide. Séparer une interface métallique réfléchissante et un verre transmettant. |
+| Complexes | Suspension, émulsion, mousse, liquide à bulles, phases hétérogènes, fluide viscoélastique ou viscoplastique | Identifier ce qui est continu et ce qui est dispersé. Choisir concentration, fraction de phase, interface ou tenseur de contrainte selon les échanges requis. |
+| Artificiels | Carburants, peintures, encres, solvants, lubrifiants, détergents et liquides industriels | Qualifier miscibilité, mouillage, pouvoir couvrant et évaporation selon le matériau documenté et sa représentation en jeu. |
+| Gaz et mélanges gaz–particules | Air, vapeur d’eau, brume, brouillard, fumée, nuage, panache chaud, aérosol | Le champ de gaz advecte les scalaires. Les particules et gouttes en suspension portent la diffusion lumineuse ou la coloration visible. |
+
+Utilise une loi de comportement et un modèle de rendu par phénomène utile. Les familles aident à sélectionner, tandis que les plages de paramètres et les sources déterminent la configuration. Documente la composition, la température, la pression de référence, les taux de cisaillement mesurés et ce qui est extrapolé. Pour de l’eau pure proche de 20 °C et à pression ambiante, `ρ ≈ 998 kg/m³` et `μ ≈ 0,001 Pa·s` sont des ordres de grandeur utiles. La tension eau–air est d’environ `0,073 N/m` dans ces conditions. Pour saumures, suspensions et mélanges, relève les données correspondantes. [NIST](https://webbook.nist.gov/chemistry/fluid/) · [Formulation de viscosité IAPWS](https://iapws.org/technical-guidance/release/viscosity)
+
+## Organiser les champs
+
+| Bloc de profil | Valeurs et unités | Usage |
+|---|---|---|
+| Mécanique | `ρ` kg/m³, `μ` Pa·s à température de référence, compressibilité en Pa⁻¹, `σ` N/m avec phase adjacente, seuil `τ_y` Pa, module élastique Pa, temps de relaxation s, paramètres de loi de cisaillement | Le modèle constitutif indique les champs requis. Calculer `ν = μ/ρ`. Préciser contact/adhérence par angles de contact, friction par coefficient adimensionnel et cohésion par propriété de la loi retenue. Exprimer les forces en N ou accélérations en m/s² selon le contrat. |
+| Thermique | Température de référence et initiale en K, `c_p` J/(kg·K), `k` W/(m·K), chaleur latente J/kg, intervalle de fusion/solidification en K, courbes de viscosité et équilibre vapeur | L’état local de température réside dans le solveur. Distinguer plage de changement de phase, hystérésis justifiée et vitesse artistique des effets. |
+| Optique | IOR au vide adimensionnel, absorption et diffusion par canal en m⁻¹, phase `g` dans `(-1, 1)` si Henyey–Greenstein, rugosité perceptuelle `[0,1]`, teinte et émission linéaires | Transmission et opacité perçues dérivent de l’épaisseur et de l’extinction pour un milieu transmettant. Réserver les masques d’alpha à la couverture ou à une approximation documentée. Mapper les grandeurs aux paramètres effectifs du shader. |
+| Environnement | Infiltration effective en m/s, capacité de rétention en m ou kg/m² selon la convention, temps de séchage en s, charge en sédiments en kg/m³, coefficients d’érosion, couple de miscibilité et loi de mélange | Associer au couple fluide–substrat ou fluide–fluide les propriétés qui en dépendent. Une infiltration dépend du sol, de son état et des conditions locales. |
+| Direction artistique | Teinte de la brume, gain d’écume, intensité du détail, saturation, retouche d’exposition de la capture | Marquer ces réglages comme artistiques. Documenter leur échelle, notamment une intensité relative ou l’unité attendue par HDRP pour une émission. |
+
+## Schéma de configuration
+
+Dans une première intégration, un `FluidDefinition` de type `ScriptableObject` porte une identité stable et des groupes sérialisés. Extraire `FluidPhysicalProfile`, `FluidVisualProfile` et `FluidThermalProfile` en assets partagés quand plusieurs définitions réutilisent effectivement ces données. Exposer les champs du modèle actif avec unités dans `Tooltip` et bornes validées à l’import. Garder une version de schéma et des valeurs par défaut compatibles avec les profils déjà créés. Une modification de profil nécessite une copie de travail dans une prévisualisation et une édition sérialisée pour les changements que le concepteur conserve.
+
+Définis pour chaque propriété une origine `measured`, `derived`, `estimated` ou `artistic` dans la fiche de conception. Annoter séparément les coefficients RGB ajustés à une lumière donnée. Convertir les valeurs à la frontière de l’adaptateur HDRP, par exemple roughness vers smoothness selon la convention du matériau, et distinguer `K = °C + 273,15` d’une différence de température en kelvins.
+
+Le [modèle JSON](../assets/templates/fluid-profile.json) est un exemple d’échange en SI. Le format v1 vérifie les modèles `newtonian`, `power-law`, `bingham` et `herschel-bulkley` avec `python .agents/skills/evoria-advanced-fluid-engineering/scripts/validate_fluid_profile.py chemin/vers/profil.json` depuis la racine. L’identité d’interface et sa tension se renseignent ensemble. La plage de fusion et la chaleur latente se renseignent ensemble lorsque le modèle les utilise. Pour une configuration Unity, conserve `SerializedObject` pour l’édition et une conversion explicite entre données d’échange et profil. [Unity 6.6 ScriptableObject](https://docs.unity.com/en-us/engine/6000.6/script-reference/unityengine/scriptableobject) · [Architecture](fluid-interactions.md) · [Diagnostic et éditeur](fluid-debugging.md)
