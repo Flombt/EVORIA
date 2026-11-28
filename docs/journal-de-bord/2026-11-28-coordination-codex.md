@@ -3,7 +3,7 @@
 - **Début** 28 novembre 2026.
 - **Responsable** Codex, chat de mise en place de la coordination.
 - **État** Terminé à l'intégration de cette fiche.
-- **Branche** `codex/journal-de-bord`.
+- **Branche ou pull request** `codex/journal-de-bord`, [pull request #1](https://github.com/Flombt/EVORIA/pull/1).
 - **Objectif** Partager le travail en cours entre les contributeurs et garder une trace des décisions, essais et erreurs.
 - **Périmètre** `AGENTS.md`, `README.md`, `docs/PROJECT_FOUNDATION.md` et `docs/journal-de-bord/`.
 
@@ -18,6 +18,7 @@
 - GitHub annonçait uniquement la branche `main` et aucune pull request ouverte.
 - Les huit liens Markdown relatifs des cinq fichiers ajoutés ou modifiés pointent vers des fichiers présents dans le dépôt.
 - La publication directe sur `main` a été refusée par le contrôle d'approbation. La mise en place est proposée sur une branche dédiée.
+- La branche a été publiée et GitHub a confirmé l'ouverture de la pull request.
 
 ## Suite
 
