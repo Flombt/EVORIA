@@ -34,6 +34,18 @@ Les libellés High et Ultra de Quality Settings existent dans la Fondation et ut
 
 Pour les cibles d’Evoria, évaluer DXR dans le Player Windows avec DirectX 12 et garder un chemin en rastérisation pour Metal. Relever les restrictions de l’eau sur le package et tester les transitions sur l’API cible. [Démarrer avec le ray tracing HDRP](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.6/manual/Ray-Tracing-Getting-Started.html), [Eau HDRP](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.6/manual/water.html)
 
+### Premier réglage Ultra de la vallée
+
+Le générateur de L_FirstValley applique ce réglage à la création de la scène. Pour une vallée déjà générée, ouvrir L_FirstValley puis choisir **EVORIA → First Valley → Apply Ultra rendering**. L’outil affecte à la vallée un profil HDRP dédié, en reprenant son ciel et ses réglages d’exposition.
+
+| Effet | Réglage initial | Contrôle dans le Player |
+| --- | --- | --- |
+| Bassin | Sonde planaire de 512 px près du plan d’eau, capture des objets opaques et atténuation à 75 m. Matériau HDRP Lit transparent avec normales animées, réflexion spéculaire et réfraction plane. | Regarder le bassin depuis une rive ensoleillée et une rive ombragée. Faire sortir un arbre du champ et vérifier que son reflet reste lisible dans la zone couverte par la sonde. |
+| Ombres | Soleil doux, quatre cascades d’ombres de 2 048 px jusqu’à 135 m, ombres de contact au premier plan et micro-ombres sur les matériaux. | Observer les racines, galets et troncs proches en courbe de sentier, puis suivre une ombre pendant un déplacement. |
+| Soleil | Flare SRP discret, posé sur le soleil avec occlusion et atténuation au bord de l’écran. Bloom léger sur les hautes lumières. | Vérifier l’alignement avec le disque du panorama et faire passer le soleil derrière la canopée. Ajuster la rotation du ciel ou du soleil en fonction de la capture Unity. |
+
+Pour mesurer le coût du bassin, comparer le même trajet avec la sonde planaire active puis désactivée. Avec le ciel HDRI, l’eau garde une réflexion de l’environnement sur le second passage. Ce réglage emploie la rastérisation sur les deux plateformes. [Sondes planaires HDRP](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.6/manual/Planar-Reflection-Probe.html)
+
 ## Vues et parcours de référence
 
 | Vue | Pose à relever | Critères |

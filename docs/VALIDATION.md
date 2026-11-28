@@ -74,6 +74,12 @@ Le panorama a été décodé en RGBE, pixel par pixel. Ses dimensions, sa dynami
 
 Unity `6000.6.2f1` n’était pas installé sur le poste macOS utilisé. La création de `L_FirstValley.unity`, l’apparence du HDRI, les transitions de LOD, les collisions et les performances restent à vérifier dans l’éditeur verrouillé. En plus du menu Unity, la génération est accessible depuis l’éditeur en ligne de commande avec `-executeMethod Evoria.Environment.Editor.FirstValleySetup.CreateScene`. [Instructions de la vallée](ASSET_REGISTER.md#ciel-hdri-et-intégration-unity)
 
+## Reflets, ombres et flare solaire de The First Valley
+
+Les API de la sonde planaire, des paramètres de caméra, des ombres de contact, du matériau HDRP Lit et du flare solaire ont été recoupées avec les sources Unity 6.6. La syntaxe des scripts C# et le périmètre du changement ont été vérifiés.
+
+La compilation dans Unity, l’alignement du flare avec le disque HDRI, la présence du reflet hors champ et le coût des ombres restent à vérifier. Exécuter les contrôles du [réglage Ultra](GRAPHICS_PIPELINE.md#premier-réglage-ultra-de-la-vallée) dans les Players Windows DirectX 12 et macOS Metal. Relever le temps GPU avec et sans sonde planaire au bassin.
+
 ## Contrôle Git et Git LFS
 
 `git lfs track` confirme les types binaires de production. `git check-attr --all` distingue les scènes et `.meta` textuels, les sources binaires marquées LFS et la capture de documentation. `git check-ignore` confirme l’exclusion des sorties Unity et de l’IDE.

@@ -16,9 +16,9 @@ namespace Evoria.Environment.Editor
     public static class FirstValleySetup
     {
         private const string Art = "Assets/_Project/Environment/FirstValley";
-        private const string Output = Art + "/Unity";
+        internal const string Output = Art + "/Unity";
         private const string Audio = "Assets/_Project/Audio/FirstValley";
-        private const string ScenePath = "Assets/_Project/Scenes/L_FirstValley.unity";
+        internal const string ScenePath = "Assets/_Project/Scenes/L_FirstValley.unity";
         private const string FoundationScene = "Assets/_Project/Scenes/L_PrototypeValley.unity";
         private const string FoundationProfile = "Assets/_Project/Settings/PrototypeValleyVolume.asset";
         private const string Panorama = Art + "/Sky/FirstValleyLateAfternoon.hdr";
@@ -91,7 +91,9 @@ namespace Evoria.Environment.Editor
                 valley.name = "First Valley environment";
                 PrefabUtility.UnpackPrefabInstance(valley, PrefabUnpackMode.Completely, InteractionMode.AutomatedAction);
                 var terrain = AdaptEnvironment(valley, shader, palette.entries);
-                var basin = FindRenderer(valley, "BasinSurface").bounds;
+                var basinRenderer = FindRenderer(valley, "BasinSurface");
+                FirstValleyUltraRendering.Apply(scene, camera, sun, volume, valley, basinRenderer);
+                var basin = basinRenderer.bounds;
                 SetSpawn(rig.transform, terrain, basin, valley.GetComponentsInChildren<Collider>());
                 AddAmbience(basin, terrain.bounds);
 
@@ -180,7 +182,7 @@ namespace Evoria.Environment.Editor
             return profile;
         }
 
-        private static T GetVolumeOverride<T>(VolumeProfile profile) where T : VolumeComponent
+        internal static T GetVolumeOverride<T>(VolumeProfile profile) where T : VolumeComponent
         {
             if (profile.TryGet(out T component))
                 return component;
@@ -212,7 +214,7 @@ namespace Evoria.Environment.Editor
                 for (int i = 0; i < slots.Length; i++)
                 {
                     var source = Require(slots[i], $"material slot {i} on {renderer.name}");
-                    string key = InstanceSuffix.Replace(source.name, "");
+                    string key = OriginalAssetName(source.name);
                     if (!surfaces.TryGetValue(key, out var surface))
                         throw new InvalidDataException($"Unknown surface '{key}' on {renderer.name}.");
                     if (!materials.TryGetValue(key, out var material))
@@ -230,7 +232,7 @@ namespace Evoria.Environment.Editor
                 if (filter == null || filter.sharedMesh == null)
                     continue;
 
-                string model = InstanceSuffix.Replace(renderer.name, "");
+                string model = OriginalAssetName(renderer.name);
                 switch (model)
                 {
                     case "ValleyTerrain":
@@ -329,10 +331,12 @@ namespace Evoria.Environment.Editor
             collider.center = center;
         }
 
-        private static MeshRenderer FindRenderer(GameObject root, string model)
+        internal static string OriginalAssetName(string name) => InstanceSuffix.Replace(name, "");
+
+        internal static MeshRenderer FindRenderer(GameObject root, string model)
         {
             return Require(root.GetComponentsInChildren<MeshRenderer>(true)
-                .FirstOrDefault(renderer => InstanceSuffix.Replace(renderer.name, "") == model), model);
+                .FirstOrDefault(renderer => OriginalAssetName(renderer.name) == model), model);
         }
 
         private static void SetSpawn(Transform rig, MeshCollider ground, Bounds basin, Collider[] obstacles)
