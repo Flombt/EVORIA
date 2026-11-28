@@ -2,8 +2,9 @@
 
 > A world waiting to live again.
 
-**Document de vision et README principal — v0.1.0 (préproduction)**  
-**Statut :** concept défini, prototype à construire. Les fonctionnalités décrites comme cibles ne sont pas encore implémentées.
+**Document de vision et README principal — préproduction**
+
+Le jalon **v0.0.1 — Fondation** contient un projet Unity 6 HDRP et une scène technique d’exploration. *The First Valley*, la faune et les systèmes de restauration restent des objectifs des jalons suivants. Les résultats par plateforme figurent dans le [rapport de validation](docs/VALIDATION.md).
 
 ## 1. Présentation
 
@@ -58,13 +59,13 @@ La faune n'est pas une mécanique de jeu : un oiseau en vol ou un animal animé 
 
 ### Caméra et déplacements
 
-Caméra subjective invisible à hauteur humaine (~1,65 m), contrôle souris et clavier, vitesse de marche configurable, collisions simples et gravité ou suivi du sol. Pas d'avatar visible, de mains, d'arme, de HUD permanent, de réticule ou d'animations humaines. Prévoir ZQSD et WASD, Échap pour libérer la souris/quitter selon le mode. Pas de déplacement à travers le terrain ; mode caméra libre de développement facultatif, clairement séparé du mode normal. FOV horizontal initial proposé : 90°, ajustable. Éviter le head bob agressif et le motion blur excessif.
+La caméra est placée à **1,65 m** et son champ de vision horizontal est réglé à **90°**. Clique dans la vue du jeu pour capturer la souris, puis déplace-toi avec **ZQSD** sur AZERTY ou **WASD** sur QWERTY. **Échap** rend le curseur à l’éditeur ou au bureau. Le `CharacterController` assure le contact avec le sol et les obstacles. Les réglages se trouvent dans `ExplorationCameraSettings.asset`.
 
 ## 4. Périmètre et feuille de route
 
 | Version | Objectif | Définition du résultat |
 |---|---|---|
-| v0.0.1 — Fondation | Dépôt, moteur, caméra, carte de test | Projet ouvert/compilé si environnement disponible, déplacement contrôlable, documentation de démarrage |
+| v0.0.1 — Fondation | Dépôt, moteur, caméra, carte de test | Projet compilable, scène `L_PrototypeValley`, contrôles et collisions vérifiés sur les plateformes disponibles |
 | v0.1 — Environment | Première vallée | Terrain, éclairage, eau et végétation cohérents ; déplacement et collisions valides |
 | v0.2 — Living World | Vie et ambiance | Faune simple, sons naturels, vent et polish graphique |
 | v0.3 — Visual Showcase | Démo présentable | Captures originales, optimisation, builds macOS & Windows si possible, mode photo optionnel |
@@ -79,76 +80,51 @@ Aucun inventaire, personnage jouable visible, combat, crafting, multijoueur, qu�
 
 Evoria pourrait commencer dans des paysages dégradés, puis proposer de restaurer les sols, l'eau et les habitats. La végétation recoloniserait progressivement les zones restaurées ; la présence d'animaux pourrait refléter la qualité des habitats. Les effets seraient d'abord visibles directement dans le paysage, plutôt que dans un tableau de statistiques. La progression pourrait débloquer de nouveaux biomes ou de nouvelles méthodes de restauration. Ces systèmes devront être conçus et évalués plus tard, sans copier les règles de Terra Nil. Un mode photo et une expérience contemplative indépendante du gameplay pourraient également voir le jour.
 
-## 5. Choix techniques validés et propositions
+## 5. Choix techniques
 
-- **Moteur : Unity (version LTS recommandée : Unity 6 LTS / 6000.0.x)** — choix confirmé pour concilier rendu 3D ultra-réaliste, prototypage rapide et export natif **macOS et Windows**. La version exacte sera figée lors de l'initialisation du projet Unity.
-- **Plateformes cibles : macOS (Apple Silicon / Universal) et PC (Windows 10/11)** dès la fondation, avec tests réguliers sur les deux OS.
-- **Langage :** **C#** pour les systèmes durables (contrôleur première personne, caméra, entrées, gestion de scène, futurs systèmes de restauration) et **ScriptableObjects** pour les paramètres de jeu et configurations modulaires.
-- **Rendu : HDRP (High Definition Render Pipeline)** recommandé pour viser le réalisme cinématographique (ciel physique, brume volumétrique, eau avancée, éclairage indirect / SSGI, post-traitement filmique) avec profils scalables sur **Metal (macOS)** et **DirectX 12 / Vulkan (Windows)**. Pas de ray tracing matériel obligatoire (optionnel sur GPU Windows compatibles), et pas de path tracing temps réel. *(Alternative documentée dans [docs/ARCHITECTURE_TECHNIQUE.md](docs/ARCHITECTURE_TECHNIQUE.md) : URP si la compatibilité avec des machines plus modestes prime).*
-- **Environnement :** Unity Terrain (256 × 256 m pour *The First Valley* + relief lointain simplifié), matériaux PBR haute résolution, végétation avec shaders à vent et LODs, système d'eau Unity HDRP Water (ou shader dédié ruisseau/bassin), Volume Framework (Sky, Fog, Exposure, Tonemapping ACES).
-- **Entrées :** Unity Input System (support ZQSD et WASD, souris, Échap).
-- **Assets :** Blender (modélisation/optimisation), Unity Asset Store ou bibliothèques PBR dûment licenciées (Poly Haven, AmbientCG, Quixel/Fab si licence compatible Unity) ; ne pas ajouter de contenus payants sans accord.
-- **Versionnement :** Git + Git LFS pour les binaires ; **Visible Meta Files** et **Asset Serialization = Force Text** obligatoires ; ne pas versionner `Library/`, `Temp/`, `Build/`, `Logs/` ni les projets IDE générés.
+- **Unity 6.6 `6000.6.2f1`**, **HDRP `17.6.0`** et **C#**. Unity Input System `1.19.0` lit les positions physiques du clavier et le delta de la souris. Les paramètres de caméra sont sérialisés dans un `ScriptableObject`.
+- **Windows x64 avec DirectX 12** pour le premier build. macOS Apple Silicon avec Metal reste une cible de validation.
+- **Rendu de référence** en espace linéaire, avec soleil directionnel, ciel physique, ambiance issue du ciel, brume volumétrique, exposition fixe, tonemapping ACES et TAA. La scène utilise des primitives et des matériaux `HDRP/Lit`.
+- **Évolutions envisagées** pour la vallée de 256 × 256 m. Évaluer Unity Terrain pour le relief, les LOD et l’instanciation pour la végétation, HDRP Water pour le bassin et les ruisseaux, APV ou SSGI pour l’éclairage indirect et SSR pour les reflets. Mesurer chaque option dans un build avant de la retenir. Le [plan technique](docs/ARCHITECTURE_TECHNIQUE.md) détaille les essais.
+- **Assets** créés avec Blender ou récupérés auprès de bibliothèques dûment licenciées. Consigner l’origine et les conditions de redistribution dans le [registre](docs/ASSET_REGISTER.md).
+- **Git et Git LFS** pour le versionnement. Les scènes, matériaux et `.meta` restent lisibles dans Git avec `Force Text` et `Visible Meta Files`.
 
-Cible de performance indicative : 60 FPS à 1080p sur PC dédié (ex. RTX 5070 Ti 12 Go VRAM, 32 Go RAM) et profil fluide dédié sur Mac Apple Silicon, mesuré sur un build Standalone (et non dans l'éditeur), en consignant résolution, upscaling/qualité, FPS et frame time.
+La cible indicative reste 60 FPS à 1080p sur un PC dédié, puis un profil mesuré sur Mac Apple Silicon. Les mesures du futur jalon seront prises en Standalone avec la résolution interne, le niveau de qualité, l’upscaling, le GPU et les temps de trame consignés.
 
-## 6. Architecture cible du dépôt
-
-Les chemins suivants constituent l'architecture cible du projet Unity (à créer lors de l'initialisation avec Unity Hub / Unity Editor ; la documentation vit dès maintenant dans `docs/`).
+## 6. Structure du dépôt
 
 ```text
 EVORIA/
-├── README.md
-├── .gitignore
-├── .gitattributes
+├── Assets/
+│   ├── HDRPDefaultResources/
+│   └── _Project/
+│       ├── Environment/Materials/
+│       ├── Scenes/L_PrototypeValley.unity
+│       ├── Scripts/Exploration/
+│       ├── Settings/
+│       └── Tests/{EditMode,PlayMode}/
+├── Packages/{manifest.json,packages-lock.json}
+├── ProjectSettings/
 ├── docs/
-│   ├── PROJECT_FOUNDATION.md
-│   ├── ARCHITECTURE_TECHNIQUE.md
-│   ├── SETUP.md                  (à créer à l'initialisation Unity)
-│   ├── ROADMAP.md                (cible)
-│   ├── ART_DIRECTION.md          (cible)
-│   ├── ASSET_REGISTER.md         (cible)
-│   └── VALIDATION.md             (cible)
-├── Assets/                       (créé à l'init Unity)
-│   ├── _Project/
-│   │   ├── Art/
-│   │   │   ├── Environments/
-│   │   │   ├── Materials/
-│   │   │   ├── Vegetation/
-│   │   │   ├── Water/
-│   │   │   └── Wildlife/
-│   │   ├── Audio/
-│   │   ├── Prefabs/
-│   │   ├── Scenes/
-│   │   │   ├── Bootstrap/
-│   │   │   └── FirstValley/
-│   │   ├── Scripts/
-│   │   │   ├── Core/
-│   │   │   ├── Player/
-│   │   │   ├── Environment/
-│   │   │   ├── Wildlife/
-│   │   │   ├── Audio/
-│   │   │   └── DevTools/
-│   │   ├── ScriptableObjects/
-│   │   └── Settings/
-│   └── ThirdParty/
-├── Packages/                     (créé à l'init Unity)
-└── ProjectSettings/              (créé à l'init Unity)
+├── AGENTS.md
+├── CHANGELOG.md
+└── README.md
 ```
 
-Ne créer que les dossiers utiles maintenant ; éviter les dossiers vides inutiles dans `Assets/`. Toujours versionner chaque `.meta` avec son asset correspondant. Code C# en anglais, documentation principale en français. Centraliser les réglages de caméra/déplacement dans un `ScriptableObject` unique modifiable sans recompiler.
+Le rôle des scripts, de la scène et des assets de réglage est décrit dans l’[architecture de la Fondation](docs/ARCHITECTURE.md). Les conventions de contribution figurent dans [AGENTS.md](AGENTS.md).
 
-## 7. Mise en route (à compléter au jalon Fondation)
+## 7. Mise en route
 
-Prérequis : **Unity Hub** + **Unity 6 LTS** (version exacte à figer dans `ProjectSettings/ProjectVersion.txt`), **Git** et **Git LFS**, éditeur C# (VS Code, Rider ou Visual Studio).
+Prépare Unity Hub, **Unity 6.6 `6000.6.2f1`**, Git et Git LFS. Dans un nouveau dossier de travail, clone le dépôt avec les commandes suivantes.
 
 ```bash
 git clone https://github.com/Flombt/EVORIA.git
 cd EVORIA
+git lfs install --local
 git lfs pull
 ```
 
-Ouvrir le dossier du dépôt dans **Unity Hub** une fois le projet Unity initialisé, laisser Unity importer les packages et compiler les shaders (Metal sur macOS, DX12/Vulkan sur Windows), puis ouvrir la scène de départ (`Assets/_Project/Scenes/FirstValley/...`) et lancer Play. La procédure exacte figurera dans `docs/SETUP.md` une fois la première compilation réalisée sur Mac et PC.
+Ajoute le dossier racine dans Unity Hub, ouvre le projet avec la version indiquée, puis ouvre `Assets/_Project/Scenes/L_PrototypeValley.unity` et lance **Play**. La scène est aussi la première entrée des **Build Profiles**. La [procédure de démarrage](docs/SETUP.md) décrit la compilation Windows et le lancement du build.
 
 ## 8. Critères d'acceptation
 
@@ -168,11 +144,11 @@ Tenir un registre des assets (source, auteur, licence, version, restrictions, ch
 
 ## 10. Références
 
-- Terra Nil (référence conceptuelle) : https://store.steampowered.com/app/1593030/Terra_Nil/
-- Unity Documentation (Unity 6 LTS) : https://docs.unity3d.com/Manual/
-- Unity HDRP (High Definition Render Pipeline) : https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@latest
-- Unity Input System : https://docs.unity3d.com/Packages/com.unity.inputsystem@latest
-- Git LFS : https://git-lfs.com/
+- [Terra Nil, référence conceptuelle](https://store.steampowered.com/app/1593030/Terra_Nil/)
+- [Unity 6.6 et la version d’éditeur utilisée](https://unity.com/releases/editor/whats-new/6000.6.2f1)
+- [High Definition Render Pipeline](https://docs.unity.com/en-us/engine/6000.6/manual/packages-list/packages-all/pack-core/com-unity-render-pipelines-high-definition)
+- [Unity Input System 1.19](https://docs.unity3d.com/Packages/com.unity.inputsystem@1.19/manual/index.html)
+- [Git LFS](https://git-lfs.com/)
 
 ---
 

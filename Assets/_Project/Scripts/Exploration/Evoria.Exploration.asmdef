@@ -1,0 +1,5 @@
+{
+  "name": "Evoria.Exploration",
+  "rootNamespace": "Evoria.Exploration",
+  "references": ["Unity.InputSystem"]
+}

@@ -6,10 +6,13 @@
 [Bb]uilds/
 [Ll]ogs/
 [Uu]ser[Ss]ettings/
+/.evoria-work/
 
 # Memory captures & profiling
 [Mm]emoryCaptures/
 [Rr]ecordings/
+/Assets/Resources/PerformanceTestRun*.json
+/Assets/Resources/PerformanceTestRun*.json.meta
 
 # Asset store / temporary exports
 [Aa]ssets/AssetStoreTools*
@@ -24,6 +27,7 @@ ExportedObj/
 *.csproj
 *.unityproj
 *.sln
+*.slnx
 *.suo
 *.tmp
 *.user
