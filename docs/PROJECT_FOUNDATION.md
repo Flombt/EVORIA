@@ -87,7 +87,7 @@ docs/
 
 ## Règle de tenue du dépôt
 
-À chaque nouvelle question ou réflexion de conception, relire d'abord le dépôt distant (`git pull`), puis consigner les conclusions, analyses techniques et décisions vérifiables dans les fichiers Markdown du dépôt avant de committer.
+À chaque nouvelle question ou réflexion de conception, suivre les [consignes de coordination](../AGENTS.md) pour relire le dépôt distant et vérifier la répartition du travail. Consigner les conclusions, analyses techniques et décisions vérifiables dans les fichiers Markdown du dépôt et tenir le [journal de bord](journal-de-bord/README.md) à jour.
 
 ## Journal des décisions
 
