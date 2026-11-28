@@ -86,6 +86,15 @@ La syntaxe C#, les API HDRP 17.6 utilisées, la dépendance Particle System, les
 
 Unity `6000.6.2f1` était absent du Mac utilisé. En Player, vérifier le passage par l’aube, midi, le coucher et minuit, puis la transition sec–averse–séchage. Contrôler le ciel, le flare, le son, les reflets et le retour à la référence fixe lorsque le composant est désactivé. Refaire le parcours sur Windows DirectX 12 et macOS Metal, avec un relevé du coût GPU pendant l’averse. [Scénarios de vérification](GRAPHICS_PIPELINE.md#cycle-jour-nuit-et-météo)
 
+## Eau procédurale et interactive de The First Valley
+
+Les contrôles hors moteur couvrent la syntaxe C#, le fragment HLSL isolé, l’encodage des normales lu par HDRP Lit, les hauteurs d’eau interpolées sur les triangles du relief source et les points situés hors du bassin et du ruisseau. Les vérifications numériques ont contrôlé la variation des normales à 5, 10 et 16 m de décalage, l’expansion et l’amortissement du sillage, sa dérive et l’extinction des impacts de pluie avant la limite de leur cellule. L’éditeur Unity `6000.6.2f1` était absent du Mac utilisé.
+
+1. Générer ou actualiser `L_FirstValley` suivant le [pipeline graphique](GRAPHICS_PIPELINE.md#eau-de-la-vallée). Contrôler la compilation du shader et l’apparition des normales animées en Play. Depuis la rive, comparer le reflet rasant du bassin et la lecture des galets dans le ruisseau. Refaire l’observation à deux endroits et au raccord entre les surfaces.
+2. Marcher de la berge vers le ruisseau. Suivre le premier anneau, reculer sur la rive, puis entrer dans le bassin et s’immobiliser. Vérifier que les anneaux s’étendent et s’éteignent, que le courant déplace ceux du ruisseau vers l’aval et que les pas sur la berge restent secs.
+3. Descendre vers le centre du bassin et observer le passage progressif de la caméra sous la ligne d’eau, puis ressortir. Déclencher l’averse à la phase météo 0,55 et comparer les petites rides par temps sec et sous la pluie.
+4. Rejouer en Player Windows DirectX 12 et macOS Metal, avec TAA et le profil Ultra. Relever les temps GPU au bassin et au ruisseau, par temps sec et pendant l’averse. Contrôler la lecture des reflets et la stabilité des rides en mouvement.
+
 ## Contrôle Git et Git LFS
 
 `git lfs track` confirme les types binaires de production. `git check-attr --all` distingue les scènes et `.meta` textuels, les sources binaires marquées LFS et la capture de documentation. `git check-ignore` confirme l’exclusion des sorties Unity et de l’IDE.

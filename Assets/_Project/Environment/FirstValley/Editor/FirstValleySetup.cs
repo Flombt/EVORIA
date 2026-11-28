@@ -15,7 +15,7 @@ namespace Evoria.Environment.Editor
 {
     public static class FirstValleySetup
     {
-        private const string Art = "Assets/_Project/Environment/FirstValley";
+        internal const string Art = "Assets/_Project/Environment/FirstValley";
         internal const string Output = Art + "/Unity";
         private const string Audio = "Assets/_Project/Audio/FirstValley";
         internal const string ScenePath = "Assets/_Project/Scenes/L_FirstValley.unity";
@@ -93,6 +93,7 @@ namespace Evoria.Environment.Editor
                 var terrain = AdaptEnvironment(valley, shader, palette.entries);
                 var basinRenderer = FindRenderer(valley, "BasinSurface");
                 FirstValleyUltraRendering.Apply(scene, camera, sun, volume, valley, basinRenderer);
+                FirstValleyWaterSetup.Bind(valley, rig.GetComponent<CharacterController>(), camera, volume);
                 var basin = basinRenderer.bounds;
                 SetSpawn(rig.transform, terrain, basin, valley.GetComponentsInChildren<Collider>());
                 AddAmbience(basin, terrain.bounds);
@@ -257,9 +258,6 @@ namespace Evoria.Environment.Editor
                         break;
                     case "BasinSurface":
                     case "RiverSurface":
-                        renderer.gameObject.AddComponent<FirstValleyWaterMotion>();
-                        renderer.shadowCastingMode = ShadowCastingMode.Off;
-                        break;
                     case "StreamFoam":
                         renderer.shadowCastingMode = ShadowCastingMode.Off;
                         break;

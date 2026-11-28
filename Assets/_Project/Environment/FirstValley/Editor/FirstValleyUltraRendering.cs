@@ -63,7 +63,8 @@ namespace Evoria.Environment.Editor
             var profile = ConfigureVolume(volume);
             ConfigureCamera(camera);
             ConfigureSun(sun);
-            ConfigureLakeMaterial(basin);
+            if (basin.GetComponent<FirstValleyWaterMotion>()?.IsConfigured != true)
+                ConfigureLakeMaterial(basin);
             ConfigureReflection(scene, valley, basin.bounds);
             AssetDatabase.SaveAssetIfDirty(profile);
         }

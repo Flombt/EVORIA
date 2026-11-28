@@ -40,7 +40,7 @@ Le générateur de L_FirstValley applique ce réglage à la création de la scè
 
 | Effet | Réglage initial | Contrôle dans le Player |
 | --- | --- | --- |
-| Bassin | Sonde planaire de 512 px près du plan d’eau, capture des objets opaques et atténuation à 75 m. Matériau HDRP Lit transparent avec normales animées, réflexion spéculaire et réfraction plane. | Regarder le bassin depuis une rive ensoleillée et une rive ombragée. Faire sortir un arbre du champ et vérifier que son reflet reste lisible dans la zone couverte par la sonde. |
+| Bassin | Sonde planaire de 512 px près du plan d’eau, capture des objets opaques et atténuation à 75 m. Matériau HDRP Lit transparent avec réflexion spéculaire et réfraction plane. | Regarder le bassin depuis une rive ensoleillée et une rive ombragée. Faire sortir un arbre du champ et vérifier que son reflet reste lisible dans la zone couverte par la sonde. |
 | Ombres | Soleil doux, quatre cascades d’ombres de 2 048 px jusqu’à 135 m, ombres de contact au premier plan et micro-ombres sur les matériaux. | Observer les racines, galets et troncs proches en courbe de sentier, puis suivre une ombre pendant un déplacement. |
 | Soleil | Flare SRP discret, posé sur le soleil avec occlusion et atténuation au bord de l’écran. Bloom léger sur les hautes lumières. | Vérifier l’alignement avec le disque du panorama et faire passer le soleil derrière la canopée. Ajuster la rotation du ciel ou du soleil en fonction de la capture Unity. |
 
@@ -52,10 +52,19 @@ La création de L_FirstValley installe le cycle. Pour une scène déjà ouverte,
 
 - **Jour et nuit** — 24 minutes réelles pour une journée complète, avec un départ à 16 h. Pendant Play, le soleil, la lune, l’exposition et le ciel physique HDRP suivent l’heure. Le soleil pilote aussi l’intensité du flare déjà présent.
 - **Météo** — une boucle de 8 minutes fait passer le ciel clair au couvert, puis à la pluie et à l’éclaircie. La couche de nuages légère, la brume et le vent utilisent la même phase météo. Le vent fait dériver la pluie et module la canopée sonore.
-- **Sous la pluie** — la boucle sonore vient du [pack audio](https://github.com/Flombt/EVORIA/pull/4), les ondulations du ruisseau et du bassin accélèrent et les rochers proches gagnent progressivement en brillance. Leur séchage se poursuit pendant l’éclaircie.
+- **Sous la pluie** — la boucle sonore vient du [pack audio](https://github.com/Flombt/EVORIA/pull/4), des rides apparaissent sur le ruisseau et le bassin et les rochers proches gagnent progressivement en brillance. Leur séchage se poursuit pendant l’éclaircie.
 - **Référence fixe** — désactiver le composant **First Valley Environment Cycle** pour retrouver le HDRI et l’éclairage de fin d’après-midi. Cette configuration permet de répéter les comparaisons du profil Ultra sur un même cadrage.
 
 Pour un contrôle court, lancer à 6 h, 12 h, 18 h et minuit avec une météo claire, puis à la phase météo 0,55 pour l’averse. Refaire ensuite le parcours complet avec les cycles actifs et comparer le coût du ciel, des particules et du reflet du bassin. [Ciel HDRP](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.6/manual/index.html)
+
+### Eau de la vallée
+
+Une scène neuve reçoit l’eau à sa création. Pour une scène déjà générée, ouvrir `L_FirstValley` puis choisir **EVORIA → First Valley → Apply procedural water**, enregistrer et passer en Play. Le menu crée ou actualise les matériaux et les maillages Unity dans le dossier `FirstValley/Unity`.
+
+- Les normales sont calculées sur l’emprise réelle de chaque plan d’eau, avec plusieurs longueurs d’onde et des variations en mètres. Le bassin est plus calme et le ruisseau porte les rides vers l’aval. Les rubans d’écume statiques répétés sur le ruisseau sont masqués.
+- Les deux matériaux emploient un indice de réfraction de 1,333. Le bassin reprend sa sonde planaire Ultra. Le ruisseau conserve les reflets de l’environnement et des réglages adaptés à sa faible profondeur.
+- Les pieds déclenchent un premier sillage à l’entrée, puis de nouvelles rides pendant la marche. Les anneaux s’étendent, dérivent avec le courant et s’amortissent. La hauteur est interpolée sur le maillage du bassin ou du ruisseau à la position du joueur. La brume et la couleur sous l’eau se fondent progressivement à partir de la profondeur des yeux.
+- Les normales sont rafraîchies jusqu’à 30 Hz près de la caméra et 10 Hz au loin, avec des mipmaps pour les vues rasantes. En cas d’indisponibilité du shader de normales, le matériau HDRP Lit conserve la transparence et les reflets. Le choix du maillage local garde les cotes du ruisseau en pente et permet d’échantillonner exactement son contour. [Validation de l’eau](VALIDATION.md#eau-procédurale-et-interactive-de-the-first-valley)
 
 ## Vues et parcours de référence
 
