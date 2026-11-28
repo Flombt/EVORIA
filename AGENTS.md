@@ -7,3 +7,11 @@
 - Vérifier la licence des assets avant leur import et renseigner le [registre](docs/ASSET_REGISTER.md). Vérifier les attributs Git LFS avant de préparer les binaires source.
 - Compiler avec l’éditeur exact, exécuter les vérifications pertinentes et consigner le résultat, la configuration et les étapes reproductibles dans [VALIDATION.md](docs/VALIDATION.md). Une mesure de performance correspond à un build et à des réglages identifiés. Utiliser des captures réelles du moteur.
 - Inspecter les modifications locales et la branche distante avant toute intégration. Publier sur le dépôt distant sur demande du propriétaire.
+
+## Compétences Evoria
+
+- Ouvrir [l’index](docs/SKILLS_INDEX.md), choisir la compétence qui porte le livrable et ajouter celles dont les conditions s’appliquent. Lire les `SKILL.md` concernés dans `.agents/skills/` et consulter leurs références selon le besoin. Une correction de caméra appelle les compétences caméra et tests si elle vise une régression.
+- Pour une forêt complète, combiner direction artistique, terrain, végétation, génération procédurale, matériaux, éclairage et performance. Pour une cascade avec surface sur mesure et ambiance, prendre terrain, eau, HLSL, VFX Graph, audio et performance.
+- Pour optimiser une scène HDRP, associer performance, rendu HDRP et audit visuel. Pour produire une mousse multicouche avec fonction personnalisée, prendre matériaux, HLSL, assets photoréalistes et direction artistique. [Noms et scénarios de sélection](docs/SKILLS_INDEX.md#scénarios-de-sélection)
+- Fonder chaque intervention sur le jalon actif et l’existant. Vérifier les versions dans le manifest et le lock Unity, puis les API dans la documentation officielle de ces versions. Choisir les fonctionnalités natives selon la qualité, le coût et la compatibilité. Pour les travaux de rendu, utiliser le [pipeline graphique](docs/GRAPHICS_PIPELINE.md).
+- Utiliser un mètre par unité Unity. Le code du Player est en C#, les shaders emploient les outils graphiques compatibles HDRP et Python sert au prétraitement ou au pipeline hors Player. Toute dépense ou souscription requiert l’autorisation explicite du propriétaire.

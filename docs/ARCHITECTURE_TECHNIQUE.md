@@ -1,6 +1,6 @@
 # Plan technique de The First Valley
 
-Le projet utilise Unity 6, C# et HDRP. Les fichiers et le comportement de la scène de Fondation sont décrits dans [ARCHITECTURE.md](ARCHITECTURE.md). Les essais ci-dessous concernent la future vallée.
+Le projet utilise Unity 6, C# et HDRP. Les fichiers et le comportement de la scène de Fondation sont décrits dans [ARCHITECTURE.md](ARCHITECTURE.md). Les essais ci-dessous concernent la future vallée. Les profils cibles et la méthode de comparaison figurent dans le [pipeline graphique](GRAPHICS_PIPELINE.md).
 
 ## 1. Rendu de référence
 
