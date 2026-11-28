@@ -3,7 +3,7 @@
 - **Début** 28 novembre 2026.
 - **Responsable** Codex, chantier des éléments naturels.
 - **État** Terminé à l’intégration de cette fiche.
-- **Branche** `codex/nature-first-valley`.
+- **Branche ou pull request** `codex/nature-first-valley`, [pull request #2](https://github.com/Flombt/EVORIA/pull/2).
 - **Objectif** Créer et publier les éléments naturels du biome tempéré défini dans le README.
 - **Périmètre** `Assets/_Project/Environment/FirstValley/`, `Assets/_Project/Audio/FirstValley/`, `tools/first-valley/`, les métadonnées Unity correspondantes, le registre, la validation et cette fiche.
 
@@ -26,6 +26,7 @@
 - Les 25 FBX ont été réimportés dans Blender 4.5.16. La vérification couvre les UV, les coordonnées finies, le relief de 256 × 256 m et les 2 797 objets du FBX assemblé. L’export de l’assemblage signale des indices de matériaux réutilisés entre instances. Après réimport, l’ordre des emplacements correspond au modèle individuel pour chaque instance.
 - Les 26 PNG ont été décodés, les trois WAV vérifiés (mono, 44,1 kHz, 16 bits, 16 s) et les 89 GUID Unity de la fondation et du kit vérifiés uniques.
 - Le rendu Cycles final de 1 200 × 740 a été inspecté.
+- Git LFS a confirmé le téléversement des 56 médias (74 Mo) et GitHub a ouvert la pull request.
 - La Fondation verrouille Unity `6000.6.2f1`. Cet éditeur est absent du Mac utilisé pour ce chantier. L’import des nouveaux assets et les builds macOS et Windows restent à vérifier.
 
 ## Suite
