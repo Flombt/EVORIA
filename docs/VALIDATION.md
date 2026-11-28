@@ -80,6 +80,34 @@ Unity `6000.6.2f1` n’était pas installé sur le poste macOS utilisé. La cré
 
 L’index a passé `git diff --cached --check`. Les assets et leurs `.meta` sont présents, leurs GUID sont uniques et les liens Markdown locaux se résolvent. La recherche de chemins personnels et de motifs usuels de secrets dans les fichiers préparés n’a remonté aucun résultat.
 
+## Bibliothèque de compétences Codex
+
+Contrôles du 28 novembre 2026 sur le lot de 28 compétences et ses six références. Les versions des packages graphiques, d’entrée et de test ont été recoupées avec le lock et le cache Unity. Le poste de développement a reporté le Core Ultra 7 255HX, la RTX 5070 Ti Laptop et environ 31,4 Gio de RAM utilisable. Les cibles de trame restent définies dans le [pipeline graphique](GRAPHICS_PIPELINE.md).
+
+### Métadonnées, fichiers et liens
+
+Le validateur de `skill-creator` a accepté les 28 métadonnées. Les noms correspondent aux dossiers et aux entrées de [l’index](SKILLS_INDEX.md). Les 107 liens locaux et ancres se résolvent, et les 34 nouvelles URL ont répondu avec le statut HTTP 200. Rejouer le contrôle en appliquant `scripts/quick_validate.py` à chaque dossier avec Python en UTF-8 et PyYAML disponible. Vérifier les cibles de liens dans la même révision.
+
+### Découverte dans Codex
+
+Le serveur local Codex `0.171.0-alpha.13.2` a reconnu et activé les 28 compétences à la racine et depuis `Assets/_Project/` dans une copie de validation. Pour reproduire ce contrôle, initialiser `codex app-server` sur stdio, puis appeler `skills/list` avec `forceReload` et les deux chemins de travail. Comparer les noms renvoyés et leur état à l’index. [API de découverte](https://learn.chatgpt.com/docs/app-server#skills)
+
+### Scénarios de sélection
+
+La revue indépendante a confronté les descriptions, l’index et les procédures à sept demandes. Elle a aussi vérifié les preuves proposées pour une parcelle forestière et une cascade et conduit à préciser les déclencheurs relatifs à la perte de focus et au renommage d’assets.
+
+| Cas vérifié | Choix principal |
+|---|---|
+| Forêt avec relief, strates, distribution, lumière et densité à mesurer | `evoria-vegetation-engineering` et les compétences de réalisation correspondant à ces tâches |
+| Cascade avec surface en HLSL, impacts GPU et son localisé | `evoria-water-simulation` et les compétences terrain, HLSL, VFX, audio et performance |
+| Réflexion HDRP coûteuse sur Ultra | `evoria-performance-engineering` avec rendu HDRP et audit avant/après |
+| Roche moussue avec mélange existant et cartes PBR | `evoria-shaderlab-materials` |
+| Curseur verrouillé après perte de focus | `evoria-cinematic-camera` avec C# et tests |
+| Renommage d’un FBX avec conservation du GUID | `evoria-github-versioning` |
+| Rapport Python sur les dimensions et doublons des textures | `evoria-python-automation` |
+
+Cette livraison valide la bibliothèque et ses procédures de sélection. Les mesures dans le Player et les captures de The First Valley relèvent de la production des prochains jalons. Le comportement de sélection implicite peut être observé lors de ces premières tâches.
+
 ## Bibliothèque naturelle de The First Valley
 
 Vérifications réalisées sur macOS avec Blender 4.5.16 LTS. Les 25 FBX se réimportent avec leurs UV et leurs emplacements de matériaux. Le relief mesure 256 × 256 m et l’assemblage contient 2 797 objets de maillage. Les textures PNG, les boucles WAV et les GUID Unity ont été vérifiés. Le rendu de présentation est réalisé dans Cycles.
