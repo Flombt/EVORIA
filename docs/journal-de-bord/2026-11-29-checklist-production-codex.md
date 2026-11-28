@@ -3,7 +3,7 @@
 - **Date** 29 novembre 2026.
 - **Responsable** Codex.
 - **État** Terminé à l’intégration de cette fiche.
-- **Branche** codex/checklist-production.
+- **Branche ou pull request** codex/checklist-production, [pull request #6](https://github.com/Flombt/EVORIA/pull/6).
 - **Périmètre** [Checklist de production](../PRODUCTION_CHECKLIST.md), lien depuis le [README](../../README.md) et cette fiche.
 
 ## Résultat
