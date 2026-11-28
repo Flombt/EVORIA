@@ -9,6 +9,8 @@
 | **v0.4+ — Restoration** | Hypothèse de conception | Première interaction écologique évaluée dans une scène dédiée après la démo environnementale |
 | **v1.0 — Jeu** | Vision long terme | Progression, biomes et gameplay définis après les prototypes |
 
+Les [idées pour The First Valley](FIRST_VALLEY_IDEAS.md) détaillent les pistes de contenu et le premier lot proposé autour de la cascade, de sa berge et du sentier d’approche.
+
 ## Trois actions pour la vallée
 
 1. Bloquer un terrain d’environ 256 × 256 m, tracer la boucle clairière–ruisseau–belvédère et valider les pentes et les trois points de vue depuis la caméra à 1,65 m.
