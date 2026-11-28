@@ -3,7 +3,7 @@
 - **Début** 28 novembre 2026.
 - **Responsable** Codex, intégration Unity de la vallée.
 - **État** Terminé à l’intégration de cette fiche.
-- **Branche** `codex/unity-first-valley`.
+- **Branche ou pull request** `codex/unity-first-valley`, [pull request #3](https://github.com/Flombt/EVORIA/pull/3).
 - **Objectif** Livrer un ciel HDRI original de fin d’après-midi et adapter les modèles, les surfaces et les sons à une scène de la vallée sous Unity HDRP.
 - **Périmètre** Le dossier `Assets/_Project/Environment/FirstValley/`, une nouvelle scène de vallée, le générateur HDRI, le registre des assets et la documentation de validation.
 
@@ -21,4 +21,5 @@
 ## Vérifications et suite
 
 - Le panorama RGBE et l’aperçu ont été vérifiés localement. La syntaxe des trois scripts C#, leurs références aux assets et les 96 GUID ont été contrôlés. Les 25 textures du lot PBR et les 3 WAV existants ont été régénérés à l’identique à partir de la palette Unity.
+- Le HDRI et l’aperçu sont publiés via Git LFS. La pull request d’intégration dépend de la pull request des assets naturels.
 - L’éditeur Unity `6000.6.2f1` n’était pas installé sur ce Mac. Générer la scène dans Unity, puis vérifier les références, l’exposition, la marche, les sons et les performances sur Windows et macOS en suivant le [registre](../ASSET_REGISTER.md#ciel-hdri-et-intégration-unity).
