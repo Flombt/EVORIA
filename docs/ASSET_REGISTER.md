@@ -45,3 +45,13 @@ blender -b --python-exit-code 1 --python tools/first-valley/build_surfaces.py
 ```
 
 Les scripts recréent les FBX, la scène Blender, les textures et les WAV. Le [plan de placement](../tools/first-valley/layout.json) généré utilise le repère Blender avec Z vers le haut et Y positif vers l’amont.
+
+### Ciel HDRI et intégration Unity
+
+Le [panorama RGBE linéaire](../Assets/_Project/Environment/FirstValley/Sky/FirstValleyLateAfternoon.hdr) est un ciel de fin d’après-midi original de 2 048 × 1 024 px, calculé avec [le générateur de ciel](../tools/first-valley/build_sky.py) et NumPy. Son [aperçu compressé pour l’écran](../tools/first-valley/first-valley-sky-preview.png) donne une indication de la couleur et des nuages. Le soleil directionnel de la scène fournit les ombres. Le HDRI fournit le ciel visible, l’ambiance et les reflets du ciel.
+
+Dans Unity `6000.6.2f1` avec HDRP `17.6.0`, récupérer les binaires avec `git lfs pull`, puis choisir **EVORIA → First Valley → Create or open HDRP scene**. Le menu assemble le FBX et crée `Assets/_Project/Scenes/L_FirstValley.unity`. Il reprend la caméra d’exploration, copie le profil de Volume de la Fondation et lui assigne la cubemap HDRI. Il crée aussi les matériaux PBR, les collisions du terrain et des obstacles, le mouvement de surface de l’eau, deux niveaux de détail allégés pour les arbres et les trois sources audio.
+
+Les matériaux, le Volume et les maillages de LOD générés se trouvent sous `Assets/_Project/Environment/FirstValley/Unity/`. Une scène de vallée déjà enregistrée est rouverte par le menu. Le profil HDRP et la scène de démarrage du projet de Fondation sont partagés comme références ou copiés pour la vallée.
+
+Pour régler la lumière, ajuster la rotation et le multiplicateur de l’override **HDRI Sky**, puis aligner le soleil directionnel sur la zone lumineuse. L’eau utilise un matériau HDRP Lit transparent à normale animée. La simulation HDRP Water et les animations de faune restent des étapes ultérieures. [Ciels HDRI dans HDRP](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.0/manual/Override-HDRI-Sky.html)

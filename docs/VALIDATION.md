@@ -67,6 +67,13 @@ foreach ($suite in 'EditMode','PlayMode') {
 4. Presse Échap. Vérifie que les entrées de déplacement et de rotation cessent et que le curseur redevient accessible. Clique de nouveau pour reprendre le contrôle. Passe dans une autre fenêtre et reviens pour vérifier la libération après perte de focus.
 5. Vérifie le rendu et le journal du Player sur chaque plateforme. Consigne les erreurs de shaders, les références manquantes et les écarts lumineux observés.
 
+
+## Ciel HDRI et conversion de la vallée sous Unity
+
+Le panorama a été décodé en RGBE, pixel par pixel. Ses dimensions, sa dynamique et sa continuité sur la jonction à 360° ont été vérifiées. L’aperçu est généré depuis le même panorama avec une courbe adaptée à l’écran.
+
+Unity `6000.6.2f1` n’était pas installé sur le poste macOS utilisé. La création de `L_FirstValley.unity`, l’apparence du HDRI, les transitions de LOD, les collisions et les performances restent à vérifier dans l’éditeur verrouillé. En plus du menu Unity, la génération est accessible depuis l’éditeur en ligne de commande avec `-executeMethod Evoria.Environment.Editor.FirstValleySetup.CreateScene`. [Instructions de la vallée](ASSET_REGISTER.md#ciel-hdri-et-intégration-unity)
+
 ## Contrôle Git et Git LFS
 
 `git lfs track` confirme les types binaires de production. `git check-attr --all` distingue les scènes et `.meta` textuels, les sources binaires marquées LFS et la capture de documentation. `git check-ignore` confirme l’exclusion des sorties Unity et de l’IDE.
