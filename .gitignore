@@ -1,0 +1,59 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Memory captures & profiling
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Asset store / temporary exports
+[Aa]ssets/AssetStoreTools*
+
+# Visual Studio / Rider / VS Code / Xcode caches
+.vs/
+.vscode/
+.idea/
+.gradle/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity3D generated meta files for ignored folders
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Crash logs & builds
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.exe
+*.dmg
+crashlytics-build.properties
+
+# macOS / Windows OS files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini

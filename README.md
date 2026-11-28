@@ -67,7 +67,7 @@ Caméra subjective invisible à hauteur humaine (~1,65 m), contrôle souris et c
 | v0.0.1 — Fondation | Dépôt, moteur, caméra, carte de test | Projet ouvert/compilé si environnement disponible, déplacement contrôlable, documentation de démarrage |
 | v0.1 — Environment | Première vallée | Terrain, éclairage, eau et végétation cohérents ; déplacement et collisions valides |
 | v0.2 — Living World | Vie et ambiance | Faune simple, sons naturels, vent et polish graphique |
-| v0.3 — Visual Showcase | Démo présentable | Captures originales, optimisation, build Windows si possible, mode photo optionnel |
+| v0.3 — Visual Showcase | Démo présentable | Captures originales, optimisation, builds macOS & Windows si possible, mode photo optionnel |
 | v0.4+ — Restoration | Prototype de restauration | Une interaction écologique testée dans une scène séparée ; périmètre à définir |
 | v1.0 — Jeu | Vision à long terme | Gameplay, progression et biomes à définir après validation des prototypes |
 
@@ -79,87 +79,88 @@ Aucun inventaire, personnage jouable visible, combat, crafting, multijoueur, qu�
 
 Evoria pourrait commencer dans des paysages dégradés, puis proposer de restaurer les sols, l'eau et les habitats. La végétation recoloniserait progressivement les zones restaurées ; la présence d'animaux pourrait refléter la qualité des habitats. Les effets seraient d'abord visibles directement dans le paysage, plutôt que dans un tableau de statistiques. La progression pourrait débloquer de nouveaux biomes ou de nouvelles méthodes de restauration. Ces systèmes devront être conçus et évalués plus tard, sans copier les règles de Terra Nil. Un mode photo et une expérience contemplative indépendante du gameplay pourraient également voir le jour.
 
-## 5. Choix techniques proposés
+## 5. Choix techniques validés et propositions
 
-- **Moteur : Unreal Engine 5**, version stable installée et compatible avec les dépendances, à consigner dans le dépôt. Ne pas imposer une version expérimentale sans raison.
-- **Plateforme initiale : Windows 11**, puis portage éventuel. C++ pour les bases durables (caméra, contrôles, règles) ; Blueprints pour configurer et assembler la scène.
-- **Rendu :** DirectX 12 / SM6 si compatible ; Lumen, Virtual Shadow Maps, Nanite sur les meshes compatibles, TSR ; tester chaque réglage sur la machine cible. Ray tracing matériel facultatif, à mesurer. Pas de path tracing comme mode de jeu temps réel.
-- **Environnement :** Landscape ou terrain mesh selon besoins ; Foliage et PCG lorsque leur usage est justifié, Water ou solution simple adaptée au ruisseau ; Sky Atmosphere, Directional Light, Sky Light et Exponential Height Fog.
-- **Assets :** Blender, Fab ou bibliothèques dûment licenciées ; ne pas ajouter de contenus payants sans accord. Pas de dépendance à un plugin expérimental pour la base.
-- **Versionnement :** Git + Git LFS pour les fichiers binaires nécessaires ; ne pas versionner les caches, builds et contenu moteur. Respecter les restrictions de redistribution des assets, même avec Git LFS.
+- **Moteur : Unity (version LTS recommandée : Unity 6 LTS / 6000.0.x)** — choix confirmé pour concilier rendu 3D ultra-réaliste, prototypage rapide et export natif **macOS et Windows**. La version exacte sera figée lors de l'initialisation du projet Unity.
+- **Plateformes cibles : macOS (Apple Silicon / Universal) et PC (Windows 10/11)** dès la fondation, avec tests réguliers sur les deux OS.
+- **Langage :** **C#** pour les systèmes durables (contrôleur première personne, caméra, entrées, gestion de scène, futurs systèmes de restauration) et **ScriptableObjects** pour les paramètres de jeu et configurations modulaires.
+- **Rendu : HDRP (High Definition Render Pipeline)** recommandé pour viser le réalisme cinématographique (ciel physique, brume volumétrique, eau avancée, éclairage indirect / SSGI, post-traitement filmique) avec profils scalables sur **Metal (macOS)** et **DirectX 12 / Vulkan (Windows)**. Pas de ray tracing matériel obligatoire (optionnel sur GPU Windows compatibles), et pas de path tracing temps réel. *(Alternative documentée dans [docs/ARCHITECTURE_TECHNIQUE.md](docs/ARCHITECTURE_TECHNIQUE.md) : URP si la compatibilité avec des machines plus modestes prime).*
+- **Environnement :** Unity Terrain (256 × 256 m pour *The First Valley* + relief lointain simplifié), matériaux PBR haute résolution, végétation avec shaders à vent et LODs, système d'eau Unity HDRP Water (ou shader dédié ruisseau/bassin), Volume Framework (Sky, Fog, Exposure, Tonemapping ACES).
+- **Entrées :** Unity Input System (support ZQSD et WASD, souris, Échap).
+- **Assets :** Blender (modélisation/optimisation), Unity Asset Store ou bibliothèques PBR dûment licenciées (Poly Haven, AmbientCG, Quixel/Fab si licence compatible Unity) ; ne pas ajouter de contenus payants sans accord.
+- **Versionnement :** Git + Git LFS pour les binaires ; **Visible Meta Files** et **Asset Serialization = Force Text** obligatoires ; ne pas versionner `Library/`, `Temp/`, `Build/`, `Logs/` ni les projets IDE générés.
 
-Machine de développement de référence : RTX 5070 Ti (12 Go VRAM), RAM 32 Go. Objectif initial indicatif : 60 FPS à 1080p en mode jeu, réglages High, TSR documenté ; 1440p en objectif secondaire. Mesurer sur un build ou en Standalone, noter résolution interne, upscaling, preset, ray tracing, FPS et frame time. Aucun objectif n'est considéré atteint sans mesure. Le rendu dans l'éditeur n'est pas un benchmark équivalent.
+Cible de performance indicative : 60 FPS à 1080p sur PC dédié (ex. RTX 5070 Ti 12 Go VRAM, 32 Go RAM) et profil fluide dédié sur Mac Apple Silicon, mesuré sur un build Standalone (et non dans l'éditeur), en consignant résolution, upscaling/qualité, FPS et frame time.
 
 ## 6. Architecture cible du dépôt
 
-Les chemins suivants constituent une cible à faire évoluer avec le moteur, pas la preuve que les fichiers existent déjà. `Evoria.uproject` doit être créé par une procédure compatible avec la version installée, et les `.uasset` / `.umap` par Unreal ou ses outils officiels.
+Les chemins suivants constituent l'architecture cible du projet Unity (à créer lors de l'initialisation avec Unity Hub / Unity Editor ; la documentation vit dès maintenant dans `docs/`).
 
 ```text
-Evoria/
-├── Evoria.uproject
+EVORIA/
 ├── README.md
-├── AGENTS.md
-├── CHANGELOG.md
 ├── .gitignore
 ├── .gitattributes
-├── Config/
-├── Source/
-│   ├── Evoria.Target.cs
-│   ├── EvoriaEditor.Target.cs
-│   └── Evoria/
-│       ├── Evoria.Build.cs
-│       ├── Evoria.h / Evoria.cpp
-│       ├── Public/Exploration/
-│       └── Private/Exploration/
-├── Content/Evoria/
-│   ├── Maps/
-│   ├── Core/
-│   ├── Environment/
-│   │   ├── Landscape/
-│   │   ├── Vegetation/
-│   │   ├── Rocks/
-│   │   ├── Water/
-│   │   └── Lighting/
-│   ├── Wildlife/
-│   ├── Materials/
-│   ├── Audio/
-│   ├── VFX/
-│   └── Cinematics/
-├── Docs/
-│   ├── SETUP.md
-│   ├── ROADMAP.md
-│   ├── ART_DIRECTION.md
-│   ├── ARCHITECTURE.md
-│   ├── ASSET_REGISTER.md
-│   └── VALIDATION.md
-└── Scripts/
+├── docs/
+│   ├── PROJECT_FOUNDATION.md
+│   ├── ARCHITECTURE_TECHNIQUE.md
+│   ├── SETUP.md                  (à créer à l'initialisation Unity)
+│   ├── ROADMAP.md                (cible)
+│   ├── ART_DIRECTION.md          (cible)
+│   ├── ASSET_REGISTER.md         (cible)
+│   └── VALIDATION.md             (cible)
+├── Assets/                       (créé à l'init Unity)
+│   ├── _Project/
+│   │   ├── Art/
+│   │   │   ├── Environments/
+│   │   │   ├── Materials/
+│   │   │   ├── Vegetation/
+│   │   │   ├── Water/
+│   │   │   └── Wildlife/
+│   │   ├── Audio/
+│   │   ├── Prefabs/
+│   │   ├── Scenes/
+│   │   │   ├── Bootstrap/
+│   │   │   └── FirstValley/
+│   │   ├── Scripts/
+│   │   │   ├── Core/
+│   │   │   ├── Player/
+│   │   │   ├── Environment/
+│   │   │   ├── Wildlife/
+│   │   │   ├── Audio/
+│   │   │   └── DevTools/
+│   │   ├── ScriptableObjects/
+│   │   └── Settings/
+│   └── ThirdParty/
+├── Packages/                     (créé à l'init Unity)
+└── ProjectSettings/              (créé à l'init Unity)
 ```
 
-Ne créer que les dossiers utiles maintenant ; documenter les autres comme cibles futures. Les dossiers vides ne sont pas suivis naturellement par Git ; éviter de polluer Content de fichiers factices. Les assets Unreal restent organisés via le Content Browser. Conventions proposées : `L_` pour cartes, `BP_` pour Blueprints, `SM_` pour meshes, `M_` / `MI_` pour matériaux, `T_` pour textures. Code en anglais, documentation principale en français. Définir les réglages de caméra dans un endroit unique, accessibles sans modifier le C++ si possible.
+Ne créer que les dossiers utiles maintenant ; éviter les dossiers vides inutiles dans `Assets/`. Toujours versionner chaque `.meta` avec son asset correspondant. Code C# en anglais, documentation principale en français. Centraliser les réglages de caméra/déplacement dans un `ScriptableObject` unique modifiable sans recompiler.
 
 ## 7. Mise en route (à compléter au jalon Fondation)
 
-Prérequis : Unreal Engine 5 et une version de Visual Studio avec les outils C++ et SDK Windows supportés par cette version ; Git et Git LFS. Si le projet est fourni complet et les assets redistribuables accessibles :
+Prérequis : **Unity Hub** + **Unity 6 LTS** (version exacte à figer dans `ProjectSettings/ProjectVersion.txt`), **Git** et **Git LFS**, éditeur C# (VS Code, Rider ou Visual Studio).
 
 ```bash
-git clone <URL_DU_DEPOT>
-cd Evoria
+git clone https://github.com/Flombt/EVORIA.git
+cd EVORIA
 git lfs pull
 ```
 
-Ouvrir `Evoria.uproject` après avoir installé la version documentée du moteur. Générer les fichiers de projet si nécessaire, compiler la cible Editor puis ouvrir la carte de départ et lancer Play. La procédure exacte, les dépendances et la récupération des assets non inclus devront figurer dans `Docs/SETUP.md`. Ne pas considérer ces instructions comme testées tant que la première compilation n'a pas été réalisée.
+Ouvrir le dossier du dépôt dans **Unity Hub** une fois le projet Unity initialisé, laisser Unity importer les packages et compiler les shaders (Metal sur macOS, DX12/Vulkan sur Windows), puis ouvrir la scène de départ (`Assets/_Project/Scenes/FirstValley/...`) et lancer Play. La procédure exacte figurera dans `docs/SETUP.md` une fois la première compilation réalisée sur Mac et PC.
 
 ## 8. Critères d'acceptation
 
-**Fondation :** ouverture et compilation sans erreur sur l'environnement disponible ; carte de test accessible ; caméra invisible contrôlable au clavier/souris ; collisions avec sol et obstacle ; aucune dépendance opaque ; dépôt reproductible ; tests et blocages consignés.
+**Fondation :** ouverture et compilation sans erreur sur macOS et Windows ; scène de test accessible ; caméra invisible à 1,65 m contrôlable au clavier (ZQSD/WASD) et à la souris ; collisions avec sol et obstacles ; aucune dépendance opaque ; dépôt reproductible ; tests et blocages consignés.
 
-**Environnement :** parcours complet sans sortie accidentelle ni chute sous la carte ; relief et végétation cohérents ; éclairage, eau et matériaux fonctionnels ; trois points de vue visuellement convaincants ; pas de texture manquante ou de référence cassée ; performances mesurées et ajustées.
+**Environnement :** parcours complet sans sortie accidentelle ni chute sous la carte ; relief et végétation cohérents ; éclairage, eau et matériaux PBR fonctionnels ; trois points de vue visuellement convaincants ; pas de texture manquante ou de référence cassée ; performances mesurées et ajustées sur Mac et PC.
 
 **Démo vivante :** au moins une espèce visible avec animation crédible et ambiance sonore si les assets sont disponibles ; captures d'écran prises dans le vrai projet ; limitations clairement documentées.
 
 ## 9. GitHub, licences et organisation
 
-Préférer un dépôt privé au départ, nommé `Evoria` ou `evoria`. Une seule version principale de travail, branche `main` stable et branches courtes si nécessaire. Commits ciblés : `chore:`, `feat:`, `fix:`, `docs:`. Tags aux jalons réels, pas de copies de projet `Evoria_v2_final_final` dans le dépôt. Exclure notamment `Binaries/`, `Intermediate/`, `Saved/`, `DerivedDataCache/`, `.vs/` et les projets IDE générés. Traquer les `.uasset` et `.umap` redistribuables via Git LFS avant de les committer ; vérifier les quotas avant les imports volumineux.
+Une seule branche principale stable (`main`) et des branches courtes si nécessaire. Commits ciblés : `chore:`, `feat:`, `fix:`, `docs:`. Tags aux jalons réels, pas de copies du projet (`Evoria_v2_final_final`). Exclure `Library/`, `Temp/`, `Obj/`, `Build/`, `Builds/`, `Logs/`, `UserSettings/`, `.vs/`, `.idea/`. Traquer les assets binaires (`.fbx`, `.png`, `.exr`, `.wav`, etc.) via Git LFS (`.gitattributes` configuré) ; vérifier les quotas avant les imports volumineux.
 
 Tenir un registre des assets (source, auteur, licence, version, restrictions, chemin, méthode d'installation). Les droits sur les assets tiers et le moteur ne sont pas ceux du code du projet. Aucune licence open source n'est choisie sans décision du propriétaire. Ne pas utiliser le nom commercial Terra Nil dans le titre ni copier son identité. La disponibilité du nom Evoria comme marque et titre Steam n'a pas été vérifiée.
 
@@ -168,9 +169,9 @@ Tenir un registre des assets (source, auteur, licence, version, restrictions, ch
 ## 10. Références
 
 - Terra Nil (référence conceptuelle) : https://store.steampowered.com/app/1593030/Terra_Nil/
-- Unreal Engine : https://dev.epicgames.com/documentation/en-us/unreal-engine/
-- Lumen : https://dev.epicgames.com/documentation/en-us/unreal-engine/lumen-technical-details-in-unreal-engine
-- Nanite : https://dev.epicgames.com/documentation/en-us/unreal-engine/nanite-technical-details
+- Unity Documentation (Unity 6 LTS) : https://docs.unity3d.com/Manual/
+- Unity HDRP (High Definition Render Pipeline) : https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@latest
+- Unity Input System : https://docs.unity3d.com/Packages/com.unity.inputsystem@latest
 - Git LFS : https://git-lfs.com/
 
 ---

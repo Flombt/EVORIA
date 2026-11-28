@@ -5,127 +5,98 @@
 ## Vision validée
 
 - **Nom :** EVORIA
-- **Genre :** RPG / aventure
-- **Dimension :** 3D
+- **Genre :** exploration écologique contemplative et, à terme, restauration d'écosystèmes (v0.1 = démonstration environnementale *The First Valley*)
+- **Dimension :** 3D ultra-réaliste (réalisme cinématographique avec sensibilité picturale naturelle)
+- **Vue / Caméra :** première personne (caméra subjective invisible à hauteur d'yeux ~1,65 m, sans avatar, mains, arme ni HUD permanent)
 - **Mode :** solo
-- **Direction artistique :** réaliste
-- **Plateformes visées :** Windows et macOS
-- **Moteur :** Unity (choix confirmé)
+- **Plateformes visées :** macOS (Mac) et Windows (PC)
+- **Moteur :** Unity (version LTS recommandée : Unity 6 LTS)
 - **Langage de gameplay :** C#
 
 ## Principes de développement
 
-1. Construire d'abord un prototype jouable de petite taille avant d'étendre le monde.
-2. Séparer les systèmes (joueur, interaction, combat, quêtes, inventaire, interface, sauvegarde).
-3. Garder les données de conception configurables, notamment avec des ScriptableObjects lorsque cela est pertinent.
-4. Préserver la compatibilité Windows/macOS et tester régulièrement les deux plateformes.
-5. Documenter les décisions validées et les changements de direction dans le dépôt.
-6. Ne pas considérer les propositions non validées comme des caractéristiques définitives du jeu.
+1. Construire d'abord une démonstration environnementale crédible et fluide (*The First Valley*, ~256 × 256 m) avant d'ajouter les systèmes de restauration (v0.4+).
+2. Séparer proprement les systèmes (exploration, environnement, faune simple, audio, outils de dev, futurs systèmes écologiques).
+3. Garder les paramètres de conception configurables via des `ScriptableObjects` (ex. réglages de caméra/déplacement).
+4. Préserver la compatibilité **macOS (Metal) et Windows (DirectX 12 / Vulkan)** et tester régulièrement les builds sur les deux plateformes.
+5. Consigner toute réflexion, décision validée et changement de direction dans le dépôt Git.
+6. Ne pas considérer les hypothèses de gameplay futur (v0.4+ / v1.0) comme des fonctionnalités implémentées.
 
-## Choix techniques initiaux
+## Choix techniques validés et orientations
 
-- **Unity :** utiliser une version LTS prise en charge au moment de la création du projet. La version exacte sera consignée avec le projet Unity.
-- **Rendu :** commencer par évaluer URP pour sa polyvalence et ses performances multiplateformes. HDRP reste une option seulement si les exigences visuelles et les plateformes cibles le justifient.
-- **Langage :** C#.
-- **Contrôles :** Unity Input System.
-- **Caméra :** à définir. Une caméra à la troisième personne est une hypothèse de départ, pas encore validée.
-- **Cinématique/caméra :** Cinemachine pourra être ajouté si nécessaire.
-- **Données de jeu :** ScriptableObjects pour les définitions de contenu adaptées ; données de sauvegarde séparées des assets.
-- **Versionnement :** GitHub. Configurer Unity avec Visible Meta Files et Asset Serialization en mode Force Text ; utiliser un .gitignore Unity adapté.
+- **Unity :** Unity 6 LTS (`6000.0.x LTS`) — version exacte consignée dans `ProjectSettings/ProjectVersion.txt` lors de l'initialisation.
+- **Rendu :** **HDRP (High Definition Render Pipeline)** recommandé comme pipeline principal pour atteindre le rendu 3D ultra-réaliste (ciel physique, brume volumétrique, eau, éclairage indirect, post-traitement ACES), avec profils scalables pour **Metal (macOS)** et **DirectX 12 (Windows)**. Voir l'analyse comparative HDRP vs URP dans [ARCHITECTURE_TECHNIQUE.md](ARCHITECTURE_TECHNIQUE.md).
+- **Langage :** C# (code en anglais, documentation en français).
+- **Contrôles :** Unity Input System avec support natif ZQSD et WASD, souris, Échap pour libérer le curseur.
+- **Caméra :** première personne invisible (~1,65 m, FOV horizontal ~90° ajustable, pas de head bob agressif ni de motion blur excessif), plus un mode caméra libre de développement séparé.
+- **Données de jeu :** `ScriptableObjects` pour les configurations ; pas de sauvegarde requise en v0.1.
+- **Versionnement :** Git + Git LFS (`.gitattributes` et `.gitignore` configurés), **Visible Meta Files** et **Asset Serialization = Force Text**.
 
-## Architecture cible (provisoire)
+## Architecture cible des modules Unity
 
-Le projet sera organisé en modules à responsabilités limitées :
+Pour la phase Fondation / v0.1 (*The First Valley*), les modules restent volontairement ciblés :
 
-- **Core** : démarrage, état de jeu, événements et services transversaux strictement nécessaires.
-- **Player** : déplacement, caméra, animation et état du joueur.
-- **Interaction** : détection et exécution des interactions.
-- **Combat** : attaques, défense, dégâts et comportements de combat.
-- **Characters** : personnages non joueurs et comportements associés.
-- **Quests** : objectifs, progression et récompenses.
-- **Inventory** : objets, équipement et consommables.
-- **Dialogue** : conversations et choix narratifs.
-- **World** : scènes, zones, points d'intérêt et environnement.
-- **UI** : menus, HUD et interfaces de systèmes.
-- **SaveSystem** : sérialisation, sauvegarde et chargement.
-- **Audio** : musique et effets sonores.
+- **Core** : cycle de vie de scène de démarrage, configuration globale, gestion du curseur.
+- **Player** : contrôleur première personne (`CharacterController` + Unity Input System), gravité, collisions, lissage souris/déplacement sans avatar visible.
+- **Environment** : gestion de l'ambiance (vent global, paramètres de volume, interactions simples de l'eau/végétation).
+- **Wildlife** : comportements simples et autonomes pour v0.2 (trajectoires d'oiseaux, déplacements simples, sans IA complexe).
+- **Audio** : sons d'ambiance spatialisés (vent, ruisseau, oiseaux) à partir de v0.2.
+- **DevTools** : caméra libre de debug, compteur FPS / frame time pour les mesures de performance Mac & PC (désactivable en build final).
+- **Restoration *(v0.4+ uniquement)*** : futur module découplé pour les interactions de restauration écologique, non créé en v0.1.
 
-Les modules communiqueront par interfaces et événements lorsque cela réduit le couplage. Éviter un « GameManager » monolithique et les singletons globaux pour chaque système. Les dépendances exactes seront précisées à mesure que le prototype se construit.
+Les modules communiqueront par interfaces et événements lorsque cela réduit le couplage. Éviter un « GameManager » monolithique.
 
 ## Structure Unity envisagée
 
-\`\`\`
+```text
 Assets/
   _Project/
     Art/
-      Characters/
       Environments/
       Materials/
-      UI/
+      Vegetation/
+      Water/
+      Wildlife/
     Audio/
     Prefabs/
-      Characters/
-      Environment/
-      UI/
     Scenes/
       Bootstrap/
-      Prototype/
+      FirstValley/
     Scripts/
       Core/
       Player/
-      Interaction/
-      Combat/
-      Characters/
-      Quests/
-      Inventory/
-      Dialogue/
-      World/
-      UI/
-      SaveSystem/
+      Environment/
+      Wildlife/
       Audio/
+      DevTools/
     ScriptableObjects/
     Settings/
-    Tests/
   ThirdParty/
 Packages/
 ProjectSettings/
-Docs/
-\`\`\`
+docs/
+```
 
-Cette arborescence est indicative. Elle pourra être ajustée à partir des besoins réels et des conventions Unity retenues.
+## Jalon Fondation (v0.0.1) — Prochaines étapes techniques
 
-## Prototype jouable (MVP) proposé
-
-Le premier jalon jouable devra permettre de :
-- lancer une partie et charger une petite scène 3D ;
-- contrôler un personnage ;
-- explorer une zone limitée ;
-- interagir avec un objet ou un personnage ;
-- déclencher un dialogue simple ;
-- accomplir un objectif élémentaire ;
-- sauvegarder puis recharger une progression minimale.
-
-Le combat, l'inventaire avancé, le monde ouvert, la météo, le cycle jour/nuit et les systèmes de progression complexes ne seront ajoutés qu'après validation du socle, sauf décision de conception contraire.
-
-## Éléments de conception à définir
-
-- Univers, époque et tonalité narrative.
-- Histoire principale et rôle du joueur.
-- Caméra (première ou troisième personne).
-- Style de déplacement et rythme de jeu.
-- Présence et nature de la magie ou des technologies.
-- Système de combat.
-- Structure du monde (zones connectées, monde ouvert, niveaux).
-- Durée et ampleur visées.
-- Configuration matérielle minimale et niveau de réalisme visuel.
+1. Installer **Unity Hub** et **Unity 6 LTS** sur la machine de développement (avec les modules *Mac Build Support* et *Windows Build Support (Mono/IL2CPP)*).
+2. Initialiser le projet Unity directement dans ce dépôt en activant `Visible Meta Files` et `Force Text`.
+3. Configurer le pipeline de rendu retenu (**HDRP** recommandé) et vérifier l'ouverture sans erreur sur macOS et Windows.
+4. Implémenter le contrôleur première personne (`Player` + `InputSystem`) dans une scène de test (`TestGround`) avec sol, pentes et obstacles de collision.
+5. Mesurer et valider les contrôles (ZQSD/WASD, souris, Échap) avant d'attaquer la vallée v0.1.
 
 ## Règle de tenue du dépôt
 
-Les réponses de conception qui apportent une décision durable, une spécification, une architecture ou une tâche concrète seront consignées dans les fichiers adaptés du dépôt. Les hypothèses seront explicitement identifiées. Les raisonnements internes privés ne sont pas publiés ; le dépôt contiendra les conclusions, leurs justifications utiles et les décisions vérifiables.
+À chaque nouvelle question ou réflexion de conception, relire d'abord le dépôt distant (`git pull`), puis consigner les conclusions, analyses techniques et décisions vérifiables dans les fichiers Markdown du dépôt avant de committer.
 
 ## Journal des décisions
 
-### 2026-11-28 — Moteur de jeu
-- **Décision :** Unity remplace la recommandation initiale de Godot.
-- **Conséquence :** le projet utilisera Unity et C# ; les choix de packages et la version LTS seront confirmés lors de l'initialisation du projet.
+### 2026-11-28 — Moteur de jeu (Unity)
+- **Décision :** Unity remplace Godot (et l'ébauche Unreal Engine 5 du premier README) afin d'unifier le développement sur **macOS et Windows**.
+- **Conséquence :** le projet utilisera Unity (6 LTS recommandé) et C# ; le README principal a été aligné sur ce choix.
+- **Statut :** validé par le créateur du projet.
+
+### 2026-11-28 — Vue première personne & rendu 3D ultra-réaliste
+- **Décision :** EVORIA est confirmé en **3D ultra-réaliste, vue à la première personne**, compatible **Mac et PC**.
+- **Conséquence :** l'hypothèse temporaire de jeu RPG/3e personne avec combat/quêtes/inventaire est retirée au profit de la vision *The First Valley* (immersion naturelle sans avatar, mains ni HUD en v0.1).
 - **Statut :** validé par le créateur du projet.
