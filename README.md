@@ -99,11 +99,13 @@ Les chemins suivants constituent l'architecture cible du projet Unity (à créer
 ```text
 EVORIA/
 ├── README.md
+├── AGENTS.md
 ├── .gitignore
 ├── .gitattributes
 ├── docs/
 │   ├── PROJECT_FOUNDATION.md
 │   ├── ARCHITECTURE_TECHNIQUE.md
+│   ├── journal-de-bord/
 │   ├── SETUP.md                  (à créer à l'initialisation Unity)
 │   ├── ROADMAP.md                (cible)
 │   ├── ART_DIRECTION.md          (cible)
@@ -161,6 +163,8 @@ Ouvrir le dossier du dépôt dans **Unity Hub** une fois le projet Unity initial
 ## 9. GitHub, licences et organisation
 
 Une seule branche principale stable (`main`) et des branches courtes si nécessaire. Commits ciblés : `chore:`, `feat:`, `fix:`, `docs:`. Tags aux jalons réels, pas de copies du projet (`Evoria_v2_final_final`). Exclure `Library/`, `Temp/`, `Obj/`, `Build/`, `Builds/`, `Logs/`, `UserSettings/`, `.vs/`, `.idea/`. Traquer les assets binaires (`.fbx`, `.png`, `.exr`, `.wav`, etc.) via Git LFS (`.gitattributes` configuré) ; vérifier les quotas avant les imports volumineux.
+
+Suivre les [consignes de coordination](AGENTS.md) pour relire l'état du dépôt à chaque nouvelle demande et réserver les périmètres de travail. Tenir le [journal de bord](docs/journal-de-bord/README.md) à jour avec les tâches, résultats, erreurs et passages de relais.
 
 Tenir un registre des assets (source, auteur, licence, version, restrictions, chemin, méthode d'installation). Les droits sur les assets tiers et le moteur ne sont pas ceux du code du projet. Aucune licence open source n'est choisie sans décision du propriétaire. Ne pas utiliser le nom commercial Terra Nil dans le titre ni copier son identité. La disponibilité du nom Evoria comme marque et titre Steam n'a pas été vérifiée.
 
