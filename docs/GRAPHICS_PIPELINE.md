@@ -46,6 +46,17 @@ Le générateur de L_FirstValley applique ce réglage à la création de la scè
 
 Pour mesurer le coût du bassin, comparer le même trajet avec la sonde planaire active puis désactivée. Avec le ciel HDRI, l’eau garde une réflexion de l’environnement sur le second passage. Ce réglage emploie la rastérisation sur les deux plateformes. [Sondes planaires HDRP](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.6/manual/Planar-Reflection-Probe.html)
 
+### Cycle jour-nuit et météo
+
+La création de L_FirstValley installe le cycle. Pour une scène déjà ouverte, utiliser **EVORIA → First Valley → Add or refresh day-night and weather** et enregistrer la scène. Les durées et les phases se règlent sur l’objet **First Valley environment cycle** dans l’Inspecteur.
+
+- **Jour et nuit** — 24 minutes réelles pour une journée complète, avec un départ à 16 h. Pendant Play, le soleil, la lune, l’exposition et le ciel physique HDRP suivent l’heure. Le soleil pilote aussi l’intensité du flare déjà présent.
+- **Météo** — une boucle de 8 minutes fait passer le ciel clair au couvert, puis à la pluie et à l’éclaircie. La couche de nuages légère, la brume et le vent utilisent la même phase météo. Le vent fait dériver la pluie et module la canopée sonore.
+- **Sous la pluie** — la boucle sonore vient du [pack audio](https://github.com/Flombt/EVORIA/pull/4), les ondulations du ruisseau et du bassin accélèrent et les rochers proches gagnent progressivement en brillance. Leur séchage se poursuit pendant l’éclaircie.
+- **Référence fixe** — désactiver le composant **First Valley Environment Cycle** pour retrouver le HDRI et l’éclairage de fin d’après-midi. Cette configuration permet de répéter les comparaisons du profil Ultra sur un même cadrage.
+
+Pour un contrôle court, lancer à 6 h, 12 h, 18 h et minuit avec une météo claire, puis à la phase météo 0,55 pour l’averse. Refaire ensuite le parcours complet avec les cycles actifs et comparer le coût du ciel, des particules et du reflet du bassin. [Ciel HDRP](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.6/manual/index.html)
+
 ## Vues et parcours de référence
 
 | Vue | Pose à relever | Critères |

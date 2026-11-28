@@ -96,6 +96,7 @@ namespace Evoria.Environment.Editor
                 var basin = basinRenderer.bounds;
                 SetSpawn(rig.transform, terrain, basin, valley.GetComponentsInChildren<Collider>());
                 AddAmbience(basin, terrain.bounds);
+                FirstValleyWeatherSetup.Bind(scene, rig.gameObject, sun, volume, valley, basinRenderer);
 
                 AssetDatabase.SaveAssets();
                 if (!EditorSceneManager.SaveScene(scene, ScenePath))

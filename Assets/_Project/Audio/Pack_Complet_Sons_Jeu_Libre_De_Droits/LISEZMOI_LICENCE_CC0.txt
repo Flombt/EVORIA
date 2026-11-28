@@ -1,0 +1,35 @@
+# Pack Complet SFX Jeu - 100% Libre de Droits (CC0 / Domaine Public)
+
+Tous les fichiers audio (.wav, 44.1 kHz, 16-bit) présents dans ce dossier ont été synthétisés sur mesure.
+Licence : 100% Libre de droits (équivalent CC0 / Domaine Public).
+Vous pouvez les utiliser librement dans votre jeu, les modifier et les publier sur un dépôt GitHub public ou commercial sans aucune restriction ni attribution obligatoire.
+
+## Organisation des sous-dossiers (96 fichiers audio)
+
+1. `01_Pas_et_Deplacements` (35 sons)
+   - Bruits de pas (3 variations par sol) : herbe, pierre, sable, eau, boue, bois, gravier, feuilles mortes, neige
+   - Actions de mouvement : saut, double saut, dash/esquive, glissade, escalade/accrochage, atterrissage (herbe, pierre, lourd)
+
+2. `02_Eau_et_Nage` (6 sons)
+   - Entrée dans l'eau (plouf), nage en surface (boucle), sous l'eau (boucle), sortie de l'eau, bulles d'oxygène, éclaboussure rapide
+
+3. `03_Actions_et_Outils` (11 sons)
+   - Ramasser, équiper, poser/jeter objet
+   - Hache (couper bois x2), pioche (miner pierre x2), pelle (creuser terre)
+   - Manger/croquer, boire potion/soin, construire/fabriquer (crafting)
+
+4. `04_Combat_et_Degats` (10 sons)
+   - Coup d'épée dans le vide (x3), impact coup touché (x2), parade bouclier
+   - Tir à l'arc, impact de flèche, dégâts reçus, explosion/rocher détruit
+
+5. `05_Interactions_Monde` (8 sons)
+   - Porte en bois (ouvrir/fermer), coffre (ouvrir), levier, bouton/plaque de pression, caisse cassée, allumer torche/feu, pièce d'or
+
+6. `06_Interface_et_Progression` (10 sons)
+   - Bouton UI (survol, clic), menu/inventaire (ouvrir, fermer), validation, erreur
+   - Gain d'XP, montée de niveau (level up), sauvegarde/checkpoint, game over
+
+7. `07_Ambiances_et_Faune` (16 sons)
+   - Boucles d'ambiance : prairie, vent dans les arbres, pluie, ruisseau, cascade, feu de camp
+   - Météo & Nature : tonnerre, branche cassée, froissement de buisson, pierre qui roule
+   - Faune : chants d'oiseaux (x3), chouette nocturne, grenouille, passage d'abeille

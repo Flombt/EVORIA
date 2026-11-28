@@ -80,6 +80,12 @@ Les API de la sonde planaire, des paramètres de caméra, des ombres de contact,
 
 La compilation dans Unity, l’alignement du flare avec le disque HDRI, la présence du reflet hors champ et le coût des ombres restent à vérifier. Exécuter les contrôles du [réglage Ultra](GRAPHICS_PIPELINE.md#premier-réglage-ultra-de-la-vallée) dans les Players Windows DirectX 12 et macOS Metal. Relever le temps GPU avec et sans sonde planaire au bassin.
 
+## Cycle jour-nuit et météo de The First Valley
+
+La syntaxe C#, les API HDRP 17.6 utilisées, la dépendance Particle System, les continuités du cycle et l’identité de la boucle de pluie ont été contrôlées hors moteur.
+
+Unity `6000.6.2f1` était absent du Mac utilisé. En Player, vérifier le passage par l’aube, midi, le coucher et minuit, puis la transition sec–averse–séchage. Contrôler le ciel, le flare, le son, les reflets et le retour à la référence fixe lorsque le composant est désactivé. Refaire le parcours sur Windows DirectX 12 et macOS Metal, avec un relevé du coût GPU pendant l’averse. [Scénarios de vérification](GRAPHICS_PIPELINE.md#cycle-jour-nuit-et-météo)
+
 ## Contrôle Git et Git LFS
 
 `git lfs track` confirme les types binaires de production. `git check-attr --all` distingue les scènes et `.meta` textuels, les sources binaires marquées LFS et la capture de documentation. `git check-ignore` confirme l’exclusion des sorties Unity et de l’IDE.

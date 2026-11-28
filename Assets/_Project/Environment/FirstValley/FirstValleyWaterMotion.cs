@@ -13,6 +13,13 @@ namespace Evoria.Environment
         private MaterialPropertyBlock properties;
         private Vector2 tiling;
         private Vector2 offset;
+        private Vector2 phase;
+        private float rippleSpeed = 1f;
+
+        public void SetRainIntensity(float intensity)
+        {
+            rippleSpeed = Mathf.Lerp(1f, 1.6f, Mathf.Clamp01(intensity));
+        }
 
         private void OnEnable()
         {
@@ -31,9 +38,10 @@ namespace Evoria.Environment
             if (properties == null)
                 return;
 
-            double elapsed = Time.timeAsDouble;
-            ApplyOffset(offset.x + (float)(elapsed * scrollPerSecond.x % 1d),
-                offset.y + (float)(elapsed * scrollPerSecond.y % 1d));
+            var step = scrollPerSecond * (Time.deltaTime * rippleSpeed);
+            phase.x = Mathf.Repeat(phase.x + step.x, 1f);
+            phase.y = Mathf.Repeat(phase.y + step.y, 1f);
+            ApplyOffset(offset.x + phase.x, offset.y + phase.y);
         }
 
         private void OnDisable()
