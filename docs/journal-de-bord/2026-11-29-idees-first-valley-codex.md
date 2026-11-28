@@ -3,7 +3,7 @@
 - **Date** 29 novembre 2026.
 - **Responsable** Codex.
 - **État** Terminé à l’intégration de cette fiche.
-- **Branche** codex/idees-first-valley.
+- **Branche ou pull request** codex/idees-first-valley, [pull request #5](https://github.com/Flombt/EVORIA/pull/5).
 - **Périmètre** [Document d’idées](../FIRST_VALLEY_IDEAS.md), [feuille de route](../ROADMAP.md) et cette fiche.
 
 ## Résultat
