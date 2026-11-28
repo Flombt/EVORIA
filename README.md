@@ -95,6 +95,7 @@ La cible indicative reste 60 FPS à 1080p sur un PC dédié, puis un profil mesu
 
 ```text
 EVORIA/
+├── .agents/skills/
 ├── Assets/
 │   ├── HDRPDefaultResources/
 │   └── _Project/
@@ -111,7 +112,7 @@ EVORIA/
 └── README.md
 ```
 
-Le rôle des scripts, de la scène et des assets de réglage est décrit dans l’[architecture de la Fondation](docs/ARCHITECTURE.md). Les conventions de contribution figurent dans [AGENTS.md](AGENTS.md).
+Le rôle des scripts, de la scène et des assets de réglage est décrit dans l’[architecture de la Fondation](docs/ARCHITECTURE.md). Pour contribuer, consulte les [règles du projet](AGENTS.md), l’[index des compétences Codex](docs/SKILLS_INDEX.md) et le [pipeline graphique](docs/GRAPHICS_PIPELINE.md).
 
 ## 7. Mise en route
 
