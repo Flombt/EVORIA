@@ -1,0 +1,226 @@
+{
+  "PineBark": {
+    "srgb": [
+      0.28,
+      0.19,
+      0.12
+    ],
+    "roughness": 0.88
+  },
+  "BirchBark": {
+    "srgb": [
+      0.7,
+      0.67,
+      0.55
+    ],
+    "roughness": 0.84
+  },
+  "BarkDark": {
+    "srgb": [
+      0.2,
+      0.15,
+      0.09
+    ],
+    "roughness": 0.87
+  },
+  "WoodCut": {
+    "srgb": [
+      0.56,
+      0.35,
+      0.18
+    ],
+    "roughness": 0.83
+  },
+  "Needle": {
+    "srgb": [
+      0.19,
+      0.3,
+      0.15
+    ],
+    "roughness": 0.78
+  },
+  "Leaf": {
+    "srgb": [
+      0.34,
+      0.44,
+      0.18
+    ],
+    "roughness": 0.73
+  },
+  "LeafDark": {
+    "srgb": [
+      0.23,
+      0.35,
+      0.15
+    ],
+    "roughness": 0.76
+  },
+  "Grass": {
+    "srgb": [
+      0.37,
+      0.45,
+      0.21
+    ],
+    "roughness": 0.85
+  },
+  "Rush": {
+    "srgb": [
+      0.34,
+      0.42,
+      0.14
+    ],
+    "roughness": 0.81
+  },
+  "DryStem": {
+    "srgb": [
+      0.63,
+      0.49,
+      0.24
+    ],
+    "roughness": 0.87
+  },
+  "PetalWhite": {
+    "srgb": [
+      0.9,
+      0.85,
+      0.66
+    ],
+    "roughness": 0.7
+  },
+  "PetalViolet": {
+    "srgb": [
+      0.54,
+      0.34,
+      0.64
+    ],
+    "roughness": 0.7
+  },
+  "Pollen": {
+    "srgb": [
+      0.8,
+      0.53,
+      0.12
+    ],
+    "roughness": 0.78
+  },
+  "Fungus": {
+    "srgb": [
+      0.46,
+      0.23,
+      0.1
+    ],
+    "roughness": 0.76
+  },
+  "Granite": {
+    "srgb": [
+      0.45,
+      0.43,
+      0.38
+    ],
+    "roughness": 0.87
+  },
+  "Shale": {
+    "srgb": [
+      0.36,
+      0.39,
+      0.38
+    ],
+    "roughness": 0.89
+  },
+  "Moss": {
+    "srgb": [
+      0.32,
+      0.39,
+      0.21
+    ],
+    "roughness": 0.91
+  },
+  "Soil": {
+    "srgb": [
+      0.4,
+      0.32,
+      0.22
+    ],
+    "roughness": 0.95
+  },
+  "Gravel": {
+    "srgb": [
+      0.51,
+      0.47,
+      0.39
+    ],
+    "roughness": 0.89
+  },
+  "Terrain": {
+    "srgb": [
+      0.37,
+      0.45,
+      0.21
+    ],
+    "roughness": 0.9
+  },
+  "Water": {
+    "srgb": [
+      0.13,
+      0.31,
+      0.28
+    ],
+    "roughness": 0.16
+  },
+  "Foam": {
+    "srgb": [
+      0.77,
+      0.86,
+      0.81
+    ],
+    "roughness": 0.52
+  },
+  "Fur": {
+    "srgb": [
+      0.57,
+      0.32,
+      0.16
+    ],
+    "roughness": 0.78
+  },
+  "Cream": {
+    "srgb": [
+      0.76,
+      0.63,
+      0.44
+    ],
+    "roughness": 0.82
+  },
+  "Horn": {
+    "srgb": [
+      0.51,
+      0.4,
+      0.29
+    ],
+    "roughness": 0.89
+  },
+  "Black": {
+    "srgb": [
+      0.1,
+      0.1,
+      0.09
+    ],
+    "roughness": 0.65
+  },
+  "Feather": {
+    "srgb": [
+      0.25,
+      0.42,
+      0.53
+    ],
+    "roughness": 0.76
+  },
+  "WingOrange": {
+    "srgb": [
+      0.85,
+      0.4,
+      0.11
+    ],
+    "roughness": 0.64
+  }
+}

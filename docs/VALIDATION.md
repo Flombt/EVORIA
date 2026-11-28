@@ -1,0 +1,82 @@
+# Validation du jalon Fondation
+
+Vérifications du 28 novembre 2026 sur Windows 11. Unity `6000.6.2f1` avec HDRP `17.6.0` et Input System `1.19.0`. La machine dispose d’une NVIDIA GeForce RTX 5070 Ti Laptop (11 944 Mo de mémoire vidéo détectés par Unity), de 32 Go de RAM et du pilote NVIDIA `32.0.16.2124`. Git `2.56.0.windows.3` et Git LFS `3.8.1` sont installés. Visual Studio Build Tools 2022 `17.14.37710.0` et Windows SDK `10.0.26100.0` ont été détectés. Le Player Windows utilise Mono.
+
+## Compilation du projet et références
+
+| Vérification | Statut | Preuve |
+|---|---|---|
+| Résolution des packages et compilation C# dans Unity | Réussi | Import batch et suite EditMode |
+| Projet linéaire, pipeline HDRP effectif, DirectX 12, Force Text | Réussi | `UsesHdrpAndReproducibleProjectSettings` |
+| Ouverture de `L_PrototypeValley`, scène de démarrage et références de caméra, de matériaux et de Volume | Réussi | `OpensTheStartupSceneWithIntactReferences` |
+| Import des fichiers préparés pour GitHub dans un dossier sans `Library`, puis compilation et tests | Réussi | `EditMode-clean.xml` (2/2), `PlayMode-clean.xml` (5/5) |
+
+Après l’assemblage, le test d’ouverture a repéré une référence vide au `ScriptableObject` de réglages de caméra. Le lien sérialisé a été corrigé et la suite EditMode a confirmé son chargement.
+
+## Caméra, contrôles et collisions
+
+Les tests PlayMode chargent la scène par son index de démarrage. Ils utilisent des périphériques virtuels Input System et le même code de déplacement que le Player. Le verrouillage du curseur dépend de la fenêtre du système et se vérifie dans un Player au premier plan.
+
+| Vérification | Statut | Preuve |
+|---|---|---|
+| Une seule caméra, rig sans rendu visible, apparition et contact au sol à hauteur humaine, recalcul du FOV | Réussi | `StartsAtEyeHeightAndSettlesOnGround` |
+| Quatre positions physiques de marche et vitesse diagonale | Réussi | `MovesWithTheFourPhysicalKeyPositions` |
+| Arrêt contre le bloc central et contre la bordure | Réussi | `StopsAtTheCenterObstacleAndTheBoundary` |
+| Montée et descente de la rampe avec retour au sol | Réussi | `WalksUpAndDownTheRampWithoutLosingTheGround` |
+| Rotation, pitch borné à ±80° et suspension des entrées hors capture | Réussi | `ClampsMousePitchAndIgnoresInputWhenReleased` |
+
+## Build et lancement Windows
+
+**Réussi.** Le build Windows x64 Mono s’est terminé avec le code 0 et a produit `Builds/Windows/Evoria.exe`. Le Player a ouvert la scène au point de départ sur Direct3D 12. Après un clic dans la fenêtre, un mouvement de souris a orienté la vue. Les journaux locaux sont `Logs/windows-build.log` et `Logs/windows-player.log`.
+
+**Réussi dans une fenêtre active.** Un contrôle temporaire par événements Input System a confirmé le verrouillage et le masquage du curseur au clic, la marche, la libération avec Échap, l’arrêt des entrées, puis une nouvelle capture au clic. Le journal `Logs/cursor-probe-player.log` confirme également le clavier natif français `0000040C` et les libellés Z et Q aux positions W et A. La frappe sur un clavier QWERTY physique reste à vérifier.
+
+Le journal du Player contient deux messages de diagnostic du moteur concernant la file d’informations Direct3D et le système de réflexion. Le rendu affiché et les contrôles automatisés ont abouti.
+
+## Rendu
+
+**Réussi.** Capture 1280 × 720 de la caméra de départ, calculée dans Unity HDRP sur la RTX 5070 Ti Laptop avec Direct3D 12, niveau 12.2. L’image montre le ciel physique, les ombres du soleil, la rampe et les trois surfaces de test. La cible de rendu est à résolution native avec TAA, exposition fixe de 11,5 EV et tonemapping ACES.
+
+![Rendu HDRP de la scène technique L_PrototypeValley](images/prototype-valley.png)
+
+**Performances représentatives et macOS/Metal** — non exécutés. La mesure sur la vallée dépend de la future scène et la validation Metal nécessite un Mac disponible.
+
+## Reproduire les tests par ligne de commande
+
+Ferme l’éditeur du projet avant d’utiliser la CLI. Lance PowerShell à la racine. [Arguments de l’éditeur Unity](https://docs.unity.com/en-us/engine/6000.6/manual/unity-editor/command-line-arguments/editor)
+
+```powershell
+$unity = Join-Path $env:ProgramFiles 'Unity/Hub/Editor/6000.6.2f1/Editor/Unity.exe'
+$project = (Get-Location).Path
+New-Item -ItemType Directory -Force -Path 'Logs' | Out-Null
+foreach ($suite in 'EditMode','PlayMode') {
+    $run = Start-Process -FilePath $unity -ArgumentList @(
+        '-batchmode', '-nographics', '-projectPath', "`"$project`"", '-runTests',
+        '-testPlatform', $suite, '-testResults', "Logs/$suite-acceptance.xml",
+        '-logFile', "Logs/$suite-acceptance.log"
+    ) -WorkingDirectory $project -WindowStyle Hidden -PassThru -Wait
+    if ($run.ExitCode -ne 0) { throw "La suite $suite a échoué. Consulte le XML et le journal." }
+}
+```
+
+## Vérifier le Player sur un autre poste
+
+1. Suis [SETUP.md](SETUP.md) pour construire le Player. Il doit ouvrir `L_PrototypeValley`, au milieu du bord sud et face à l’obstacle central.
+2. Clique dans la fenêtre. Oriente la vue et teste les quatre positions de déplacement avec les touches imprimées sur le clavier. Monte jusqu’au bloc central et vérifie que la caméra s’arrête.
+3. Contourne le bloc par la droite, rejoins la rampe et monte sur la plateforme. Redescends et rejoins une bordure. La capsule doit rester sur le sol et dans la zone.
+4. Presse Échap. Vérifie que les entrées de déplacement et de rotation cessent et que le curseur redevient accessible. Clique de nouveau pour reprendre le contrôle. Passe dans une autre fenêtre et reviens pour vérifier la libération après perte de focus.
+5. Vérifie le rendu et le journal du Player sur chaque plateforme. Consigne les erreurs de shaders, les références manquantes et les écarts lumineux observés.
+
+## Contrôle Git et Git LFS
+
+`git lfs track` confirme les types binaires de production. `git check-attr --all` distingue les scènes et `.meta` textuels, les sources binaires marquées LFS et la capture de documentation. `git check-ignore` confirme l’exclusion des sorties Unity et de l’IDE.
+
+L’index a passé `git diff --cached --check`. Les assets et leurs `.meta` sont présents, leurs GUID sont uniques et les liens Markdown locaux se résolvent. La recherche de chemins personnels et de motifs usuels de secrets dans les fichiers préparés n’a remonté aucun résultat.
+
+## Bibliothèque naturelle de The First Valley
+
+Vérifications réalisées sur macOS avec Blender 4.5.16 LTS. Les 25 FBX se réimportent avec leurs UV et leurs emplacements de matériaux. Le relief mesure 256 × 256 m et l’assemblage contient 2 797 objets de maillage. Les textures PNG, les boucles WAV et les GUID Unity ont été vérifiés. Le rendu de présentation est réalisé dans Cycles.
+
+Pour reproduire, générer les fichiers suivant le [registre des assets](ASSET_REGISTER.md#reproduction), puis importer les 25 FBX dans Blender. Vérifier les dimensions du relief avec le panneau **Object > Transform** et compter les maillages de l’assemblage.
+
+L’éditeur Unity `6000.6.2f1` était absent de ce Mac. L’import de la bibliothèque dans HDRP, l’intégration à une scène de jeu et les mesures sur Windows et macOS restent à effectuer. Voir la [fiche du chantier](journal-de-bord/2026-11-28-nature-first-valley-codex.md) pour le détail.
