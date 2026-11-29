@@ -63,6 +63,8 @@ La caméra est placée à **1,65 m** et son champ de vision horizontal est régl
 
 ## 4. Périmètre et feuille de route
 
+La [checklist de production](docs/PRODUCTION_CHECKLIST.md) détaille le travail à effectuer pour chaque jalon, les vérifications et la répartition des chantiers.
+
 | Version | Objectif | Définition du résultat |
 |---|---|---|
 | v0.0.1 — Fondation | Dépôt, moteur, caméra, carte de test | Projet compilable, scène `L_PrototypeValley`, contrôles et collisions vérifiés sur les plateformes disponibles |
