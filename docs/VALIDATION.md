@@ -67,6 +67,34 @@ foreach ($suite in 'EditMode','PlayMode') {
 4. Presse Échap. Vérifie que les entrées de déplacement et de rotation cessent et que le curseur redevient accessible. Clique de nouveau pour reprendre le contrôle. Passe dans une autre fenêtre et reviens pour vérifier la libération après perte de focus.
 5. Vérifie le rendu et le journal du Player sur chaque plateforme. Consigne les erreurs de shaders, les références manquantes et les écarts lumineux observés.
 
+
+## Ciel HDRI et conversion de la vallée sous Unity
+
+Le panorama a été décodé en RGBE, pixel par pixel. Ses dimensions, sa dynamique et sa continuité sur la jonction à 360° ont été vérifiées. L’aperçu est généré depuis le même panorama avec une courbe adaptée à l’écran.
+
+Unity `6000.6.2f1` n’était pas installé sur le poste macOS utilisé. La création de `L_FirstValley.unity`, l’apparence du HDRI, les transitions de LOD, les collisions et les performances restent à vérifier dans l’éditeur verrouillé. En plus du menu Unity, la génération est accessible depuis l’éditeur en ligne de commande avec `-executeMethod Evoria.Environment.Editor.FirstValleySetup.CreateScene`. [Instructions de la vallée](ASSET_REGISTER.md#ciel-hdri-et-intégration-unity)
+
+## Reflets, ombres et flare solaire de The First Valley
+
+Les API de la sonde planaire, des paramètres de caméra, des ombres de contact, du matériau HDRP Lit et du flare solaire ont été recoupées avec les sources Unity 6.6. La syntaxe des scripts C# et le périmètre du changement ont été vérifiés.
+
+La compilation dans Unity, l’alignement du flare avec le disque HDRI, la présence du reflet hors champ et le coût des ombres restent à vérifier. Exécuter les contrôles du [réglage Ultra](GRAPHICS_PIPELINE.md#premier-réglage-ultra-de-la-vallée) dans les Players Windows DirectX 12 et macOS Metal. Relever le temps GPU avec et sans sonde planaire au bassin.
+
+## Cycle jour-nuit et météo de The First Valley
+
+La syntaxe C#, les API HDRP 17.6 utilisées, la dépendance Particle System, les continuités du cycle et l’identité de la boucle de pluie ont été contrôlées hors moteur.
+
+Unity `6000.6.2f1` était absent du Mac utilisé. En Player, vérifier le passage par l’aube, midi, le coucher et minuit, puis la transition sec–averse–séchage. Contrôler le ciel, le flare, le son, les reflets et le retour à la référence fixe lorsque le composant est désactivé. Refaire le parcours sur Windows DirectX 12 et macOS Metal, avec un relevé du coût GPU pendant l’averse. [Scénarios de vérification](GRAPHICS_PIPELINE.md#cycle-jour-nuit-et-météo)
+
+## Eau procédurale et interactive de The First Valley
+
+Les contrôles hors moteur couvrent la syntaxe C#, le fragment HLSL isolé, l’encodage des normales lu par HDRP Lit, les hauteurs d’eau interpolées sur les triangles du relief source et les points situés hors du bassin et du ruisseau. Les vérifications numériques ont contrôlé la variation des normales à 5, 10 et 16 m de décalage, l’expansion et l’amortissement du sillage, sa dérive et l’extinction des impacts de pluie avant la limite de leur cellule. L’éditeur Unity `6000.6.2f1` était absent du Mac utilisé.
+
+1. Générer ou actualiser `L_FirstValley` suivant le [pipeline graphique](GRAPHICS_PIPELINE.md#eau-de-la-vallée). Contrôler la compilation du shader et l’apparition des normales animées en Play. Depuis la rive, comparer le reflet rasant du bassin et la lecture des galets dans le ruisseau. Refaire l’observation à deux endroits et au raccord entre les surfaces.
+2. Marcher de la berge vers le ruisseau. Suivre le premier anneau, reculer sur la rive, puis entrer dans le bassin et s’immobiliser. Vérifier que les anneaux s’étendent et s’éteignent, que le courant déplace ceux du ruisseau vers l’aval et que les pas sur la berge restent secs.
+3. Descendre vers le centre du bassin et observer le passage progressif de la caméra sous la ligne d’eau, puis ressortir. Déclencher l’averse à la phase météo 0,55 et comparer les petites rides par temps sec et sous la pluie.
+4. Rejouer en Player Windows DirectX 12 et macOS Metal, avec TAA et le profil Ultra. Relever les temps GPU au bassin et au ruisseau, par temps sec et pendant l’averse. Contrôler la lecture des reflets et la stabilité des rides en mouvement.
+
 ## Contrôle Git et Git LFS
 
 `git lfs track` confirme les types binaires de production. `git check-attr --all` distingue les scènes et `.meta` textuels, les sources binaires marquées LFS et la capture de documentation. `git check-ignore` confirme l’exclusion des sorties Unity et de l’IDE.

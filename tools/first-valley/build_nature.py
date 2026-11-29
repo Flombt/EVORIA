@@ -18,7 +18,7 @@ ROOT = Path(__file__).resolve().parents[2]
 ART = ROOT / "Assets/_Project/Environment/FirstValley"
 SOURCE = ROOT / "tools/first-valley"
 sys.path.insert(0, str(SOURCE))
-from build_surfaces import image, png, smooth_noise
+from build_surfaces import SOFT_HIGHLIGHTS, image, png, smooth_noise
 
 RNG = random.Random(10828)
 UP = Vector((0, 0, 1))
@@ -828,6 +828,21 @@ def setup_preview(scene):
                 area.spaces.active.region_3d.view_perspective = "CAMERA"
 
 
+def write_palette():
+    two_sided = {"Needle", "Leaf", "LeafDark", "Grass", "Rush", "PetalWhite", "PetalViolet",
+                 "WingOrange", "Black", "Cream", "Fur", "Feather", "Foam"}
+    texture_names = {name: name for name in SOFT_HIGHLIGHTS}
+    texture_names.update({"Water": "Water", "Terrain": "ValleyTerrain"})
+    palette = {"entries": [
+        {"name": name, "srgb": rgb, "roughness": roughness,
+         "textures": texture_names.get(name, ""), "doubleSided": name in two_sided}
+        for name, (rgb, roughness) in PALETTE.items()
+    ]}
+    path = ART / "Editor/FirstValleyPalette.json"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(palette, indent=2)+"\n", encoding="utf-8")
+
+
 def main():
     bpy.ops.wm.read_factory_settings(use_empty=True)
     bake_terrain_texture()
@@ -842,9 +857,7 @@ def main():
     bpy.context.preferences.filepaths.save_version = 0
     setup_preview(scene)
     bpy.ops.wm.save_as_mainfile(filepath=str(SOURCE / "FirstValley.blend"), relative_remap=False)
-    (SOURCE / "palette.json").write_text(
-        json.dumps({name: {"srgb": rgb, "roughness": rough} for name,(rgb,rough) in PALETTE.items()},
-                   indent=2)+"\n", encoding="utf-8")
+    write_palette()
 
 
 if __name__ == "__main__":

@@ -42,7 +42,7 @@ Le relief guide naturellement le déplacement. Éviter les limites visuellement 
 
 ### Direction artistique
 
-La cible est un réalisme cinématographique en temps réel, avec une sensibilité picturale proche des paysages naturels colorés de Terra Nil. Le prototype privilégie un seul biome et un moment de journée : lumière de fin d'après-midi, ciel légèrement nuageux, ombres douces et quelques rayons lumineux dans le sous-bois. Pas de cycle jour/nuit en V0.1.
+La cible est un réalisme cinématographique en temps réel, avec une sensibilité picturale proche des paysages naturels colorés de Terra Nil. La référence graphique privilégie un biome tempéré et une lumière fixe de fin d’après-midi, avec un ciel légèrement nuageux, des ombres douces et quelques rayons lumineux dans le sous-bois. La scène d’exploration de la vallée permet aussi d’essayer un [cycle jour-nuit et météo](docs/GRAPHICS_PIPELINE.md#cycle-jour-nuit-et-météo).
 
 | Élément | Attendu artistique |
 |---|---|

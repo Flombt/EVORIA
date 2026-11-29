@@ -9,8 +9,8 @@ import numpy as np
 
 
 ROOT = Path(__file__).resolve().parents[2]
-SOURCE = Path(__file__).resolve().parent
-TEXTURES = ROOT / "Assets/_Project/Environment/FirstValley/Materials"
+ART = ROOT / "Assets/_Project/Environment/FirstValley"
+TEXTURES = ART / "Materials"
 AUDIO = ROOT / "Assets/_Project/Audio/FirstValley"
 SIZE = 512
 RATE = 44100
@@ -74,7 +74,8 @@ def stone_field(rng, columns, rows, jitter):
 
 
 def texture_maps():
-    palette = json.loads((SOURCE/"palette.json").read_text(encoding="utf-8"))
+    entries = json.loads((ART/"Editor/FirstValleyPalette.json").read_text(encoding="utf-8"))["entries"]
+    palette = {entry["name"]: entry for entry in entries}
     TEXTURES.mkdir(parents=True,exist_ok=True)
     for seed,(surface,highlight) in enumerate(SOFT_HIGHLIGHTS.items(), 13):
         rng = np.random.default_rng(seed)
