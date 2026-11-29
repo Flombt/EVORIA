@@ -1,0 +1,3 @@
+Stem=Hit at 4.193 m
+Root=Hit at 2.761 m
+Ground=Hit at 6.912 m

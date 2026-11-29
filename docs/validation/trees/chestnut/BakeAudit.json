@@ -1,0 +1,39 @@
+{
+  "source": "TREE_CHESTNUT_HERO_01.blend",
+  "size": 1024,
+  "uv_coverage": 0.1160135269165039,
+  "relief_range_m": [
+    -0.02066132053732872,
+    0.015271694399416447
+  ],
+  "height_span_m": 0.042,
+  "sample_area_m2": 20.77186548831014,
+  "mean_texels_per_m": 76.52732287032217,
+  "cage_extrusion_m": 0.048,
+  "max_ray_distance_m": 0.119,
+  "margin_px": 12,
+  "high_faces": 178976,
+  "receiver_faces": 28159,
+  "maps": {
+    "Normal": {
+      "file": "T_Chestnut_CollarBake_Normal.png",
+      "min": 0.02289600856602192,
+      "max": 1.0000100135803223
+    },
+    "AO": {
+      "file": "T_Chestnut_CollarBake_AO.png",
+      "min": 0.0,
+      "max": 1.0
+    },
+    "Height": {
+      "file": "T_Chestnut_CollarBake_Height.png",
+      "min": 0.13150779902935028,
+      "max": 0.8158026933670044
+    },
+    "Curvature": {
+      "file": "T_Chestnut_CollarBake_Curvature.png",
+      "min": 0.0,
+      "max": 1.0
+    }
+  }
+}

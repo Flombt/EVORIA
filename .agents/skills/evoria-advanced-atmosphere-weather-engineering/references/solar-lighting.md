@@ -1,0 +1,7 @@
+# Disque et éclairage solaire direct
+
+En HDRP, saisis l’intensité d’une Directional Light en lux. Documente le lieu de mesure. Pour une surface de normale `N`, l’éclairement direct est le produit de l’éclairement par incidence normale, de `max(0,N·S)`, et des facteurs d’extinction et de visibilité pertinents. Si la fonction native d’interaction atmosphérique applique déjà une part d’extinction, évite un facteur doublon au niveau des données. Traite indépendamment illuminant diffus, nuages et exposition. [Unity, unités physiques de lumière](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.6/manual/Physical-Light-Units.html)
+
+Référence une taille angulaire du disque d’environ 0,53° et documente toute version accentuée pour le plan. Aligne `S`, direction du centre du disque, avec l’opposé du rayon émis par la Directional Light. Évite de tourner séparément un ciel photographique qui inclut le Soleil. La teinte du lever varie avec le trajet dans l’air, les particules, la région du ciel et les nuages. Étudie la réponse à couverture et concentration d’aérosols différentes avant de retoucher les courbes de couleur.
+
+Test au gnomon à midi solaire et en lumière rasante. Sur terrain plat, une tige verticale de hauteur `h` donne une ombre opposée à la projection horizontale de `S`, de longueur `h/tan(élévation)` pour élévation positive hors zénith. Vérifie que la même source illumine une surface orientée, la canopée en transmission et un reflet. Voir [trajectoire](solar-position.md) et [ombres](dynamic-shadow-engineering.md).

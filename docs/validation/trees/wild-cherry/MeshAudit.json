@@ -1,0 +1,228 @@
+{
+  "asset": "TREE_WILD_CHERRY_HERO_01",
+  "units": "meters",
+  "seed": 418211,
+  "blender": "5.2.1 LTS",
+  "individual_leaves": 61851,
+  "meshes": {
+    "Cherry_LOD0_Wood": {
+      "triangles": 150838,
+      "vertices": 75423,
+      "degenerate_triangles": 0,
+      "wind_groups": 13,
+      "uv": [
+        "SurfaceUV",
+        "EnvironmentUV"
+      ]
+    },
+    "Cherry_LOD0_Branches": {
+      "triangles": 260744,
+      "vertices": 143770,
+      "degenerate_triangles": 0,
+      "wind_groups": 104,
+      "uv": [
+        "SurfaceUV",
+        "EnvironmentUV"
+      ]
+    },
+    "Cherry_LOD0_Foliage": {
+      "triangles": 703966,
+      "vertices": 791044,
+      "degenerate_triangles": 0,
+      "wind_groups": 90,
+      "uv": [
+        "SurfaceUV",
+        "EnvironmentUV"
+      ]
+    },
+    "Cherry_LOD0_Petiole": {
+      "triangles": 300402,
+      "vertices": 336461,
+      "degenerate_triangles": 0,
+      "wind_groups": 90,
+      "uv": [
+        "SurfaceUV",
+        "EnvironmentUV"
+      ]
+    },
+    "Cherry_LOD1_Wood": {
+      "triangles": 67038,
+      "vertices": 33523,
+      "degenerate_triangles": 0,
+      "wind_groups": 13,
+      "uv": [
+        "SurfaceUV",
+        "EnvironmentUV"
+      ]
+    },
+    "Cherry_LOD1_Branches": {
+      "triangles": 26644,
+      "vertices": 14682,
+      "degenerate_triangles": 0,
+      "wind_groups": 104,
+      "uv": [
+        "SurfaceUV",
+        "EnvironmentUV"
+      ]
+    },
+    "Cherry_LOD1_Foliage": {
+      "triangles": 283044,
+      "vertices": 377392,
+      "degenerate_triangles": 0,
+      "wind_groups": 90,
+      "uv": [
+        "SurfaceUV",
+        "EnvironmentUV"
+      ]
+    },
+    "Cherry_LOD2_Wood": {
+      "triangles": 31284,
+      "vertices": 15646,
+      "degenerate_triangles": 0,
+      "wind_groups": 13,
+      "uv": [
+        "SurfaceUV",
+        "EnvironmentUV"
+      ]
+    },
+    "Cherry_LOD2_Branches": {
+      "triangles": 30072,
+      "vertices": 17124,
+      "degenerate_triangles": 0,
+      "wind_groups": 104,
+      "uv": [
+        "SurfaceUV",
+        "EnvironmentUV"
+      ]
+    },
+    "Cherry_LOD2_Foliage": {
+      "triangles": 109752,
+      "vertices": 164628,
+      "degenerate_triangles": 0,
+      "wind_groups": 90,
+      "uv": [
+        "SurfaceUV",
+        "EnvironmentUV"
+      ]
+    },
+    "Cherry_Season_Blossom": {
+      "triangles": 814132,
+      "vertices": 678938,
+      "degenerate_triangles": 0,
+      "wind_groups": 90,
+      "uv": [
+        "SurfaceUV",
+        "EnvironmentUV"
+      ]
+    },
+    "Cherry_Season_FruitRipe": {
+      "triangles": 116312,
+      "vertices": 66598,
+      "degenerate_triangles": 0,
+      "wind_groups": 90,
+      "uv": [
+        "SurfaceUV",
+        "EnvironmentUV"
+      ]
+    },
+    "Cherry_Season_FruitGreen": {
+      "triangles": 116312,
+      "vertices": 66598,
+      "degenerate_triangles": 0,
+      "wind_groups": 90,
+      "uv": [
+        "SurfaceUV",
+        "EnvironmentUV"
+      ]
+    },
+    "Cherry_Season_Bud": {
+      "triangles": 80392,
+      "vertices": 46380,
+      "degenerate_triangles": 0,
+      "wind_groups": 90,
+      "uv": [
+        "SurfaceUV",
+        "EnvironmentUV"
+      ]
+    },
+    "Cherry_Habitat_Lichen": {
+      "triangles": 2495,
+      "vertices": 2881,
+      "degenerate_triangles": 0,
+      "wind_groups": 0,
+      "uv": [
+        "SurfaceUV",
+        "EnvironmentUV"
+      ]
+    },
+    "Cherry_Habitat_Moss": {
+      "triangles": 13856,
+      "vertices": 11051,
+      "degenerate_triangles": 0,
+      "wind_groups": 0,
+      "uv": [
+        "SurfaceUV",
+        "EnvironmentUV"
+      ]
+    },
+    "Cherry_Habitat_Exfoliation": {
+      "triangles": 704,
+      "vertices": 552,
+      "degenerate_triangles": 0,
+      "wind_groups": 0,
+      "uv": [
+        "SurfaceUV",
+        "EnvironmentUV"
+      ]
+    },
+    "Cherry_Optional_Gum": {
+      "triangles": 1188,
+      "vertices": 602,
+      "degenerate_triangles": 0,
+      "wind_groups": 0,
+      "uv": [
+        "SurfaceUV",
+        "EnvironmentUV"
+      ]
+    },
+    "COL_Cherry_TrunkAndRoots": {
+      "triangles": 1026,
+      "vertices": 529,
+      "degenerate_triangles": 0,
+      "wind_groups": 0,
+      "uv": [
+        "SurfaceUV",
+        "EnvironmentUV"
+      ]
+    },
+    "Cherry_Unit_1m": {
+      "triangles": 12,
+      "vertices": 8,
+      "degenerate_triangles": 0,
+      "wind_groups": 0,
+      "uv": [
+        "UVMap"
+      ]
+    },
+    "Cherry_FallenFruit": {
+      "triangles": 1000,
+      "vertices": 508,
+      "degenerate_triangles": 0,
+      "wind_groups": 0,
+      "uv": [
+        "SurfaceUV",
+        "EnvironmentUV"
+      ]
+    },
+    "Cherry_FallenPetal": {
+      "triangles": 132,
+      "vertices": 84,
+      "degenerate_triangles": 0,
+      "wind_groups": 0,
+      "uv": [
+        "SurfaceUV",
+        "EnvironmentUV"
+      ]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+# Ruissellement, crue et submersion
+
+Commence par des bassins localisés, chemins de drainage précalculés, capacité d’infiltration, stock et courbe hauteur-surface-volume. Utilise le relief avec cols et points bas explicites dans l’échantillonnage. Les apports de pluie ou fonte passent par les sols avant l’exutoire selon le modèle. Pour une crue rapide, une saturation locale et un front d’apport donnent une réponse plus courte selon bassin et pente. Prévois conservation aux limites et transitions de hauteur continues. [USGS, cycle de l’eau](https://www.usgs.gov/water-science-school/water-cycle)
+
+Le solveur fluide possède la géométrie de la surface, vitesse, état d’immersion et interactions de joueur. Quand un bilan par réservoir ne suffit plus à travers les obstacles et confluences, évalue un solveur d’eau peu profonde et sa stabilité selon le pas et la taille des cellules. Un événement scénarisé peut définir un débit entrant ou une ouverture de vanne via le même contrat. Pour une submersion, combine niveau, vent, pression, vagues et conditions de marée du modèle côtier. Un tsunami sismique relève d’une source géophysique.
+
+Valide depuis rive et hauteur. Choisis un bassin d’aire connue, mesure le temps entre entrée et pointe aval, la hauteur maximale, puis le retrait après l’averse. Teste deux chemins de drainage, un seuil numérique mouillé/sec et une caméra qui change de milieu. Le [guide des fluides](../../evoria-advanced-fluid-engineering/SKILL.md) décrit les solveurs et le rendu.

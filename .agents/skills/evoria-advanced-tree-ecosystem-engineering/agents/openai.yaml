@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arbres et écosystèmes forestiers Evoria"
+  short_description: "Arbres, racines, habitats et rendu HDRP"
+  default_prompt: "Utilise $evoria-advanced-tree-ecosystem-engineering pour concevoir et vérifier cet arbre dans son milieu."

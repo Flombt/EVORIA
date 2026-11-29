@@ -1,0 +1,7 @@
+# Vent partagé et rafales cohérentes
+
+Stocke un vecteur de déplacement en m/s dans le référentiel monde. Si l’entrée est une direction météorologique « d’où vient » le vent, inverse la direction lors de l’adaptation. Le vent par altitude et le vent de surface peuvent diverger, avec des effets d’exposition et de rugosité. Modèle de jeu possible. Additionne moyenne régionale, correction de relief lissée, paquet de rafale advecté et turbulence de faible amplitude et de corrélation définie.
+
+Pour une brise de pente, utilise aspect, cycle de réchauffement et stabilité. Pour une brise littorale, introduis un gradient thermique terre-eau évolutif. Les cols peuvent canaliser un vent et des zones sous le vent peuvent connaître abri ou turbulence. Le modèle doit déclarer sa portée. Génère la rafale dans l’espace-monde, par exemple par une enveloppe `g(x−c t)` autour d’un front d’onde, et échantillonne-la aux positions des arbres, du fluide, des gouttes et du joueur. Les branches, feuilles, herbes et vagues filtrent avec des amplitudes, inerties et échelles distinctes.
+
+Vérifie le repère, le délai entre deux balises, la vitesse d’advection, la superposition en bord de zone et un passage de calme à fort vent. Des gizmos de direction et de vitesse permettent de distinguer un défaut du champ d’un défaut d’animation. Un test caméra immobile montre si l’onde traverse réellement la forêt. [Arbres et météo](tree-weather-interactions.md), [simulation GPU](gpu-weather-simulation.md)

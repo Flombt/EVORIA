@@ -1,0 +1,7 @@
+# Structure de l’air et profils
+
+Dans un modèle terrestre, sépare gaz moléculaires, aérosols et hydrométéores. L’air sec contient principalement azote et oxygène. La vapeur d’eau gazeuse est invisible dans ce contexte. Brumes et nuages doivent leur diffusion aux gouttelettes ou cristaux. Un aérosol peut aussi être une poussière ou une fumée. Déclare une densité ou une profondeur optique pour ses effets plutôt qu’une couleur seule.
+
+Comme comparaison sèche, en couche isotherme, `p(z) ≈ p0 exp(-(z-z0)/H)` avec `H=R_d T/g`. Utilise K pour `T`, Pa pour `p`, m pour `z`. Applique ce modèle aux références régionales et distingue hauteur locale au-dessus du sol, altitude de référence et rayon de planète. Les profils thermiques réels peuvent présenter une inversion. Pour les nuages et précipitations, lis aussi la structure verticale du [profil météo](pressure-temperature-humidity.md). [NASA Glenn, modèle d’atmosphère standard](https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html)
+
+Pour HDRP, commence par un profil de molécules décroissant avec l’altitude et une hauteur d’aérosols propre aux basses couches. Sépare absorption par l’ozone, géométrie du sol et variations locales de particules. Les valeurs sont une approximation optique. Mesure le contraste de trois balises à altitude et distance connues depuis le fond et la crête. Voir [diffusion](atmospheric-scattering.md) et [ciel physique](physically-based-sky.md).

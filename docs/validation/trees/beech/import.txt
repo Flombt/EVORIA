@@ -1,0 +1,7 @@
+LOD0 0.790 15 697882
+LOD1 0.340 7 255292
+LOD2 0.160 5 87420
+LOD3 0.016 5 35786
+Height 30.300 | Crown X 22.383 Z 20.209 | Below pivot 0.722 | LOD size 32.872
+Wind joints 52 | Largest vertex stream 4353920 bytes | Collider 1912 triangles
+Shared textures 33 | Editor runtime size 71334672 bytes | Reusable botanical renderers 38

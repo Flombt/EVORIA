@@ -1,0 +1,7 @@
+# Année, saisons et variation géographique
+
+Calcule photopériode, solstices et équinoxes selon le calendrier et l’obliquité du monde. Sur Terre, les saisons astronomiques sont liées à l’orbite et à l’inclinaison axiale. Elles s’inversent entre les deux hémisphères. En mode fictionnel, déclare la relation entre calendrier et saison. Documente toute accentuation artistique des contrastes thermiques ou hydriques. [USNO, centre d’information astronomique](https://aa.usno.navy.mil/faq/)
+
+En climat tempéré, le printemps peut combiner fonte et montée de croissance, l’été fort rayonnement et stress hydrique local, l’automne baisse de température et sénescence, l’hiver neige ou dormance selon site. Le climat thermique peut accuser un retard sur ensoleillement. Les cycles tropicaux et équatoriaux suivent souvent surtout les pluies, avec plusieurs régimes possibles. Les hautes latitudes nécessitent [jour et nuit polaires](polar-day-night.md). Évalue photopériode, types de précipitation, hydrologie et faune comme canaux distincts mais corrélés. Voir [profils climatiques](climate-biome-profiles.md).
+
+Pour une transition cinématique, interpole état et paramètres par saison et conserve les stocks issus de la météo précédente. Étudie un cycle complet sur deux hémisphères puis un site équatorial. Compare à la même heure solaire deux dates, directions d’ombre, températures et phénologies. Pour la saison des pluies, vérifie que les périodes d’eau peuvent changer alors que la trajectoire du Soleil varie moins.

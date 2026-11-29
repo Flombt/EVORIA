@@ -1,0 +1,460 @@
+{
+  "asset": "TREE_BEECH_HERO_01",
+  "meshes": {
+    "Beech_LOD0_FusedWood": {
+      "triangles": 103176,
+      "vertices": 52024,
+      "degenerates": 0,
+      "wind_groups": 53,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_LOD0_Twig_00": {
+      "triangles": 144962,
+      "vertices": 76007,
+      "degenerates": 0,
+      "wind_groups": 53,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_LOD0_Twig_01": {
+      "triangles": 5864,
+      "vertices": 3228,
+      "degenerates": 0,
+      "wind_groups": 23,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_LOD0_Blade_00": {
+      "triangles": 66000,
+      "vertices": 54252,
+      "degenerates": 0,
+      "wind_groups": 14,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_LOD0_Petiole_00": {
+      "triangles": 30096,
+      "vertices": 30096,
+      "degenerates": 0,
+      "wind_groups": 14,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_LOD0_Blade_01": {
+      "triangles": 63408,
+      "vertices": 51612,
+      "degenerates": 0,
+      "wind_groups": 17,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_LOD0_Petiole_01": {
+      "triangles": 25688,
+      "vertices": 25688,
+      "degenerates": 0,
+      "wind_groups": 17,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_LOD0_Shoot_00_0": {
+      "triangles": 48000,
+      "vertices": 72000,
+      "degenerates": 0,
+      "wind_groups": 11,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_LOD0_Shoot_01_0": {
+      "triangles": 48000,
+      "vertices": 72000,
+      "degenerates": 0,
+      "wind_groups": 13,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_LOD0_Shoot_02_0": {
+      "triangles": 48000,
+      "vertices": 72000,
+      "degenerates": 0,
+      "wind_groups": 13,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_LOD0_Shoot_03_0": {
+      "triangles": 43444,
+      "vertices": 65166,
+      "degenerates": 0,
+      "wind_groups": 13,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_LOD0_Shoot_04_0": {
+      "triangles": 22304,
+      "vertices": 33456,
+      "degenerates": 0,
+      "wind_groups": 7,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_LOD0_Shoot_00_1": {
+      "triangles": 22344,
+      "vertices": 33516,
+      "degenerates": 0,
+      "wind_groups": 7,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_LOD0_Shoot_01_1": {
+      "triangles": 16988,
+      "vertices": 25482,
+      "degenerates": 0,
+      "wind_groups": 7,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_LOD0_Shoot_02_1": {
+      "triangles": 9608,
+      "vertices": 14412,
+      "degenerates": 0,
+      "wind_groups": 4,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_LOD1_FusedWood": {
+      "triangles": 45140,
+      "vertices": 23006,
+      "degenerates": 0,
+      "wind_groups": 53,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_LOD1_Twig_00": {
+      "triangles": 59776,
+      "vertices": 31368,
+      "degenerates": 0,
+      "wind_groups": 53,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_LOD1_Shoot_00_0": {
+      "triangles": 41916,
+      "vertices": 62874,
+      "degenerates": 0,
+      "wind_groups": 11,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_LOD1_Shoot_01_0": {
+      "triangles": 37576,
+      "vertices": 56364,
+      "degenerates": 0,
+      "wind_groups": 13,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_LOD1_Shoot_02_0": {
+      "triangles": 33052,
+      "vertices": 49578,
+      "degenerates": 0,
+      "wind_groups": 13,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_LOD1_Shoot_03_0": {
+      "triangles": 24980,
+      "vertices": 37470,
+      "degenerates": 0,
+      "wind_groups": 13,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_LOD1_Shoot_04_0": {
+      "triangles": 12852,
+      "vertices": 19278,
+      "degenerates": 0,
+      "wind_groups": 7,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_LOD2_FusedWood": {
+      "triangles": 21494,
+      "vertices": 11183,
+      "degenerates": 0,
+      "wind_groups": 53,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_LOD2_Twig_00": {
+      "triangles": 26978,
+      "vertices": 14243,
+      "degenerates": 0,
+      "wind_groups": 53,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_LOD2_Shoot_00_0": {
+      "triangles": 14976,
+      "vertices": 29952,
+      "degenerates": 0,
+      "wind_groups": 17,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_LOD2_Shoot_01_0": {
+      "triangles": 14212,
+      "vertices": 28424,
+      "degenerates": 0,
+      "wind_groups": 19,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_LOD2_Shoot_02_0": {
+      "triangles": 9760,
+      "vertices": 19520,
+      "degenerates": 0,
+      "wind_groups": 19,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_LOD3_FusedWood": {
+      "triangles": 10316,
+      "vertices": 5594,
+      "degenerates": 0,
+      "wind_groups": 53,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_LOD3_Twig_00": {
+      "triangles": 13044,
+      "vertices": 6844,
+      "degenerates": 0,
+      "wind_groups": 53,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_LOD3_Shoot_00_0": {
+      "triangles": 4862,
+      "vertices": 9724,
+      "degenerates": 0,
+      "wind_groups": 17,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_LOD3_Shoot_01_0": {
+      "triangles": 4440,
+      "vertices": 8880,
+      "degenerates": 0,
+      "wind_groups": 19,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_LOD3_Shoot_02_0": {
+      "triangles": 3124,
+      "vertices": 6248,
+      "degenerates": 0,
+      "wind_groups": 19,
+      "uv_layers": [
+        "SurfaceUV",
+        "Environment"
+      ]
+    },
+    "Beech_Habitat_Moss": {
+      "triangles": 31117,
+      "vertices": 51550,
+      "degenerates": 0,
+      "wind_groups": 0,
+      "uv_layers": [
+        "SurfaceUV"
+      ]
+    },
+    "Beech_Habitat_Lichen": {
+      "triangles": 2840,
+      "vertices": 3279,
+      "degenerates": 0,
+      "wind_groups": 0,
+      "uv_layers": [
+        "SurfaceUV"
+      ]
+    },
+    "Beech_Habitat_Algae": {
+      "triangles": 1860,
+      "vertices": 2152,
+      "degenerates": 0,
+      "wind_groups": 0,
+      "uv_layers": [
+        "SurfaceUV"
+      ]
+    },
+    "Beech_Habitat_Deadwood": {
+      "triangles": 210,
+      "vertices": 107,
+      "degenerates": 0,
+      "wind_groups": 0,
+      "uv_layers": [
+        "SurfaceUV"
+      ]
+    },
+    "Beech_Habitat_Fungus": {
+      "triangles": 3306,
+      "vertices": 1800,
+      "degenerates": 0,
+      "wind_groups": 0,
+      "uv_layers": [
+        "SurfaceUV"
+      ]
+    },
+    "Beech_Habitat_Litter": {
+      "triangles": 2960,
+      "vertices": 2516,
+      "degenerates": 0,
+      "wind_groups": 0,
+      "uv_layers": [
+        "SurfaceUV"
+      ]
+    },
+    "COL_Beech_Wood": {
+      "triangles": 1912,
+      "vertices": 974,
+      "degenerates": 0,
+      "wind_groups": 0,
+      "uv_layers": [
+        "SurfaceUV"
+      ]
+    },
+    "Beech_Season_Winter_Branch_Bud": {
+      "triangles": 9604,
+      "vertices": 6272,
+      "degenerates": 0,
+      "wind_groups": 0,
+      "uv_layers": [
+        "SurfaceUV"
+      ]
+    },
+    "Beech_Season_Spring_Branch_MaleFlower": {
+      "triangles": 10332,
+      "vertices": 6818,
+      "degenerates": 0,
+      "wind_groups": 0,
+      "uv_layers": [
+        "SurfaceUV"
+      ]
+    },
+    "Beech_Season_Spring_Branch_FemaleFlower": {
+      "triangles": 1064,
+      "vertices": 700,
+      "degenerates": 0,
+      "wind_groups": 0,
+      "uv_layers": [
+        "SurfaceUV"
+      ]
+    },
+    "Beech_Season_Autumn_Branch_ClosedCupule": {
+      "triangles": 14112,
+      "vertices": 10388,
+      "degenerates": 0,
+      "wind_groups": 0,
+      "uv_layers": [
+        "SurfaceUV"
+      ]
+    },
+    "Beech_Season_Marcescent_Branch_Leaves": {
+      "triangles": 1680,
+      "vertices": 1428,
+      "degenerates": 0,
+      "wind_groups": 0,
+      "uv_layers": [
+        "SurfaceUV"
+      ]
+    },
+    "Beech_Season_Marcescent_Branch_Twigs": {
+      "triangles": 1064,
+      "vertices": 1064,
+      "degenerates": 0,
+      "wind_groups": 0,
+      "uv_layers": [
+        "SurfaceUV"
+      ]
+    },
+    "Beech_Season_Autumn_Ground_OpenCupule": {
+      "triangles": 8064,
+      "vertices": 5936,
+      "degenerates": 0,
+      "wind_groups": 0,
+      "uv_layers": [
+        "SurfaceUV"
+      ]
+    },
+    "Beech_Season_Autumn_Ground_Nut": {
+      "triangles": 96,
+      "vertices": 60,
+      "degenerates": 0,
+      "wind_groups": 0,
+      "uv_layers": [
+        "SurfaceUV"
+      ]
+    }
+  }
+}

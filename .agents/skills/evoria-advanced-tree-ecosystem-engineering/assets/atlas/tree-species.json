@@ -1,0 +1,1648 @@
+{
+  "schema_version": 1,
+  "groups": {
+    "temperate": "Feuillus tempérés",
+    "conifer": "Conifères",
+    "mediterranean": "Méditerranéens",
+    "tropical": "Tropicaux et équatoriaux",
+    "dryland": "Désertiques et semi-arides",
+    "montane_boreal": "Montagnards et boréaux",
+    "fruit_tree": "Fruitiers",
+    "notable": "Formes remarquables"
+  },
+  "sources": {
+    "powo": {
+      "title": "Plants of the World Online, Royal Botanic Gardens, Kew",
+      "url": "https://powo.science.kew.org/"
+    },
+    "jrc_atlas": {
+      "title": "European Atlas of Forest Tree Species, JRC",
+      "url": "https://forest.jrc.ec.europa.eu/en/european-atlas/atlas-download-page/"
+    },
+    "oak_ucc": {
+      "title": "Quercus robur, University College Cork",
+      "url": "https://www.ucc.ie/en/tree-explorers/trees/a-z/quercusrobur/"
+    },
+    "oak_euforgen": {
+      "title": "Quercus robur, EUFORGEN",
+      "url": "https://www.euforgen.org/species/quercus-robur/"
+    },
+    "birch_ucc": {
+      "title": "Betula pendula, University College Cork",
+      "url": "https://www.ucc.ie/en/tree-explorers/trees/a-z/betulapendula/"
+    },
+    "birch_euforgen": {
+      "title": "Technical guidelines for silver birch, EUFORGEN",
+      "url": "https://www.euforgen.org/fileadmin/templates/euforgen.org/upload/Publications/Technical_guidelines/Technical_guidelines_Betula_pendula.pdf"
+    },
+    "pine_jrc": {
+      "title": "Pinus sylvestris, JRC",
+      "url": "https://forest.jrc.ec.europa.eu/media/atlas/Pinus_sylvestris.pdf"
+    },
+    "pine_usda": {
+      "title": "Scotch Pine, Silvics of North America, USDA Forest Service",
+      "url": "https://research.fs.usda.gov/silvics/scotch-pine"
+    },
+    "willow_jrc": {
+      "title": "Salix alba, JRC",
+      "url": "https://forest.jrc.ec.europa.eu/media/atlas/Salix_alba.pdf"
+    },
+    "cork_euforgen": {
+      "title": "Technical guidelines for cork oak, EUFORGEN",
+      "url": "https://www.euforgen.org/fileadmin/bioversity/publications/pdfs/1323_Cork_oak__Quercus_suber_.pdf"
+    },
+    "cork_overview": {
+      "title": "Quercus suber, EUFORGEN",
+      "url": "https://www.euforgen.org/species/quercus-suber/"
+    },
+    "olive_jrc": {
+      "title": "Olea europaea, JRC",
+      "url": "https://forest.jrc.ec.europa.eu/media/atlas/Olea_europaea.pdf"
+    },
+    "habitats_larrieu": {
+      "title": "Larrieu et al., typologie des dendromicrohabitats",
+      "url": "https://kbnl.ch/wp-content/uploads/2019/02/22_1_Larrieu-et-al-2018.pdf"
+    },
+    "mangrove_smithsonian": {
+      "title": "Mangroves, Smithsonian Ocean",
+      "url": "https://ocean.si.edu/ocean-life/plants-algae/mangroves"
+    },
+    "oak_roots": {
+      "title": "Étude de jeunes chênes pédonculés en lisière, Journal of Forest Science",
+      "url": "https://agriculturejournals.cz/artkey/jfs-201701-0005_the-root-system-of-pedunculate-oak-quercus-robur-l-at-the-margins-of-regenerated-stands.php"
+    },
+    "birch_roots": {
+      "title": "Kalliokoski, Nygren et Sievänen, racines des arbres en peuplements boréaux mixtes",
+      "url": "https://www.silvafennica.fi/article/252/select"
+    },
+    "cork_roots": {
+      "title": "David et al., architecture des racines d’un chêne-liège adulte au Portugal",
+      "url": "https://novaresearch.unl.pt/en/publications/root-functioning-tree-water-use-and-hydraulic-redistribution-in-q/"
+    }
+  },
+  "species": [
+    {
+      "id": "abies-alba",
+      "scientific_name": "Abies alba",
+      "common_names": [
+        "sapin pectiné"
+      ],
+      "groups": [
+        "conifer"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Abies+alba",
+      "source_ids": [
+        "powo"
+      ]
+    },
+    {
+      "id": "acer-pseudoplatanus",
+      "scientific_name": "Acer pseudoplatanus",
+      "common_names": [
+        "érable sycomore"
+      ],
+      "groups": [
+        "temperate"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Acer+pseudoplatanus",
+      "source_ids": [
+        "powo",
+        "jrc_atlas"
+      ]
+    },
+    {
+      "id": "adansonia-digitata",
+      "scientific_name": "Adansonia digitata",
+      "common_names": [
+        "baobab africain"
+      ],
+      "groups": [
+        "dryland",
+        "notable"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Adansonia+digitata",
+      "source_ids": [
+        "powo"
+      ]
+    },
+    {
+      "id": "alnus-glutinosa",
+      "scientific_name": "Alnus glutinosa",
+      "common_names": [
+        "aulne glutineux"
+      ],
+      "groups": [
+        "temperate"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Alnus+glutinosa",
+      "source_ids": [
+        "powo",
+        "jrc_atlas"
+      ]
+    },
+    {
+      "id": "araucaria-araucana",
+      "scientific_name": "Araucaria araucana",
+      "common_names": [
+        "araucaria du Chili"
+      ],
+      "groups": [
+        "conifer"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Araucaria+araucana",
+      "source_ids": [
+        "powo"
+      ]
+    },
+    {
+      "id": "arbutus-unedo",
+      "scientific_name": "Arbutus unedo",
+      "common_names": [
+        "arbousier"
+      ],
+      "groups": [
+        "mediterranean"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Arbutus+unedo",
+      "source_ids": [
+        "powo",
+        "jrc_atlas"
+      ]
+    },
+    {
+      "id": "avicennia-germinans",
+      "scientific_name": "Avicennia germinans",
+      "common_names": [
+        "palétuvier noir"
+      ],
+      "groups": [
+        "tropical",
+        "notable"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Avicennia+germinans",
+      "source_ids": [
+        "powo",
+        "mangrove_smithsonian"
+      ]
+    },
+    {
+      "id": "balanites-aegyptiaca",
+      "scientific_name": "Balanites aegyptiaca",
+      "common_names": [
+        "dattier du désert"
+      ],
+      "groups": [
+        "dryland"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Balanites+aegyptiaca",
+      "source_ids": [
+        "powo"
+      ]
+    },
+    {
+      "id": "betula-pendula",
+      "scientific_name": "Betula pendula",
+      "common_names": [
+        "bouleau verruqueux",
+        "bouleau pendant"
+      ],
+      "groups": [
+        "temperate"
+      ],
+      "status": "documented",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Betula+pendula",
+      "source_ids": [
+        "powo",
+        "birch_ucc",
+        "birch_euforgen"
+      ],
+      "profile": {
+        "station": {
+          "text": "Stations tempérées à froides de l’aire eurasiatique, souvent avec bonne lumière. Caler le sujet sur sa provenance.",
+          "basis": "documented",
+          "source_ids": [
+            "birch_euforgen"
+          ]
+        },
+        "height_m": {
+          "kind": "reported_upper",
+          "min_m": null,
+          "max_m": 30,
+          "context": "Hauteur atteignable décrite par l’UCC pour un sujet mature.",
+          "source_ids": [
+            "birch_ucc"
+          ]
+        },
+        "habit": {
+          "text": "Silhouette plutôt légère avec branches et rameaux pendants sur les individus décrits.",
+          "basis": "documented",
+          "source_ids": [
+            "birch_ucc"
+          ]
+        },
+        "branching": {
+          "text": "Donner des directions pendantes aux extrémités selon une photo d’axe entier, avec maintien du volume près du tronc.",
+          "basis": "site_dependent",
+          "source_ids": [
+            "birch_ucc"
+          ]
+        },
+        "roots": {
+          "text": "Dans cinq peuplements boréaux mixtes étudiés, le bouleau verruqueux avait un réseau racinaire étendu, sensible à la fertilité du site. Relever la profondeur et la portée propres au sujet.",
+          "basis": "site_dependent",
+          "source_ids": [
+            "birch_roots"
+          ]
+        },
+        "bark": {
+          "text": "Écorce claire exfoliante avec marques sombres. Les zones basses des sujets âgés peuvent devenir sombres et rugueuses.",
+          "basis": "documented",
+          "source_ids": [
+            "birch_ucc"
+          ]
+        },
+        "foliage": {
+          "text": "Petites feuilles à contour triangulaire à losangique et marge dentée. Relire les caractères exacts sur rameau.",
+          "basis": "documented",
+          "source_ids": [
+            "birch_ucc",
+            "birch_euforgen"
+          ]
+        },
+        "reproduction": {
+          "text": "Chatons et petites graines dispersées après maturité. Caler les formes de rameaux reproducteurs sur la référence.",
+          "basis": "documented",
+          "source_ids": [
+            "birch_ucc",
+            "birch_euforgen"
+          ]
+        },
+        "season": {
+          "text": "Caduc. Distinguer feuilles printanières et jaunes de sénescence selon la station et le stade.",
+          "basis": "site_dependent",
+          "source_ids": [
+            "birch_ucc",
+            "birch_euforgen"
+          ]
+        },
+        "associates": {
+          "text": "Évaluer lichens ou mousses selon l’écorce et la station, cavités et champignons sur support approprié.",
+          "basis": "contextual",
+          "source_ids": [
+            "habitats_larrieu"
+          ]
+        }
+      },
+      "variants": [
+        "adult"
+      ]
+    },
+    {
+      "id": "betula-pubescens",
+      "scientific_name": "Betula pubescens",
+      "common_names": [
+        "bouleau pubescent"
+      ],
+      "groups": [
+        "temperate",
+        "montane_boreal"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Betula+pubescens",
+      "source_ids": [
+        "powo",
+        "jrc_atlas"
+      ]
+    },
+    {
+      "id": "bombax-ceiba",
+      "scientific_name": "Bombax ceiba",
+      "common_names": [
+        "fromager rouge"
+      ],
+      "groups": [
+        "tropical"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Bombax+ceiba",
+      "source_ids": [
+        "powo"
+      ]
+    },
+    {
+      "id": "carpinus-betulus",
+      "scientific_name": "Carpinus betulus",
+      "common_names": [
+        "charme commun"
+      ],
+      "groups": [
+        "temperate"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Carpinus+betulus",
+      "source_ids": [
+        "powo",
+        "jrc_atlas"
+      ]
+    },
+    {
+      "id": "castanea-sativa",
+      "scientific_name": "Castanea sativa",
+      "common_names": [
+        "châtaignier commun"
+      ],
+      "groups": [
+        "temperate"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Castanea+sativa",
+      "source_ids": [
+        "powo",
+        "jrc_atlas"
+      ]
+    },
+    {
+      "id": "cedrus-libani",
+      "scientific_name": "Cedrus libani",
+      "common_names": [
+        "cèdre du Liban"
+      ],
+      "groups": [
+        "conifer"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Cedrus+libani",
+      "source_ids": [
+        "powo"
+      ]
+    },
+    {
+      "id": "ceiba-pentandra",
+      "scientific_name": "Ceiba pentandra",
+      "common_names": [
+        "kapokier",
+        "fromager"
+      ],
+      "groups": [
+        "tropical",
+        "notable"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Ceiba+pentandra",
+      "source_ids": [
+        "powo"
+      ]
+    },
+    {
+      "id": "ceratonia-siliqua",
+      "scientific_name": "Ceratonia siliqua",
+      "common_names": [
+        "caroubier"
+      ],
+      "groups": [
+        "mediterranean"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Ceratonia+siliqua",
+      "source_ids": [
+        "powo",
+        "jrc_atlas"
+      ]
+    },
+    {
+      "id": "citrus-reticulata",
+      "scientific_name": "Citrus reticulata",
+      "common_names": [
+        "mandarinier"
+      ],
+      "groups": [
+        "fruit_tree"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Citrus+reticulata",
+      "source_ids": [
+        "powo"
+      ]
+    },
+    {
+      "id": "cocos-nucifera",
+      "scientific_name": "Cocos nucifera",
+      "common_names": [
+        "cocotier"
+      ],
+      "groups": [
+        "tropical"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Cocos+nucifera",
+      "source_ids": [
+        "powo"
+      ]
+    },
+    {
+      "id": "cupressus-sempervirens",
+      "scientific_name": "Cupressus sempervirens",
+      "common_names": [
+        "cyprès de Provence"
+      ],
+      "groups": [
+        "conifer",
+        "mediterranean"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Cupressus+sempervirens",
+      "source_ids": [
+        "powo",
+        "jrc_atlas"
+      ]
+    },
+    {
+      "id": "elaeis-guineensis",
+      "scientific_name": "Elaeis guineensis",
+      "common_names": [
+        "palmier à huile africain"
+      ],
+      "groups": [
+        "tropical"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Elaeis+guineensis",
+      "source_ids": [
+        "powo"
+      ]
+    },
+    {
+      "id": "eucalyptus-deglupta",
+      "scientific_name": "Eucalyptus deglupta",
+      "common_names": [
+        "eucalyptus arc-en-ciel"
+      ],
+      "groups": [
+        "tropical",
+        "notable"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Eucalyptus+deglupta",
+      "source_ids": [
+        "powo"
+      ]
+    },
+    {
+      "id": "fagus-sylvatica",
+      "scientific_name": "Fagus sylvatica",
+      "common_names": [
+        "hêtre commun"
+      ],
+      "groups": [
+        "temperate"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Fagus+sylvatica",
+      "source_ids": [
+        "powo",
+        "jrc_atlas"
+      ]
+    },
+    {
+      "id": "ficus-aurea",
+      "scientific_name": "Ficus aurea",
+      "common_names": [
+        "figuier étrangleur de Floride"
+      ],
+      "groups": [
+        "tropical",
+        "notable"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Ficus+aurea",
+      "source_ids": [
+        "powo"
+      ]
+    },
+    {
+      "id": "ficus-benghalensis",
+      "scientific_name": "Ficus benghalensis",
+      "common_names": [
+        "banian"
+      ],
+      "groups": [
+        "tropical",
+        "notable"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Ficus+benghalensis",
+      "source_ids": [
+        "powo"
+      ]
+    },
+    {
+      "id": "ficus-carica",
+      "scientific_name": "Ficus carica",
+      "common_names": [
+        "figuier commun"
+      ],
+      "groups": [
+        "mediterranean",
+        "fruit_tree"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Ficus+carica",
+      "source_ids": [
+        "powo",
+        "jrc_atlas"
+      ]
+    },
+    {
+      "id": "fraxinus-excelsior",
+      "scientific_name": "Fraxinus excelsior",
+      "common_names": [
+        "frêne commun"
+      ],
+      "groups": [
+        "temperate"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Fraxinus+excelsior",
+      "source_ids": [
+        "powo",
+        "jrc_atlas"
+      ]
+    },
+    {
+      "id": "ginkgo-biloba",
+      "scientific_name": "Ginkgo biloba",
+      "common_names": [
+        "ginkgo"
+      ],
+      "groups": [
+        "notable"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Ginkgo+biloba",
+      "source_ids": [
+        "powo"
+      ]
+    },
+    {
+      "id": "hevea-brasiliensis",
+      "scientific_name": "Hevea brasiliensis",
+      "common_names": [
+        "hévéa"
+      ],
+      "groups": [
+        "tropical"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Hevea+brasiliensis",
+      "source_ids": [
+        "powo"
+      ]
+    },
+    {
+      "id": "juglans-regia",
+      "scientific_name": "Juglans regia",
+      "common_names": [
+        "noyer commun"
+      ],
+      "groups": [
+        "temperate",
+        "fruit_tree"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Juglans+regia",
+      "source_ids": [
+        "powo",
+        "jrc_atlas"
+      ]
+    },
+    {
+      "id": "juniperus-communis",
+      "scientific_name": "Juniperus communis",
+      "common_names": [
+        "genévrier commun"
+      ],
+      "groups": [
+        "conifer"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Juniperus+communis",
+      "source_ids": [
+        "powo"
+      ]
+    },
+    {
+      "id": "larix-decidua",
+      "scientific_name": "Larix decidua",
+      "common_names": [
+        "mélèze d’Europe"
+      ],
+      "groups": [
+        "conifer",
+        "montane_boreal"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Larix+decidua",
+      "source_ids": [
+        "powo",
+        "jrc_atlas"
+      ]
+    },
+    {
+      "id": "malus-domestica",
+      "scientific_name": "Malus domestica",
+      "common_names": [
+        "pommier domestique"
+      ],
+      "groups": [
+        "fruit_tree"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Malus+domestica",
+      "source_ids": [
+        "powo"
+      ]
+    },
+    {
+      "id": "mangifera-indica",
+      "scientific_name": "Mangifera indica",
+      "common_names": [
+        "manguier"
+      ],
+      "groups": [
+        "fruit_tree",
+        "tropical"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Mangifera+indica",
+      "source_ids": [
+        "powo"
+      ]
+    },
+    {
+      "id": "olea-europaea",
+      "scientific_name": "Olea europaea",
+      "common_names": [
+        "olivier"
+      ],
+      "groups": [
+        "mediterranean",
+        "notable"
+      ],
+      "status": "documented",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Olea+europaea",
+      "source_ids": [
+        "powo",
+        "olive_jrc"
+      ],
+      "profile": {
+        "station": {
+          "text": "Milieux méditerranéens, avec sujets sauvages et cultivés aux histoires différentes. Caler la variante de vieux verger sur sa gestion.",
+          "basis": "documented",
+          "source_ids": [
+            "olive_jrc"
+          ]
+        },
+        "height_m": {
+          "kind": "range",
+          "min_m": 8,
+          "max_m": 15,
+          "context": "Ordre de grandeur adulte décrit par le JRC. La taille d’un individu cultivé dépend aussi de la gestion.",
+          "source_ids": [
+            "olive_jrc"
+          ]
+        },
+        "habit": {
+          "text": "Tronc souvent court et épais, branches multiples et couronne pouvant s’étaler. Les cavités se documentent sur les sujets âgés retenus.",
+          "basis": "site_dependent",
+          "source_ids": [
+            "olive_jrc"
+          ]
+        },
+        "branching": {
+          "text": "Plusieurs axes et rameaux pouvant retomber. Caler l’organisation et la taille du verger sur le sujet.",
+          "basis": "site_dependent",
+          "source_ids": [
+            "olive_jrc"
+          ]
+        },
+        "roots": {
+          "text": "Le guide JRC décrit des rejets racinaires possibles dans ses contextes. Relever séparément les axes porteurs et la coupe du sol, sans prédire leur profondeur.",
+          "basis": "site_dependent",
+          "source_ids": [
+            "olive_jrc"
+          ]
+        },
+        "bark": {
+          "text": "Modéliser irrégularités et torsions du tronc âgé sur référence d’individu. Caler relief, bois apparent et cavité lorsqu’ils sont observés.",
+          "basis": "site_dependent",
+          "source_ids": [
+            "olive_jrc"
+          ]
+        },
+        "foliage": {
+          "text": "Feuilles persistantes coriaces, allongées et vert argenté, avec contraste de faces à comparer.",
+          "basis": "documented",
+          "source_ids": [
+            "olive_jrc"
+          ]
+        },
+        "reproduction": {
+          "text": "Petites fleurs claires groupées à l’aisselle des feuilles et olives dont maturité et teinte varient.",
+          "basis": "documented",
+          "source_ids": [
+            "olive_jrc"
+          ]
+        },
+        "season": {
+          "text": "Couronne persistante. Variation des jeunes pousses et maturité des fruits selon site et variété.",
+          "basis": "site_dependent",
+          "source_ids": [
+            "olive_jrc"
+          ]
+        },
+        "associates": {
+          "text": "Dans un tronc âgé ou creux, évaluer bois exposé, lichens, champignons et cavités documentées pour le milieu.",
+          "basis": "contextual",
+          "source_ids": [
+            "habitats_larrieu"
+          ]
+        }
+      },
+      "variants": [
+        "veteran-orchard"
+      ]
+    },
+    {
+      "id": "picea-abies",
+      "scientific_name": "Picea abies",
+      "common_names": [
+        "épicéa commun"
+      ],
+      "groups": [
+        "conifer",
+        "montane_boreal"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Picea+abies",
+      "source_ids": [
+        "powo",
+        "jrc_atlas"
+      ]
+    },
+    {
+      "id": "pinus-cembra",
+      "scientific_name": "Pinus cembra",
+      "common_names": [
+        "pin cembro"
+      ],
+      "groups": [
+        "conifer",
+        "montane_boreal"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Pinus+cembra",
+      "source_ids": [
+        "powo",
+        "jrc_atlas"
+      ]
+    },
+    {
+      "id": "pinus-halepensis",
+      "scientific_name": "Pinus halepensis",
+      "common_names": [
+        "pin d’Alep"
+      ],
+      "groups": [
+        "mediterranean",
+        "conifer"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Pinus+halepensis",
+      "source_ids": [
+        "powo",
+        "jrc_atlas"
+      ]
+    },
+    {
+      "id": "pinus-mugo",
+      "scientific_name": "Pinus mugo",
+      "common_names": [
+        "pin de montagne"
+      ],
+      "groups": [
+        "conifer",
+        "montane_boreal"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Pinus+mugo",
+      "source_ids": [
+        "powo",
+        "jrc_atlas"
+      ]
+    },
+    {
+      "id": "pinus-pinea",
+      "scientific_name": "Pinus pinea",
+      "common_names": [
+        "pin parasol"
+      ],
+      "groups": [
+        "mediterranean",
+        "conifer"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Pinus+pinea",
+      "source_ids": [
+        "powo",
+        "jrc_atlas"
+      ]
+    },
+    {
+      "id": "pinus-sylvestris",
+      "scientific_name": "Pinus sylvestris",
+      "common_names": [
+        "pin sylvestre"
+      ],
+      "groups": [
+        "conifer",
+        "montane_boreal"
+      ],
+      "status": "documented",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Pinus+sylvestris",
+      "source_ids": [
+        "powo",
+        "pine_jrc",
+        "pine_usda"
+      ],
+      "profile": {
+        "station": {
+          "text": "Large aire eurasiatique, y compris stations boréales et montagnardes. Les populations peuvent occuper des sols pauvres.",
+          "basis": "documented",
+          "source_ids": [
+            "pine_jrc"
+          ]
+        },
+        "height_m": {
+          "kind": "range",
+          "min_m": 23,
+          "max_m": 27,
+          "context": "Ordres de grandeur moyens rapportés par le JRC. Des sujets plus hauts sont décrits.",
+          "source_ids": [
+            "pine_jrc"
+          ]
+        },
+        "habit": {
+          "text": "Port des jeunes sujets puis couronne adulte dépendante de la concurrence. Caler la branche basse sur la station.",
+          "basis": "site_dependent",
+          "source_ids": [
+            "pine_jrc"
+          ]
+        },
+        "branching": {
+          "text": "Rendre distinctes les pousses porteuses d’aiguilles et les charpentières. Vérifier la structure de couronne et la réduction des rameaux en ombre.",
+          "basis": "site_dependent",
+          "source_ids": [
+            "pine_jrc",
+            "pine_usda"
+          ]
+        },
+        "roots": {
+          "text": "Le pivot est fréquent dans les cas décrits par l’USDA et varie avec le sol. Des latérales peuvent s’orienter vers le bas, et la morphologie sur roche demande référence locale.",
+          "basis": "site_dependent",
+          "source_ids": [
+            "pine_usda"
+          ]
+        },
+        "bark": {
+          "text": "Partie supérieure souvent rousse ou orangée, base plus sombre et fissurée.",
+          "basis": "documented",
+          "source_ids": [
+            "pine_jrc"
+          ]
+        },
+        "foliage": {
+          "text": "Aiguilles souvent vert bleuté à gris vert, groupées par deux.",
+          "basis": "documented",
+          "source_ids": [
+            "pine_jrc"
+          ]
+        },
+        "reproduction": {
+          "text": "Cônes ligneux et graines, avec état et forme observés dans le calendrier de l’espèce.",
+          "basis": "documented",
+          "source_ids": [
+            "pine_jrc"
+          ]
+        },
+        "season": {
+          "text": "Feuillage persistant. Conserver les unités d’aiguilles plus anciennes et définir le contraste des nouvelles pousses.",
+          "basis": "documented",
+          "source_ids": [
+            "pine_jrc"
+          ]
+        },
+        "associates": {
+          "text": "Évaluer habitats de bois mort, écorce et structures reproductrices dans le peuplement local.",
+          "basis": "contextual",
+          "source_ids": [
+            "habitats_larrieu"
+          ]
+        }
+      },
+      "variants": [
+        "adult"
+      ]
+    },
+    {
+      "id": "pistacia-terebinthus",
+      "scientific_name": "Pistacia terebinthus",
+      "common_names": [
+        "pistachier térébinthe"
+      ],
+      "groups": [
+        "mediterranean"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Pistacia+terebinthus",
+      "source_ids": [
+        "powo",
+        "jrc_atlas"
+      ]
+    },
+    {
+      "id": "platanus-orientalis",
+      "scientific_name": "Platanus orientalis",
+      "common_names": [
+        "platane d’Orient"
+      ],
+      "groups": [
+        "temperate"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Platanus+orientalis",
+      "source_ids": [
+        "powo",
+        "jrc_atlas"
+      ]
+    },
+    {
+      "id": "populus-nigra",
+      "scientific_name": "Populus nigra",
+      "common_names": [
+        "peuplier noir"
+      ],
+      "groups": [
+        "temperate"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Populus+nigra",
+      "source_ids": [
+        "powo",
+        "jrc_atlas"
+      ]
+    },
+    {
+      "id": "prunus-amygdalus",
+      "scientific_name": "Prunus amygdalus",
+      "common_names": [
+        "amandier"
+      ],
+      "groups": [
+        "mediterranean",
+        "fruit_tree"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Prunus+amygdalus",
+      "source_ids": [
+        "powo",
+        "jrc_atlas"
+      ]
+    },
+    {
+      "id": "prunus-armeniaca",
+      "scientific_name": "Prunus armeniaca",
+      "common_names": [
+        "abricotier"
+      ],
+      "groups": [
+        "fruit_tree"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Prunus+armeniaca",
+      "source_ids": [
+        "powo"
+      ]
+    },
+    {
+      "id": "prunus-avium",
+      "scientific_name": "Prunus avium",
+      "common_names": [
+        "merisier",
+        "cerisier des oiseaux"
+      ],
+      "groups": [
+        "temperate",
+        "fruit_tree"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Prunus+avium",
+      "source_ids": [
+        "powo",
+        "jrc_atlas"
+      ]
+    },
+    {
+      "id": "prunus-domestica",
+      "scientific_name": "Prunus domestica",
+      "common_names": [
+        "prunier domestique"
+      ],
+      "groups": [
+        "fruit_tree"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Prunus+domestica",
+      "source_ids": [
+        "powo"
+      ]
+    },
+    {
+      "id": "prunus-persica",
+      "scientific_name": "Prunus persica",
+      "common_names": [
+        "pêcher"
+      ],
+      "groups": [
+        "fruit_tree"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Prunus+persica",
+      "source_ids": [
+        "powo"
+      ]
+    },
+    {
+      "id": "pseudotsuga-menziesii",
+      "scientific_name": "Pseudotsuga menziesii",
+      "common_names": [
+        "douglas"
+      ],
+      "groups": [
+        "conifer"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Pseudotsuga+menziesii",
+      "source_ids": [
+        "powo"
+      ]
+    },
+    {
+      "id": "punica-granatum",
+      "scientific_name": "Punica granatum",
+      "common_names": [
+        "grenadier"
+      ],
+      "groups": [
+        "fruit_tree",
+        "mediterranean"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Punica+granatum",
+      "source_ids": [
+        "powo",
+        "jrc_atlas"
+      ]
+    },
+    {
+      "id": "pyrus-communis",
+      "scientific_name": "Pyrus communis",
+      "common_names": [
+        "poirier commun"
+      ],
+      "groups": [
+        "fruit_tree"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Pyrus+communis",
+      "source_ids": [
+        "powo"
+      ]
+    },
+    {
+      "id": "quercus-ilex",
+      "scientific_name": "Quercus ilex",
+      "common_names": [
+        "chêne vert"
+      ],
+      "groups": [
+        "mediterranean"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Quercus+ilex",
+      "source_ids": [
+        "powo",
+        "jrc_atlas"
+      ]
+    },
+    {
+      "id": "quercus-robur",
+      "scientific_name": "Quercus robur",
+      "common_names": [
+        "chêne pédonculé",
+        "chêne commun"
+      ],
+      "groups": [
+        "temperate",
+        "notable"
+      ],
+      "status": "documented",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Quercus+robur",
+      "source_ids": [
+        "powo",
+        "oak_ucc",
+        "oak_euforgen"
+      ],
+      "profile": {
+        "station": {
+          "text": "Forêts feuillues tempérées et stations de plaine. Sélectionner une berge si les conditions locales conviennent.",
+          "basis": "documented",
+          "source_ids": [
+            "oak_euforgen"
+          ]
+        },
+        "height_m": {
+          "kind": "reported_upper",
+          "min_m": null,
+          "max_m": 40,
+          "context": "Hauteur atteignable décrite par l’UCC. La plage locale se relève sur le sujet de référence.",
+          "source_ids": [
+            "oak_ucc"
+          ]
+        },
+        "habit": {
+          "text": "Chez des adultes en situation ouverte, couronne étendue avec grosses branches porteuses. Montrer la situation du sujet dans le peuplement.",
+          "basis": "documented",
+          "source_ids": [
+            "oak_ucc"
+          ]
+        },
+        "branching": {
+          "text": "Charpentières vigoureuses sous une couronne étalée. Noter en image le nombre et l’orientation des axes de l’individu.",
+          "basis": "site_dependent",
+          "source_ids": [
+            "oak_ucc"
+          ]
+        },
+        "roots": {
+          "text": "Une étude de jeunes chênes pédonculés en lisière a relevé l’architecture et la densité des racines selon le site. Pour le vétéran de berge, documenter séparément collet, appuis visibles et coupe du sol.",
+          "basis": "site_dependent",
+          "source_ids": [
+            "oak_roots"
+          ]
+        },
+        "bark": {
+          "text": "Surface gris brun, plus régulière sur bois jeune, avec sillons et relief accrus en vieillissant.",
+          "basis": "documented",
+          "source_ids": [
+            "oak_ucc"
+          ]
+        },
+        "foliage": {
+          "text": "Limbe lobé à pétiole court avec oreillettes à la base. Vérifier ces traits sur plusieurs feuilles.",
+          "basis": "documented",
+          "source_ids": [
+            "oak_ucc"
+          ]
+        },
+        "reproduction": {
+          "text": "Chatons mâles et glands en cupule sur pédoncule allongé, dont la maturité change la couleur.",
+          "basis": "documented",
+          "source_ids": [
+            "oak_ucc"
+          ]
+        },
+        "season": {
+          "text": "Caduc. Jeunes feuilles au printemps du site observé, maturité des glands en fin de saison locale. Caler la gamme d’automne sur des références de station.",
+          "basis": "site_dependent",
+          "source_ids": [
+            "oak_ucc"
+          ]
+        },
+        "associates": {
+          "text": "Oiseaux et mammifères consommateurs ou dispersants de glands. Sur les vétérans, évaluer cavités, bois mort et épiphytes par support.",
+          "basis": "contextual",
+          "source_ids": [
+            "oak_euforgen",
+            "habitats_larrieu"
+          ]
+        }
+      },
+      "variants": [
+        "adult",
+        "veteran-riparian"
+      ]
+    },
+    {
+      "id": "quercus-suber",
+      "scientific_name": "Quercus suber",
+      "common_names": [
+        "chêne-liège"
+      ],
+      "groups": [
+        "mediterranean",
+        "notable"
+      ],
+      "status": "documented",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Quercus+suber",
+      "source_ids": [
+        "powo",
+        "cork_euforgen",
+        "cork_overview"
+      ],
+      "profile": {
+        "station": {
+          "text": "Méditerranée occidentale et secteurs atlantiques voisins selon les conditions décrites par EUFORGEN.",
+          "basis": "documented",
+          "source_ids": [
+            "cork_overview",
+            "cork_euforgen"
+          ]
+        },
+        "height_m": {
+          "kind": "range",
+          "min_m": 15,
+          "max_m": 20,
+          "context": "Plage habituelle décrite dans le guide EUFORGEN. Documenter les individus hors de cette plage.",
+          "source_ids": [
+            "cork_euforgen"
+          ]
+        },
+        "habit": {
+          "text": "Arbre à couronne développée en site ouvert. Confirmer largeur et déport pour station et historique de gestion.",
+          "basis": "site_dependent",
+          "source_ids": [
+            "cork_euforgen"
+          ]
+        },
+        "branching": {
+          "text": "Bloquer les charpentières à partir de sujets ouverts et boisés, avec des répartitions distinctes. Orientation exacte à mesurer par individu.",
+          "basis": "site_dependent",
+          "source_ids": [
+            "cork_euforgen"
+          ]
+        },
+        "roots": {
+          "text": "Sur un arbre adulte étudié au Portugal, des racines superficielles rejoignaient des axes descendants, en présence d’une nappe accessible. Pour une autre station, conserver la profondeur et les appuis documentés localement.",
+          "basis": "site_dependent",
+          "source_ids": [
+            "cork_roots"
+          ]
+        },
+        "bark": {
+          "text": "Couche de liège épaisse et fissurée. Lorsque l’historique comprend une récolte, relever limites et ancienneté de la régénération.",
+          "basis": "documented",
+          "source_ids": [
+            "cork_euforgen",
+            "cork_overview"
+          ]
+        },
+        "foliage": {
+          "text": "Feuilles persistantes alternes et coriaces. Observer la variation du contour et la différence entre faces.",
+          "basis": "documented",
+          "source_ids": [
+            "cork_euforgen"
+          ]
+        },
+        "reproduction": {
+          "text": "Chatons mâles et glands, dont le calendrier de maturation varie selon sujet et provenance.",
+          "basis": "documented",
+          "source_ids": [
+            "cork_euforgen"
+          ]
+        },
+        "season": {
+          "text": "Renouvellement d’une partie du feuillage sans silhouette entièrement nue comme un feuillu caduc. Caler couleur et chute par saison sur site.",
+          "basis": "site_dependent",
+          "source_ids": [
+            "cork_euforgen"
+          ]
+        },
+        "associates": {
+          "text": "Mousse, lichens, cavités ou bois dégradé comme possibilités de station et d’âge, à vérifier sur le sujet.",
+          "basis": "contextual",
+          "source_ids": [
+            "habitats_larrieu"
+          ]
+        }
+      },
+      "variants": [
+        "intact",
+        "cork-regrowth"
+      ]
+    },
+    {
+      "id": "rhizophora-mangle",
+      "scientific_name": "Rhizophora mangle",
+      "common_names": [
+        "palétuvier rouge"
+      ],
+      "groups": [
+        "tropical",
+        "notable"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Rhizophora+mangle",
+      "source_ids": [
+        "powo",
+        "mangrove_smithsonian"
+      ]
+    },
+    {
+      "id": "robinia-pseudoacacia",
+      "scientific_name": "Robinia pseudoacacia",
+      "common_names": [
+        "robinier faux-acacia"
+      ],
+      "groups": [
+        "temperate"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Robinia+pseudoacacia",
+      "source_ids": [
+        "powo",
+        "jrc_atlas"
+      ]
+    },
+    {
+      "id": "salix-alba",
+      "scientific_name": "Salix alba",
+      "common_names": [
+        "saule blanc"
+      ],
+      "groups": [
+        "temperate"
+      ],
+      "status": "documented",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Salix+alba",
+      "source_ids": [
+        "powo",
+        "willow_jrc"
+      ],
+      "profile": {
+        "station": {
+          "text": "Stations tempérées où les racines ont accès à l’eau, typiquement berges et plaines alluviales.",
+          "basis": "documented",
+          "source_ids": [
+            "willow_jrc"
+          ]
+        },
+        "height_m": {
+          "kind": "reported_upper",
+          "min_m": null,
+          "max_m": 30,
+          "context": "Hauteur atteignable décrite par le JRC. Relever les proportions de la station de berge.",
+          "source_ids": [
+            "willow_jrc"
+          ]
+        },
+        "habit": {
+          "text": "Grand saule avec silhouette de couronne à caler sur un individu. Une forme têtard raconte une gestion documentée.",
+          "basis": "site_dependent",
+          "source_ids": [
+            "willow_jrc"
+          ]
+        },
+        "branching": {
+          "text": "Rameaux étroits et souples. Vérifier le caractère étalé et les directions des charpentières dans les vues.",
+          "basis": "site_dependent",
+          "source_ids": [
+            "willow_jrc"
+          ]
+        },
+        "roots": {
+          "text": "Besoin d’accès à l’eau et capacité à émettre des racines adventives dans le contexte décrit. Relever les grosses racines exposées sur la rive.",
+          "basis": "site_dependent",
+          "source_ids": [
+            "willow_jrc"
+          ]
+        },
+        "bark": {
+          "text": "Écorce adulte gris foncé, fissurée, avec crêtes liégeuses.",
+          "basis": "documented",
+          "source_ids": [
+            "willow_jrc"
+          ]
+        },
+        "foliage": {
+          "text": "Feuilles étroites d’aspect pâle ou argenté, avec variation d’orientation des faces.",
+          "basis": "documented",
+          "source_ids": [
+            "willow_jrc"
+          ]
+        },
+        "reproduction": {
+          "text": "Chatons et capsules. Selon la saison du sujet, relever leur apparition et la présence de graines.",
+          "basis": "documented",
+          "source_ids": [
+            "willow_jrc"
+          ]
+        },
+        "season": {
+          "text": "Caduc. Tester silhouettes feuillue et sans feuilles. Les couleurs de sénescence se relèvent sur station.",
+          "basis": "site_dependent",
+          "source_ids": [
+            "willow_jrc"
+          ]
+        },
+        "associates": {
+          "text": "Vérifier fréquentation et supports de cavité du sujet de rive selon son âge, la saison et les organismes locaux.",
+          "basis": "contextual",
+          "source_ids": [
+            "habitats_larrieu"
+          ]
+        }
+      },
+      "variants": [
+        "adult-riparian"
+      ]
+    },
+    {
+      "id": "sequoia-sempervirens",
+      "scientific_name": "Sequoia sempervirens",
+      "common_names": [
+        "séquoia à feuilles d’if"
+      ],
+      "groups": [
+        "conifer",
+        "notable"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Sequoia+sempervirens",
+      "source_ids": [
+        "powo"
+      ]
+    },
+    {
+      "id": "sequoiadendron-giganteum",
+      "scientific_name": "Sequoiadendron giganteum",
+      "common_names": [
+        "séquoia géant"
+      ],
+      "groups": [
+        "conifer",
+        "notable"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Sequoiadendron+giganteum",
+      "source_ids": [
+        "powo"
+      ]
+    },
+    {
+      "id": "swietenia-macrophylla",
+      "scientific_name": "Swietenia macrophylla",
+      "common_names": [
+        "acajou à grandes feuilles"
+      ],
+      "groups": [
+        "tropical"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Swietenia+macrophylla",
+      "source_ids": [
+        "powo"
+      ]
+    },
+    {
+      "id": "tamarix-aphylla",
+      "scientific_name": "Tamarix aphylla",
+      "common_names": [
+        "tamaris sans feuilles"
+      ],
+      "groups": [
+        "dryland"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Tamarix+aphylla",
+      "source_ids": [
+        "powo"
+      ]
+    },
+    {
+      "id": "taxodium-distichum",
+      "scientific_name": "Taxodium distichum",
+      "common_names": [
+        "cyprès chauve"
+      ],
+      "groups": [
+        "conifer",
+        "notable"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Taxodium+distichum",
+      "source_ids": [
+        "powo"
+      ]
+    },
+    {
+      "id": "taxus-baccata",
+      "scientific_name": "Taxus baccata",
+      "common_names": [
+        "if commun"
+      ],
+      "groups": [
+        "conifer"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Taxus+baccata",
+      "source_ids": [
+        "powo"
+      ]
+    },
+    {
+      "id": "tectona-grandis",
+      "scientific_name": "Tectona grandis",
+      "common_names": [
+        "teck"
+      ],
+      "groups": [
+        "tropical"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Tectona+grandis",
+      "source_ids": [
+        "powo"
+      ]
+    },
+    {
+      "id": "tilia-cordata",
+      "scientific_name": "Tilia cordata",
+      "common_names": [
+        "tilleul à petites feuilles"
+      ],
+      "groups": [
+        "temperate"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Tilia+cordata",
+      "source_ids": [
+        "powo",
+        "jrc_atlas"
+      ]
+    },
+    {
+      "id": "ulmus-minor",
+      "scientific_name": "Ulmus minor",
+      "common_names": [
+        "orme champêtre"
+      ],
+      "groups": [
+        "temperate"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Ulmus+minor",
+      "source_ids": [
+        "powo",
+        "jrc_atlas"
+      ]
+    },
+    {
+      "id": "vachellia-tortilis",
+      "scientific_name": "Vachellia tortilis",
+      "common_names": [
+        "acacia parasol"
+      ],
+      "groups": [
+        "dryland"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Vachellia+tortilis",
+      "source_ids": [
+        "powo"
+      ]
+    },
+    {
+      "id": "yucca-brevifolia",
+      "scientific_name": "Yucca brevifolia",
+      "common_names": [
+        "arbre de Josué"
+      ],
+      "groups": [
+        "dryland"
+      ],
+      "status": "candidate",
+      "taxonomy_lookup": "https://powo.science.kew.org/results?q=Yucca+brevifolia",
+      "source_ids": [
+        "powo"
+      ]
+    }
+  ]
+}

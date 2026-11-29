@@ -16,7 +16,7 @@
 # Unity's serializer appends a space to empty YAML values.
 *.meta text whitespace=-blank-at-eol
 *.unity text whitespace=-blank-at-eol
-*.prefab text
+*.prefab text whitespace=-blank-at-eol
 *.mat text whitespace=-blank-at-eol
 *.asset text=auto whitespace=-blank-at-eol
 *.inputactions text

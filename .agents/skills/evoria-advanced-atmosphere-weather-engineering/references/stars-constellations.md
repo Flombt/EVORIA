@@ -1,0 +1,7 @@
+# Catalogue, rotation et visibilité des étoiles
+
+Choisis un catalogue pérenne avec provenance, licence, époque, ascension droite, déclinaison et bande photométrique. Pour un sous-ensemble de Gaia DR3, fixe un seuil de magnitude, conserve la bande G renseignée et déclare la conversion de couleur via photométrie disponible. Range le traitement de données hors Player. Convertis direction et flux relatif en deux ensembles distincts. Une différence de magnitude s’exprime par `F_a / F_b = 10^(-0,4 * (m_a - m_b))`. La taille visible d’un point est la réponse filtrée du pixel, de l’anti-aliasing et du profil de capture. [Gaia Collaboration, Gaia DR3](https://arxiv.org/abs/2208.00211)
+
+Oriente le ciel avec la rotation terrestre, la latitude et le temps sidéral définis au même instant que les autres astres. Compare une constellation connue et un pôle céleste sur deux hémisphères et deux saisons. Les étoiles conservent leur position lors d’un pivot de caméra qui revient à la pose d’origine. Les astres traversent l’horizon suivant la position de l’observateur.
+
+Atténue par extinction atmosphérique, horizon, courbe des luminances d’arrière-plan, occultation nuageuse et condition d’observation. Pour un scintillement, introduis une modulation lissée, peu corrélée et plus visible près de l’horizon. La turbulence produit un effet distinct de l’aliasing. Vérifie l’image fixe et une rotation en TAA. Associe [Voie lactée et planètes](milky-way-planets.md) et [calculs astronomiques](astronomical-calculations.md).

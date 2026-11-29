@@ -1,0 +1,7 @@
+# Rosée, condensation et givre
+
+Le bilan thermique de surface met en jeu rayonnement nocturne, échange avec l’air, conduction, humidité et abri. Pour un modèle réduit, fais suivre à `T_surface` une cible qui se refroidit en ciel ouvert et rattrape l’air par inertie. Si la surface se refroidit sous le point de rosée, permets un dépôt liquide sur une surface compatible. Utilise le point de givre par rapport à la saturation sur glace pour un dépôt par sublimation inverse. La rosée peut aussi geler après dépôt. Dans un brouillard givrant, le dépôt provient des gouttelettes surfondues impactantes. [NWS, point de rosée](https://www.weather.gov/crp/weather_education), [OMM, hydrométéores](https://cloudatlas.wmo.int/en/hydrometeors.html)
+
+Fais croître un film discret jusqu’à une capacité, plus rapidement dans les zones favorables. Associe un masque de microrelief et des gouttelettes près de la caméra sur feuilles, herbes, mousses ou toiles. Suis le [mouillage](dynamic-wetness.md) pour les propriétés de réfraction ou de surface. Évaporation après réchauffement et dépôt sous brouillard constituent deux flux différents. N’applique un dépôt visible que lorsque la surface reçoit le flux.
+
+Compare feuille exposée et feuille abritée sous la même température d’air, sol minéral, racine, sortie de refroidissement et réchauffement au premier rayon. Chronomètre apparition et décroissance selon les courbes. Contrôle les scintillements et le maintien du détail en déplacement.

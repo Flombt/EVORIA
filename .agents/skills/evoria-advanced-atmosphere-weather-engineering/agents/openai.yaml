@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evoria — Atmosphère, astronomie et météo"
+  short_description: "Rendu et simulation du monde atmosphérique"
+  default_prompt: "Utilise $evoria-advanced-atmosphere-weather-engineering pour concevoir et vérifier une transition atmosphérique reproductible."

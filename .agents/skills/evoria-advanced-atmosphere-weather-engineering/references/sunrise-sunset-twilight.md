@@ -1,0 +1,7 @@
+# Lever, coucher, crépuscules et horizon réel
+
+Étiquette les crépuscules avec la hauteur géométrique du centre solaire. Astronomique, nautique et civil ont comme bornes respectives −18°, −12° et −6° avant le lever ou après le coucher. La convention de lever/coucher à horizon dégagé utilise une hauteur du centre proche de −0,833° pour inclure réfraction standard et demi-diamètre. Quand le moteur applique une réfraction explicite, compare le disque apparent à l’horizon par son bord, et applique cette correction une seule fois. [USNO, lever et coucher](https://aa.usno.navy.mil/faq/RST_defs)
+
+Pour un point de vue fixe, tabule le plus grand angle d’élévation du relief par azimut entre la caméra et les sommets. Choisis la résolution angulaire selon les détails de silhouette et l’erreur visible. Les canopées et obstacles proches peuvent s’ajouter par un ray test local. La diffusion élevée peut être visible pendant une occultation locale. Conserve une direction lumineuse commune et laisse la géométrie décider quels endroits sont à l’ombre.
+
+Pour horodater un franchissement, échantillonne l’écart bord apparent moins horizon puis raffine chaque intervalle de changement de signe. Inspecte aussi les tangences par temps polaire. Rentre plusieurs croisements si un col puis une crête occultent le Soleil à nouveau. Valide sur un horizon plat et un profil montagneux avec marqueurs du centre, du rayon et du premier rayon direct. Les horaires conventionnels et le lever visible d’une pose ont des mesures propres.

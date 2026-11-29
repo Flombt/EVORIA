@@ -11,7 +11,7 @@ description: >-
 3. Donne au vent un champ cohérent dans la vallée avec un mouvement ample lent et des rafales. Ancre les troncs à la base, retarde les branches et ajoute un mouvement secondaire plus rapide sur feuilles, herbes et fleurs. Vérifie que la déformation a une enveloppe compatible avec le culling et reste cohérente dans les ombres et au changement de LOD.
 4. Évalue la distribution native du terrain ou des instances partagées avant un chemin spécialisé. Compare LOD maillés, imposteurs et billboards selon la silhouette, la vue au-dessus et la stabilité en mouvement. Mesure l’overdraw du cutout et le coût des ombres, de la géométrie et des instances sur une lisière représentative.
 
-Pour les arbres, matériaux, cartes de vent et comparaisons d’instanciation, suis le [guide de réalisation et de validation](references/production-and-validation.md).
+Pour les strates du peuplement, les matériaux, les cartes de vent et les comparaisons d’instanciation, suis le [guide de réalisation et de validation](references/production-and-validation.md). Pour construire une essence identifiable, travailler ses racines, définir ses microhabitats ou qualifier un arbre remarquable, ouvre [Arbres et écosystèmes forestiers](../evoria-advanced-tree-ecosystem-engineering/SKILL.md).
 
 ## Exemple et validation
 

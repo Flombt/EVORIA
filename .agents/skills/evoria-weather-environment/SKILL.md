@@ -1,7 +1,7 @@
 ---
 name: evoria-weather-environment
 description: >-
-  Concevoir ou synchroniser les états météo d’Evoria, dont vent, rafales, pluie, humidité, brume, nuages, éclairage, eau et son.
+  Régler et synchroniser les états et transitions météo courants d’Evoria pour le vent, les rafales, la pluie, l’humidité, la brume, les nuages, l’éclairage, l’eau et le son.
 ---
 
 # Météo et état environnemental partagé
@@ -15,4 +15,4 @@ description: >-
 
 Prépare une transition du temps calme à une averse, puis un retour au calme. Pose des repères sur la première rafale, les premiers impacts, la hausse de la smoothness des roches humides et l’atténuation des sons. Interromps ou inverse la transition à mi-course et réactive un consommateur. Vérifie les continuités, les valeurs bornées et la cohérence perceptuelle depuis la rive et la prairie.
 
-Associe `evoria-lighting-atmosphere`, `evoria-vegetation-engineering`, `evoria-water-simulation` ou `evoria-environmental-audio` selon les consommateurs modifiés. [Manuel HDRP](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.6/manual/index.html)
+Associe `evoria-lighting-atmosphere`, `evoria-vegetation-engineering`, `evoria-water-simulation` ou `evoria-environmental-audio` selon les consommateurs modifiés. Pour définir l’horloge et les données d’autorité du climat, concevoir des fronts ou traiter un événement rare, utilise [la compétence atmosphère avancée](../evoria-advanced-atmosphere-weather-engineering/SKILL.md). [Manuel HDRP](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.6/manual/index.html)

@@ -1,0 +1,7 @@
+# Trajectoire et midi solaire
+
+Pour une Terre stylisée dont la précision reste documentée, démarre par les équations NOAA. Elles relient jour de l’année, heure, équation du temps et déclinaison au temps solaire vrai. Pour une saisie en UTC, le décalage horaire civil est nul et le temps solaire vrai en minutes ajoute l’équation du temps et `4 * longitudeEstDeg`. Dans la formule NOAA, divise ensuite le temps solaire vrai normalisé par quatre puis soustrais 180° pour retrouver l’angle horaire. La direction vient du [repère horizontal](astronomical-calculations.md). [NOAA, équations solaires](https://gml.noaa.gov/grad/solcalc/solareqns.PDF)
+
+Pour un lieu ou une date identifiés, étalonne avec Horizons. Compare les deux solstices, les équinoxes et, pour chaque date, un échantillon matin, transit, après-midi et Soleil sous l’horizon. La culmination arrive autour de `H = 0` et se déplace en heure civile avec la longitude, le fuseau et l’équation du temps. À latitude moyenne nord en dehors des tropiques, le transit supérieur est vers le sud. Près du zénith, préfère la direction 3D à l’azimut.
+
+Passe le même vecteur au disque, aux adaptateurs HDRP et aux repères d’ombre/reflet. Conserve le rayon apparent pour le disque. Comme repère artistique réaliste, le diamètre solaire moyen est voisin de 0,53°. Le franchissement topographique se calcule à part dans [crépuscules et relief](sunrise-sunset-twilight.md).

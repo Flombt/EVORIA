@@ -1,0 +1,39 @@
+{
+  "source": "TREE_BEECH_HERO_01.blend",
+  "size": 1024,
+  "uv_coverage": 0.26030826568603516,
+  "relief_range_m": [
+    -0.0025892748963087797,
+    0.0019937956240028143
+  ],
+  "height_span_m": 0.01,
+  "sample_area_m2": 27.46038506124023,
+  "mean_texels_per_m": 99.6989592058739,
+  "cage_extrusion_m": 0.038,
+  "max_ray_distance_m": 0.1,
+  "margin_px": 12,
+  "high_faces": 129852,
+  "receiver_faces": 10051,
+  "maps": {
+    "Normal": {
+      "file": "T_Beech_CollarBake_Normal.png",
+      "min": 0.26349568367004395,
+      "max": 1.0000100135803223
+    },
+    "AO": {
+      "file": "T_Beech_CollarBake_AO.png",
+      "min": 0.2777777910232544,
+      "max": 1.0
+    },
+    "Height": {
+      "file": "T_Beech_CollarBake_Height.png",
+      "min": 0.30948126316070557,
+      "max": 0.6731327176094055
+    },
+    "Curvature": {
+      "file": "T_Beech_CollarBake_Curvature.png",
+      "min": 0.0,
+      "max": 0.9666178822517395
+    }
+  }
+}

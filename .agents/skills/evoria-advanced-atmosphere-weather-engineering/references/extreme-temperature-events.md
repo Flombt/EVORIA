@@ -1,0 +1,7 @@
+# Canicules, froid durable et sécheresse
+
+Étiquette les épisodes par dépassement durable d’une référence climatique locale et saisonnière. Un cas de laboratoire peut prescrire des températures maximales et minimales avec durée de montée et récupération. Conserve état thermique du sol, humidité et eau disponible. En canicule, dispose d’un bilan simple de chaleur et de stock d’eau qui augmente évaporation et stress selon le profil. Déclenche une distorsion thermique de faible élévation lorsque le gradient près du sol et l’ensoleillement le justifient. Certaines surfaces restent fraîches plus longtemps selon ombre, eau et inertie.
+
+Pour une vague de froid, garde inertie du sol, différence jour/nuit, humidité disponible, état de gel et possibilité d’eau libre. Neige, verglas et givre suivent leurs causes. Une sécheresse se construit sur une fenêtre de déficit d’apports et d’évapotranspiration. Elle peut se traduire par humectation superficielle pendant une courte averse sans rétablissement immédiat des stocks profonds. Une éventuelle fatigue de végétation se lit selon espèces, ombre et moyens d’enracinement. [USGS, cycle de l’eau](https://www.usgs.gov/water-science-school/water-cycle)
+
+Teste un épisode chaud sur plusieurs jours avec nuits inégales et une averse tardive, puis un épisode froid sec et un froid humide. Compare au climat de référence. Mesure diminution, maintien et récupération des stocks ainsi qu’un rendu en mouvement à plusieurs heures. Voir [phénologie](vegetation-phenology.md) et [hydrologie](hydrological-cycle.md).

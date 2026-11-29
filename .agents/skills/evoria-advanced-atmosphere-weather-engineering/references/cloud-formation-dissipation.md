@@ -1,0 +1,7 @@
+# Naissance, déplacement et dissipation
+
+Évalue les conditions dans une couche et pour la trajectoire d’une masse d’air. Une élévation refroidit l’air et peut amener la vapeur à saturation. Le type de soulèvement (convection, front, relief) et la stabilité bornent la forme et l’étendue. Pour la première approximation, une fonction d’ascendance et de déficit de saturation alimente un champ de probabilité et une densité intégrée. Le bruit cohérent module les bords autour de ces causes. Pour un nuage orographique, l’ascendance peut reconstruire une forme quasi stationnaire alors que le motif a un mouvement interne. [NOAA NWS, soulèvement et formation](https://www.weather.gov/crp/weather_education)
+
+Au pas météo, advecte la couverture avec le vent de sa couche. Fais évoluer taille, épaisseur, sommet, érosion et humidité selon des taux liés au régime. Pour un cumulus, fais d’abord apparaître des zones de faible densité, développe le sommet, puis atténue les parties qui se dissipent en air sec. Autorise fusion et fragmentation par les champs voisins. Pour une couche stratiforme, utilise une vitesse de bord et une rupture progressive modélisées explicitement.
+
+Teste apparition puis dissipation à caméra fixe. Rejoue sous angle opposé pour vérifier contrastes de bord, motion parallaxe et cohérence de l’ombre sur le sol. Pour plusieurs couches, marque leur altitude et compare les vitesses observées ou les offsets de textures. Vérifie le retour à la même heure et la continuité en sortie de pause.

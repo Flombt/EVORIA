@@ -1,0 +1,7 @@
+# Lumière volumétrique et rayons de canopée
+
+Les rayons rendent visibles des différences de lumière diffusée dans un milieu. Mets d’abord trois éléments en accord. Il faut une lumière directionnelle, des masques d’ombre ou ouvertures cohérents et une densité d’air, brume ou poussière le long de la vue. Avec HDRP, teste Volumetric Fog dans le volume global et Local Volumetric Fog pour le site, puis les réglages volumétriques des sources. Dans une trouée, l’anisotropie favorise les vues face à la source si la convention du paramètre correspond au modèle. [Unity, éclairage volumétrique](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.6/manual/Volumetric-Lighting.html)
+
+Règle d’abord densité et albédo de diffusion sur un fond sombre et une cible claire. Réduis la portée du volume local si les froxels étalent un détail de profondeur. Cherche le niveau de résolution qui garde l’ombre des branches tout en limitant le bruit et les traînées de reprojection. Pour un flash bref, compare l’accumulation temporelle active et l’image d’extinction de la lumière. Les rayons crépusculaires ou anticrépusculaires sont des rayons parallèles en perspective. Leur centre apparent se projette autour des directions solaire et antisolaire.
+
+Rejoue à contre-jour en mouvement latéral, en changement brusque de pose et avec le Soleil occulté par le relief. Mesure contraste, bruit, latence de l’historique et coût d’un fond de vallée chargé. Voir [brouillard](fog-mist-haze.md) et [HLSL](hlsl-atmospheric-rendering.md).

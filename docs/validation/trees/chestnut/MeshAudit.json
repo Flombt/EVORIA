@@ -1,0 +1,2450 @@
+{
+    "tree":  "TREE_CHESTNUT_HERO_01",
+    "units":  "m",
+    "station":  "Flat",
+    "leaves":  95226,
+    "terminal_shoots":  10721,
+    "fbx_meshes":  {
+                       "Chestnut_Trunk_LOD0":  {
+                                                   "triangles":  229930,
+                                                   "vertices":  114983,
+                                                   "degenerates":  0,
+                                                   "bounds_min":  [
+                                                                      -6.886740207672119,
+                                                                      -6.947179794311523,
+                                                                      -0.7745599746704102
+                                                                  ],
+                                                   "bounds_max":  [
+                                                                      7.134399890899658,
+                                                                      6.303929805755615,
+                                                                      21.961519241333008
+                                                                  ],
+                                                   "uv_layers":  [
+                                                                     "SurfaceUV",
+                                                                     "Environment"
+                                                                 ]
+                                               },
+                       "Chestnut_Branchlets_LOD0":  {
+                                                        "triangles":  741612,
+                                                        "vertices":  395184,
+                                                        "degenerates":  0,
+                                                        "bounds_min":  [
+                                                                           -8.583279609680176,
+                                                                           -8.633350372314453,
+                                                                           6.498159885406494
+                                                                       ],
+                                                        "bounds_max":  [
+                                                                           8.569560050964355,
+                                                                           8.602319717407227,
+                                                                           24.7202091217041
+                                                                       ],
+                                                        "uv_layers":  [
+                                                                          "SurfaceUV",
+                                                                          "Environment"
+                                                                      ]
+                                                    },
+                       "Chestnut_Leaf_00_0_LOD0":  {
+                                                       "triangles":  28374,
+                                                       "vertices":  28112,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -2.1286399364471436,
+                                                                          -0.9662799835205078,
+                                                                          11.789119720458984
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          3.0137200355529785,
+                                                                          2.363539934158325,
+                                                                          17.598039627075195
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_00_1_LOD0":  {
+                                                       "triangles":  28114,
+                                                       "vertices":  27851,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -3.690340042114258,
+                                                                          -1.931439995765686,
+                                                                          14.247509956359863
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          2.246490001678467,
+                                                                          2.9182300567626953,
+                                                                          18.458520889282227
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_00_2_LOD0":  {
+                                                       "triangles":  27008,
+                                                       "vertices":  26851,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -2.4560399055480957,
+                                                                          -1.9506700038909912,
+                                                                          14.922380447387695
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          2.0101699829101562,
+                                                                          3.039249897003174,
+                                                                          19.791349411010742
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_00_3_LOD0":  {
+                                                       "triangles":  27366,
+                                                       "vertices":  27159,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -2.2640700340270996,
+                                                                          -1.806879997253418,
+                                                                          17.69317054748535
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          2.13031005859375,
+                                                                          2.6790499687194824,
+                                                                          21.35662078857422
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_00_4_LOD0":  {
+                                                       "triangles":  28540,
+                                                       "vertices":  28282,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -2.179029941558838,
+                                                                          -1.5987099409103394,
+                                                                          18.595460891723633
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          3.279629945755005,
+                                                                          2.079050064086914,
+                                                                          22.358739852905273
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_00_5_LOD0":  {
+                                                       "triangles":  27578,
+                                                       "vertices":  27352,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -1.583400011062622,
+                                                                          -2.3656399250030518,
+                                                                          21.012020111083984
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          2.977489948272705,
+                                                                          2.0813400745391846,
+                                                                          24.482629776000977
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_00_6_LOD0":  {
+                                                       "triangles":  27512,
+                                                       "vertices":  27279,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -1.229390025138855,
+                                                                          -2.7824699878692627,
+                                                                          22.68946075439453
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          2.4523699283599854,
+                                                                          2.4945099353790283,
+                                                                          24.8498592376709
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_00_7_LOD0":  {
+                                                       "triangles":  3224,
+                                                       "vertices":  3173,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          0.25415998697280884,
+                                                                          -1.9080400466918945,
+                                                                          23.717609405517578
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          2.6974899768829346,
+                                                                          -0.11648999899625778,
+                                                                          24.75904083251953
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_01_0_LOD0":  {
+                                                       "triangles":  115324,
+                                                       "vertices":  110175,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -2.226979970932007,
+                                                                          -5.01816987991333,
+                                                                          7.415289878845215
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          5.570839881896973,
+                                                                          -1.1666100025177002,
+                                                                          10.445670127868652
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_01_1_LOD0":  {
+                                                       "triangles":  83570,
+                                                       "vertices":  80383,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -1.909190058708191,
+                                                                          -7.32220983505249,
+                                                                          7.353579998016357
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          5.166369915008545,
+                                                                          -2.4771199226379395,
+                                                                          12.214070320129395
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_01_2_LOD0":  {
+                                                       "triangles":  62934,
+                                                       "vertices":  60765,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -0.4649899899959564,
+                                                                          -8.679619789123535,
+                                                                          7.2445597648620605
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          3.898940086364746,
+                                                                          -3.960700035095215,
+                                                                          14.432299613952637
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_01_3_LOD0":  {
+                                                       "triangles":  36890,
+                                                       "vertices":  36305,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -0.8077300190925598,
+                                                                          -8.817709922790527,
+                                                                          8.927149772644043
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          3.681420087814331,
+                                                                          -4.28400993347168,
+                                                                          13.88683032989502
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_01_4_LOD0":  {
+                                                       "triangles":  27482,
+                                                       "vertices":  27250,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -0.9208499789237976,
+                                                                          -8.794130325317383,
+                                                                          11.14363956451416
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          4.9499897956848145,
+                                                                          -4.710770130157471,
+                                                                          14.65641975402832
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_01_5_LOD0":  {
+                                                       "triangles":  27974,
+                                                       "vertices":  27763,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -2.982059955596924,
+                                                                          -8.863089561462402,
+                                                                          12.048930168151855
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          3.5486900806427,
+                                                                          -4.848060131072998,
+                                                                          16.17119026184082
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_01_6_LOD0":  {
+                                                       "triangles":  7366,
+                                                       "vertices":  7316,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          1.7345900535583496,
+                                                                          -8.842900276184082,
+                                                                          14.116040229797363
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          4.185460090637207,
+                                                                          -6.9786601066589355,
+                                                                          16.484769821166992
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_02_0_LOD0":  {
+                                                       "triangles":  74914,
+                                                       "vertices":  72069,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -4.38254976272583,
+                                                                          -1.1414599418640137,
+                                                                          6.500589847564697
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          -0.6917999982833862,
+                                                                          4.368840217590332,
+                                                                          13.905139923095703
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_02_1_LOD0":  {
+                                                       "triangles":  62340,
+                                                       "vertices":  60220,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -6.163599967956543,
+                                                                          -1.7426899671554565,
+                                                                          7.684340000152588
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          -1.6135400533676147,
+                                                                          3.744800090789795,
+                                                                          14.852569580078125
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_02_2_LOD0":  {
+                                                       "triangles":  32598,
+                                                       "vertices":  32268,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -7.942609786987305,
+                                                                          -3.4283900260925293,
+                                                                          9.97439956665039
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          -3.201240062713623,
+                                                                          3.774480104446411,
+                                                                          12.976200103759766
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_02_3_LOD0":  {
+                                                       "triangles":  27778,
+                                                       "vertices":  27556,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -8.730449676513672,
+                                                                          -2.926259994506836,
+                                                                          10.530070304870605
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          -3.4254000186920166,
+                                                                          1.2040300369262695,
+                                                                          14.667630195617676
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_02_4_LOD0":  {
+                                                       "triangles":  28344,
+                                                       "vertices":  28050,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -8.731069564819336,
+                                                                          -2.562079906463623,
+                                                                          12.124950408935547
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          -3.844409942626953,
+                                                                          1.4159400463104248,
+                                                                          16.194089889526367
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_02_5_LOD0":  {
+                                                       "triangles":  27458,
+                                                       "vertices":  27229,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -8.790010452270508,
+                                                                          -2.948590040206909,
+                                                                          12.445039749145508
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          -5.1938300132751465,
+                                                                          2.711440086364746,
+                                                                          16.66008949279785
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_02_6_LOD0":  {
+                                                       "triangles":  27038,
+                                                       "vertices":  26919,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -8.783029556274414,
+                                                                          -2.5097999572753906,
+                                                                          14.17531967163086
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          -5.409870147705078,
+                                                                          2.767620086669922,
+                                                                          17.518739700317383
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_02_7_LOD0":  {
+                                                       "triangles":  15754,
+                                                       "vertices":  15728,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -8.790989875793457,
+                                                                          -1.71343994140625,
+                                                                          15.630780220031738
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          -5.550300121307373,
+                                                                          2.4497299194335938,
+                                                                          18.209009170532227
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_03_0_LOD0":  {
+                                                       "triangles":  28904,
+                                                       "vertices":  28656,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          0.3369799852371216,
+                                                                          -3.639539957046509,
+                                                                          10.18317985534668
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          5.337900161743164,
+                                                                          2.2590699195861816,
+                                                                          17.048240661621094
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_03_1_LOD0":  {
+                                                       "triangles":  28222,
+                                                       "vertices":  28000,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          1.6371400356292725,
+                                                                          -3.285140037536621,
+                                                                          10.66759967803955
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          6.3171000480651855,
+                                                                          0.48747000098228455,
+                                                                          16.875890731811523
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_03_2_LOD0":  {
+                                                       "triangles":  27026,
+                                                       "vertices":  26865,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          3.6349399089813232,
+                                                                          -2.5280001163482666,
+                                                                          11.240030288696289
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          8.53734016418457,
+                                                                          1.8324099779129028,
+                                                                          16.692100524902344
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_03_3_LOD0":  {
+                                                       "triangles":  27004,
+                                                       "vertices":  26851,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          4.368269920349121,
+                                                                          -4.5205302238464355,
+                                                                          14.074859619140625
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          8.45652961730957,
+                                                                          2.313610076904297,
+                                                                          18.073339462280273
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_03_4_LOD0":  {
+                                                       "triangles":  26430,
+                                                       "vertices":  26266,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          4.014430046081543,
+                                                                          -2.675640106201172,
+                                                                          14.187049865722656
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          8.806889533996582,
+                                                                          1.9202500581741333,
+                                                                          18.930339813232422
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_03_5_LOD0":  {
+                                                       "triangles":  26526,
+                                                       "vertices":  26352,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          4.079860210418701,
+                                                                          -2.0662899017333984,
+                                                                          16.419599533081055
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          8.6870698928833,
+                                                                          2.4705801010131836,
+                                                                          20.283039093017578
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_03_6_LOD0":  {
+                                                       "triangles":  17394,
+                                                       "vertices":  17310,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          5.6072998046875,
+                                                                          -2.534600019454956,
+                                                                          17.089080810546875
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          8.660249710083008,
+                                                                          2.546420097351074,
+                                                                          20.199920654296875
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_04_0_LOD0":  {
+                                                       "triangles":  50116,
+                                                       "vertices":  48768,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -3.0841000080108643,
+                                                                          0.7999799847602844,
+                                                                          7.842239856719971
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          2.512550115585327,
+                                                                          5.226990222930908,
+                                                                          16.107120513916016
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_04_1_LOD0":  {
+                                                       "triangles":  34630,
+                                                       "vertices":  34192,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -2.670219898223877,
+                                                                          1.0889500379562378,
+                                                                          8.821849822998047
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          2.560120105743408,
+                                                                          6.514589786529541,
+                                                                          16.657859802246094
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_04_2_LOD0":  {
+                                                       "triangles":  26134,
+                                                       "vertices":  26032,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -2.7918999195098877,
+                                                                          3.6156699657440186,
+                                                                          10.432530403137207
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          2.139120101928711,
+                                                                          7.001399993896484,
+                                                                          15.243619918823242
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_04_3_LOD0":  {
+                                                       "triangles":  26896,
+                                                       "vertices":  26711,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -4.055789947509766,
+                                                                          2.445930004119873,
+                                                                          11.82483959197998
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          2.0523500442504883,
+                                                                          8.808420181274414,
+                                                                          15.697850227355957
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_04_4_LOD0":  {
+                                                       "triangles":  26232,
+                                                       "vertices":  26100,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -3.5630900859832764,
+                                                                          3.5577900409698486,
+                                                                          11.84535026550293
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          0.03367000073194504,
+                                                                          8.76990032196045,
+                                                                          17.623260498046875
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_04_5_LOD0":  {
+                                                       "triangles":  28786,
+                                                       "vertices":  28488,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -3.8341100215911865,
+                                                                          4.014959812164307,
+                                                                          14.795649528503418
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          1.3360999822616577,
+                                                                          7.674870014190674,
+                                                                          18.539920806884766
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_04_6_LOD0":  {
+                                                       "triangles":  26892,
+                                                       "vertices":  26749,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -4.43435001373291,
+                                                                          4.447999954223633,
+                                                                          14.02202033996582
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          1.4178400039672852,
+                                                                          8.806280136108398,
+                                                                          18.301719665527344
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_04_7_LOD0":  {
+                                                       "triangles":  7858,
+                                                       "vertices":  7805,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -1.7313200235366821,
+                                                                          4.553619861602783,
+                                                                          16.575090408325195
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          0.8196600079536438,
+                                                                          6.926420211791992,
+                                                                          18.907529830932617
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_05_0_LOD0":  {
+                                                       "triangles":  28402,
+                                                       "vertices":  28144,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -4.026750087738037,
+                                                                          -6.223330020904541,
+                                                                          12.613269805908203
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          0.9576299786567688,
+                                                                          -0.02679000049829483,
+                                                                          16.386720657348633
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_05_1_LOD0":  {
+                                                       "triangles":  27030,
+                                                       "vertices":  26899,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -4.7878098487854,
+                                                                          -6.073540210723877,
+                                                                          13.455610275268555
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          1.2721500396728516,
+                                                                          -0.9714699983596802,
+                                                                          19.60357093811035
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_05_2_LOD0":  {
+                                                       "triangles":  27280,
+                                                       "vertices":  27071,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -5.069389820098877,
+                                                                          -6.233109951019287,
+                                                                          14.779680252075195
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          0.27375999093055725,
+                                                                          -2.1503500938415527,
+                                                                          20.827350616455078
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_05_3_LOD0":  {
+                                                       "triangles":  26832,
+                                                       "vertices":  26649,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -5.45628023147583,
+                                                                          -8.182169914245605,
+                                                                          16.764320373535156
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          -1.9118599891662598,
+                                                                          -1.7215700149536133,
+                                                                          20.461259841918945
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_05_4_LOD0":  {
+                                                       "triangles":  27312,
+                                                       "vertices":  27121,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -5.19536018371582,
+                                                                          -7.762209892272949,
+                                                                          17.82636070251465
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          -1.9753999710083008,
+                                                                          -2.484999895095825,
+                                                                          21.441749572753906
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_05_5_LOD0":  {
+                                                       "triangles":  27824,
+                                                       "vertices":  27598,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -6.718649864196777,
+                                                                          -8.130249977111816,
+                                                                          18.851619720458984
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          -1.8559000492095947,
+                                                                          -2.119110107421875,
+                                                                          22.99633026123047
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_05_6_LOD0":  {
+                                                       "triangles":  11926,
+                                                       "vertices":  11846,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -3.9173500537872314,
+                                                                          -6.39493989944458,
+                                                                          19.904830932617188
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          -0.6122199892997742,
+                                                                          -3.7106099128723145,
+                                                                          22.475719451904297
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_06_0_LOD0":  {
+                                                       "triangles":  26312,
+                                                       "vertices":  26186,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -1.8492399454116821,
+                                                                          0.26026999950408936,
+                                                                          14.280240058898926
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          4.691140174865723,
+                                                                          4.508470058441162,
+                                                                          19.92552947998047
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_06_1_LOD0":  {
+                                                       "triangles":  27370,
+                                                       "vertices":  27160,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          0.5420200228691101,
+                                                                          -0.8195800185203552,
+                                                                          16.046579360961914
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          4.3748297691345215,
+                                                                          6.697780132293701,
+                                                                          20.8794002532959
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_06_2_LOD0":  {
+                                                       "triangles":  26612,
+                                                       "vertices":  26421,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          0.9198200106620789,
+                                                                          0.7167099714279175,
+                                                                          16.82893943786621
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          5.644269943237305,
+                                                                          6.879189968109131,
+                                                                          20.76310920715332
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_06_3_LOD0":  {
+                                                       "triangles":  27062,
+                                                       "vertices":  26883,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          1.1193900108337402,
+                                                                          1.3858699798583984,
+                                                                          18.08945083618164
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          6.424379825592041,
+                                                                          6.328219890594482,
+                                                                          22.29499053955078
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_06_4_LOD0":  {
+                                                       "triangles":  27786,
+                                                       "vertices":  27488,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          1.6620099544525146,
+                                                                          -0.005160000175237656,
+                                                                          18.575910568237305
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          7.497310161590576,
+                                                                          5.2928900718688965,
+                                                                          23.41370964050293
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_06_5_LOD0":  {
+                                                       "triangles":  26186,
+                                                       "vertices":  26041,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          1.9024800062179565,
+                                                                          1.1541800498962402,
+                                                                          19.922399520874023
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          6.726190090179443,
+                                                                          5.760499954223633,
+                                                                          23.650659561157227
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_06_6_LOD0":  {
+                                                       "triangles":  27644,
+                                                       "vertices":  27409,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          1.4732500314712524,
+                                                                          0.7644000053405762,
+                                                                          21.449649810791016
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          7.042510032653809,
+                                                                          6.023590087890625,
+                                                                          24.392820358276367
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_06_7_LOD0":  {
+                                                       "triangles":  2836,
+                                                       "vertices":  2822,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          2.555150032043457,
+                                                                          4.847869873046875,
+                                                                          22.107309341430664
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          5.1840500831604,
+                                                                          6.398550033569336,
+                                                                          23.291919708251953
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_07_0_LOD0":  {
+                                                       "triangles":  26462,
+                                                       "vertices":  26284,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -4.977829933166504,
+                                                                          -1.2871500253677368,
+                                                                          15.996100425720215
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          1.0425699949264526,
+                                                                          3.318049907684326,
+                                                                          20.332290649414062
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_07_1_LOD0":  {
+                                                       "triangles":  27004,
+                                                       "vertices":  26830,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -5.112989902496338,
+                                                                          -2.3627800941467285,
+                                                                          17.29050064086914
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          -0.31898000836372375,
+                                                                          4.447020053863525,
+                                                                          21.8275203704834
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_07_2_LOD0":  {
+                                                       "triangles":  26590,
+                                                       "vertices":  26454,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -6.331210136413574,
+                                                                          0.8066200017929077,
+                                                                          16.676349639892578
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          -1.8351099491119385,
+                                                                          3.996799945831299,
+                                                                          23.71261978149414
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_07_3_LOD0":  {
+                                                       "triangles":  27382,
+                                                       "vertices":  27135,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -8.415180206298828,
+                                                                          0.22881999611854553,
+                                                                          17.043380737304688
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          -1.9486900568008423,
+                                                                          4.5655198097229,
+                                                                          23.814680099487305
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_07_4_LOD0":  {
+                                                       "triangles":  28360,
+                                                       "vertices":  28097,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -6.840750217437744,
+                                                                          -0.15315000712871552,
+                                                                          20.10359001159668
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          -2.5579099655151367,
+                                                                          5.925119876861572,
+                                                                          23.705419540405273
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_07_5_LOD0":  {
+                                                       "triangles":  27440,
+                                                       "vertices":  27185,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -6.36706018447876,
+                                                                          -0.609790027141571,
+                                                                          21.694499969482422
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          -1.9391200542449951,
+                                                                          5.691510200500488,
+                                                                          24.354549407958984
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_07_6_LOD0":  {
+                                                       "triangles":  658,
+                                                       "vertices":  642,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -6.34089994430542,
+                                                                          4.220439910888672,
+                                                                          21.852819442749023
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          -5.849549770355225,
+                                                                          5.085659980773926,
+                                                                          22.52511978149414
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_08_0_LOD0":  {
+                                                       "triangles":  26880,
+                                                       "vertices":  26704,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -0.7330600023269653,
+                                                                          -3.704669952392578,
+                                                                          17.745349884033203
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          5.550469875335693,
+                                                                          0.8705599904060364,
+                                                                          22.962900161743164
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_08_1_LOD0":  {
+                                                       "triangles":  26902,
+                                                       "vertices":  26756,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -0.3867200016975403,
+                                                                          -3.1038100719451904,
+                                                                          18.795120239257812
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          6.5480499267578125,
+                                                                          0.44804999232292175,
+                                                                          21.795190811157227
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_08_2_LOD0":  {
+                                                       "triangles":  27940,
+                                                       "vertices":  27705,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          0.4709799885749817,
+                                                                          -4.368919849395752,
+                                                                          19.884380340576172
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          6.9877800941467285,
+                                                                          1.0780199766159058,
+                                                                          23.16349983215332
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_08_3_LOD0":  {
+                                                       "triangles":  27050,
+                                                       "vertices":  26827,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          0.4911099970340729,
+                                                                          -3.0964601039886475,
+                                                                          20.415889739990234
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          6.890769958496094,
+                                                                          0.9993600249290466,
+                                                                          23.636859893798828
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_08_4_LOD0":  {
+                                                       "triangles":  27432,
+                                                       "vertices":  27256,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          0.09325999766588211,
+                                                                          -3.1270599365234375,
+                                                                          21.134239196777344
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          7.047599792480469,
+                                                                          1.1307100057601929,
+                                                                          24.545429229736328
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_08_5_LOD0":  {
+                                                       "triangles":  26840,
+                                                       "vertices":  26692,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          0.9428799748420715,
+                                                                          -4.341050148010254,
+                                                                          22.466449737548828
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          4.510980129241943,
+                                                                          0.9399200081825256,
+                                                                          24.770389556884766
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_08_6_LOD0":  {
+                                                       "triangles":  11040,
+                                                       "vertices":  10929,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          2.0326600074768066,
+                                                                          -3.914829969406128,
+                                                                          22.760759353637695
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          4.57519006729126,
+                                                                          -1.1072800159454346,
+                                                                          24.398300170898438
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_09_0_LOD0":  {
+                                                       "triangles":  27680,
+                                                       "vertices":  27421,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -4.2992401123046875,
+                                                                          -0.8938199877738953,
+                                                                          19.18008041381836
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          3.6408801078796387,
+                                                                          3.4814701080322266,
+                                                                          23.516300201416016
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_09_1_LOD0":  {
+                                                       "triangles":  28344,
+                                                       "vertices":  28051,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -4.954929828643799,
+                                                                          0.017309999093413353,
+                                                                          19.31852912902832
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          1.9198600053787231,
+                                                                          4.9647297859191895,
+                                                                          23.367679595947266
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_09_2_LOD0":  {
+                                                       "triangles":  26974,
+                                                       "vertices":  26850,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -3.3328700065612793,
+                                                                          0.6095100045204163,
+                                                                          19.274009704589844
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          0.5112599730491638,
+                                                                          6.463089942932129,
+                                                                          24.69955062866211
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_09_3_LOD0":  {
+                                                       "triangles":  26464,
+                                                       "vertices":  26353,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -4.621719837188721,
+                                                                          0.983709990978241,
+                                                                          20.756139755249023
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          1.1768900156021118,
+                                                                          5.839409828186035,
+                                                                          24.666139602661133
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_09_4_LOD0":  {
+                                                       "triangles":  20214,
+                                                       "vertices":  20059,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -4.2659101486206055,
+                                                                          -0.03172000125050545,
+                                                                          22.560199737548828
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          -0.5640699863433838,
+                                                                          5.229599952697754,
+                                                                          24.608409881591797
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Trunk_LOD1":  {
+                                                   "triangles":  78908,
+                                                   "vertices":  39472,
+                                                   "degenerates":  0,
+                                                   "bounds_min":  [
+                                                                      -6.883490085601807,
+                                                                      -6.943729877471924,
+                                                                      -0.7703199982643127
+                                                                  ],
+                                                   "bounds_max":  [
+                                                                      7.132760047912598,
+                                                                      6.299860000610352,
+                                                                      21.956140518188477
+                                                                  ],
+                                                   "uv_layers":  [
+                                                                     "SurfaceUV",
+                                                                     "Environment"
+                                                                 ]
+                                               },
+                       "Chestnut_Branchlets_LOD1":  {
+                                                        "triangles":  310764,
+                                                        "vertices":  179760,
+                                                        "degenerates":  0,
+                                                        "bounds_min":  [
+                                                                           -8.583399772644043,
+                                                                           -8.633350372314453,
+                                                                           6.49813985824585
+                                                                       ],
+                                                        "bounds_max":  [
+                                                                           8.561849594116211,
+                                                                           8.597209930419922,
+                                                                           24.720109939575195
+                                                                       ],
+                                                        "uv_layers":  [
+                                                                          "SurfaceUV",
+                                                                          "Environment"
+                                                                      ]
+                                                    },
+                       "Chestnut_Leaf_00_0_LOD1":  {
+                                                       "triangles":  28810,
+                                                       "vertices":  31691,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -3.6406400203704834,
+                                                                          -1.9536399841308594,
+                                                                          11.7701997756958
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          2.976099967956543,
+                                                                          3.06387996673584,
+                                                                          19.30290985107422
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_00_1_LOD1":  {
+                                                       "triangles":  28680,
+                                                       "vertices":  31548,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -2.288559913635254,
+                                                                          -2.29830002784729,
+                                                                          17.770570755004883
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          3.312969923019409,
+                                                                          2.7093000411987305,
+                                                                          24.511890411376953
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_00_2_LOD1":  {
+                                                       "triangles":  29100,
+                                                       "vertices":  32010,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -2.2744300365448,
+                                                                          -6.306680202484131,
+                                                                          7.4014201164245605
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          5.628550052642822,
+                                                                          2.542180061340332,
+                                                                          24.89381980895996
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_00_3_LOD1":  {
+                                                       "triangles":  28610,
+                                                       "vertices":  31471,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -0.948360025882721,
+                                                                          -8.876629829406738,
+                                                                          7.220860004425049
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          4.984869956970215,
+                                                                          -3.916110038757324,
+                                                                          14.667349815368652
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_00_4_LOD1":  {
+                                                       "triangles":  28880,
+                                                       "vertices":  31768,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -5.5943498611450195,
+                                                                          -8.914620399475098,
+                                                                          6.493120193481445
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          4.026599884033203,
+                                                                          4.3929901123046875,
+                                                                          16.441810607910156
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_00_5_LOD1":  {
+                                                       "triangles":  28990,
+                                                       "vertices":  31889,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -8.786879539489746,
+                                                                          -3.4634199142456055,
+                                                                          7.8003997802734375
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          -2.8291800022125244,
+                                                                          3.7411599159240723,
+                                                                          15.372209548950195
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_00_6_LOD1":  {
+                                                       "triangles":  28830,
+                                                       "vertices":  31713,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -8.842659950256348,
+                                                                          -2.9824299812316895,
+                                                                          12.08506965637207
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          -3.820729970932007,
+                                                                          2.748960018157959,
+                                                                          17.630020141601562
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_00_7_LOD1":  {
+                                                       "triangles":  28980,
+                                                       "vertices":  31878,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -8.796500205993652,
+                                                                          -3.662869930267334,
+                                                                          10.150469779968262
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          8.561229705810547,
+                                                                          2.4140501022338867,
+                                                                          18.22998046875
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_00_8_LOD1":  {
+                                                       "triangles":  28620,
+                                                       "vertices":  31482,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          3.9377601146698,
+                                                                          -4.55826997756958,
+                                                                          13.081780433654785
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          8.862360000610352,
+                                                                          2.28767991065979,
+                                                                          19.740619659423828
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_00_9_LOD1":  {
+                                                       "triangles":  29000,
+                                                       "vertices":  31900,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -3.0510199069976807,
+                                                                          -2.557029962539673,
+                                                                          7.822070121765137
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          8.73052978515625,
+                                                                          6.533259868621826,
+                                                                          20.312129974365234
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_00_10_LOD1":  {
+                                                        "triangles":  28590,
+                                                        "vertices":  31449,
+                                                        "degenerates":  0,
+                                                        "bounds_min":  [
+                                                                           -4.106170177459717,
+                                                                           2.410029888153076,
+                                                                           10.452179908752441
+                                                                       ],
+                                                        "bounds_max":  [
+                                                                           2.1082301139831543,
+                                                                           8.850469589233398,
+                                                                           17.623659133911133
+                                                                       ],
+                                                        "uv_layers":  [
+                                                                          "SurfaceUV",
+                                                                          "Environment"
+                                                                      ]
+                                                    },
+                       "Chestnut_Leaf_00_11_LOD1":  {
+                                                        "triangles":  28700,
+                                                        "vertices":  31570,
+                                                        "degenerates":  0,
+                                                        "bounds_min":  [
+                                                                           -4.459519863128662,
+                                                                           -5.353809833526611,
+                                                                           13.369709968566895
+                                                                       ],
+                                                        "bounds_max":  [
+                                                                           1.470289945602417,
+                                                                           8.824649810791016,
+                                                                           18.926679611206055
+                                                                       ],
+                                                        "uv_layers":  [
+                                                                          "SurfaceUV",
+                                                                          "Environment"
+                                                                      ]
+                                                    },
+                       "Chestnut_Leaf_00_12_LOD1":  {
+                                                        "triangles":  28490,
+                                                        "vertices":  31339,
+                                                        "degenerates":  0,
+                                                        "bounds_min":  [
+                                                                           -5.497099876403809,
+                                                                           -8.219050407409668,
+                                                                           12.597029685974121
+                                                                       ],
+                                                        "bounds_max":  [
+                                                                           1.322540044784546,
+                                                                           -1.0066699981689453,
+                                                                           20.713489532470703
+                                                                       ],
+                                                        "uv_layers":  [
+                                                                          "SurfaceUV",
+                                                                          "Environment"
+                                                                      ]
+                                                    },
+                       "Chestnut_Leaf_00_13_LOD1":  {
+                                                        "triangles":  28850,
+                                                        "vertices":  31735,
+                                                        "degenerates":  0,
+                                                        "bounds_min":  [
+                                                                           -6.759089946746826,
+                                                                           -8.162610054016113,
+                                                                           15.76826000213623
+                                                                       ],
+                                                        "bounds_max":  [
+                                                                           1.0535800457000732,
+                                                                           3.381269931793213,
+                                                                           22.911579132080078
+                                                                       ],
+                                                        "uv_layers":  [
+                                                                          "SurfaceUV",
+                                                                          "Environment"
+                                                                      ]
+                                                    },
+                       "Chestnut_Leaf_00_14_LOD1":  {
+                                                        "triangles":  28560,
+                                                        "vertices":  31416,
+                                                        "degenerates":  0,
+                                                        "bounds_min":  [
+                                                                           -1.8766900300979614,
+                                                                           -0.6634699702262878,
+                                                                           14.230899810791016
+                                                                       ],
+                                                        "bounds_max":  [
+                                                                           6.046939849853516,
+                                                                           6.855510234832764,
+                                                                           20.799489974975586
+                                                                       ],
+                                                        "uv_layers":  [
+                                                                          "SurfaceUV",
+                                                                          "Environment"
+                                                                      ]
+                                                    },
+                       "Chestnut_Leaf_00_15_LOD1":  {
+                                                        "triangles":  28900,
+                                                        "vertices":  31790,
+                                                        "degenerates":  0,
+                                                        "bounds_min":  [
+                                                                           1.2922600507736206,
+                                                                           0.06449999660253525,
+                                                                           18.044410705566406
+                                                                       ],
+                                                        "bounds_max":  [
+                                                                           7.3715500831604,
+                                                                           6.364419937133789,
+                                                                           23.666479110717773
+                                                                       ],
+                                                        "uv_layers":  [
+                                                                          "SurfaceUV",
+                                                                          "Environment"
+                                                                      ]
+                                                    },
+                       "Chestnut_Leaf_00_16_LOD1":  {
+                                                        "triangles":  28920,
+                                                        "vertices":  31812,
+                                                        "degenerates":  0,
+                                                        "bounds_min":  [
+                                                                           -5.010389804840088,
+                                                                           -2.175649881362915,
+                                                                           15.968409538269043
+                                                                       ],
+                                                        "bounds_max":  [
+                                                                           7.012189865112305,
+                                                                           6.221370220184326,
+                                                                           24.348169326782227
+                                                                       ],
+                                                        "uv_layers":  [
+                                                                          "SurfaceUV",
+                                                                          "Environment"
+                                                                      ]
+                                                    },
+                       "Chestnut_Leaf_00_17_LOD1":  {
+                                                        "triangles":  29280,
+                                                        "vertices":  32208,
+                                                        "degenerates":  0,
+                                                        "bounds_min":  [
+                                                                           -8.434379577636719,
+                                                                           -2.3841800689697266,
+                                                                           16.757129669189453
+                                                                       ],
+                                                        "bounds_max":  [
+                                                                           -1.6697299480438232,
+                                                                           4.949510097503662,
+                                                                           23.85063934326172
+                                                                       ],
+                                                        "uv_layers":  [
+                                                                          "SurfaceUV",
+                                                                          "Environment"
+                                                                      ]
+                                                    },
+                       "Chestnut_Leaf_00_18_LOD1":  {
+                                                        "triangles":  28640,
+                                                        "vertices":  31504,
+                                                        "degenerates":  0,
+                                                        "bounds_min":  [
+                                                                           -6.396599769592285,
+                                                                           -3.7513999938964844,
+                                                                           17.708009719848633
+                                                                       ],
+                                                        "bounds_max":  [
+                                                                           5.950409889221191,
+                                                                           5.954060077667236,
+                                                                           24.388750076293945
+                                                                       ],
+                                                        "uv_layers":  [
+                                                                          "SurfaceUV",
+                                                                          "Environment"
+                                                                      ]
+                                                    },
+                       "Chestnut_Leaf_00_19_LOD1":  {
+                                                        "triangles":  28690,
+                                                        "vertices":  31559,
+                                                        "degenerates":  0,
+                                                        "bounds_min":  [
+                                                                           0.06413999944925308,
+                                                                           -4.417910099029541,
+                                                                           19.770219802856445
+                                                                       ],
+                                                        "bounds_max":  [
+                                                                           7.060810089111328,
+                                                                           1.1562199592590332,
+                                                                           24.572919845581055
+                                                                       ],
+                                                        "uv_layers":  [
+                                                                          "SurfaceUV",
+                                                                          "Environment"
+                                                                      ]
+                                                    },
+                       "Chestnut_Leaf_00_20_LOD1":  {
+                                                        "triangles":  29310,
+                                                        "vertices":  32241,
+                                                        "degenerates":  0,
+                                                        "bounds_min":  [
+                                                                           -4.995110034942627,
+                                                                           -4.39070987701416,
+                                                                           19.157360076904297
+                                                                       ],
+                                                        "bounds_max":  [
+                                                                           5.839839935302734,
+                                                                           4.497389793395996,
+                                                                           24.80175018310547
+                                                                       ],
+                                                        "uv_layers":  [
+                                                                          "SurfaceUV",
+                                                                          "Environment"
+                                                                      ]
+                                                    },
+                       "Chestnut_Leaf_00_21_LOD1":  {
+                                                        "triangles":  28840,
+                                                        "vertices":  31724,
+                                                        "degenerates":  0,
+                                                        "bounds_min":  [
+                                                                           -4.637060165405273,
+                                                                           -0.0719899982213974,
+                                                                           19.295339584350586
+                                                                       ],
+                                                        "bounds_max":  [
+                                                                           1.9087200164794922,
+                                                                           6.489049911499023,
+                                                                           24.684940338134766
+                                                                       ],
+                                                        "uv_layers":  [
+                                                                          "SurfaceUV",
+                                                                          "Environment"
+                                                                      ]
+                                                    },
+                       "Chestnut_Leaf_00_22_LOD1":  {
+                                                        "triangles":  4090,
+                                                        "vertices":  4499,
+                                                        "degenerates":  0,
+                                                        "bounds_min":  [
+                                                                           -3.6742799282073975,
+                                                                           2.3862199783325195,
+                                                                           22.54714012145996
+                                                                       ],
+                                                        "bounds_max":  [
+                                                                           -0.5301600098609924,
+                                                                           5.280439853668213,
+                                                                           24.366519927978516
+                                                                       ],
+                                                        "uv_layers":  [
+                                                                          "SurfaceUV",
+                                                                          "Environment"
+                                                                      ]
+                                                    },
+                       "Chestnut_Trunk_LOD2":  {
+                                                   "triangles":  27696,
+                                                   "vertices":  13866,
+                                                   "degenerates":  0,
+                                                   "bounds_min":  [
+                                                                      -6.879680156707764,
+                                                                      -6.942430019378662,
+                                                                      -0.7723600268363953
+                                                                  ],
+                                                   "bounds_max":  [
+                                                                      7.131420135498047,
+                                                                      6.303020000457764,
+                                                                      21.9539794921875
+                                                                  ],
+                                                   "uv_layers":  [
+                                                                     "SurfaceUV",
+                                                                     "Environment"
+                                                                 ]
+                                               },
+                       "Chestnut_Branchlets_LOD2":  {
+                                                        "triangles":  114358,
+                                                        "vertices":  69699,
+                                                        "degenerates":  0,
+                                                        "bounds_min":  [
+                                                                           -8.557319641113281,
+                                                                           -8.573840141296387,
+                                                                           6.498149871826172
+                                                                       ],
+                                                        "bounds_max":  [
+                                                                           8.552169799804688,
+                                                                           8.540379524230957,
+                                                                           24.71038055419922
+                                                                       ],
+                                                        "uv_layers":  [
+                                                                          "SurfaceUV",
+                                                                          "Environment"
+                                                                      ]
+                                                    },
+                       "Chestnut_Leaf_00_0_LOD2":  {
+                                                       "triangles":  23040,
+                                                       "vertices":  25344,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -3.6222400665283203,
+                                                                          -2.2920000553131104,
+                                                                          11.731419563293457
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          3.3832099437713623,
+                                                                          3.033829927444458,
+                                                                          22.836580276489258
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_00_1_LOD2":  {
+                                                       "triangles":  23310,
+                                                       "vertices":  25641,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -2.371690034866333,
+                                                                          -8.997429847717285,
+                                                                          7.172269821166992
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          5.6845598220825195,
+                                                                          2.639899969100952,
+                                                                          24.983930587768555
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_00_2_LOD2":  {
+                                                       "triangles":  22400,
+                                                       "vertices":  24640,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -6.321090221405029,
+                                                                          -9.0239896774292,
+                                                                          6.491159915924072
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          5.056389808654785,
+                                                                          4.292610168457031,
+                                                                          16.479650497436523
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_00_3_LOD2":  {
+                                                       "triangles":  23550,
+                                                       "vertices":  25905,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -8.92959976196289,
+                                                                          -3.4543299674987793,
+                                                                          9.994270324707031
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          -3.1319398880004883,
+                                                                          3.8110198974609375,
+                                                                          17.57098960876465
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_00_4_LOD2":  {
+                                                       "triangles":  23020,
+                                                       "vertices":  25322,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -8.874690055847168,
+                                                                          -4.452400207519531,
+                                                                          10.083430290222168
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          8.896269798278809,
+                                                                          2.5552799701690674,
+                                                                          18.891279220581055
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_00_5_LOD2":  {
+                                                       "triangles":  23150,
+                                                       "vertices":  25465,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -3.2191998958587646,
+                                                                          -2.496000051498413,
+                                                                          7.777639865875244
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          8.74586009979248,
+                                                                          7.041840076446533,
+                                                                          20.302810668945312
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_00_6_LOD2":  {
+                                                       "triangles":  23260,
+                                                       "vertices":  25586,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -4.402470111846924,
+                                                                          -6.352419853210449,
+                                                                          11.89175033569336
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          1.5291199684143066,
+                                                                          8.924220085144043,
+                                                                          18.961639404296875
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_00_7_LOD2":  {
+                                                       "triangles":  22860,
+                                                       "vertices":  25146,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -6.621510028839111,
+                                                                          -8.248809814453125,
+                                                                          13.738969802856445
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          1.2826600074768066,
+                                                                          -1.3721699714660645,
+                                                                          22.936809539794922
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_00_8_LOD2":  {
+                                                       "triangles":  23580,
+                                                       "vertices":  25938,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -2.1384201049804688,
+                                                                          -5.021570205688477,
+                                                                          14.129759788513184
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          7.386169910430908,
+                                                                          6.930530071258545,
+                                                                          23.69573974609375
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_00_9_LOD2":  {
+                                                       "triangles":  22640,
+                                                       "vertices":  24904,
+                                                       "degenerates":  0,
+                                                       "bounds_min":  [
+                                                                          -7.562119960784912,
+                                                                          -2.423069953918457,
+                                                                          16.073400497436523
+                                                                      ],
+                                                       "bounds_max":  [
+                                                                          7.0958099365234375,
+                                                                          6.165740013122559,
+                                                                          24.40566062927246
+                                                                      ],
+                                                       "uv_layers":  [
+                                                                         "SurfaceUV",
+                                                                         "Environment"
+                                                                     ]
+                                                   },
+                       "Chestnut_Leaf_00_10_LOD2":  {
+                                                        "triangles":  23740,
+                                                        "vertices":  26114,
+                                                        "degenerates":  0,
+                                                        "bounds_min":  [
+                                                                           -8.475040435791016,
+                                                                           -4.06751012802124,
+                                                                           16.95755958557129
+                                                                       ],
+                                                        "bounds_max":  [
+                                                                           6.843019962310791,
+                                                                           6.020040035247803,
+                                                                           24.458860397338867
+                                                                       ],
+                                                        "uv_layers":  [
+                                                                          "SurfaceUV",
+                                                                          "Environment"
+                                                                      ]
+                                                    },
+                       "Chestnut_Leaf_00_11_LOD2":  {
+                                                        "triangles":  23500,
+                                                        "vertices":  25850,
+                                                        "degenerates":  0,
+                                                        "bounds_min":  [
+                                                                           -4.352029800415039,
+                                                                           -4.492509841918945,
+                                                                           19.10140037536621
+                                                                       ],
+                                                        "bounds_max":  [
+                                                                           7.08814001083374,
+                                                                           3.8375000953674316,
+                                                                           24.724679946899414
+                                                                       ],
+                                                        "uv_layers":  [
+                                                                          "SurfaceUV",
+                                                                          "Environment"
+                                                                      ]
+                                                    },
+                       "Chestnut_Leaf_00_12_LOD2":  {
+                                                        "triangles":  16280,
+                                                        "vertices":  17908,
+                                                        "degenerates":  0,
+                                                        "bounds_min":  [
+                                                                           -4.935949802398682,
+                                                                           -0.1545500010251999,
+                                                                           19.29145050048828
+                                                                       ],
+                                                        "bounds_max":  [
+                                                                           2.0032498836517334,
+                                                                           6.566229820251465,
+                                                                           24.6972599029541
+                                                                       ],
+                                                        "uv_layers":  [
+                                                                          "SurfaceUV",
+                                                                          "Environment"
+                                                                      ]
+                                                    },
+                       "Chestnut_Bryophytes":  {
+                                                   "triangles":  14145,
+                                                   "vertices":  22821,
+                                                   "degenerates":  0,
+                                                   "bounds_min":  [
+                                                                      -1.8404099941253662,
+                                                                      -1.8867499828338623,
+                                                                      0.011529999785125256
+                                                                  ],
+                                                   "bounds_max":  [
+                                                                      2.0363099575042725,
+                                                                      1.645740032196045,
+                                                                      0.658840000629425
+                                                                  ],
+                                                   "uv_layers":  [
+                                                                     "SurfaceUV"
+                                                                 ]
+                                               },
+                       "Chestnut_Lichen":  {
+                                               "triangles":  2188,
+                                               "vertices":  2529,
+                                               "degenerates":  0,
+                                               "bounds_min":  [
+                                                                  -0.5889300107955933,
+                                                                  -0.7180600166320801,
+                                                                  0.4379499852657318
+                                                              ],
+                                               "bounds_max":  [
+                                                                  0.6431800127029419,
+                                                                  0.6239200234413147,
+                                                                  2.2780098915100098
+                                                              ],
+                                               "uv_layers":  [
+                                                                 "SurfaceUV"
+                                                             ]
+                                           },
+                       "Chestnut_Season_Flowering":  {
+                                                         "triangles":  17616,
+                                                         "vertices":  13200,
+                                                         "degenerates":  0,
+                                                         "bounds_min":  [
+                                                                            -6.676980018615723,
+                                                                            -7.055799961090088,
+                                                                            8.122420310974121
+                                                                        ],
+                                                         "bounds_max":  [
+                                                                            6.806920051574707,
+                                                                            4.645050048828125,
+                                                                            13.483169555664062
+                                                                        ],
+                                                         "uv_layers":  [
+                                                                           "SurfaceUV",
+                                                                           "Environment"
+                                                                       ]
+                                                     },
+                       "Chestnut_Season_Developing":  {
+                                                          "triangles":  50480,
+                                                          "vertices":  36048,
+                                                          "degenerates":  0,
+                                                          "bounds_min":  [
+                                                                             -6.701369762420654,
+                                                                             -7.096409797668457,
+                                                                             8.062529563903809
+                                                                         ],
+                                                          "bounds_max":  [
+                                                                             6.846680164337158,
+                                                                             4.662469863891602,
+                                                                             13.384699821472168
+                                                                         ],
+                                                          "uv_layers":  [
+                                                                            "SurfaceUV",
+                                                                            "Environment"
+                                                                        ]
+                                                      },
+                       "Chestnut_Season_Ripe":  {
+                                                    "triangles":  52352,
+                                                    "vertices":  37504,
+                                                    "degenerates":  0,
+                                                    "bounds_min":  [
+                                                                       -6.705359935760498,
+                                                                       -7.0960798263549805,
+                                                                       8.053930282592773
+                                                                   ],
+                                                    "bounds_max":  [
+                                                                       6.848410129547119,
+                                                                       4.664919853210449,
+                                                                       13.388480186462402
+                                                                   ],
+                                                    "uv_layers":  [
+                                                                      "SurfaceUV",
+                                                                      "Environment"
+                                                                  ]
+                                                },
+                       "COL_Chestnut_Trunk":  {
+                                                  "triangles":  462,
+                                                  "vertices":  233,
+                                                  "degenerates":  0,
+                                                  "bounds_min":  [
+                                                                     -0.8039100170135498,
+                                                                     -0.8394399881362915,
+                                                                     -0.7748799920082092
+                                                                 ],
+                                                  "bounds_max":  [
+                                                                     0.8428699970245361,
+                                                                     0.9650400280952454,
+                                                                     8.456110000610352
+                                                                 ],
+                                                  "uv_layers":  [
+                                                                    "SurfaceUV"
+                                                                ]
+                                              },
+                       "COL_Chestnut_Roots":  {
+                                                  "triangles":  868,
+                                                  "vertices":  450,
+                                                  "degenerates":  0,
+                                                  "bounds_min":  [
+                                                                     -3.693969964981079,
+                                                                     -2.7446300983428955,
+                                                                     -0.48041000962257385
+                                                                 ],
+                                                  "bounds_max":  [
+                                                                     3.524480104446411,
+                                                                     3.1949799060821533,
+                                                                     0.5620599985122681
+                                                                 ],
+                                                  "uv_layers":  [
+                                                                    "SurfaceUV"
+                                                                ]
+                                              },
+                       "UnitReference_1m":  {
+                                                "triangles":  12,
+                                                "vertices":  8,
+                                                "degenerates":  0,
+                                                "bounds_min":  [
+                                                                   -0.5,
+                                                                   -0.5,
+                                                                   0.0
+                                                               ],
+                                                "bounds_max":  [
+                                                                   0.5,
+                                                                   0.5,
+                                                                   1.0
+                                                               ],
+                                                "uv_layers":  [
+                                                                  "SurfaceUV"
+                                                              ]
+                                            }
+                   },
+    "accessories":  {
+                        "ChestnutCatkin":  {
+                                               "triangles":  10119,
+                                               "vertices":  7779,
+                                               "degenerates":  0,
+                                               "bounds_min":  [
+                                                                  -0.0048500001430511475,
+                                                                  -0.0072200000286102295,
+                                                                  -0.000539999979082495
+                                                              ],
+                                               "bounds_max":  [
+                                                                  0.031539998948574066,
+                                                                  0.05934999883174896,
+                                                                  0.13851000368595123
+                                                              ],
+                                               "uv_layers":  [
+                                                                 "SurfaceUV"
+                                                             ]
+                                           },
+                        "ChestnutMixedCatkin":  {
+                                                    "triangles":  8628,
+                                                    "vertices":  6624,
+                                                    "degenerates":  0,
+                                                    "bounds_min":  [
+                                                                       -0.006070000119507313,
+                                                                       -0.008299999870359898,
+                                                                       -0.0006799999973736703
+                                                                   ],
+                                                    "bounds_max":  [
+                                                                       0.03246000036597252,
+                                                                       0.0582600012421608,
+                                                                       0.10217999666929245
+                                                                   ],
+                                                    "uv_layers":  [
+                                                                      "SurfaceUV"
+                                                                  ]
+                                                },
+                        "ChestnutBurrGreen":  {
+                                                  "triangles":  15193,
+                                                  "vertices":  11207,
+                                                  "degenerates":  0,
+                                                  "bounds_min":  [
+                                                                     -0.04368999972939491,
+                                                                     -0.043549999594688416,
+                                                                     -0.015850000083446503
+                                                                 ],
+                                                  "bounds_max":  [
+                                                                     0.044530000537633896,
+                                                                     0.04148999974131584,
+                                                                     0.06383000314235687
+                                                                 ],
+                                                  "uv_layers":  [
+                                                                    "SurfaceUV"
+                                                                ]
+                                              },
+                        "ChestnutBurrRipe":  {
+                                                 "triangles":  15310,
+                                                 "vertices":  11298,
+                                                 "degenerates":  0,
+                                                 "bounds_min":  [
+                                                                    -0.04778999835252762,
+                                                                    -0.049150001257658005,
+                                                                    -0.014779999852180481
+                                                                ],
+                                                 "bounds_max":  [
+                                                                    0.04881000146269798,
+                                                                    0.050269998610019684,
+                                                                    0.07444000244140625
+                                                                ],
+                                                 "uv_layers":  [
+                                                                   "SurfaceUV"
+                                                               ]
+                                             },
+                        "ChestnutBurrOpen":  {
+                                                 "triangles":  17065,
+                                                 "vertices":  12191,
+                                                 "degenerates":  0,
+                                                 "bounds_min":  [
+                                                                    -0.07054000347852707,
+                                                                    -0.07124000042676926,
+                                                                    -0.01295000035315752
+                                                                ],
+                                                 "bounds_max":  [
+                                                                    0.07050000131130219,
+                                                                    0.07131999731063843,
+                                                                    0.06674999743700027
+                                                                ],
+                                                 "uv_layers":  [
+                                                                   "SurfaceUV"
+                                                               ]
+                                             },
+                        "ChestnutNut":  {
+                                            "triangles":  432,
+                                            "vertices":  218,
+                                            "degenerates":  0,
+                                            "bounds_min":  [
+                                                               -0.013030000030994415,
+                                                               -0.010780000127851963,
+                                                               0.0
+                                                           ],
+                                            "bounds_max":  [
+                                                               0.01501999981701374,
+                                                               0.010780000127851963,
+                                                               0.03392000123858452
+                                                           ],
+                                            "uv_layers":  [
+                                                              "SurfaceUV"
+                                                          ]
+                                        },
+                        "ChestnutLeafLitter":  {
+                                                   "triangles":  88,
+                                                   "vertices":  84,
+                                                   "degenerates":  0,
+                                                   "bounds_min":  [
+                                                                      -0.03491000086069107,
+                                                                      0.0,
+                                                                      -0.018850000575184822
+                                                                  ],
+                                                   "bounds_max":  [
+                                                                      0.035590000450611115,
+                                                                      0.2204200029373169,
+                                                                      0.0025599999353289604
+                                                                  ],
+                                                   "uv_layers":  [
+                                                                     "SurfaceUV"
+                                                                 ]
+                                               }
+                    }
+}

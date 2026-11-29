@@ -1,0 +1,7 @@
+# Cyclones, tempêtes régionales et microrafales
+
+Pour un cyclone tropical, garde un champ régional avec centre, trajectoire, rayon des vents forts, bandes, phase et structure éventuelle œil/mur. La petite carte reçoit un échantillon mobile, avec vents, pression, pluie, visibilité et état de mer issus du même secteur. Fais varier le profil selon déplacement et asymétrie plausible. Le nom ouragan ou typhon dépend du bassin. L’échelle de Saffir–Simpson utilise le vent maximal soutenu du cyclone. Pluie, submersion et vagues nécessitent leurs propres entrées. [NWS, échelle des vents d’ouragan](https://www.weather.gov/mfl/saffirsimpson)
+
+Une dépression extratropicale se représente par gradients, fronts et secteurs évolutifs. Évite de plaquer la structure d’œil d’un cyclone tropical à tous les systèmes. Pour une microrafale convective, représente une descente localisée puis divergence à faible hauteur, avec une zone qui balaie les récepteurs. Étalonne le déplacement du front de rafale avec le [champ de vent](wind-turbulence.md). [NWS, rafales descendantes](https://www.weather.gov/bgm/helpSurveys)
+
+Le test d’une vallée ne met l’œil au-dessus du site que si la trajectoire le prévoit. Trace chronologie de vent, pression et précipitations depuis deux sites. Pour le littoral, donne les forçages au système de [submersion et crues](flooding-runoff.md). Teste aussi un front extratropical et une microrafale à régime proche identique pour vérifier que leurs directions et réponses topographiques se distinguent.

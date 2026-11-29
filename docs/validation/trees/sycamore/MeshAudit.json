@@ -1,0 +1,570 @@
+{
+  "Maple_FusedWood_LOD0": {
+    "triangles": 222640,
+    "vertices": 111324,
+    "degenerates": 0,
+    "wind_groups": 26,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_YoungWood_LOD0": {
+    "triangles": 330596,
+    "vertices": 175502,
+    "degenerates": 0,
+    "wind_groups": 26,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Blade_Leader_LOD0": {
+    "triangles": 22576,
+    "vertices": 33234,
+    "degenerates": 0,
+    "wind_groups": 2,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Petiole_Leader_LOD0": {
+    "triangles": 840,
+    "vertices": 630,
+    "degenerates": 0,
+    "wind_groups": 2,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Blade_SouthShelf_LOD0": {
+    "triangles": 66520,
+    "vertices": 69846,
+    "degenerates": 0,
+    "wind_groups": 4,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Petiole_SouthShelf_LOD0": {
+    "triangles": 39912,
+    "vertices": 29934,
+    "degenerates": 0,
+    "wind_groups": 4,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Blade_EastFan_LOD0": {
+    "triangles": 47264,
+    "vertices": 51843,
+    "degenerates": 0,
+    "wind_groups": 4,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Petiole_EastFan_LOD0": {
+    "triangles": 25404,
+    "vertices": 19053,
+    "degenerates": 0,
+    "wind_groups": 4,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Blade_NorthFan_LOD0": {
+    "triangles": 54496,
+    "vertices": 61467,
+    "degenerates": 0,
+    "wind_groups": 4,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Petiole_NorthFan_LOD0": {
+    "triangles": 27036,
+    "vertices": 20277,
+    "degenerates": 0,
+    "wind_groups": 4,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Blade_WestCrown_LOD0": {
+    "triangles": 64296,
+    "vertices": 70029,
+    "degenerates": 0,
+    "wind_groups": 4,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Petiole_WestCrown_LOD0": {
+    "triangles": 35220,
+    "vertices": 26415,
+    "degenerates": 0,
+    "wind_groups": 4,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Blade_RearRise_LOD0": {
+    "triangles": 32088,
+    "vertices": 42678,
+    "degenerates": 0,
+    "wind_groups": 4,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Petiole_RearRise_LOD0": {
+    "triangles": 7272,
+    "vertices": 5454,
+    "degenerates": 0,
+    "wind_groups": 4,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Blade_OpenFork_LOD0": {
+    "triangles": 26456,
+    "vertices": 31476,
+    "degenerates": 0,
+    "wind_groups": 4,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Petiole_OpenFork_LOD0": {
+    "triangles": 10944,
+    "vertices": 8208,
+    "degenerates": 0,
+    "wind_groups": 4,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Blade_UpperWest_LOD0": {
+    "triangles": 19960,
+    "vertices": 28041,
+    "degenerates": 0,
+    "wind_groups": 4,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Petiole_UpperWest_LOD0": {
+    "triangles": 2532,
+    "vertices": 1899,
+    "degenerates": 0,
+    "wind_groups": 4,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Blade_UpperSouth_LOD0": {
+    "triangles": 19552,
+    "vertices": 29328,
+    "degenerates": 0,
+    "wind_groups": 4,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_FusedWood_LOD1": {
+    "triangles": 80150,
+    "vertices": 40079,
+    "degenerates": 0,
+    "wind_groups": 26,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_YoungWood_LOD1": {
+    "triangles": 233504,
+    "vertices": 126956,
+    "degenerates": 0,
+    "wind_groups": 26,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Blade_Leader_LOD1": {
+    "triangles": 21456,
+    "vertices": 32184,
+    "degenerates": 0,
+    "wind_groups": 2,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Blade_SouthShelf_LOD1": {
+    "triangles": 13304,
+    "vertices": 19956,
+    "degenerates": 0,
+    "wind_groups": 4,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Blade_EastFan_LOD1": {
+    "triangles": 13392,
+    "vertices": 20088,
+    "degenerates": 0,
+    "wind_groups": 4,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Blade_NorthFan_LOD1": {
+    "triangles": 18448,
+    "vertices": 27672,
+    "degenerates": 0,
+    "wind_groups": 4,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Blade_WestCrown_LOD1": {
+    "triangles": 17336,
+    "vertices": 26004,
+    "degenerates": 0,
+    "wind_groups": 4,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Blade_RearRise_LOD1": {
+    "triangles": 22392,
+    "vertices": 33588,
+    "degenerates": 0,
+    "wind_groups": 4,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Blade_OpenFork_LOD1": {
+    "triangles": 11864,
+    "vertices": 17796,
+    "degenerates": 0,
+    "wind_groups": 4,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Blade_UpperWest_LOD1": {
+    "triangles": 16584,
+    "vertices": 24876,
+    "degenerates": 0,
+    "wind_groups": 4,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Blade_UpperSouth_LOD1": {
+    "triangles": 19552,
+    "vertices": 29328,
+    "degenerates": 0,
+    "wind_groups": 4,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_FusedWood_LOD2": {
+    "triangles": 26716,
+    "vertices": 13362,
+    "degenerates": 0,
+    "wind_groups": 26,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_YoungWood_LOD2": {
+    "triangles": 44384,
+    "vertices": 24056,
+    "degenerates": 0,
+    "wind_groups": 26,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Spray_Leader_LOD2": {
+    "triangles": 4608,
+    "vertices": 5760,
+    "degenerates": 0,
+    "wind_groups": 2,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Spray_SouthShelf_LOD2": {
+    "triangles": 2880,
+    "vertices": 3600,
+    "degenerates": 0,
+    "wind_groups": 4,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Spray_EastFan_LOD2": {
+    "triangles": 2992,
+    "vertices": 3740,
+    "degenerates": 0,
+    "wind_groups": 4,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Spray_NorthFan_LOD2": {
+    "triangles": 4032,
+    "vertices": 5040,
+    "degenerates": 0,
+    "wind_groups": 4,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Spray_WestCrown_LOD2": {
+    "triangles": 3760,
+    "vertices": 4700,
+    "degenerates": 0,
+    "wind_groups": 4,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Spray_RearRise_LOD2": {
+    "triangles": 4768,
+    "vertices": 5960,
+    "degenerates": 0,
+    "wind_groups": 4,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Spray_OpenFork_LOD2": {
+    "triangles": 2544,
+    "vertices": 3180,
+    "degenerates": 0,
+    "wind_groups": 4,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Spray_UpperWest_LOD2": {
+    "triangles": 3568,
+    "vertices": 4460,
+    "degenerates": 0,
+    "wind_groups": 4,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_Spray_UpperSouth_LOD2": {
+    "triangles": 4208,
+    "vertices": 5260,
+    "degenerates": 0,
+    "wind_groups": 4,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_SpringFlowers": {
+    "triangles": 67536,
+    "vertices": 51030,
+    "degenerates": 0,
+    "wind_groups": 26,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_SummerSamaras": {
+    "triangles": 29072,
+    "vertices": 22926,
+    "degenerates": 0,
+    "wind_groups": 26,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_AutumnSamaras": {
+    "triangles": 28752,
+    "vertices": 22662,
+    "degenerates": 0,
+    "wind_groups": 26,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "Maple_WinterBuds": {
+    "triangles": 76560,
+    "vertices": 42680,
+    "degenerates": 0,
+    "wind_groups": 26,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "COL_Maple_Stem": {
+    "triangles": 336,
+    "vertices": 170,
+    "degenerates": 0,
+    "wind_groups": 0,
+    "uv": [
+      "SurfaceUV"
+    ]
+  },
+  "COL_Maple_Root_Ravine": {
+    "triangles": 128,
+    "vertices": 66,
+    "degenerates": 0,
+    "wind_groups": 0,
+    "uv": [
+      "SurfaceUV"
+    ]
+  },
+  "COL_Maple_Root_SouthToe": {
+    "triangles": 96,
+    "vertices": 50,
+    "degenerates": 0,
+    "wind_groups": 0,
+    "uv": [
+      "SurfaceUV"
+    ]
+  },
+  "COL_Maple_Root_EastToe": {
+    "triangles": 96,
+    "vertices": 50,
+    "degenerates": 0,
+    "wind_groups": 0,
+    "uv": [
+      "SurfaceUV"
+    ]
+  },
+  "COL_Maple_Root_BackToe": {
+    "triangles": 96,
+    "vertices": 50,
+    "degenerates": 0,
+    "wind_groups": 0,
+    "uv": [
+      "SurfaceUV"
+    ]
+  },
+  "COL_Maple_Root_WestToe": {
+    "triangles": 96,
+    "vertices": 50,
+    "degenerates": 0,
+    "wind_groups": 0,
+    "uv": [
+      "SurfaceUV"
+    ]
+  },
+  "COL_Maple_Root_RavineFork": {
+    "triangles": 80,
+    "vertices": 42,
+    "degenerates": 0,
+    "wind_groups": 0,
+    "uv": [
+      "SurfaceUV"
+    ]
+  },
+  "Maple_Lichen": {
+    "triangles": 26520,
+    "vertices": 16133,
+    "degenerates": 0,
+    "wind_groups": 0,
+    "uv": [
+      "SurfaceUV"
+    ]
+  },
+  "Maple_Moss": {
+    "triangles": 19488,
+    "vertices": 14616,
+    "degenerates": 0,
+    "wind_groups": 0,
+    "uv": [
+      "SurfaceUV"
+    ]
+  },
+  "Maple_Fungi": {
+    "triangles": 480,
+    "vertices": 312,
+    "degenerates": 0,
+    "wind_groups": 2,
+    "uv": [
+      "SurfaceUV",
+      "Environment"
+    ]
+  },
+  "SYCAMORE_DRY_LEAF": {
+    "triangles": 121,
+    "vertices": 118,
+    "degenerates": 0,
+    "wind_groups": 0,
+    "uv": [
+      "SurfaceUV"
+    ]
+  },
+  "SYCAMORE_DRY_SAMARAS": {
+    "triangles": 256,
+    "vertices": 184,
+    "degenerates": 0,
+    "wind_groups": 0,
+    "uv": [
+      "SurfaceUV"
+    ]
+  },
+  "Maple_LitterPatch": {
+    "triangles": 5900,
+    "vertices": 5178,
+    "degenerates": 0,
+    "wind_groups": 0,
+    "uv": [
+      "SurfaceUV"
+    ]
+  }
+}

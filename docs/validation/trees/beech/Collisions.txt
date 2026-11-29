@@ -1,0 +1,3 @@
+Stem=Hit at 2.9952 m
+Root=Hit at 3.0039 m
+Ground at pivot=Hit at 5.0000 m

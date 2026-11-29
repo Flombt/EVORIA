@@ -1,0 +1,7 @@
+# Fronts et passage d’une masse d’air
+
+Représente un front par une courbe, une vitesse de propagation, une largeur et des profils de part et d’autre. Évalue une distance signée et transforme-la en poids lissé de mélange. Les champs peuvent décaler leur maximum selon la coupe. Exemple de test pour un front froid. Fais monter la couverture et les rafales, place la bande d’averse près du bord d’attaque, puis fais évoluer température, pression et direction du vent vers le régime d’arrière. Un front chaud peut étendre des nuages stratiformes et des précipitations à l’avant. Un front stationnaire modifie lentement sa position. Un front occlus utilise un profil composite, à diriger selon le type de masse d’air. [NOAA NWS, masses d’air et fronts](https://www.weather.gov/crp/weather_education)
+
+Diffuse température et humidité selon des profils et des délais. La courbe de pression indique une évolution synoptique dans l’approximation choisie. Le vent lit le champ résultant, orienté par le relief selon le [vent local](wind-turbulence.md). La pluie au sol et sa phase suivent les couches traversées. Prépare marqueurs amont/aval pour dater les transitions en ordre spatial.
+
+Prends trois stations et une caméra qui traverse la frontière en sens inverse du front. Consigne instants de pluie, de rafale et de changement de température. Vérifie que les stocks mouillés restent locaux après le passage et que l’ambiance s’éloigne à une vitesse compatible avec les distances du profil.

@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 1,
+  "units": "metres",
+  "statusValues": ["Planned", "Research", "Modeling", "Texturing", "Optimization", "Unity Integration", "Visual Review", "Approved", "Blocked"],
+  "species": [
+    {
+      "family": "Cupressaceae",
+      "genus": "Sequoiadendron",
+      "epithet": "giganteum",
+      "scientificName": "Sequoiadendron giganteum",
+      "commonNameFr": "Séquoia géant",
+      "category": "evergreen-conifer",
+      "botanicalSheet": "docs/art/trees/TREE_GIANT_SEQUOIA_HERO_01.md",
+      "models": [
+        {
+          "id": "TREE_GIANT_SEQUOIA_HERO_01",
+          "variant": "hero",
+          "apparentAge": "mature",
+          "morphology": "massive-flared-trunk-raised-irregular-crown",
+          "biomes": ["sierra-nevada-montane-grove", "drained-mineral-soil"],
+          "tags": ["shallow-lateral-roots", "fibrous-russet-bark", "decurrent-awl-leaves", "serotinous-cones", "wind", "snow"],
+          "seed": 65130523,
+          "dimensions": { "height": 65.0, "dbhNominal": 5.0, "crownTarget": 23.0, "visibleRootRadiusApprox": 5.0 },
+          "placement": "Poser au collet, conserver l’axe vertical et vérifier l’enfouissement des extrémités. Les racines de surface et le bois mort demandent une retouche sur forte pente.",
+          "status": "Modeling",
+          "validation": "docs/validation/trees/TREE_GIANT_SEQUOIA_HERO_01.md"
+        },
+        { "id": "TREE_GIANT_SEQUOIA_MATURE_01", "variant": "mature", "apparentAge": "mature", "status": "Planned" },
+        { "id": "TREE_GIANT_SEQUOIA_YOUNG_01", "variant": "young", "apparentAge": "young", "status": "Planned" },
+        { "id": "TREE_GIANT_SEQUOIA_FIRE_SCAR_01", "variant": "fire-scar", "apparentAge": "veteran", "status": "Planned" },
+        { "id": "TREE_GIANT_SEQUOIA_DEAD_SNAG_01", "variant": "dead-snag", "status": "Planned" }
+      ]
+    },
+    {
+      "family": "Pinaceae",
+      "genus": "Larix",
+      "epithet": "decidua",
+      "scientificName": "Larix decidua",
+      "commonNameFr": "Mélèze d’Europe",
+      "category": "deciduous-conifer",
+      "botanicalSheet": "docs/art/trees/TREE_LARCH_HERO_01.md",
+      "models": [
+        {
+          "id": "TREE_LARCH_HERO_01",
+          "variant": "hero",
+          "apparentAge": "mature",
+          "morphology": "single-leader-open-montane-crown",
+          "biomes": ["montane-open-woodland", "cold-drained-slope"],
+          "tags": ["deciduous-conifer", "exposed-roots", "spur-shoots", "persistent-cones", "surface-organisms", "wind"],
+          "seed": 412029,
+          "dimensions": { "height": 29.0, "dbhNominal": 0.75, "crownX": 11.222, "crownZ": 10.325, "visibleRootRadiusApprox": 2.58 },
+          "placement": "Versant drainant. Aligner le pivot sur le sol au collet et vérifier l’enfouissement des pointes de racines.",
+          "thumbnail": "docs/art/trees/thumbnails/TREE_LARCH_HERO_01.jpg",
+          "blender": "ArtSource/Trees/Pinaceae/Larix/decidua/TREE_LARCH_HERO_01.blend",
+          "fbx": "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/TREE_LARCH_HERO_01.fbx",
+          "botanicalParts": "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/LarchAccessories.fbx",
+          "prefab": "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/TREE_LARCH_HERO_01.prefab",
+          "materialsDirectory": "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/Materials",
+          "texturesDirectory": "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/Textures",
+          "materials": ["M_Larch_Bark", "M_Larch_Shoot", "M_Larch_Cone", "M_Larch_SpringCone", "M_Larch_Habitat", "M_Larch_Needles"],
+          "diffusionProfile": "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/DP_LarchNeedles.asset",
+          "seasons": ["spring", "summer", "autumn", "winter"],
+          "lods": [
+            { "level": 0, "triangles": 2141030, "relativeHeight": 0.62 },
+            { "level": 1, "triangles": 467588, "relativeHeight": 0.28 },
+            { "level": 2, "triangles": 136166, "relativeHeight": 0.022 }
+          ],
+          "licenses": "docs/ASSET_REGISTER.md",
+          "status": "Unity Integration",
+          "validation": "docs/validation/trees/TREE_LARCH_HERO_01.md"
+        },
+        { "id": "TREE_LARCH_YOUNG_01", "variant": "young", "apparentAge": "young", "morphology": "narrow-conical-crown", "status": "Planned" },
+        { "id": "TREE_LARCH_SLOPE_01", "variant": "slope", "apparentAge": "mature", "morphology": "asymmetric-anchorage", "status": "Planned" }
+      ]
+    },
+    {
+      "family": "Fagaceae",
+      "genus": "Castanea",
+      "epithet": "sativa",
+      "scientificName": "Castanea sativa",
+      "commonNameFr": "Châtaignier commun",
+      "category": "temperate-deciduous",
+      "botanicalSheet": "docs/art/trees/TREE_CHESTNUT_HERO_01.md",
+      "models": [
+        {
+          "id": "TREE_CHESTNUT_HERO_01",
+          "variant": "hero",
+          "apparentAge": "mature",
+          "morphology": "ungrafted-dominant-stem-asymmetric-edge-crown",
+          "biomes": ["temperate-woodland", "moist-mediterranean-woodland", "well-drained-soil"],
+          "tags": ["serrated-lanceolate-leaves", "spiral-bark", "exposed-roots", "spiny-cupules", "catkins", "wind", "seasonal-parts"],
+          "seed": 862508,
+          "dimensions": { "height": 24.850, "dbhNominal": 1.25, "crownX": 17.598, "crownZ": 17.672, "visibleRootRadiusApprox": 3.0 },
+          "thumbnail": "docs/art/trees/thumbnails/TREE_CHESTNUT_HERO_01.jpg",
+          "blender": "ArtSource/Trees/Fagaceae/Castanea/sativa/TREE_CHESTNUT_HERO_01.blend",
+          "fbx": "Assets/_Project/Environment/Trees/Fagaceae/Castanea/sativa/Models/TREE_CHESTNUT_HERO_01.fbx",
+          "botanicalParts": "Assets/_Project/Environment/Trees/Fagaceae/Castanea/sativa/Models/Accessories",
+          "texturesDirectory": "Assets/_Project/Environment/Trees/Fagaceae/Castanea/sativa/Textures",
+          "licenseRegister": "docs/ASSET_REGISTER.md",
+          "lods": [
+            { "level": 0, "triangles": 3072142, "relativeHeight": 0.66 },
+            { "level": 1, "triangles": 1028032, "relativeHeight": 0.29 },
+            { "level": 2, "triangles": 436384, "relativeHeight": 0.035 }
+          ],
+          "status": "Unity Integration",
+          "validation": "docs/validation/trees/TREE_CHESTNUT_HERO_01.md"
+        },
+        { "id": "TREE_CHESTNUT_FOREST_01", "variant": "forest", "morphology": "slender-high-crown", "status": "Planned" },
+        { "id": "TREE_CHESTNUT_ANCIENT_01", "variant": "ancient", "apparentAge": "veteran", "morphology": "twisted-hollow-bole-retracted-crown", "status": "Planned" },
+        { "id": "TREE_CHESTNUT_COPPICE_01", "variant": "coppice", "morphology": "multiple-stems-on-old-stool", "status": "Planned" },
+        { "id": "TREE_CHESTNUT_YOUNG_01", "variant": "young", "apparentAge": "young", "morphology": "smooth-bark-flexible-shoots", "status": "Planned" }
+      ]
+    },
+    {
+      "family": "Oleaceae",
+      "genus": "Olea",
+      "epithet": "europaea",
+      "scientificName": "Olea europaea",
+      "commonNameFr": "Olivier ancien",
+      "category": "mediterranean-evergreen",
+      "botanicalSheet": "docs/art/trees/TREE_OLIVE_HERO_01.md",
+      "models": [
+        {
+          "id": "TREE_OLIVE_HERO_01",
+          "variant": "hero",
+          "apparentAge": "veteran",
+          "morphology": "cultivated-open-crown-hollow-bole",
+          "biomes": ["mediterranean-dry", "traditional-orchard", "calcareous-soil"],
+          "tags": ["evergreen", "ancient", "hollow-trunk", "exposed-roots", "surface-organisms", "wind", "seasonal-parts"],
+          "seed": 861029,
+          "dimensions": { "height": 8.250, "dbhNominal": 1.40, "crownX": 11.106, "crownZ": 9.749, "visibleRootRadiusApprox": 2.84 },
+          "thumbnail": "docs/art/trees/thumbnails/TREE_OLIVE_HERO_01.jpg",
+          "blender": "ArtSource/Trees/Oleaceae/Olea/europaea/TREE_OLIVE_HERO_01.blend",
+          "fbx": "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/TREE_OLIVE_HERO_01.fbx",
+          "botanicalParts": "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Olive_Accessories.fbx",
+          "prefab": "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/TREE_OLIVE_HERO_01.prefab",
+          "materialsDirectory": "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Materials",
+          "materials": ["M_OliveBark", "M_OliveHeartwood", "M_OliveLeaf", "M_OliveLeafDistant", "M_OliveSpray", "M_OliveYoungWood", "M_OliveGreenFruit", "M_OliveVeraison", "M_OliveRipeFruit", "M_OlivePetal", "M_OlivePollen", "M_OlivePit", "M_OliveLichenGrey", "M_OliveLichenOchre", "M_OliveMoss"],
+          "texturesDirectory": "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Textures",
+          "licenseRegister": "docs/ASSET_REGISTER.md",
+          "diffusionProfile": "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/DP_OliveLeaf.asset",
+          "status": "Unity Integration",
+          "validation": "docs/validation/trees/TREE_OLIVE_HERO_01.md"
+        },
+        { "id": "TREE_OLIVE_ADULT_01", "variant": "adult", "apparentAge": "adult", "morphology": "healthy-open-branching", "status": "Planned" },
+        { "id": "TREE_OLIVE_WILD_01", "variant": "wild", "morphology": "oleaster-dense-small-fruit", "status": "Planned" },
+        { "id": "TREE_OLIVE_MULTISTEM_01", "variant": "multistem", "morphology": "multiple-basal-stems", "status": "Planned" },
+        { "id": "TREE_OLIVE_DEAD_01", "variant": "dead", "apparentAge": "dead", "morphology": "standing-dry-twisted-wood", "status": "Planned" }
+      ]
+    },
+    {
+      "family": "Fagaceae",
+      "genus": "Fagus",
+      "epithet": "sylvatica",
+      "scientificName": "Fagus sylvatica",
+      "commonNameFr": "Hêtre commun",
+      "category": "temperate-deciduous",
+      "botanicalSheet": "docs/art/trees/TREE_BEECH_HERO_01.md",
+      "models": [
+        {
+          "id": "TREE_BEECH_HERO_01",
+          "variant": "hero",
+          "apparentAge": "mature",
+          "morphology": "dominant-stem-sheltered-edge",
+          "biomes": ["temperate-woodland", "sheltered-edge", "drained-valley"],
+          "tags": ["exposed-roots", "dense-canopy", "moist-site", "surface-organisms", "seasonal-parts", "wind"],
+          "seed": 493781,
+          "dimensions": { "height": 30.300, "dbhNominal": 1.42, "crownX": 22.383, "crownZ": 20.209, "visibleRootRadiusApprox": 4.0 },
+          "thumbnail": "docs/art/trees/thumbnails/TREE_BEECH_HERO_01.jpg",
+          "blender": "ArtSource/Trees/Fagaceae/Fagus/sylvatica/TREE_BEECH_HERO_01.blend",
+          "fbx": "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/TREE_BEECH_HERO_01.fbx",
+          "botanicalParts": "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/FAGUS_SYLVATICA_BOTANICAL_PARTS.fbx",
+          "prefab": "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/TREE_BEECH_HERO_01.prefab",
+          "materialsDirectory": "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Materials",
+          "materials": ["M_Beech_Bark", "M_Beech_Wood", "M_Beech_Blade", "M_Beech_Shoot", "M_Beech_Moss", "M_Beech_Lichen", "M_Beech_Algae", "M_Beech_Fungus", "M_Beech_Bud", "M_Beech_Flower", "M_Beech_Cupule", "M_Beech_Litter"],
+          "diffusionProfile": "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/DP_BeechLeaf.asset",
+          "lods": [
+            { "level": 0, "triangles": 697882, "relativeHeight": 0.79 },
+            { "level": 1, "triangles": 255292, "relativeHeight": 0.34 },
+            { "level": 2, "triangles": 87420, "relativeHeight": 0.16 },
+            { "level": 3, "triangles": 35786, "relativeHeight": 0.016 }
+          ],
+          "status": "Visual Review",
+          "validation": "docs/validation/trees/TREE_BEECH_HERO_01.md"
+        },
+        { "id": "TREE_BEECH_ADULT_01", "variant": "adult", "apparentAge": "adult", "morphology": "radial-open-grown", "biomes": ["temperate-woodland", "clearing"], "tags": ["broad-canopy"], "status": "Planned" },
+        { "id": "TREE_BEECH_FOREST_01", "variant": "forest", "apparentAge": "adult", "morphology": "narrow-high-crown", "biomes": ["temperate-closed-forest"], "tags": ["tall-bole"], "status": "Planned" },
+        { "id": "TREE_BEECH_YOUNG_01", "variant": "young", "apparentAge": "young", "morphology": "flexible-basal-branches", "biomes": ["temperate-understorey", "sheltered-edge"], "tags": ["marcescent"], "status": "Planned" },
+        { "id": "TREE_BEECH_ANCIENT_01", "variant": "ancient", "apparentAge": "veteran", "morphology": "retrenching-hollow-crown", "biomes": ["temperate-woodland"], "tags": ["ancient", "hollow-trunk", "deadwood"], "status": "Planned" },
+        { "id": "TREE_BEECH_DEAD_01", "variant": "dead", "apparentAge": "dead", "morphology": "standing-decay", "biomes": ["temperate-woodland"], "tags": ["dead", "exposed-wood", "deadwood"], "status": "Planned" }
+      ]
+    },
+    {
+      "family": "Fagaceae",
+      "genus": "Quercus",
+      "epithet": "robur",
+      "scientificName": "Quercus robur",
+      "commonNameFr": "Chêne pédonculé",
+      "category": "temperate-deciduous",
+      "botanicalSheet": "docs/art/trees/TREE_OAK_HERO_01.md",
+      "models": [
+        {
+          "id": "TREE_OAK_HERO_01",
+          "variant": "hero",
+          "apparentAge": "veteran",
+          "morphology": "open-grown-veteran",
+          "biomes": ["temperate-woodland", "clearing"],
+          "tags": ["ancient", "exposed-roots", "hollow-trunk", "deadwood", "surface-organisms"],
+          "seed": 860213,
+          "dimensions": { "height": 22.615, "dbhNominal": 2.25, "crownX": 27.482, "crownZ": 26.096 },
+          "thumbnail": "docs/art/trees/thumbnails/TREE_OAK_HERO_01.jpg",
+          "blender": "ArtSource/Trees/TREE_OAK_HERO_01.blend",
+          "fbx": "Assets/_Project/Environment/Trees/TREE_OAK_HERO_01.fbx",
+          "prefab": "Assets/_Project/Environment/Trees/TREE_OAK_HERO_01.prefab",
+          "materialsDirectory": "Assets/_Project/Environment/Trees/Materials",
+          "materials": ["M_Oak_Bark_Bark", "M_Oak_Heartwood_Heartwood", "M_Oak_Leaf_LeafBlade", "M_Oak_Leaf_LeafSpray", "M_Oak_Habitat_Moss", "M_Oak_Habitat_Lichen", "M_Oak_Habitat_Bracket"],
+          "diffusionProfile": "Assets/_Project/Environment/Trees/DP_OakLeaf.asset",
+          "lods": [
+            { "level": 0, "triangles": 1604247, "relativeHeight": 0.72 },
+            { "level": 1, "triangles": 202057, "relativeHeight": 0.34 },
+            { "level": 2, "triangles": 80709, "relativeHeight": 0.143 },
+            { "level": 3, "triangles": 30523, "relativeHeight": 0.019 }
+          ],
+          "status": "Visual Review",
+          "validation": "docs/validation/trees/TREE_OAK_HERO_01.md"
+        },
+        { "id": "TREE_OAK_ADULT_01", "variant": "adult", "status": "Planned" },
+        { "id": "TREE_OAK_YOUNG_01", "variant": "young", "status": "Planned" },
+        { "id": "TREE_OAK_HOLLOW_01", "variant": "hollow", "tags": ["hollow-trunk"], "status": "Planned" },
+        { "id": "TREE_OAK_DEAD_01", "variant": "dead", "tags": ["dead"], "status": "Planned" }
+      ]
+    },
+    {
+      "family": "Betulaceae",
+      "genus": "Betula",
+      "epithet": "pendula",
+      "scientificName": "Betula pendula",
+      "commonNameFr": "Bouleau verruqueux",
+      "category": "temperate-deciduous",
+      "botanicalSheet": "docs/art/trees/TREE_BIRCH_HERO_01.md",
+      "models": [
+        { "id": "TREE_BIRCH_ADULT_01", "variant": "adult", "status": "Planned" },
+        { "id": "TREE_BIRCH_YOUNG_01", "variant": "young", "status": "Planned" },
+        { "id": "TREE_BIRCH_CLEARING_01", "variant": "clearing", "status": "Planned" },
+        { "id": "TREE_BIRCH_EDGE_01", "variant": "edge", "status": "Planned" },
+        { "id": "TREE_BIRCH_GROVE_01", "variant": "grove", "morphology": "narrower-crown-in-stand", "status": "Planned" },
+        { "id": "TREE_BIRCH_WIND_01", "variant": "wind", "morphology": "asymmetric-exposed-crown", "status": "Planned" },
+        { "id": "TREE_BIRCH_DEAD_01", "variant": "dead", "morphology": "standing-decay-with-bark-loss", "status": "Planned" }
+      ]
+    },
+    {
+      "family": "Pinaceae",
+      "genus": "Pinus",
+      "epithet": "sylvestris",
+      "scientificName": "Pinus sylvestris",
+      "commonNameFr": "Pin sylvestre",
+      "category": "conifer",
+      "models": [
+        { "id": "TREE_PINE_ADULT_01", "variant": "adult", "status": "Planned" },
+        { "id": "TREE_PINE_YOUNG_01", "variant": "young", "status": "Planned" },
+        { "id": "TREE_PINE_FOREST_01", "variant": "forest", "status": "Planned" },
+        { "id": "TREE_PINE_RIDGE_01", "variant": "ridge", "tags": ["rocky-site"], "status": "Planned" }
+      ]
+    },
+    {
+      "family": "Salicaceae",
+      "genus": "Salix",
+      "epithet": "alba",
+      "scientificName": "Salix alba",
+      "commonNameFr": "Saule blanc",
+      "category": "riparian-deciduous",
+      "models": [
+        { "id": "TREE_WILLOW_RIVER_01", "variant": "river", "status": "Planned" },
+        { "id": "TREE_WILLOW_YOUNG_01", "variant": "young", "status": "Planned" },
+        { "id": "TREE_WILLOW_ERODED_BANK_01", "variant": "eroded-bank", "tags": ["exposed-roots"], "status": "Planned" }
+      ]
+    },
+    {
+      "family": "Betulaceae",
+      "genus": "Alnus",
+      "epithet": "glutinosa",
+      "scientificName": "Alnus glutinosa",
+      "commonNameFr": "Aulne glutineux",
+      "category": "riparian-deciduous",
+      "models": [
+        { "id": "TREE_ALDER_WETLAND_01", "variant": "wetland", "tags": ["moist-site"], "status": "Planned" },
+        { "id": "TREE_ALDER_RIVER_01", "variant": "river", "status": "Planned" },
+        { "id": "TREE_ALDER_YOUNG_01", "variant": "young", "status": "Planned" }
+      ]
+    },
+    {
+      "family": "Rosaceae",
+      "genus": "Prunus",
+      "epithet": "avium",
+      "scientificName": "Prunus avium",
+      "commonNameFr": "Merisier",
+      "category": "temperate-deciduous",
+      "botanicalSheet": "docs/art/trees/TREE_WILD_CHERRY_HERO_01.md",
+      "models": [
+        {
+          "id": "TREE_WILD_CHERRY_HERO_01",
+          "variant": "hero",
+          "apparentAge": "mature",
+          "morphology": "single-stem-asymmetric-edge",
+          "biomes": ["temperate-woodland", "woodland-edge", "drained-soil"],
+          "tags": ["horizontal-lenticels", "white-blossom", "drupes", "deciduous", "wind", "surface-organisms"],
+          "seed": 418211,
+          "dimensions": { "height": 20.053, "dbhNominal": 0.65, "crownX": 11.855, "crownZ": 12.247, "visibleRootRadiusApprox": 1.2 },
+          "thumbnail": "docs/art/trees/thumbnails/TREE_WILD_CHERRY_HERO_01.jpg",
+          "blender": "ArtSource/Trees/Rosaceae/Prunus/avium/TREE_WILD_CHERRY_HERO_01.blend",
+          "fbx": "Assets/_Project/Environment/Trees/Rosaceae/Prunus/avium/TREE_WILD_CHERRY_HERO_01.fbx",
+          "botanicalParts": "Assets/_Project/Environment/Trees/Rosaceae/Prunus/avium/PRUNUS_AVIUM_GROUND_PARTS.fbx",
+          "prefab": "Assets/_Project/Environment/Trees/Rosaceae/Prunus/avium/TREE_WILD_CHERRY_HERO_01.prefab",
+          "materialsDirectory": "Assets/_Project/Environment/Trees/Rosaceae/Prunus/avium/Materials",
+          "diffusionProfile": "Assets/_Project/Environment/Trees/Rosaceae/Prunus/avium/DP_WildCherryLeaf.asset",
+          "texturesDirectory": "Assets/_Project/Environment/Trees/Rosaceae/Prunus/avium/Textures",
+          "lods": [
+            { "level": 0, "triangles": 1415950, "relativeHeight": 0.58 },
+            { "level": 1, "triangles": 376726, "relativeHeight": 0.235 },
+            { "level": 2, "triangles": 171108, "relativeHeight": 0.043 }
+          ],
+          "status": "Unity Integration",
+          "validation": "docs/validation/trees/TREE_WILD_CHERRY_HERO_01.md"
+        },
+        { "id": "TREE_WILD_CHERRY_FLOWER_01", "variant": "flower", "status": "Planned" },
+        { "id": "TREE_WILD_CHERRY_FRUIT_01", "variant": "fruit", "status": "Planned" },
+        { "id": "TREE_WILD_CHERRY_YOUNG_01", "variant": "young", "apparentAge": "young", "status": "Planned" },
+        { "id": "TREE_WILD_CHERRY_OLD_01", "variant": "old", "apparentAge": "veteran", "status": "Planned" }
+      ]
+    }
+  ]
+}

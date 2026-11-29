@@ -8,6 +8,10 @@
 [Uu]ser[Ss]ettings/
 /.evoria-work/
 
+# Local Obsidian settings and Python bytecode
+.obsidian/
+__pycache__/
+
 # Memory captures & profiling
 [Mm]emoryCaptures/
 [Rr]ecordings/

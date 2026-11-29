@@ -1,0 +1,32 @@
+{
+  "species": "Prunus avium",
+  "size": 1024,
+  "atlas_coverage": 0.35693931579589844,
+  "surface_m2": 4.83749890045101,
+  "texels_per_m": 278.15489710764524,
+  "high_faces": 747248,
+  "receiver_triangles": 13766,
+  "cage_extrusion_m": 0.024000000208616257,
+  "ray_distance_m": 0.05999999865889549,
+  "margin_px": 12,
+  "maps": {
+    "Normal": {
+      "file": "T_Cherry_ColletBake_Normal.png",
+      "mean": [
+        0.5000143051147461,
+        0.4999859631061554,
+        0.9999665021896362
+      ],
+      "nonzero_covered_texels": 1.0
+    },
+    "AO": {
+      "file": "T_Cherry_ColletBake_AO.png",
+      "mean": [
+        0.9402774572372437,
+        0.9402774572372437,
+        0.9402774572372437
+      ],
+      "nonzero_covered_texels": 1.0
+    }
+  }
+}

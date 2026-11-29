@@ -1,0 +1,39 @@
+{
+  "source": "TREE_LARCH_HERO_01.blend",
+  "size": 1024,
+  "uv_coverage": 0.21964359283447266,
+  "relief_range_m": [
+    -0.012003298848867416,
+    0.009668380953371525
+  ],
+  "height_span_m": 0.024,
+  "sample_area_m2": 10.584680192121596,
+  "mean_texels_per_m": 147.50962394746412,
+  "cage_extrusion_m": 0.024,
+  "max_ray_distance_m": 0.068,
+  "margin_px": 12,
+  "high_faces": 209746,
+  "receiver_faces": 49204,
+  "maps": {
+    "Normal": {
+      "file": "T_Larch_CollarBake_Normal.png",
+      "min": 0.18053530156612396,
+      "max": 1.0000100135803223
+    },
+    "AO": {
+      "file": "T_Larch_CollarBake_AO.png",
+      "min": 0.2222222238779068,
+      "max": 1.0
+    },
+    "Height": {
+      "file": "T_Larch_CollarBake_Height.png",
+      "min": 0.11506094038486481,
+      "max": 0.8276017308235168
+    },
+    "Curvature": {
+      "file": "T_Larch_CollarBake_Curvature.png",
+      "min": 0.0,
+      "max": 1.0
+    }
+  }
+}

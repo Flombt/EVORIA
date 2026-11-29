@@ -1,0 +1,7 @@
+# Phénologie par espèce et par station
+
+Utilise un profil d’espèce avec réponse à la photopériode, chaleur accumulée, dormance, eau et exposition. La durée du jour vient du [cycle astronomique](seasonal-transitions.md). Température près du couvert, humidité du sol et exposition distinguent les individus. Un indicateur de croissance possible somme `max(0, T_moy_jour − T_base)` en degrés-jours après une condition de départ documentée. Le seuil et la station restent spécifiques à l’espèce et au climat. Les réponses d’espèces du même biome suivent des délais différents.
+
+Associe aux états bourgeon, feuilles jeunes, maturité, sénescence et dormance des paramètres continus de géométrie, couleurs, transmission, chute, ombres et densité de couverture. Les conifères gardent souvent une silhouette différente des feuillus caducs. Pour la sécheresse et le gel tardif, utilise les réserves et l’histoire, avec des réponses réversibles ou persistantes définies par le système des arbres. Des graines stables permettent d’étager les individus.
+
+Compare deux espèces, deux altitudes et un début de saison perturbé. Consigne premier débourrement, moitié de sénescence et écart entre individus. Vérifie que deux saisons et deux replays donnent des comportements plausibles et que le niveau de détail conserve la succession. Voir [ingénierie de végétation](../../evoria-vegetation-engineering/SKILL.md) et [arbres](tree-weather-interactions.md).

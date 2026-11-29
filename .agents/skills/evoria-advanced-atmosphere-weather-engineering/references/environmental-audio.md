@@ -1,0 +1,7 @@
+# Ambiances atmosphériques et synchronisation audio
+
+Construis des couches avec distances et courbes propres. Sons de vent dans le couvert, au sol et sur l’eau, pluie au loin, impacts sur chaque matériau, ruissellement et événements. Un vecteur de vent module souffle aux ouvertures et arbres exposés. L’abri réduit surtout impacts proches et hautes fréquences directes. Garde des sons extérieurs atténués. La pluie sur branches et toits peut rester audible après la pluie directe. Le tonnerre lit l’ID de l’[éclair](thunderstorms-lightning.md) et le trajet acoustique.
+
+Pour le cycle journalier, fonde l’activité des oiseaux, insectes et autres espèces sur les profils locaux de la faune. Un événement extrême lointain peut se manifester par un grondement atténué, avec retard et filtrage. Pour un blizzard proche, combine vent continu et grains transportés. Dans une crue, relie l’eau à ses sources localisées. Sous l’eau, applique la couche de milieu du système fluide en gardant l’état extérieur pour le retour.
+
+Fais un parcours à travers différentes surfaces, sous abri, à la rive et en immersion. Enregistre gains, délai et continuité des couches. Évite de déclencher chaque pluie au passage de la caméra alors qu’elle existait déjà ailleurs. En montage, enregistre état et pistes avec le même temps de scénario. Utilise [audio environnemental](../../evoria-environmental-audio/SKILL.md) pour spatialisation, mixer et réverbération.

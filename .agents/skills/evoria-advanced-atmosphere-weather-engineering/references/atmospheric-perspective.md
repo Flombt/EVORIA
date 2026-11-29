@@ -1,0 +1,7 @@
+# Perspective atmosphérique et raccords de distance
+
+Compose une surface lointaine selon `L_vue = T L_surface + L_diffusée`. La diffusion ajoutée dépend de l’angle de vue et de la direction lumineuse. En visibilité variable, calcule la profondeur optique par intégration des couches traversées. La mesure de contraste entre deux surfaces proches l’une de l’autre à une même distance isole une partie de l’extinction. Pour un milieu uniforme de coefficient `σ_t`, vise `contraste/contraste_initial ≈ exp(-σ_t d)` dans ce cas de contrôle. [Bruneton, diffusion atmosphérique](https://ebruneton.github.io/precomputed_atmospheric_scattering/)
+
+Construis une pente d’altitude pour la densité régionale et une couche locale pour une vallée ou mare de brouillard. Les sommets peuvent émerger de la couche. Utilise la distance en mètres, vérifie le raccord entre nuages, fog et couleur de ciel à la limite de portée volumétrique, puis compare des objets similaires en profondeur. Additionne les profondeurs optiques de contributions distinctes. Si deux techniques représentent la même couche, résous leur recouvrement avant de régler l’exposition.
+
+Prends trois balises à distances choisies selon l’échelle du biome, près du sol et sur un relief. Capture par ciel clair, humidité accrue et poussière. Compare l’atténuation, la teinte de l’horizon, l’absence de contour de volume et la stabilité pendant un passage de crête. Voir [physique](atmospheric-physics.md) et [brouillard](fog-mist-haze.md).

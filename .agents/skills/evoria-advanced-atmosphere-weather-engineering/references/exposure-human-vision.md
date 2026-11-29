@@ -1,0 +1,7 @@
+# Exposition, adaptation et lecture nocturne
+
+La vision diurne photopique garde une bonne discrimination chromatique. En mésopique la scène perd des détails et les sensibilités relatives changent. En scotopique la discrimination des couleurs diminue fortement. Représente d’abord le signal lumineux du monde avec ses unités et les occlusions. La caméra gère ensuite une réponse perceptive. Une dominante bleue uniforme masque la différence entre la lumière ambiante, la brume, la réflexion et l’adaptation.
+
+Étalonne les sources sur charte grise, peau de roche et végétation à exposition fixe. Passe ensuite à une mesure pondérée selon la vue et borne la plage par profil. Dans l’override Exposure, vérifie mode, limites et vitesses de réponse séparées selon entrée/sortie de scène claire. Chronomètre chaque transition sur un parcours prairie, sous-bois, clairière et rive à la pleine Lune. Évite que le ciel dominant ou un éclair transitoire règle durablement le reste de l’image. Valide les sens des paramètres à l’écran au lieu de déduire leurs effets du nom. [Unity HDRP 17.6, exposition](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.6/manual/Override-Exposure.html)
+
+Une option de visibilité nocturne peut agir sur la politique de présentation. Synchronise-la avec [première personne](first-person-weather-immersion.md) pour l’intensité des flashs, les effets de proximité et l’adaptation des traversées sous-marines. Identifie les modes réaliste et photographique dans les captures.

@@ -1,0 +1,7 @@
+# Voie lactée et planètes
+
+Pour la Voie lactée, sépare luminance diffuse des champs stellaires, bandes d’absorption par la poussière et étoiles cataloguées. Place la texture dans le repère du catalogue en vérifiant projection, coutures et filtrage au pôle. Ajuste sa visibilité selon ciel noir, adaptation, crépuscule, lumière lunaire et nuages. Compare une nuit sombre à la même vue pendant une pleine Lune ou un ciel couvert. Un profil photo peut enregistrer une exposition plus longue avec les métadonnées de capture. Voir [ciel physique](physically-based-sky.md) pour l’intégration de l’émission spatiale.
+
+Pour Mercure, Vénus, Mars, Jupiter et Saturne, interroge une éphéméride à l’instant de l’horloge et projette les directions topocentriques. En profil à l’œil nu, utilise des sources ponctuelles traitées par la réponse du pixel. Leur luminosité peut provenir d’une magnitude apparente d’éphéméride et s’atténue selon les mêmes conditions que les étoiles. Pour un modèle orbital réduit utilisé hors du lieu réel, consigne intervalle de dates et erreur. [JPL, positions planétaires approximatives](https://ssd.jpl.nasa.gov/planets/approx_pos.html), [Horizons](https://ssd.jpl.nasa.gov/horizons/)
+
+Valide une planète à l’aube ou au crépuscule avec élongation et altitude de référence. Inspecte une pose pendant son coucher, une verticale de caméra proche du zénith et les raccords de la carte céleste. Vérifie catalogue, texture et licence via le [registre d’assets](../../../../docs/ASSET_REGISTER.md) avant tout import.

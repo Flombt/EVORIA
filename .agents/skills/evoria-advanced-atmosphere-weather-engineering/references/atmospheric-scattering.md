@@ -1,0 +1,7 @@
+# Diffusion, absorption et transmittance
+
+L’extinction `σ_t = σ_s + σ_a` combine diffusion hors du rayon et absorption en m⁻¹. Sur un trajet homogène de longueur `d`, `T = exp(-σ_t d)`. Intègre `σ_t` le long du trajet si la densité varie. Les molécules ont une dépendance spectrale approchée en `λ⁻⁴` et une phase Rayleigh `3(1+μ²)/(16π)`. Les aérosols ont souvent une diffusion avant forte. Une phase Henyey–Greenstein (HG) paramètre cette anisotropie au prix d’une perte de détail du vrai diagramme de Mie. Définis `μ` comme le cosinus entre propagation incidente et propagation vers l’œil, puis vérifie que `g>0` éclaire près de la direction de la source. [Bruneton, diffusion atmosphérique et implémentation](https://ebruneton.github.io/precomputed_atmospheric_scattering/)
+
+Pour un modèle sur mesure, commence par extinction et diffusion simple, puis ajoute une approximation de diffusion multiple si les ombres du volume deviennent trop noires. Absorption de l’ozone, densité moléculaire et concentration d’aérosols varient avec l’altitude. Le trajet plus long près de l’horizon modifie le spectre de lumière directe et diffuse. Conserve la cohérence de la profondeur optique avec le [ciel HDRP](physically-based-sky.md) et ses lointains.
+
+Valide à milieu nul, à profondeur optique unitaire (`T = e⁻¹`), en additionnant deux demi-trajets, près et loin de la source, puis à plusieurs altitudes. Contrôle le signal avant tonemapping. Le [segment HLSL](../assets/examples/AtmosphereTransmittance.hlsl) inclut le calcul stable lorsque l’extinction approche zéro.

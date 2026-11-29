@@ -1,7 +1,7 @@
 ---
 name: evoria-cinematic-camera
 description: >-
-  Modifier la caméra subjective d’Evoria ou diagnostiquer ses entrées, le verrouillage du curseur, la perte de focus, les collisions, le confort et les positions de capture.
+  Modifier la caméra d’exploration existante d’Evoria ou diagnostiquer une régression des entrées, du curseur, des collisions ou du confort. Utiliser aussi pour l’inspection en caméra libre et les poses de capture reproductibles.
 ---
 
 # Caméra subjective et prises de vue
@@ -15,4 +15,4 @@ description: >-
 
 Pars du point de départ de `L_PrototypeValley`, teste diagonale, rampe, bordures, clic, Échap, perte de focus et reprise. Un mouvement saccadé sur la rampe demande d’isoler le contact au sol de l’échantillonnage caméra. Rejoue les suites existantes et vérifie le curseur dans un Player au premier plan. Pour un preset de capture, recharge la pose et compare le cadrage avec le même ratio.
 
-Associe `evoria-csharp-engineering` pour la logique et `evoria-testing-debugging` pour reproduire une régression. [Unity Input System](https://docs.unity3d.com/Packages/com.unity.inputsystem@1.19/manual/index.html)
+Pour concevoir une locomotion avec mouvements secondaires, des profils de confort ou des transitions perceptives entre milieux, consulte [Immersion à la première personne](../evoria-advanced-first-person-immersion/SKILL.md). Associe `evoria-csharp-engineering` pour la logique et `evoria-testing-debugging` pour reproduire une régression. [Unity Input System](https://docs.unity3d.com/Packages/com.unity.inputsystem@1.19/manual/index.html)

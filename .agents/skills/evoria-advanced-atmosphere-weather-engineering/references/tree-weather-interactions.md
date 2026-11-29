@@ -1,0 +1,7 @@
+# Réponse des arbres, du feuillage et des racines
+
+Le champ de vent fournit vitesse, direction et rafale en espace-monde. La compétence [écosystème des arbres](../../evoria-advanced-tree-ecosystem-engineering/SKILL.md) gère ancrage, élasticité par branche et feuillage, coloris par espèce et continuité LOD. Envoie une base lente au tronc, une réponse intermédiaire aux branches et un léger mouvement rapide aux feuilles avec des phases compatibles. Le rendu d’ombre utilise la même déformation. Partage les unités et le temps de l’échantillon pour éviter un mouvement d’arbre figé sous une rafale.
+
+La canopée intercepte eau et neige selon porosité, orientation et capacité. Après saturation, l’eau égoutte ou descend le long du tronc vers quelques points d’infiltration. La photographie de détail peut montrer gouttes sur feuilles, toile et mousse. Neige, glace et givre influencent masse et profil du matériau si cette fonction existe. La pluie hors canopée et les gouttes différées sous canopée possèdent des flux distincts.
+
+Compare un arbre remarquable isolé et un groupe dans le sous-bois, des racines exposées et un tronc en pente. Rejoue une rafale puis un changement d’exposition après l’arrêt de pluie. Inspecte silhouette, ombre, dépôts, égouttement et cohérence des stocks avec le sol. Voir [mouillage](dynamic-wetness.md), [neige et glace](snow-ice-accumulation.md) et [phénologie](vegetation-phenology.md).

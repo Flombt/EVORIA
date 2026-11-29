@@ -124,3 +124,83 @@ python "$skill/scripts/check_mass_balance.py" "$skill/assets/templates/fluid-mas
 Pour vérifier les refus, utiliser des copies des exemples. Une rugosité à 1,1 doit être rejetée. Dans le CSV, changer la masse du relevé à `t = 1 s` de 12 à 11,9 kg doit déclencher un échec malgré un bilan final correct.
 
 Les 20 scénarios du futur [Fluid Laboratory](../.agents/skills/evoria-advanced-fluid-engineering/references/validation-benchmarks.md) définissent les essais à réaliser une fois les scènes construites. Leur rendu, leurs performances et leur comportement sous Metal restent à mesurer.
+
+## Compétence d’immersion à la première personne
+
+Vérifications du 29 novembre 2026 sur Windows. Unity `6000.6.2f1`, Input System `1.19.0`, HDRP, Shader Graph et Visual Effect Graph `17.6.0` ont été relevés dans le projet et comparés aux documentations officielles. Le lock ne résout actuellement ni Cinemachine, ni Timeline, ni Recorder. [Guide HDRP de la caméra](../.agents/skills/evoria-advanced-first-person-immersion/references/hdrp-integration.md)
+
+| Vérification | Résultat | Reproduction ou preuve |
+|---|---|---|
+| Format et ressources | Réussi | Valider le dossier avec `quick_validate.py` de `skill-creator`. Les 34 références demandées sont présentes et accessibles depuis `SKILL.md`. Les 30 compétences sont recensées dans l’index et les 262 liens locaux contrôlés se résolvent. |
+| Découverte dans Codex | Réussi | `codex app-server` 0.166.0 et `skills/list` avec `forceReload` retrouvent les deux compétences caméra actives à la racine et depuis `Assets/_Project/`. |
+| Quatre cas de sélection | Réussi | Marche–course avec pas et abri, ligne d’eau, perte de focus de Fondation et séquence photo. La revue précise la propriété de l’état d’immersion à l’œil final et l’ordre entre capture et restitution. |
+| Comparateur de traces | 19 essais réussis | Python 3.14.7. Données de référence, quaternions de signes opposés, dépassements de tolérances, pas divergents et CSV invalide ou désaligné. |
+| Exemples de code | Réussi | C# compilé hors Unity avec .NET SDK 10.0.401, 13 contrôles de conversion FOV, lissage exponentiel, ressort et bornes. HLSL compilé avec DXC du Windows SDK `10.0.26100.0` via un point d’entrée pixel de test `ps_6_0`. |
+| Rig Unity de Fondation | 2 tests EditMode et 5 tests PlayMode réussis | Suites lancées en batch sans rendu avec les périphériques d’entrée virtuels des tests existants, selon la [commande Unity](#reproduire-les-tests-par-ligne-de-commande). XML et journaux locaux dans `Logs/camera-skill-validation/`. |
+
+Pour reproduire le contrôle nominal des traces, utiliser la commande du [rapport d’essai](../.agents/skills/evoria-advanced-first-person-immersion/assets/templates/camera-validation-report.md#comparer-deux-traces) depuis la racine. Sur les exemples fournis, abaisser `--position-m` à `0.001` doit provoquer un échec au repère `walk`, dont les positions diffèrent de `0.002 m`.
+
+Les [32 scénarios du Camera Laboratory](../.agents/skills/evoria-advanced-first-person-immersion/references/validation-benchmarks.md) décrivent les essais des futures scènes. Les contrôles visuels des effets avancés, leur confort en jeu et leurs coûts dans un Player restent à établir lors de leur intégration.
+
+## Compétence des arbres et écosystèmes forestiers
+
+Vérifications du 29 novembre 2026 sur Windows. Projet Unity `6000.6.2f1` avec HDRP, Shader Graph et Visual Effect Graph `17.6.0`. Blender `5.2.1 LTS` a été relevé sur le poste. Les chemins de rendu et d’import correspondent aux références des versions consultées. [Guide HDRP](../.agents/skills/evoria-advanced-tree-ecosystem-engineering/references/tree-hdrp-rendering.md) · [Pipeline Blender](../.agents/skills/evoria-advanced-tree-ecosystem-engineering/references/blender-tree-pipeline.md)
+
+| Vérification | Résultat | Reproduction ou preuve |
+|---|---|---|
+| Format et références | Réussi | `quick_validate.py` de `skill-creator` accepte le dossier. Les 49 références demandées sont accessibles depuis `SKILL.md`, les 24 scénarios sont présents et 31 compétences figurent dans l’index. |
+| Découverte dans Codex | Réussi | `codex app-server` 0.166.0, `skills/list` avec `forceReload`, a renvoyé la compétence arbres et le guide végétation actifs à la racine et depuis `Assets/_Project/`. |
+| Sélection et sources | Réussi | Trois cas de revue indépendante ont couvert un chêne de berge, le chêne-liège avec vent et LOD, et le peuplement d’herbes et fougères. Les sources d’enracinement des deux chênes et du bouleau ont été précisées avec des études de station. |
+| Atlas et script | 20 essais réussis | Python 3.14.7. Contrôles des noms, statuts, références internes, hauteurs et valeurs invalides. L’atlas contient 68 taxons, dont 6 fiches documentées et 62 entrées candidates dans huit groupes. |
+| Éprouvettes Blender | Réussi | En mode arrière-plan, un nœud Curve to Mesh a produit un profil volumique sur un axe de 1 m. Une éprouvette de 1 m a conservé ses dimensions après export et réimport FBX dans Blender. |
+| Exemple HLSL | Réussi | Compilation par DXC du Windows SDK `10.0.26100.0`, avec une entrée vertex de test `vs_6_0` appelant `BendTreeSegment`. |
+| Socle Unity | 2 tests EditMode réussis | Copie temporaire des dossiers `Assets`, `Packages` et `ProjectSettings` issue de `3e5b440`. L’éditeur exact a importé la copie et lancé les tests en batch sans rendu. Journaux et XML dans `Logs/tree-skill-validation/`. |
+
+Pour reproduire le contrôle de l’atlas, utilise la commande et le fichier décrits dans [la fiche de l’atlas](../.agents/skills/evoria-advanced-tree-ecosystem-engineering/references/dendrology-species-atlas.md#ajouter-ou-qualifier-une-fiche). Dans une copie des données, remplacer une citation du profil par un identifiant inconnu doit provoquer un échec. Pour la vérification Unity, extrais les trois dossiers du commit indiqué dans un dossier temporaire et lance la [suite EditMode](#reproduire-les-tests-par-ligne-de-commande) avec le chemin de cette copie.
+
+Le [protocole de Tree Laboratory](../.agents/skills/evoria-advanced-tree-ecosystem-engineering/references/tree-laboratory.md) décrit les scènes et conditions d’essai. Les preuves du premier arbre dans la scène sont consignées dans le [rapport du chêne vétéran](validation/trees/TREE_OAK_HERO_01.md). La qualification sous Metal et les cas des autres essences restent ouverts.
+
+## Compétence atmosphère, astronomie et météo
+
+Vérifications du 29 novembre 2026 sur Windows. Unity `6000.6.2f1` (`770e33f6875c`), HDRP, Shader Graph et Visual Effect Graph `17.6.0`. Les options natives ont été vérifiées dans le cache des packages et la documentation de cette version. Le guide fixe le repère d’astronomie, la responsabilité des données météo et la persistance des états de surface. [Intégration HDRP](../.agents/skills/evoria-advanced-atmosphere-weather-engineering/references/hdrp-integration.md)
+
+| Vérification | Résultat | Reproduction ou preuve |
+|---|---|---|
+| Structure et références | Réussi | `quick_validate.py` de `skill-creator` accepte les métadonnées. Les 69 références du cahier des charges sont accessibles depuis le guide, les 65 cas sont présents et l’index comprend les 32 compétences locales. Les 271 liens locaux contrôlés se résolvent. |
+| Découverte Codex | Réussi | `skills/list` avec `forceReload` détecte la compétence atmosphère et le guide météo opérationnel depuis la racine du dépôt et `Assets/_Project/`. |
+| Sélection et compatibilité des guides | Réussi | Une revue indépendante a traité un lever masqué avec ombres et Lune de jour, une averse du sous-bois au lac et un réglage de transition existante. Elle a conduit à préciser la visée du parcours sous l’eau et le rôle de l’hystérésis dans les changements globaux. |
+| Chronologie de pluie | 12 cas vérifiés | Deux profils acceptés, dont l’averse fournie avec 0,95 mm au sol et une virga avec flux nul au sol. Dix cas invalides rejetés, dont ordre des clés, débit, date, valeur non finie et clé dupliquée. |
+| Profil climatique de vallée | Réussi | Vérification des quatre ancres, des poids de régime normalisés, du raccord annuel et du gradient de −3 °C de 900 à 1500 m. |
+| Projection céleste C# | Réussi | Compilé avec .NET SDK `10.0.401`. Les [six relevés JPL Horizons](../.agents/skills/evoria-advanced-atmosphere-weather-engineering/assets/examples/horizons-horizontal-samples.csv) du Soleil et de la Lune donnent un écart angulaire maximal d’environ 0,0000063° pour une tolérance de 0,001°. Les témoins de transit, points cardinaux, zénith, nadir, latitude polaire et entrées invalides ont passé. |
+| Intégration d’un segment HLSL | Réussi | Compilation statique par DXC du Windows SDK `10.0.26100.0` dans un point d’entrée `cs_6_0` appelant l’intégration et la composition. |
+| Socle Unity EditMode | 2 tests réussis | Copie temporaire de `Assets`, `Packages` et `ProjectSettings` au commit `3e5b440`. Import, compilation et tests `OpensTheStartupSceneWithIntactReferences` et `UsesHdrpAndReproducibleProjectSettings` en batch sans rendu. XML et journal locaux dans `Logs/atmosphere-skill-validation/`. |
+
+Depuis la racine, exécute le témoin liquide avec la bibliothèque standard Python.
+
+```powershell
+$skill = '.agents/skills/evoria-advanced-atmosphere-weather-engineering'
+python "$skill/scripts/validate_weather_scenario.py" "$skill/assets/templates/weather-scenario.json"
+```
+
+Sur une copie du profil, change `expectedGroundRainMm` à 1,5 ou inverse deux clés temporelles pour vérifier les rejets. Pour la projection, utilise la [requête de référence et la méthode](../.agents/skills/evoria-advanced-atmosphere-weather-engineering/references/scientific-validation.md), puis compare les directions de la fonction C# à partir de l’angle horaire calculé pour chaque ligne. Pour le socle, extrais les dossiers du commit indiqué dans un répertoire temporaire puis lance la [suite EditMode](#reproduire-les-tests-par-ligne-de-commande) sur cette copie.
+
+Le futur [Atmosphere Laboratory](../.agents/skills/evoria-advanced-atmosphere-weather-engineering/references/weather-laboratory.md) décrit la scène, les poses, les cas combinés et leurs métriques. Les 65 scénarios graphiques, les captures et les coûts en Player restent à qualifier lors de l’intégration des fonctionnalités.
+
+## Tree Laboratory et chêne vétéran
+
+Vérifications du 29 novembre 2026 sur Windows. Blender `5.2.1 LTS`, Unity `6000.6.2f1` et HDRP `17.6.0`. [Rapport, captures et mesures](validation/trees/TREE_OAK_HERO_01.md) · [Reproduire l’export et le Player](art/trees/PIPELINE.md)
+
+| Contrôle | Résultat |
+|---|---|
+| Source et export | `.blend` éditable rouvert, 17 images empaquetées. Réexport direct exécuté avec le même audit sur les 27 meshes. Zéro triangle dégénéré au seuil de l’audit. |
+| Échelle et géométrie | Chêne à 22,615 m au-dessus du pivot. Étendue de 27,482 × 26,096 m. Comparée aux surfaces latérales, la paroi interne de la cavité est en retrait de 0,528 m au point sondé. |
+| Import et jeu | Quatre LOD, matériaux HDRP/Lit et couleurs de sommets vérifiés. Collisions du tronc, d’une racine apparente et du sol vérifiées par rayons dans le Player. |
+| Régression Fondation | 2 tests EditMode et 5 PlayMode réussis sur le projet final. Résultats locaux dans `.evoria-work/trees/delivery-tests/`. |
+| Capture et coût | Player Windows x64, Ultra et DX12, cible fixe QHD. Onze vues stationnaires, un aller-retour à LOD automatique et 180 mesures par cas de 0 à 100 arbres. |
+| État | `Visual Review`. Les raccords en macro, la régularité du bois creux et la densité du feuillage lointain demandent une revue artistique avant la série. |
+
+## Vérification de la publication du laboratoire d’arbres
+
+Le 29 novembre 2026 sous Windows, l’import et la compilation ont réussi dans une copie des dossiers `Assets`, `Packages` et `ProjectSettings` avec Unity `6000.6.2f1` et HDRP `17.6.0`. Les 3 tests EditMode et les 5 tests PlayMode ont réussi en batch sans rendu. Le test de placement vérifie le hêtre dans une scène de prévisualisation vide, y compris ses matériaux, ses quatre LOD et sa collision. [Commande de test](#reproduire-les-tests-par-ligne-de-commande)
+
+Le menu d’import du hêtre a régénéré son prefab avec une enveloppe LOD de 32,872 m. Les journaux et les XML des deux suites sont dans le dossier `Logs` de la copie de validation. [Reproduire l’import](art/trees/BEECH_PIPELINE.md#placer-dans-unity) · [Audit du prefab](validation/trees/beech/import.txt)

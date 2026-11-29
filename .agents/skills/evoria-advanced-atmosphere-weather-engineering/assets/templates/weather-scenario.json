@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "caseId": "VALLEY-LIQUID-SHOWER",
+  "seed": 1729,
+  "startUtc": "2026-09-22T12:00:00Z",
+  "site": {
+    "latitudeDeg": 45.4,
+    "longitudeDeg": 6.7,
+    "altitudeM": 900.0
+  },
+  "weatherStepSeconds": 1.0,
+  "camera": {
+    "positionM": [0.0, 1.65, -12.0],
+    "yawDeg": 90.0,
+    "pitchDeg": 3.0,
+    "verticalFovDeg": 55.0
+  },
+  "keyframes": [
+    {
+      "timeSeconds": 0,
+      "airTemperatureC": 14.0,
+      "relativeHumidityPct": 74.0,
+      "cloudCover01": 0.2,
+      "windMps": [2.0, 0.0, 0.5],
+      "rainAloftMmPerHour": 0.0,
+      "rainAtGroundMmPerHour": 0.0
+    },
+    {
+      "timeSeconds": 60,
+      "airTemperatureC": 13.8,
+      "relativeHumidityPct": 82.0,
+      "cloudCover01": 0.55,
+      "windMps": [3.5, 0.0, 1.0],
+      "rainAloftMmPerHour": 6.0,
+      "rainAtGroundMmPerHour": 0.0
+    },
+    {
+      "timeSeconds": 180,
+      "airTemperatureC": 12.0,
+      "relativeHumidityPct": 96.0,
+      "cloudCover01": 0.82,
+      "windMps": [5.0, 0.0, 1.5],
+      "rainAloftMmPerHour": 14.0,
+      "rainAtGroundMmPerHour": 12.0
+    },
+    {
+      "timeSeconds": 420,
+      "airTemperatureC": 12.1,
+      "relativeHumidityPct": 97.0,
+      "cloudCover01": 0.7,
+      "windMps": [4.0, 0.0, 1.2],
+      "rainAloftMmPerHour": 8.0,
+      "rainAtGroundMmPerHour": 6.0
+    },
+    {
+      "timeSeconds": 600,
+      "airTemperatureC": 12.6,
+      "relativeHumidityPct": 88.0,
+      "cloudCover01": 0.28,
+      "windMps": [2.5, 0.0, 0.6],
+      "rainAloftMmPerHour": 0.0,
+      "rainAtGroundMmPerHour": 0.0
+    }
+  ],
+  "expectedGroundRainMm": 0.95
+}

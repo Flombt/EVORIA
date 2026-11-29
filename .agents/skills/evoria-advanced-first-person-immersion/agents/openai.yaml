@@ -1,0 +1,4 @@
+interface:
+  display_name: "Immersion et caméra subjective Evoria"
+  short_description: "Locomotion, regard et confort à la première personne"
+  default_prompt: "Utilise $evoria-advanced-first-person-immersion pour concevoir et vérifier la perception du joueur dans ce parcours Evoria."

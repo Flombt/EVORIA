@@ -1,0 +1,33 @@
+{
+  "source": "TREE_OAK_HERO_01.blend",
+  "size": 1024,
+  "uv_coverage": 0.20664310455322266,
+  "relief_range_m": [
+    -0.02325240895152092,
+    0.02515222318470478
+  ],
+  "high_faces": 213678,
+  "receiver_faces": 24627,
+  "maps": {
+    "Normal": {
+      "file": "T_Oak_CollarBake_Normal.png",
+      "min": 0.0006348951137624681,
+      "max": 1.0000100135803223
+    },
+    "AO": {
+      "file": "T_Oak_CollarBake_AO.png",
+      "min": 0.0,
+      "max": 1.0
+    },
+    "Height": {
+      "file": "T_Oak_CollarBake_Height.png",
+      "min": 0.2831900417804718,
+      "max": 0.7156987190246582
+    },
+    "Curvature": {
+      "file": "T_Oak_CollarBake_Curvature.png",
+      "min": 0.0,
+      "max": 1.0
+    }
+  }
+}

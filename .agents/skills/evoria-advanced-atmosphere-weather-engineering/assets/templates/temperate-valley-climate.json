@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "profileId": "TemperateMountainValley",
+  "basis": "art-directed-laboratory-example",
+  "site": {
+    "latitudeDeg": 45.4,
+    "longitudeDeg": 6.7,
+    "referenceAltitudeM": 900.0
+  },
+  "temperatureLapseCPerKm": -5.0,
+  "airThermalResponseHours": 3.0,
+  "groundThermalResponseHours": 12.0,
+  "weatherRegimeMedianHours": {
+    "clear": 14.0,
+    "front": 9.0,
+    "convective": 2.5,
+    "fog": 3.0
+  },
+  "seasonalAnchors": [
+    {
+      "month": 1,
+      "dayOfMonth": 15,
+      "meanAirTemperatureC": -2.0,
+      "diurnalHalfRangeC": 4.0,
+      "meanStationPressureHpa": 910.0,
+      "fairWeatherRelativeHumidityPct": 78.0,
+      "surfaceWindMps": [1.2, 0.0, 0.8],
+      "cloudLayerWindMps": [7.0, 0.0, 2.0],
+      "wetRegimeGroundWaterEquivalentMmPerHour": 2.0,
+      "regimeWeights": { "clear": 0.40, "front": 0.45, "convective": 0.02, "fog": 0.13 }
+    },
+    {
+      "month": 4,
+      "dayOfMonth": 15,
+      "meanAirTemperatureC": 7.0,
+      "diurnalHalfRangeC": 5.0,
+      "meanStationPressureHpa": 909.0,
+      "fairWeatherRelativeHumidityPct": 73.0,
+      "surfaceWindMps": [1.5, 0.0, 1.2],
+      "cloudLayerWindMps": [8.0, 0.0, 1.5],
+      "wetRegimeGroundWaterEquivalentMmPerHour": 3.0,
+      "regimeWeights": { "clear": 0.42, "front": 0.38, "convective": 0.06, "fog": 0.14 }
+    },
+    {
+      "month": 7,
+      "dayOfMonth": 15,
+      "meanAirTemperatureC": 17.0,
+      "diurnalHalfRangeC": 7.0,
+      "meanStationPressureHpa": 913.0,
+      "fairWeatherRelativeHumidityPct": 66.0,
+      "surfaceWindMps": [1.8, 0.0, 1.3],
+      "cloudLayerWindMps": [5.0, 0.0, 3.0],
+      "wetRegimeGroundWaterEquivalentMmPerHour": 4.0,
+      "regimeWeights": { "clear": 0.62, "front": 0.20, "convective": 0.15, "fog": 0.03 }
+    },
+    {
+      "month": 10,
+      "dayOfMonth": 15,
+      "meanAirTemperatureC": 8.0,
+      "diurnalHalfRangeC": 5.0,
+      "meanStationPressureHpa": 911.0,
+      "fairWeatherRelativeHumidityPct": 79.0,
+      "surfaceWindMps": [1.1, 0.0, 0.6],
+      "cloudLayerWindMps": [6.0, 0.0, 1.5],
+      "wetRegimeGroundWaterEquivalentMmPerHour": 3.0,
+      "regimeWeights": { "clear": 0.40, "front": 0.38, "convective": 0.05, "fog": 0.17 }
+    }
+  ]
+}

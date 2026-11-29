@@ -1,0 +1,26 @@
+{
+  "blender": "5.2.1 LTS",
+  "scenes": [
+    "Fagus Botanical Studies",
+    "Fagus Reproductive Structures",
+    "Fagus Shoot Studies",
+    "Tree Beech Hero 01"
+  ],
+  "packed_images": 37,
+  "missing_packed_images": [],
+  "hero_sculpt_triangles_viewport": 1719632,
+  "sculpt_modifiers": [
+    "SUBSURF",
+    "DISPLACE"
+  ],
+  "root_station_modules": [
+    "main",
+    "shallow",
+    "slope",
+    "erosion",
+    "rock"
+  ],
+  "cavity_depth_from_nominal_front_m": 0.624,
+  "botanical_marked_assets": 22,
+  "wind_bones": 53
+}

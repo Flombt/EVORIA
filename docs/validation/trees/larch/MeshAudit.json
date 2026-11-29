@@ -1,0 +1,228 @@
+{
+  "Larch_Wood_LOD0": {
+    "vertices": 190837,
+    "triangles": 377834,
+    "uv": [
+      "SurfaceUV"
+    ],
+    "wind": "Wind",
+    "materials": [
+      "Bark",
+      "Shoot",
+      "Cone"
+    ],
+    "joints": 184
+  },
+  "Larch_Twigs_0_LOD0": {
+    "vertices": 135388,
+    "triangles": 212620,
+    "uv": [
+      "SurfaceUV"
+    ],
+    "wind": "Wind",
+    "materials": [
+      "Bark",
+      "Shoot",
+      "Cone"
+    ],
+    "joints": 92
+  },
+  "Larch_Twigs_1_LOD0": {
+    "vertices": 132596,
+    "triangles": 208780,
+    "uv": [
+      "SurfaceUV"
+    ],
+    "wind": "Wind",
+    "materials": [
+      "Bark",
+      "Shoot",
+      "Cone"
+    ],
+    "joints": 90
+  },
+  "Larch_Sprays_LOD0": {
+    "vertices": 159276,
+    "triangles": 106184,
+    "uv": [
+      "SurfaceUV"
+    ],
+    "wind": "Wind",
+    "materials": [
+      "Needles"
+    ],
+    "joints": 182
+  },
+  "Larch_Needles_0_LOD0": {
+    "vertices": 182608,
+    "triangles": 319564,
+    "uv": [
+      "SurfaceUV"
+    ],
+    "wind": "Wind",
+    "materials": [
+      "Needles"
+    ],
+    "joints": 10
+  },
+  "Larch_Needles_1_LOD0": {
+    "vertices": 175392,
+    "triangles": 306936,
+    "uv": [
+      "SurfaceUV"
+    ],
+    "wind": "Wind",
+    "materials": [
+      "Needles"
+    ],
+    "joints": 10
+  },
+  "Larch_Needles_2_LOD0": {
+    "vertices": 176768,
+    "triangles": 309344,
+    "uv": [
+      "SurfaceUV"
+    ],
+    "wind": "Wind",
+    "materials": [
+      "Needles"
+    ],
+    "joints": 10
+  },
+  "Larch_Needles_3_LOD0": {
+    "vertices": 171296,
+    "triangles": 299768,
+    "uv": [
+      "SurfaceUV"
+    ],
+    "wind": "Wind",
+    "materials": [
+      "Needles"
+    ],
+    "joints": 10
+  },
+  "Larch_Wood_LOD1": {
+    "vertices": 219009,
+    "triangles": 360044,
+    "uv": [
+      "SurfaceUV"
+    ],
+    "wind": "Wind",
+    "materials": [
+      "Bark",
+      "Shoot",
+      "Cone"
+    ],
+    "joints": 184
+  },
+  "Larch_Sprays_LOD1": {
+    "vertices": 161316,
+    "triangles": 107544,
+    "uv": [
+      "SurfaceUV"
+    ],
+    "wind": "Wind",
+    "materials": [
+      "Needles"
+    ],
+    "joints": 182
+  },
+  "Larch_Wood_LOD2": {
+    "vertices": 50954,
+    "triangles": 91354,
+    "uv": [
+      "SurfaceUV"
+    ],
+    "wind": "Wind",
+    "materials": [
+      "Bark",
+      "Shoot",
+      "Cone"
+    ],
+    "joints": 184
+  },
+  "Larch_Sprays_LOD2": {
+    "vertices": 67218,
+    "triangles": 44812,
+    "uv": [
+      "SurfaceUV"
+    ],
+    "wind": "Wind",
+    "materials": [
+      "Needles"
+    ],
+    "joints": 182
+  },
+  "Larch_Microhabitat": {
+    "vertices": 2256,
+    "triangles": 1880,
+    "uv": [
+      "SurfaceUV"
+    ],
+    "wind": "Wind",
+    "materials": [
+      "Habitat"
+    ],
+    "joints": 0
+  },
+  "Larch_Cone_Persistent": {
+    "vertices": 830,
+    "triangles": 1080,
+    "uv": [
+      "SurfaceUV"
+    ],
+    "wind": "Wind",
+    "materials": [
+      "Cone"
+    ],
+    "joints": 0
+  },
+  "Larch_Cone_Immature": {
+    "vertices": 830,
+    "triangles": 1080,
+    "uv": [
+      "SurfaceUV"
+    ],
+    "wind": "Wind",
+    "materials": [
+      "SpringCone"
+    ],
+    "joints": 0
+  },
+  "Larch_Cone_Fallen": {
+    "vertices": 830,
+    "triangles": 1080,
+    "uv": [
+      "SurfaceUV"
+    ],
+    "wind": "Wind",
+    "materials": [
+      "Cone"
+    ],
+    "joints": 0
+  },
+  "Larch_Duff_Cluster": {
+    "vertices": 7854,
+    "triangles": 12852,
+    "uv": [
+      "SurfaceUV"
+    ],
+    "wind": "Wind",
+    "materials": [
+      "Cone"
+    ],
+    "joints": 0
+  },
+  "Larch_Fallen_Twig": {
+    "vertices": 292,
+    "triangles": 564,
+    "uv": [
+      "SurfaceUV"
+    ],
+    "wind": "Wind",
+    "materials": [
+      "Shoot"
+    ],
+    "joints": 0
+  }
+}

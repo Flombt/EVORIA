@@ -1,0 +1,146 @@
+{
+  "diameter_at_1_3_m": 0.95,
+  "branch_counts": {
+    "primary": 8,
+    "2": 90,
+    "3": 833,
+    "4": 4170
+  },
+  "laminae": 38582,
+  "shoots_by_scaffold": {
+    "Leader": 576,
+    "SouthShelf": 360,
+    "EastFan": 374,
+    "NorthFan": 504,
+    "WestCrown": 470,
+    "RearRise": 596,
+    "OpenFork": 318,
+    "UpperWest": 446,
+    "UpperSouth": 526
+  },
+  "root_stations": {
+    "Flat": [
+      {
+        "axis": "Root_Ravine",
+        "terminal_top_below_ground_m": -0.305,
+        "maximum_top_above_ground_m": 0.673
+      },
+      {
+        "axis": "Root_SouthToe",
+        "terminal_top_below_ground_m": -0.208,
+        "maximum_top_above_ground_m": 0.424
+      },
+      {
+        "axis": "Root_EastToe",
+        "terminal_top_below_ground_m": -0.29,
+        "maximum_top_above_ground_m": 0.526
+      },
+      {
+        "axis": "Root_BackToe",
+        "terminal_top_below_ground_m": -0.206,
+        "maximum_top_above_ground_m": 0.422
+      },
+      {
+        "axis": "Root_WestToe",
+        "terminal_top_below_ground_m": -0.212,
+        "maximum_top_above_ground_m": 0.466
+      },
+      {
+        "axis": "Root_RavineFork",
+        "terminal_top_below_ground_m": -0.161,
+        "maximum_top_above_ground_m": 0.141
+      },
+      {
+        "axis": "Root_BuriedNorth",
+        "terminal_top_below_ground_m": -0.328,
+        "maximum_top_above_ground_m": 0.099
+      }
+    ],
+    "Slope": [
+      {
+        "axis": "Root_Ravine",
+        "terminal_top_below_ground_m": -0.305,
+        "maximum_top_above_ground_m": 0.713
+      },
+      {
+        "axis": "Root_SouthToe",
+        "terminal_top_below_ground_m": -0.208,
+        "maximum_top_above_ground_m": 0.455
+      },
+      {
+        "axis": "Root_EastToe",
+        "terminal_top_below_ground_m": -0.29,
+        "maximum_top_above_ground_m": 0.51
+      },
+      {
+        "axis": "Root_BackToe",
+        "terminal_top_below_ground_m": -0.206,
+        "maximum_top_above_ground_m": 0.374
+      },
+      {
+        "axis": "Root_WestToe",
+        "terminal_top_below_ground_m": -0.212,
+        "maximum_top_above_ground_m": 0.481
+      },
+      {
+        "axis": "Root_RavineFork",
+        "terminal_top_below_ground_m": -0.161,
+        "maximum_top_above_ground_m": 0.165
+      },
+      {
+        "axis": "Root_BuriedNorth",
+        "terminal_top_below_ground_m": -0.328,
+        "maximum_top_above_ground_m": 0.053
+      }
+    ],
+    "Scree": [
+      {
+        "axis": "Root_Ravine",
+        "terminal_top_below_ground_m": -0.305,
+        "maximum_top_above_ground_m": 0.669
+      },
+      {
+        "axis": "Root_SouthToe",
+        "terminal_top_below_ground_m": -0.208,
+        "maximum_top_above_ground_m": 0.444
+      },
+      {
+        "axis": "Root_EastToe",
+        "terminal_top_below_ground_m": -0.29,
+        "maximum_top_above_ground_m": 0.555
+      },
+      {
+        "axis": "Root_BackToe",
+        "terminal_top_below_ground_m": -0.206,
+        "maximum_top_above_ground_m": 0.406
+      },
+      {
+        "axis": "Root_WestToe",
+        "terminal_top_below_ground_m": -0.212,
+        "maximum_top_above_ground_m": 0.438
+      },
+      {
+        "axis": "Root_RavineFork",
+        "terminal_top_below_ground_m": -0.161,
+        "maximum_top_above_ground_m": 0.148
+      },
+      {
+        "axis": "Root_BuriedNorth",
+        "terminal_top_below_ground_m": -0.328,
+        "maximum_top_above_ground_m": 0.059
+      }
+    ]
+  },
+  "leaf_anchor": {
+    "blender_m": [
+      -3.755425214767456,
+      -2.2736871242523193,
+      9.574249267578125
+    ],
+    "view_from": [
+      0.0,
+      0.8498871922492981,
+      0.5269647240638733
+    ]
+  }
+}

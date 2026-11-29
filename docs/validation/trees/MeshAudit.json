@@ -1,0 +1,140 @@
+{
+  "blade_count": 18718,
+  "meshes": {
+    "Oak_Blade_NorthEast_01_LOD0": {
+      "triangles": 88788,
+      "vertices": 73990,
+      "degenerates": 0
+    },
+    "Oak_Blade_NorthWest_01_LOD0": {
+      "triangles": 63084,
+      "vertices": 52570,
+      "degenerates": 0
+    },
+    "Oak_Blade_SouthEast_01_LOD0": {
+      "triangles": 167412,
+      "vertices": 139510,
+      "degenerates": 0
+    },
+    "Oak_Blade_SouthWest_01_LOD0": {
+      "triangles": 228186,
+      "vertices": 190155,
+      "degenerates": 0
+    },
+    "Oak_Blade_SouthWest_02_LOD0": {
+      "triangles": 228102,
+      "vertices": 190085,
+      "degenerates": 0
+    },
+    "Oak_Blade_SouthWest_03_LOD0": {
+      "triangles": 10584,
+      "vertices": 8820,
+      "degenerates": 0
+    },
+    "Oak_Spray_LOD0": {
+      "triangles": 52928,
+      "vertices": 105856,
+      "degenerates": 0
+    },
+    "Oak_FusedWood_LOD0": {
+      "triangles": 207797,
+      "vertices": 104157,
+      "degenerates": 0
+    },
+    "Oak_Branchlets_01_LOD0": {
+      "triangles": 215606,
+      "vertices": 118011,
+      "degenerates": 0
+    },
+    "Oak_Branchlets_02_LOD0": {
+      "triangles": 202296,
+      "vertices": 118006,
+      "degenerates": 0
+    },
+    "Oak_Branchlets_03_LOD0": {
+      "triangles": 139464,
+      "vertices": 81354,
+      "degenerates": 0
+    },
+    "Oak_Spray_LOD1": {
+      "triangles": 44530,
+      "vertices": 89060,
+      "degenerates": 0
+    },
+    "Oak_FusedWood_LOD1": {
+      "triangles": 111547,
+      "vertices": 56032,
+      "degenerates": 0
+    },
+    "Oak_Branchlets_01_LOD1": {
+      "triangles": 45980,
+      "vertices": 24886,
+      "degenerates": 0
+    },
+    "Oak_Spray_LOD2": {
+      "triangles": 18734,
+      "vertices": 37468,
+      "degenerates": 0
+    },
+    "Oak_FusedWood_LOD2": {
+      "triangles": 40157,
+      "vertices": 20337,
+      "degenerates": 0
+    },
+    "Oak_Branchlets_01_LOD2": {
+      "triangles": 21818,
+      "vertices": 11689,
+      "degenerates": 0
+    },
+    "Oak_Spray_LOD3": {
+      "triangles": 8376,
+      "vertices": 16752,
+      "degenerates": 0
+    },
+    "Oak_FusedWood_LOD3": {
+      "triangles": 14659,
+      "vertices": 7588,
+      "degenerates": 0
+    },
+    "Oak_Branchlets_01_LOD3": {
+      "triangles": 7488,
+      "vertices": 4100,
+      "degenerates": 0
+    },
+    "Oak_Bryophytes": {
+      "triangles": 45885,
+      "vertices": 75902,
+      "degenerates": 0
+    },
+    "Oak_LichenThalli": {
+      "triangles": 3689,
+      "vertices": 4261,
+      "degenerates": 0
+    },
+    "Oak_BracketFungi": {
+      "triangles": 5510,
+      "vertices": 3000,
+      "degenerates": 0
+    },
+    "COL_Oak_Wood": {
+      "triangles": 1384,
+      "vertices": 710,
+      "degenerates": 0
+    },
+    "TreeLaboratory_Ground": {
+      "triangles": 76832,
+      "vertices": 38809,
+      "degenerates": 0
+    },
+    "Oak_LeafLitter": {
+      "triangles": 24480,
+      "vertices": 20196,
+      "degenerates": 0
+    },
+    "UnitReference_1m": {
+      "triangles": 12,
+      "vertices": 8,
+      "degenerates": 0
+    }
+  }
+}

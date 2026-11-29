@@ -1,0 +1,6 @@
+Unity 6000.6.2f1 | Windows 11  (10.0.26300)
+Direct3D12 | NVIDIA GeForce RTX 5070 Ti Laptop GPU | 11944 MiB VRAM
+Intel(R) Core(TM) Ultra 7 255HX | 32168 MiB RAM
+Ultra | 2560x1440 | TAA | LOD bias 1
+Timing manager True | warmup 56 | measured 120
+Offscreen HDRP request, VSync and dynamic resolution off. One-pixel GPU readback per measured frame.

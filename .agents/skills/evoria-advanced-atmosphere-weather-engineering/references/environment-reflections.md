@@ -1,0 +1,7 @@
+# Reflets du ciel et des événements
+
+Vérifie la hiérarchie de réflexion effective par matériau et caméra. Les Screen Space Reflections exploitent ce que la caméra connaît. Les probes planaires donnent un regard cohérent pour une grande surface plane si la passe inclut la couche céleste. Les probes cubiques et le ciel fournissent des replis utiles. Sur les feuilles humides, neige glacée et rochers mouillés, contrôle rugosité et poids avant de remonter globalement l’intensité. [Unity HDRP 17.6, probes de réflexion](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.6/manual/reflection-probes.html)
+
+Sur l’eau, aligne le reflet lunaire ou solaire sur la direction et le disque en vue, à travers les normales et l’énergie de la surface. Une eau calme maintient un reflet très localisé. Les vagues l’élargissent et le fragmentent. Interroge le système du [fluide](../../evoria-advanced-fluid-engineering/SKILL.md) pour l’échelle de rugosité et l’origine des normales. Pour une aurore ou un éclair, teste l’inclusion de la couche dans la passe au lieu de modifier seulement le matériau de l’eau.
+
+Dissocie mise à jour de la géométrie du disque, rafraîchissement de l’environnement et capture des probes. Mets un seuil angulaire ou de changement d’état, un plafond de cadence et une stratégie de fondu si le repli devient visible. Une réflexion miroir à observer pendant un court flash peut justifier une passe dédiée. Mesure retard et coût en Player. Teste trajet longitudinal de la caméra, source hors champ, nuit, vent et transition nuageuse.

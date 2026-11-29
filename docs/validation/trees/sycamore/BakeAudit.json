@@ -1,0 +1,39 @@
+{
+  "source": "final-review.blend",
+  "size": 1024,
+  "uv_coverage": 0.25350379943847656,
+  "relief_range_m": [
+    -0.02986237220466137,
+    0.019320569932460785
+  ],
+  "height_span_m": 0.04,
+  "sample_area_m2": 14.772413382463128,
+  "mean_texels_per_m": 134.14252191782361,
+  "cage_extrusion_m": 0.045,
+  "max_ray_distance_m": 0.115,
+  "margin_px": 12,
+  "high_faces": 77556,
+  "receiver_faces": 16704,
+  "maps": {
+    "Normal": {
+      "file": "T_Sycamore_CollarBake_Normal.png",
+      "min": 0.19682233035564423,
+      "max": 1.0000100135803223
+    },
+    "AO": {
+      "file": "T_Sycamore_CollarBake_AO.png",
+      "min": 0.1111111119389534,
+      "max": 1.0
+    },
+    "Height": {
+      "file": "T_Sycamore_CollarBake_Height.png",
+      "min": 0.00560477701947093,
+      "max": 0.9123091101646423
+    },
+    "Curvature": {
+      "file": "T_Sycamore_CollarBake_Curvature.png",
+      "min": 0.0,
+      "max": 1.0
+    }
+  }
+}

@@ -1,0 +1,17 @@
+Unity 6000.6.2f1 | Windows 11  (10.0.26300)
+Direct3D12 | NVIDIA GeForce RTX 5070 Ti Laptop GPU | 11944 MiB VRAM
+Intel(R) Core(TM) Ultra 7 255HX | 32168 MiB RAM
+Quality=Ultra | HDRP target=2560x1440
+FrameTimingManager enabled=True | Warmup=100 | Frames=180
+TAA, fixed camera, offscreen HDRP render, VSync off, no dynamic resolution. A one-pixel readback synchronizes each timed request.
+01-daylight: (30.000, 8.700, -34.000) / (357.73, 318.58, 0.00) / HFOV 55 / Daylight / forced LOD 0
+02-roots: (-4.550, 1.650, -4.200) / (14.61, 47.32, 0.00) / HFOV 49 / Daylight / forced LOD -1
+03-hollow: (0.900, 1.580, -3.180) / (7.57, 336.74, 0.00) / HFOV 48 / Overcast / forced LOD -1
+04-backlight: (2.700, 1.650, -7.100) / (316.47, 314.42, 0.00) / HFOV 75 / Backlight / forced LOD -1
+05-dawn: (30.000, 8.700, -34.000) / (357.73, 318.58, 0.00) / HFOV 55 / Dawn / forced LOD 1
+06-wet: (-4.550, 1.650, -4.200) / (14.61, 47.32, 0.00) / HFOV 49 / WetSurfaces / forced LOD -1
+07-night: (21.000, 6.500, -31.000) / (353.90, 325.89, 0.00) / HFOV 65 / Night / forced LOD -1
+08-lod0: (11.000, 9.000, -43.000) / (357.42, 345.65, 0.00) / HFOV 54 / Daylight / forced LOD 0
+09-lod1: (11.000, 9.000, -43.000) / (357.42, 345.65, 0.00) / HFOV 54 / Daylight / forced LOD 1
+10-lod2: (11.000, 9.000, -43.000) / (357.42, 345.65, 0.00) / HFOV 54 / Daylight / forced LOD 2
+11-lod3: (11.000, 9.000, -43.000) / (357.42, 345.65, 0.00) / HFOV 54 / Daylight / forced LOD 3
