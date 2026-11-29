@@ -1,0 +1,45 @@
+{
+  "id": "sequoiadendron_giganteum",
+  "position": 13,
+  "scientific": "Sequoiadendron giganteum",
+  "common": "Séquoia géant",
+  "asset_id": "TREE_GIANT_SEQUOIA_HERO_01",
+  "biome": "Forêt montagnarde de Sierra Nevada, grands bosquets; biome spécifique",
+  "dimensions": "65 m, diamètre à hauteur de poitrine 5 m, couronne 23 m; grand adulte, dimensions artistiques non record",
+  "dimensions_scope": "Cible artistique du cahier Evoria",
+  "anatomy": {
+    "architecture": "Tronc monumental largement évasé à la base, axe dominant, couronne haute irrégulière, branches très grandes à plusieurs dizaines de mètres. Préserver sensation d'échelle humaine; éviter de reproduire Sequoia sempervirens.",
+    "roots": "Racines principalement peu profondes et très étendues; collet monumental, ramifications horizontales suggérées, relief exposé local seulement; ne pas inventer pivot géant proportionnel à la hauteur.",
+    "bark_and_wood": "Écorce très épaisse, fibreuse, rouge-brun, sillons verticaux profonds; relief géométrique massif puis fibres en textures fines. Cicatrice de feu optionnelle crédible et séparée, bois intérieur différent.",
+    "foliage": "Petites feuilles écailleuses ou en alène disposées en spirale, appliquées aux rameaux; modéliser groupes de pousses 3D avec détails de proximité, pas longues aiguilles plates.",
+    "reproduction": "Cônes ovoïdes ligneux relativement petits par rapport au tronc, écailles organisées, graines et cônes au sol; proportions vérifiées sur référence.",
+    "microhabitats": "Bois mort au pied, lichen et mousse selon humidité, cavité de feu sur variante dédiée, branches tombées volumineuses; éviter de couvrir uniformément l'écorce de mousse.",
+    "weather_and_seasons": "Persistant; neige sur branches, lumière rasante révélant sillons, vent lent de l'axe et plus rapide des rameaux; état de feu historique optionnel, sans simulation d'incendie.",
+    "graphics_pipeline": "Créer les collections SOURCE_GUIDES, HIGH_POLY, GAME_LOD, FOLIAGE_MODULES, ROOT_MODULES, ACCESSORIES, COLLISION, EXPORT et REVIEW, ou adopter la convention existante. Conserver les courbes, Geometry Nodes et profils paramétriques en source. Isoler les objets de baking et les configurations de rendu. La scène de travail ne doit pas exporter les caméras, lumières ni objets de référence.",
+    "materials": "Créer des UV cohérents, orientés selon les structures biologiques. Mesurer la densité de texels sur tronc, racines, feuilles et accessoires ; éviter les étirements aux jonctions. Combiner tuilage orienté et masques uniques lorsque pertinent. Réserver les textures de haute résolution aux zones qui en bénéficient. Commencer par 2K/4K selon usage, et justifier toute texture 8K par une comparaison réelle et son coût VRAM. Prévoir padding des îlots et tests de mipmaps.",
+    "rendering": "Reconstruire les matériaux Unity à partir des textures et des données exportées ; les nodes complexes Blender ne se transfèrent pas automatiquement. Utiliser HDRP Lit, Shader Graph ou un shader ciblé lorsque nécessaire. Pour le feuillage, tester matériau double face, orientation des normales, alpha clipping, transmission et diffusion profile selon capacités réelles de la version. Éviter l'émission artificielle verte et l'usage de transparence alpha blend non nécessaire. Contrôler les silhouettes des feuilles à différents mip levels et contre-jours.",
+    "age_and_variants": "HERO géant; MATURE bosquet; YOUNG conique; FIRE_SCAR ancien; DEAD_SNAG.",
+    "validation": "Vue avec étalon humain 1,7 m; macro écorce à 20 cm et silhouette à 150 m; vérifier échelle sans texture gigantesquement étirée; tester LOD en contre-plongée et ombres à grande hauteur."
+  },
+  "references": [
+    "https://research.fs.usda.gov/feis/species-reviews/seqgig",
+    "https://ucanr.edu/site/forest-research-and-outreach/giant-sequoia-sequoiadendron-giganteum",
+    "https://powo.science.kew.org/",
+    "https://docs.blender.org/manual/en/latest/",
+    "https://docs.unity3d.com/"
+  ],
+  "source": {
+    "path": "EVORIA_Tree_Library/13_sequoia_geant/README.md",
+    "sha256": "3f0b17cafbd4008ea96cf0d5e42d87f01375e94943333bf84a4de634e427d413"
+  },
+  "prompt_traits": {
+    "cycle": "evergreen",
+    "station": "montane Sierra Nevada mixed-conifer grove with dry litter",
+    "crown": "monumental reddish straight trunk flaring at the base, high irregular crown and mighty upper limbs",
+    "roots": "huge shallow lateral systems spreading outward from the basal flare, with limited exposure,gentle transitions into soil",
+    "bark": "thick reddish-brown fibrous bark with deep vertical furrows and resilient stringy ridges",
+    "foliage": "small awl-shaped or scale-like leaves arranged spirally and pressed along fine woody sprays",
+    "reproductive": "small persistent woody ovoid seed cones with organised shield-like scales relative to the huge trunk",
+    "micro": "fragments of fibrous bark and large weathered branches at the base, lichen in small local patches"
+  }
+}

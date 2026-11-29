@@ -1,0 +1,44 @@
+{
+  "id": "olea_europaea",
+  "position": 10,
+  "scientific": "Olea europaea",
+  "common": "Olivier ancien",
+  "asset_id": "TREE_OLIVE_HERO_01",
+  "biome": "Paysage méditerranéen sec, oliveraie ancienne ou forme sauvage distincte",
+  "dimensions": "8 m, diamètre apparent 1,4 m, couronne 11 m; vieux sujet cultivé à port naturel, sans taille récente",
+  "dimensions_scope": "Cible artistique du cahier Evoria",
+  "anatomy": {
+    "architecture": "Tronc court massif, torsions, plusieurs axes et couronne ouverte arrondie; développer une silhouette très asymétrique et des volumes creusés. Ne pas confondre olivier sauvage et cultivar domestique.",
+    "roots": "Racines latérales irrégulières adaptées au substrat, collet noueux et renflements, racines apparentes entre roches sèches, ancrage large sans contreforts tropicaux.",
+    "bark_and_wood": "Écorce gris-brun fissurée, fibres torsadées, grosses cavités à parois épaisses, zones de bois argenté sec, contraste bois vivant et bois dégradé; grandes veines géométriques plutôt qu'un bruit uniforme.",
+    "foliage": "Feuilles opposées étroites lancéolées coriaces, dessus vert grisâtre et dessous argenté, texture de surface fine et réflexion directionnelle non métallique. Petits rameaux très nombreux dans couronne aérée.",
+    "reproduction": "Petites fleurs claires en groupes, olives vertes puis violet-noir selon maturation et variété, pédicelles, fruits au sol; éviter de faire toutes les olives noires sur chaque arbre.",
+    "microhabitats": "Lichens gris et orangés, mousse localisée si conditions humides, cavités et bois ancien, insectes optionnels; sol sec avec feuilles fines et noyaux, sans fougères humides par défaut.",
+    "weather_and_seasons": "Persistant avec renouvellement des feuilles, floraison et fruits selon climat; vent sec, reflets argentés au mouvement, pluie temporaire sur bois et feuilles, stress hydrique sans filtre jaune général.",
+    "graphics_pipeline": "Créer les collections SOURCE_GUIDES, HIGH_POLY, GAME_LOD, FOLIAGE_MODULES, ROOT_MODULES, ACCESSORIES, COLLISION, EXPORT et REVIEW, ou adopter la convention existante. Conserver les courbes, Geometry Nodes et profils paramétriques en source. Isoler les objets de baking et les configurations de rendu. La scène de travail ne doit pas exporter les caméras, lumières ni objets de référence.",
+    "materials": "Créer des UV cohérents, orientés selon les structures biologiques. Mesurer la densité de texels sur tronc, racines, feuilles et accessoires ; éviter les étirements aux jonctions. Combiner tuilage orienté et masques uniques lorsque pertinent. Réserver les textures de haute résolution aux zones qui en bénéficient. Commencer par 2K/4K selon usage, et justifier toute texture 8K par une comparaison réelle et son coût VRAM. Prévoir padding des îlots et tests de mipmaps.",
+    "rendering": "Reconstruire les matériaux Unity à partir des textures et des données exportées ; les nodes complexes Blender ne se transfèrent pas automatiquement. Utiliser HDRP Lit, Shader Graph ou un shader ciblé lorsque nécessaire. Pour le feuillage, tester matériau double face, orientation des normales, alpha clipping, transmission et diffusion profile selon capacités réelles de la version. Éviter l'émission artificielle verte et l'usage de transparence alpha blend non nécessaire. Contrôler les silhouettes des feuilles à différents mip levels et contre-jours.",
+    "age_and_variants": "HERO ancien creux; ADULT naturel; WILD forme sauvage documentée; MULTISTEM; DEAD bois torsadé.",
+    "validation": "Silhouette immédiatement identifiable sans feuillage; inspection de cavité réelle; orientation du grain torsadé; feuille bicolore non métallique; fruits attachés correctement et distribution espacée."
+  },
+  "references": [
+    "https://forest.jrc.ec.europa.eu/en/european-atlas/atlas-download-page/",
+    "https://powo.science.kew.org/",
+    "https://docs.blender.org/manual/en/latest/",
+    "https://docs.unity3d.com/"
+  ],
+  "source": {
+    "path": "EVORIA_Tree_Library/10_olivier_ancien/README.md",
+    "sha256": "2a80c4496941724cab5c6ca12c4ad3f6a2bea8c10c9eed663d57a7748517262e"
+  },
+  "prompt_traits": {
+    "cycle": "mediterranean",
+    "station": "Mediterranean stony soil on a dry sunny hillside",
+    "crown": "short huge twisted split bole with several structural axes and an open rounded crown",
+    "roots": "knotted basal bulges and irregular lateral woody paths that meet and disappear between dry rocks",
+    "bark": "grey-brown fissures with spiralling grain, pale silver weathered deadwood inside an old thick-walled cavity",
+    "foliage": "opposite narrow lanceolate leathery leaves, grey-green above and matte silver on the underside",
+    "reproductive": "small cream flower clusters or a handful of green to dusky purple olives attached by stems",
+    "micro": "local grey and warm lichen patches, small dry leaves and old wood on stony soil"
+  }
+}

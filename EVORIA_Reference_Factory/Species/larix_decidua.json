@@ -1,0 +1,44 @@
+{
+  "id": "larix_decidua",
+  "position": 12,
+  "scientific": "Larix decidua",
+  "common": "Mélèze d'Europe",
+  "asset_id": "TREE_LARCH_HERO_01",
+  "biome": "Forêt montagnarde lumineuse et froide, terrains drainés",
+  "dimensions": "29 m, diamètre 0,75 m, couronne 11 m; adulte de pente",
+  "dimensions_scope": "Cible artistique du cahier Evoria",
+  "anatomy": {
+    "architecture": "Axe droit, couronne conique aérée, branches horizontales à obliques et extrémités parfois pendantes; rameaux courts et longs distincts, silhouette légère même en été.",
+    "roots": "Racines d'ancrage variables selon pente et profondeur, quelques latérales exposées entre pierres et litière d'aiguilles; prévoir variante inclinée avec ancrage asymétrique.",
+    "bark_and_wood": "Écorce adulte brun-gris à crevasses et plaques, intérieur rougeâtre localisé, jeune bois plus lisse; détail des petites protubérances des rameaux courts.",
+    "foliage": "Aiguilles souples fines vert clair en touffes sur rameaux courts, aiguilles isolées sur pousses longues; construire rosettes anatomiques, ne pas utiliser faisceaux de deux du pin.",
+    "reproduction": "Petits cônes ovoïdes dressés ou orientés sur rameaux selon référence, écailles et cônes persistants, bourgeons et structures reproductrices saisonnières.",
+    "microhabitats": "Lichen sur bois et branches, mousse dans zones abritées, aiguilles tombées formant tapis, petits cônes et bois sec.",
+    "weather_and_seasons": "Conifère caduc: printemps nouvelles aiguilles tendres, été vert, automne jaune doré, chute puis couronne nue en hiver; conserver cônes persistants selon référence. Neige révèle branches et silhouette.",
+    "graphics_pipeline": "Créer les collections SOURCE_GUIDES, HIGH_POLY, GAME_LOD, FOLIAGE_MODULES, ROOT_MODULES, ACCESSORIES, COLLISION, EXPORT et REVIEW, ou adopter la convention existante. Conserver les courbes, Geometry Nodes et profils paramétriques en source. Isoler les objets de baking et les configurations de rendu. La scène de travail ne doit pas exporter les caméras, lumières ni objets de référence.",
+    "materials": "Créer des UV cohérents, orientés selon les structures biologiques. Mesurer la densité de texels sur tronc, racines, feuilles et accessoires ; éviter les étirements aux jonctions. Combiner tuilage orienté et masques uniques lorsque pertinent. Réserver les textures de haute résolution aux zones qui en bénéficient. Commencer par 2K/4K selon usage, et justifier toute texture 8K par une comparaison réelle et son coût VRAM. Prévoir padding des îlots et tests de mipmaps.",
+    "rendering": "Reconstruire les matériaux Unity à partir des textures et des données exportées ; les nodes complexes Blender ne se transfèrent pas automatiquement. Utiliser HDRP Lit, Shader Graph ou un shader ciblé lorsque nécessaire. Pour le feuillage, tester matériau double face, orientation des normales, alpha clipping, transmission et diffusion profile selon capacités réelles de la version. Éviter l'émission artificielle verte et l'usage de transparence alpha blend non nécessaire. Contrôler les silhouettes des feuilles à différents mip levels et contre-jours.",
+    "age_and_variants": "HERO adulte; YOUNG conique; SLOPE exposé; AUTUMN état saisonnier; WINTER état sans aiguilles.",
+    "validation": "Touffes sur rameaux courts et aiguilles isolées sur longs; couronne hivernale réellement nue; absence de cônes de pin; vent fin et transition saisonnière sans doublonner tout le modèle."
+  },
+  "references": [
+    "https://forest.jrc.ec.europa.eu/en/european-atlas/atlas-download-page/",
+    "https://powo.science.kew.org/",
+    "https://docs.blender.org/manual/en/latest/",
+    "https://docs.unity3d.com/"
+  ],
+  "source": {
+    "path": "EVORIA_Tree_Library/12_meleze_europe/README.md",
+    "sha256": "985430700cb7666323a9c2de1edb10b832744ccb64d720d2ebb89ffadd14fabd"
+  },
+  "prompt_traits": {
+    "cycle": "larch",
+    "station": "open montane woodland with rocky slopes and needle litter",
+    "crown": "straight axis, airy conical crown with horizontal or oblique branches and fine drooping tips",
+    "roots": "asymmetric anchorage into scree, some woody laterals emerge between stones then bury into the slope",
+    "bark": "grey-brown mature bark with cracks and scaling plates, with reddish exposed inner areas",
+    "foliage": "soft fine needles in many-needle tufts on short shoots and singly along elongating shoots",
+    "reproductive": "small upright oval cones with overlapping woody scales persisting on twigs, or fresh cones in spring",
+    "micro": "patches of branch lichen, dry fallen needles around small cones and sheltered basal moss"
+  }
+}

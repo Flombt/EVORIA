@@ -1,0 +1,16 @@
+# Installed runtimes, local session data and generated outputs
+/.venv/
+/Python/
+/ComfyUI/
+/Models/
+/Cache/
+/Database/
+/Library/
+/Benchmarks/
+/Exports/
+/Rejected/
+/Logs/
+/Reports/*
+!/Reports/VALIDATION.md
+/Real_References/*
+!/Real_References/README.md

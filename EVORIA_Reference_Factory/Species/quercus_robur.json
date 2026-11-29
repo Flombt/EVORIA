@@ -1,0 +1,61 @@
+{
+  "id": "quercus_robur",
+  "position": 1,
+  "scientific": "Quercus robur",
+  "common": "Chêne pédonculé",
+  "asset_id": "TREE_OAK_HERO_01",
+  "biome": "Clairière de forêt tempérée humide",
+  "dimensions": "Environ 22 m de haut et 24–27 m d’envergure. Départ du houppier sur le côté, flèche décentrée et un secteur clair sous une charpentière basse. Diamètre nominal de 2,25 m à 1,3 m. Pied cannelé, une ancienne rupture et un creux basal avec parois de bois, légèrement excentré.",
+  "dimensions_scope": "Individu vétéran documenté par Evoria",
+  "anatomy": {
+    "architecture": {
+      "botany": "Chez un arbre libre, couronne étalée en dôme irrégulier et fortes charpentières basses. Les relevés T47 et T48 montrent des vieux arbres dissymétriques et du bois mort.",
+      "art_direction": "Environ 22 m de haut et 24–27 m d’envergure. Départ du houppier sur le côté, flèche décentrée et un secteur clair sous une charpentière basse."
+    },
+    "roots": {
+      "botany": "T47 illustre des empattements massifs et des axes dénudés dans la litière. L’exposition dépend de l’érosion, de la pente et de la position locale.",
+      "art_direction": "Une racine longe la surface avant de s’enfoncer. Deux fourches se ramifient au sol. Une courte portion est dégagée latéralement dans une dépression peu profonde."
+    },
+    "bark_and_wood": {
+      "botany": "Fissures longitudinales et plaques étroites gris-brun à maturité. Les jeunes pousses sont plus lisses. Les cavités, les ruptures et les colonisations varient d’un sujet à l’autre.",
+      "art_direction": "Diamètre nominal de 2,25 m à 1,3 m. Pied cannelé, une ancienne rupture et un creux basal avec parois de bois, légèrement excentré."
+    },
+    "foliage": {
+      "botany": "Limbe obovale à lobes arrondis, généralement 4–5 paires, oreillettes basales et pétiole de 0 à 1 cm. Nervure médiane marquée et nervures vers les lobes. Feuilles alternes et groupées vers les extrémités des pousses.",
+      "art_direction": "Limbe typique de 8–13 cm, quelques feuilles plus petites sur les pousses et des marges déformées, échancrées ou en début de dessèchement. Face inférieure plus claire."
+    },
+    "reproduction": {
+      "botany": "Gland ovale de l’ordre de 2–2,5 cm, en cupule écailleuse, porté par un pédoncule long.",
+      "art_direction": "Glands en fin d’été. Les éléments de litière peuvent être placés individuellement autour du pied."
+    },
+    "microhabitats": {
+      "botany": "Le relevé T47 documente lichens, champignons corticoles et bois mort. Les creux et replis du collet offrent des supports différents.",
+      "art_direction": "Mousse dans les creux à l’ombre, lichens discontinus sur l’écorce, quelques consoles sur du bois en dégradation. Ancrages réservés à la cavité et aux fourches."
+    }
+  },
+  "references": [
+    "https://www.keele.ac.uk/arboretum/ourtrees/speciesaccounts/pedunculateoak/",
+    "https://observatree.org.uk/media/1772/hotm-apr-2024-oak.pdf",
+    "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/british-trees/a-z-of-british-trees/english-oak/",
+    "https://nsip-documents.planninginspectorate.gov.uk/published-documents/EN010147-000493-EN010147_APP_6.5%20ES%20-%20Appendix%209.15%20Veterans%20Tree%20Survey%20Report.pdf",
+    "https://ati.woodlandtrust.org.uk/tree-search/tree/?treeId=255017",
+    "https://polyhaven.com/a/bark_brown_02",
+    "https://polyhaven.com/a/mud_forest",
+    "https://polyhaven.com/license"
+  ],
+  "source": {
+    "path": "docs/art/trees/TREE_OAK_HERO_01.md",
+    "sha256": "ea3b84441b4605bf367891e99e7767c5094f352fe12d74f87b70056182da5262"
+  },
+  "benchmark_only": true,
+  "prompt_traits": {
+    "cycle": "deciduous",
+    "station": "damp lowland woodland and meadow edge",
+    "crown": "broad irregular domed crown with low spreading heavy scaffold limbs and small gaps",
+    "roots": "massive uneven basal flare with tapering laterals that enter leaf litter, some locally uncovered by erosion",
+    "bark": "grey-brown narrow ridges and deep longitudinal fissures on a mature trunk, with smaller fine plates",
+    "foliage": "alternate obovate leaves with rounded lobes, basal auricles and a very short petiole",
+    "reproductive": "oval acorns attached to long slender stalks, scaly cups at late summer maturity",
+    "micro": "patchy basal moss, discontinuous lichens and occasional deadwood brackets in damp shaded sites"
+  }
+}

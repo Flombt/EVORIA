@@ -1,0 +1,45 @@
+{
+  "id": "ficus_benghalensis",
+  "position": 14,
+  "scientific": "Ficus benghalensis",
+  "common": "Banian indien",
+  "asset_id": "TREE_BANYAN_HERO_01",
+  "biome": "Biomes tropicaux et subtropicaux, grands arbres à couronne étalée",
+  "dimensions": "20 m, couronne 32 m, tronc principal 2 m, emprise variable des piliers; individu mature",
+  "dimensions_scope": "Cible artistique du cahier Evoria",
+  "anatomy": {
+    "architecture": "Couronne très large portée par branches horizontales massives et racines-piliers; distinguer le tronc initial des structures secondaires formées par racines. Conserver des espaces de circulation sous la canopée.",
+    "roots": "Racines aériennes descendantes depuis les branches, fines lorsqu'elles pendent librement, épaississement lorsque certaines atteignent le sol et deviennent piliers; jonctions en haut et au sol, groupes de racines fusionnés optionnels, réseau terrestre ancré. Pas de forêt de cordes uniformes.",
+    "bark_and_wood": "Écorce gris-brun relativement lisse, irrégularités et stries localisées, racines jeunes de couleur différente, piliers adultes avec texture mature, variations d'humidité.",
+    "foliage": "Grandes feuilles alternes simples, coriaces, ovales à elliptiques, marge entière, nervures latérales marquées, surfaces distinctes recto-verso; rameaux attachés et groupes aérés.",
+    "reproduction": "Petites figues globuleuses en paires ou groupes axillaires selon références, fruits verdâtres à rouges à maturité; ne pas ajouter de grosses fleurs externes de figuier générique.",
+    "microhabitats": "Épiphytes et lianes localisées selon humidité, mousse à la base et cavités, nids optionnels, litière de grandes feuilles; latex à blessure seulement et via profil fluide spécifique.",
+    "weather_and_seasons": "Persistant ou renouvellement variable selon contexte; pluie tropicale, gouttes retenues, vent sur grandes feuilles, mouvement des racines pendantes libres mais piliers ancrés stables.",
+    "graphics_pipeline": "Créer les collections SOURCE_GUIDES, HIGH_POLY, GAME_LOD, FOLIAGE_MODULES, ROOT_MODULES, ACCESSORIES, COLLISION, EXPORT et REVIEW, ou adopter la convention existante. Conserver les courbes, Geometry Nodes et profils paramétriques en source. Isoler les objets de baking et les configurations de rendu. La scène de travail ne doit pas exporter les caméras, lumières ni objets de référence.",
+    "materials": "Créer des UV cohérents, orientés selon les structures biologiques. Mesurer la densité de texels sur tronc, racines, feuilles et accessoires ; éviter les étirements aux jonctions. Combiner tuilage orienté et masques uniques lorsque pertinent. Réserver les textures de haute résolution aux zones qui en bénéficient. Commencer par 2K/4K selon usage, et justifier toute texture 8K par une comparaison réelle et son coût VRAM. Prévoir padding des îlots et tests de mipmaps.",
+    "rendering": "Reconstruire les matériaux Unity à partir des textures et des données exportées ; les nodes complexes Blender ne se transfèrent pas automatiquement. Utiliser HDRP Lit, Shader Graph ou un shader ciblé lorsque nécessaire. Pour le feuillage, tester matériau double face, orientation des normales, alpha clipping, transmission et diffusion profile selon capacités réelles de la version. Éviter l'émission artificielle verte et l'usage de transparence alpha blend non nécessaire. Contrôler les silhouettes des feuilles à différents mip levels et contre-jours.",
+    "age_and_variants": "HERO mature multi-piliers; YOUNG peu de racines aériennes; AERIAL racines en cours de descente; GROVE large emprise; STORM branche endommagée.",
+    "validation": "Chaque pilier doit être relié à une branche et au terrain; racines libres non collées au sol; cheminement sous la couronne et colliders; feuilles entières non lobées; coût de la couronne mesuré séparément."
+  },
+  "references": [
+    "https://powo.science.kew.org/taxon/852482-1",
+    "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A852482-1/general-information",
+    "https://powo.science.kew.org/",
+    "https://docs.blender.org/manual/en/latest/",
+    "https://docs.unity3d.com/"
+  ],
+  "source": {
+    "path": "EVORIA_Tree_Library/14_banian/README.md",
+    "sha256": "e5c8d26ec7fe598f421121c2711ee23858fa4c8025e45c43610d0d4688b0568d"
+  },
+  "prompt_traits": {
+    "cycle": "monsoon",
+    "station": "Indian tropical or subtropical woodland clearing with deep shade",
+    "crown": "broad low-spreading crown of massive horizontal axes supported by irregular prop columns",
+    "roots": "thin freely hanging aerial roots and thicker woody roots becoming load-bearing columns only where anchored, with visible branch-to-root or soil junctions",
+    "bark": "fairly smooth grey-brown bark with local ripples and streaking, younger aerial columns differ from mature trunks",
+    "foliage": "large alternate oval leathery leaves with entire margins and strong paired secondary veins",
+    "reproductive": "small green-to-red round figs in leaf axils, real-sized pairs attached closely to the twigs",
+    "micro": "local epiphytes and leaf litter, moss only in damp sheltered niches, occasional small aerial-root crevices"
+  }
+}

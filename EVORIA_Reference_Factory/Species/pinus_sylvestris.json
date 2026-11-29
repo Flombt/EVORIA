@@ -1,0 +1,44 @@
+{
+  "id": "pinus_sylvestris",
+  "position": 4,
+  "scientific": "Pinus sylvestris",
+  "common": "Pin sylvestre",
+  "asset_id": "TREE_SCOTS_PINE_HERO_01",
+  "biome": "Hauteurs rocheuses, sols drainés, forêt tempérée à boréale",
+  "dimensions": "24 m, diamètre 0,75 m, couronne 11 m; adulte mature exposé",
+  "dimensions_scope": "Cible artistique du cahier Evoria",
+  "anatomy": {
+    "architecture": "Axe élancé, tronc inférieur dégagé, couronne irrégulière plus haute et ouverte sur individu mature; étagement plus marqué chez les jeunes. Branches anciennes mortes sous la couronne, sans silhouette de sapin symétrique.",
+    "roots": "Ancrage variable selon sol; axes profonds si possible, latéraux sur terrain rocheux, deux ou trois racines visibles entre pierres; pas de racines aériennes décoratives.",
+    "bark_and_wood": "Écorce basale grise-brune profondément crevassée, transition progressive vers l'orange roux écailleux sur partie supérieure et branches; bois clair, cassures fibreuses, résine localisée sur blessure plausible.",
+    "foliage": "Aiguilles rigides légèrement torsadées par faisceaux de deux, teinte vert glauque, fascicules attachés aux rameaux; créer des segments de pousses et grappes 3D, pas des feuilles plates larges. Vérifier les proportions des aiguilles.",
+    "reproduction": "Cônes ligneux ovoïdes à écailles, cônes jeunes et matures, bourgeons terminaux, structures polliniques saisonnières et cônes tombés.",
+    "microhabitats": "Résine en petite perle optionnelle, lichens sur tronc et branches, litière d'aiguilles, mousse par taches humides, bois sec et écorce tombée.",
+    "weather_and_seasons": "Persistant; variation des nouvelles pousses et perte progressive d'anciennes aiguilles, vent flexible aux extrémités, neige sur couronne et branches, sécheresse localisée sans jaunissement général systématique.",
+    "graphics_pipeline": "Créer les collections SOURCE_GUIDES, HIGH_POLY, GAME_LOD, FOLIAGE_MODULES, ROOT_MODULES, ACCESSORIES, COLLISION, EXPORT et REVIEW, ou adopter la convention existante. Conserver les courbes, Geometry Nodes et profils paramétriques en source. Isoler les objets de baking et les configurations de rendu. La scène de travail ne doit pas exporter les caméras, lumières ni objets de référence.",
+    "materials": "Créer des UV cohérents, orientés selon les structures biologiques. Mesurer la densité de texels sur tronc, racines, feuilles et accessoires ; éviter les étirements aux jonctions. Combiner tuilage orienté et masques uniques lorsque pertinent. Réserver les textures de haute résolution aux zones qui en bénéficient. Commencer par 2K/4K selon usage, et justifier toute texture 8K par une comparaison réelle et son coût VRAM. Prévoir padding des îlots et tests de mipmaps.",
+    "rendering": "Reconstruire les matériaux Unity à partir des textures et des données exportées ; les nodes complexes Blender ne se transfèrent pas automatiquement. Utiliser HDRP Lit, Shader Graph ou un shader ciblé lorsque nécessaire. Pour le feuillage, tester matériau double face, orientation des normales, alpha clipping, transmission et diffusion profile selon capacités réelles de la version. Éviter l'émission artificielle verte et l'usage de transparence alpha blend non nécessaire. Contrôler les silhouettes des feuilles à différents mip levels et contre-jours.",
+    "age_and_variants": "HERO adulte rocheux; YOUNG conique; FOREST élancé; WIND couronne déportée; DEAD branches nues.",
+    "validation": "Faisceaux de deux lisibles en macro; transition orange/gris du tronc; silhouette non pyramidale générique; cônes corrects; ombres et motion vectors du feuillage fin stables."
+  },
+  "references": [
+    "https://forest.jrc.ec.europa.eu/en/european-atlas/atlas-download-page/",
+    "https://powo.science.kew.org/",
+    "https://docs.blender.org/manual/en/latest/",
+    "https://docs.unity3d.com/"
+  ],
+  "source": {
+    "path": "EVORIA_Tree_Library/04_pin_sylvestre/README.md",
+    "sha256": "20f3daab716e40607ef494d689d3a4fef487f2c37d90b1fb9d1a6af12c4a1079"
+  },
+  "prompt_traits": {
+    "cycle": "evergreen",
+    "station": "rocky well-drained temperate pine woodland",
+    "crown": "tall reddish upper stem and irregular high open crown with heavy older lower branches, juvenile whorls only where appropriate",
+    "roots": "lateral anchorage threading through rocks and needle litter, two or three visible roots tapering into ground",
+    "bark": "dark deeply cracked grey-brown base grading upward to orange-copper thin scales",
+    "foliage": "slightly twisted blue-green needles in attached pairs, with terminal buds on woody shoots",
+    "reproductive": "small ovoid woody pine cones with overlapping scale shields along the shoot, or fallen mature cones",
+    "micro": "lichen on woody limbs, needle litter, and small patches of moss in sheltered damp ground"
+  }
+}

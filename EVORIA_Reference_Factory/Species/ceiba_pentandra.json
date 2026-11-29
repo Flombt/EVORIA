@@ -1,0 +1,45 @@
+{
+  "id": "ceiba_pentandra",
+  "position": 16,
+  "scientific": "Ceiba pentandra",
+  "common": "Kapokier / fromager",
+  "asset_id": "TREE_KAPOK_HERO_01",
+  "biome": "Forêt tropicale, grand arbre émergent, climat saisonnier selon population",
+  "dimensions": "42 m, diamètre 1,8 m, couronne 25 m, contreforts hauts de 3 à 5 m; sujet mature",
+  "dimensions_scope": "Cible artistique du cahier Evoria",
+  "anatomy": {
+    "architecture": "Fût haut et droit, couronne étendue au-dessus de la canopée, grosses branches relativement étagées; base monumentale et sommet ouvert, silhouette d'émergent distincte du banian.",
+    "roots": "Contreforts en lames épaisses et hautes à jonction continue avec tronc, se prolongeant au sol en racines étalées; profils non uniformes, bords arrondis et replis, quelques racines secondaires apparentes. Pas de piliers aériens de Ficus.",
+    "bark_and_wood": "Écorce grise à verdâtre, assez lisse selon âge, petites épines possibles surtout sur jeunes troncs selon référence, ne pas couvrir le vieux sujet d'épines identiques; cicatrices et stries discrètes.",
+    "foliage": "Feuilles alternes composées palmées, généralement plusieurs folioles étroites rayonnant d'un pétiole commun; modéliser l'ensemble composé, folioles indépendantes et nervures fines.",
+    "reproduction": "Fleurs claires parfois rosées groupées, souvent sur branches défeuillées selon cycle local; capsules pendantes, capsules ouvertes et fibres soyeuses contenant graines; kapok en mèches géométriques/alpha calibrées.",
+    "microhabitats": "Épiphytes et lianes selon microclimat, humidité et mousse localisée entre contreforts, feuilles mortes, insectes et nids optionnels; éviter d'occuper chaque branche.",
+    "weather_and_seasons": "Caduc ou brièvement défeuillé selon région et période, floraison et capsules liées à phénologie; fortes pluies, écoulement entre contreforts, ombre de couronne et rafales tropicales.",
+    "graphics_pipeline": "Créer les collections SOURCE_GUIDES, HIGH_POLY, GAME_LOD, FOLIAGE_MODULES, ROOT_MODULES, ACCESSORIES, COLLISION, EXPORT et REVIEW, ou adopter la convention existante. Conserver les courbes, Geometry Nodes et profils paramétriques en source. Isoler les objets de baking et les configurations de rendu. La scène de travail ne doit pas exporter les caméras, lumières ni objets de référence.",
+    "materials": "Créer des UV cohérents, orientés selon les structures biologiques. Mesurer la densité de texels sur tronc, racines, feuilles et accessoires ; éviter les étirements aux jonctions. Combiner tuilage orienté et masques uniques lorsque pertinent. Réserver les textures de haute résolution aux zones qui en bénéficient. Commencer par 2K/4K selon usage, et justifier toute texture 8K par une comparaison réelle et son coût VRAM. Prévoir padding des îlots et tests de mipmaps.",
+    "rendering": "Reconstruire les matériaux Unity à partir des textures et des données exportées ; les nodes complexes Blender ne se transfèrent pas automatiquement. Utiliser HDRP Lit, Shader Graph ou un shader ciblé lorsque nécessaire. Pour le feuillage, tester matériau double face, orientation des normales, alpha clipping, transmission et diffusion profile selon capacités réelles de la version. Éviter l'émission artificielle verte et l'usage de transparence alpha blend non nécessaire. Contrôler les silhouettes des feuilles à différents mip levels et contre-jours.",
+    "age_and_variants": "HERO grand contreforts; YOUNG à épines documentées; EMERGENT haut; DRY_SEASON état saisonnier; DEAD.",
+    "validation": "Contreforts non cylindriques continus; comparaison feuille palmée et baobab; capsule ouverte avec fibres crédibles sans nuage blanc; contre-plongée à échelle humaine, LOD des contreforts et de la couronne."
+  },
+  "references": [
+    "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A1166232-2/general-information",
+    "https://www.nparks.gov.sg/florafaunaweb/flora/2/7/2797",
+    "https://powo.science.kew.org/",
+    "https://docs.blender.org/manual/en/latest/",
+    "https://docs.unity3d.com/"
+  ],
+  "source": {
+    "path": "EVORIA_Tree_Library/16_kapokier/README.md",
+    "sha256": "840673c184bc03c9321af1e50ea4b11746f7fa8c8560ed1d983c9d4c712265c6"
+  },
+  "prompt_traits": {
+    "cycle": "tropical_deciduous",
+    "station": "tropical lowland forest with an emergent canopy",
+    "crown": "tall straight emergent bole above the canopy with an open spreading crown and spaced large branches",
+    "roots": "tall thick blade-shaped buttresses with rounded edges continuous from trunk to spreading ground roots, irregular deep folds and soil contact",
+    "bark": "grey-green relatively smooth bark with faint vertical striae, isolated conical prickles on young stems only",
+    "foliage": "alternate palmately compound leaves with several slender leaflets radiating from a common petiole",
+    "reproductive": "hanging pods, some opening to show silky kapok around dark seeds, or pale flowers at the appropriate season",
+    "micro": "fallen leaflets, possible local lianas, small patches of moss in humid folds between buttresses"
+  }
+}

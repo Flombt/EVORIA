@@ -1,0 +1,44 @@
+{
+  "id": "abies_alba",
+  "position": 11,
+  "scientific": "Abies alba",
+  "common": "Sapin pectiné",
+  "asset_id": "TREE_SILVER_FIR_HERO_01",
+  "biome": "Forêt montagnarde fraîche et humide, sols drainés",
+  "dimensions": "34 m, diamètre 0,95 m, couronne 12 m; mature en forêt ouverte",
+  "dimensions_scope": "Cible artistique du cahier Evoria",
+  "anatomy": {
+    "architecture": "Axe monopodial, couronne conique à étages de branches et sommet pouvant s'aplatir chez vieux arbres; branches latérales plutôt horizontales, densité variable selon lumière.",
+    "roots": "Ancrage profond ou oblique selon conditions, latérales au collet, émergences discrètes sur sol rocheux; éviter grosses racines en étoile systématiques.",
+    "bark_and_wood": "Écorce gris argenté relativement lisse jeune, plus écailleuse et fissurée adulte; petites structures résinifères sur jeune écorce selon référence, bois exposé clair.",
+    "foliage": "Aiguilles plates attachées individuellement, deux bandes claires au revers, extrémités souvent obtuses ou échancrées sur rameaux stériles; arrangement en peigne apparent. Modéliser rameaux de soleil et d'ombre distincts.",
+    "reproduction": "Cônes femelles dressés sur branches supérieures, se désagrégeant sur l'arbre; ne pas placer des cônes intacts de sapin comme litière standard; bourgeons et structures mâles à saison correcte.",
+    "microhabitats": "Lichens sur branches selon humidité, mousse basale, aiguilles mortes au sol, bois mort et petites cicatrices; résine seulement localisée.",
+    "weather_and_seasons": "Persistant; jeunes pousses claires, neige sur étages, fléchissement mesuré, chute progressive des aiguilles, givre possible.",
+    "graphics_pipeline": "Créer les collections SOURCE_GUIDES, HIGH_POLY, GAME_LOD, FOLIAGE_MODULES, ROOT_MODULES, ACCESSORIES, COLLISION, EXPORT et REVIEW, ou adopter la convention existante. Conserver les courbes, Geometry Nodes et profils paramétriques en source. Isoler les objets de baking et les configurations de rendu. La scène de travail ne doit pas exporter les caméras, lumières ni objets de référence.",
+    "materials": "Créer des UV cohérents, orientés selon les structures biologiques. Mesurer la densité de texels sur tronc, racines, feuilles et accessoires ; éviter les étirements aux jonctions. Combiner tuilage orienté et masques uniques lorsque pertinent. Réserver les textures de haute résolution aux zones qui en bénéficient. Commencer par 2K/4K selon usage, et justifier toute texture 8K par une comparaison réelle et son coût VRAM. Prévoir padding des îlots et tests de mipmaps.",
+    "rendering": "Reconstruire les matériaux Unity à partir des textures et des données exportées ; les nodes complexes Blender ne se transfèrent pas automatiquement. Utiliser HDRP Lit, Shader Graph ou un shader ciblé lorsque nécessaire. Pour le feuillage, tester matériau double face, orientation des normales, alpha clipping, transmission et diffusion profile selon capacités réelles de la version. Éviter l'émission artificielle verte et l'usage de transparence alpha blend non nécessaire. Contrôler les silhouettes des feuilles à différents mip levels et contre-jours.",
+    "age_and_variants": "HERO adulte; FOREST haut; YOUNG pyramidal; OLD sommet irrégulier; DEAD.",
+    "validation": "Aiguilles plates à revers rayé; cônes dressés; comparer au pin et à l'épicéa sans textures; neige sur étages cohérente; vent et ombres non scintillants."
+  },
+  "references": [
+    "https://forest.jrc.ec.europa.eu/en/european-atlas/atlas-download-page/",
+    "https://powo.science.kew.org/",
+    "https://docs.blender.org/manual/en/latest/",
+    "https://docs.unity3d.com/"
+  ],
+  "source": {
+    "path": "EVORIA_Tree_Library/11_sapin_pectine/README.md",
+    "sha256": "12ff7e115d4e85808edd5d9ed9350c9fd53107ca4e00be2a07b8ebefac46095b"
+  },
+  "prompt_traits": {
+    "cycle": "evergreen",
+    "station": "cool moist European montane conifer forest",
+    "crown": "dominant straight stem, conical tiered crown and nearly horizontal lateral boughs, old top sometimes flattening",
+    "roots": "oblique anchored roots with subtle lateral exposure among stones near the collar",
+    "bark": "silver-grey smooth young bark graduating to finely scaly and fissured older bark",
+    "foliage": "individually attached flat needles in comb-like sprays, two pale underside bands and often notched tips",
+    "reproductive": "upright cylindrical seed cones on upper branches, disintegrating on the tree when mature",
+    "micro": "shaded basal moss, fine branch lichen and a carpet of shed flat needles"
+  }
+}
