@@ -204,3 +204,9 @@ Vérifications du 29 novembre 2026 sur Windows. Blender `5.2.1 LTS`, Unity `6000
 Le 29 novembre 2026 sous Windows, l’import et la compilation ont réussi dans une copie des dossiers `Assets`, `Packages` et `ProjectSettings` avec Unity `6000.6.2f1` et HDRP `17.6.0`. Les 3 tests EditMode et les 5 tests PlayMode ont réussi en batch sans rendu. Le test de placement vérifie le hêtre dans une scène de prévisualisation vide, y compris ses matériaux, ses quatre LOD et sa collision. [Commande de test](#reproduire-les-tests-par-ligne-de-commande)
 
 Le menu d’import du hêtre a régénéré son prefab avec une enveloppe LOD de 32,872 m. Les journaux et les XML des deux suites sont dans le dossier `Logs` de la copie de validation. [Reproduire l’import](art/trees/BEECH_PIPELINE.md#placer-dans-unity) · [Audit du prefab](validation/trees/beech/import.txt)
+
+## Bannière du README GitHub
+
+Le 29 novembre 2026, le JPEG du kit média EVORIA a été vérifié sur macOS. Il mesure 2 064 × 512 pixels et correspond octet pour octet au fichier fourni. Le chemin relatif de la bannière se résout depuis le README.
+
+Depuis la racine du dépôt, lancer `sips -g pixelWidth -g pixelHeight docs/media/EVORIA_GitHub_Banner_4x1.jpg` pour vérifier les dimensions, puis `git check-attr filter -- docs/media/EVORIA_GitHub_Banner_4x1.jpg` pour confirmer que le JPEG est disponible sans Git LFS. Sur GitHub, ouvrir la page du dépôt et vérifier le chargement de l’image au-dessus du titre EVORIA.

@@ -1,4 +1,9 @@
-# EVORIA
+<p align="center">
+  <img src="docs/media/EVORIA_GitHub_Banner_4x1.jpg" alt="EVORIA — vallée boisée traversée par une rivière, au pied de montagnes enneigées" width="100%" />
+</p>
+
+<h1 align="center">EVORIA</h1>
+<p align="center">Jeu d'exploration et de survie en pleine nature — PC (Windows) &amp; Mac (macOS)</p>
 
 > A world waiting to live again.
 
