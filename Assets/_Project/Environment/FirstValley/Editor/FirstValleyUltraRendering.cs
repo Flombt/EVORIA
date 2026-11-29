@@ -123,8 +123,7 @@ namespace Evoria.Environment.Editor
 
         private static void ConfigureCamera(Camera camera)
         {
-            var data = camera.GetComponent<HDAdditionalCameraData>() ??
-                       Undo.AddComponent<HDAdditionalCameraData>(camera.gameObject);
+            var data = FirstValleySetup.GetOrAddComponent<HDAdditionalCameraData>(camera.gameObject);
             Undo.RecordObject(data, UndoLabel);
             data.customRenderingSettings = true;
             ref var settings = ref data.renderingPathCustomFrameSettings;
@@ -142,8 +141,7 @@ namespace Evoria.Environment.Editor
 
         private static void ConfigureSun(Light sun)
         {
-            var light = sun.GetComponent<HDAdditionalLightData>() ??
-                        Undo.AddComponent<HDAdditionalLightData>(sun.gameObject);
+            var light = FirstValleySetup.GetOrAddComponent<HDAdditionalLightData>(sun.gameObject);
             Undo.RecordObjects(new UnityEngine.Object[] { sun, light }, UndoLabel);
             sun.shadows = LightShadows.Soft;
             light.angularDiameter = .53f;
@@ -153,8 +151,7 @@ namespace Evoria.Environment.Editor
             light.useContactShadow.@override = true;
             light.rayTraceContactShadow = false;
 
-            var flare = sun.GetComponent<LensFlareComponentSRP>() ??
-                        Undo.AddComponent<LensFlareComponentSRP>(sun.gameObject);
+            var flare = FirstValleySetup.GetOrAddComponent<LensFlareComponentSRP>(sun.gameObject);
             Undo.RecordObject(flare, UndoLabel);
             flare.lensFlareData = LoadOrCreateFlare();
             flare.intensity = .32f;
@@ -230,7 +227,7 @@ namespace Evoria.Environment.Editor
                     SceneManager.MoveGameObjectToScene(go, scene);
                 Undo.RegisterCreatedObjectUndo(go, UndoLabel);
             }
-            var probe = go.GetComponent<PlanarReflectionProbe>() ?? Undo.AddComponent<PlanarReflectionProbe>(go);
+            var probe = FirstValleySetup.GetOrAddComponent<PlanarReflectionProbe>(go);
             Undo.RecordObjects(new UnityEngine.Object[] { go.transform, probe }, UndoLabel);
 
             go.transform.SetPositionAndRotation(new Vector3(basin.center.x, basin.max.y + .015f, basin.center.z),

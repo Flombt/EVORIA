@@ -170,3 +170,14 @@ Unity `6000.6.2f1` était absent du poste Mac utilisé. Dans l’éditeur verrou
 1. Récupérer les binaires, puis ouvrir ou compléter la vallée avec **EVORIA → First Valley → Create or open HDRP scene**. Vérifier les 63 instances sous **First Valley supplied assets** et les matériaux à l’ouverture. Relancer le menu et vérifier que les objets déjà placés gardent leur position.
 2. En Play, passer près des arbres, des ruines et des rochers, puis traverser le ruisseau. Observer les collisions, le premier sillage et son éclaboussure sonore. Refaire le trajet sous la pluie et en fin de journée.
 3. Construire depuis **EVORIA → First Valley → Build playable valley**, puis lancer le Player produit sur Windows DirectX 12 et sur macOS Metal. Vérifier que les deux démarrent dans la vallée et relever la fréquence d’images avec les modèles, le cycle et les reflets actifs.
+
+## Caméra et sons de locomotion
+
+Les 96 effets déjà versionnés ont été comparés au dossier fourni et les 44 WAV de respiration ont été contrôlés. Les 34 références utilisées par la locomotion sont lisibles. Les vérifications hors Unity ont contrôlé la syntaxe C#, la cadence calculée à partir de la distance entre 30 et 144 Hz, et les seuils de marche, nage et immersion sur le relief source. Le test PlayMode `ImmersiveCameraSettlesWhileSprintInputContinuesAgainstAWall` complète la suite de la Fondation.
+
+Contrôles dans Unity `6000.6.2f1` sur macOS, Apple M5. La génération sous Metal a créé `L_FirstValley` avec les 63 modèles. Les huit essais PlayMode sous Metal ont réussi, dont les six tests de la Fondation, la nage avec plongée et remontée, et le départ d’un clip de pas à la même image que l’impact caméra. Les deux tests EditMode ont réussi. Burst a été désactivé pour ces sessions batch après une erreur de liaison du compilateur sur le poste. L’écoute de confort et les Players Windows et macOS restent à vérifier.
+
+1. Générer ou compléter `L_FirstValley`. Alterner marche, sprint, arrêt et saut. Vérifier l’accord des impacts caméra et audio, puis pousser contre un obstacle en maintenant **Maj**. Observer les contacts qui cessent lorsque la capsule se bloque.
+2. Marcher sur l’herbe et sur un élément solide marqué bois ou pierre. Traverser le ruisseau à pied. Vérifier que les sons changent en fonction du sol et que les rides démarrent au contact.
+3. Entrer dans la partie profonde du bassin, nager, plonger avec **Ctrl** et remonter avec **Espace**. Vérifier le rythme des mouvements, la coupure du souffle, le fondu des ambiances et la reprise d’air à la surface. Rejouer au bord de la surface pour contrôler les déclenchements répétés.
+4. Refaire le parcours avec **Camera Motion** à zéro, puis à sa valeur initiale. Relever les crêtes et le nombre de voix dans Audio Profiler. [Guide de démarrage](SETUP.md#ouvrir-et-jouer-dans-unity)

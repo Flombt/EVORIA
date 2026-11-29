@@ -28,7 +28,7 @@ namespace Evoria.Environment.Editor
     internal static class ValleyAssetPack
     {
         internal const string Models = "Assets/_Project/Environment/AssetPack/Models";
-        private const string RootName = "First Valley supplied assets";
+        internal const string RootName = "First Valley supplied assets";
         private const string UndoLabel = "Place First Valley supplied assets";
         private const float GoldenAngle = 2.39996323f;
 
@@ -158,7 +158,7 @@ namespace Evoria.Environment.Editor
                 float distance = spacing * Mathf.Sqrt(i + 1f);
                 var point = origin + new Vector3(Mathf.Cos(angle) * distance, 0f, Mathf.Sin(angle) * distance);
                 point.y = terrain.bounds.max.y + 2f;
-                if (!terrain.Raycast(new Ray(point, Vector3.down), terrain.bounds.size.y + 4f, out var hit) ||
+                if (!terrain.Raycast(new Ray(point, Vector3.down), out var hit, terrain.bounds.size.y + 4f) ||
                     hit.normal.y < (solid ? .91f : .83f))
                     continue;
 

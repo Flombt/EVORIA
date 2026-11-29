@@ -12,12 +12,14 @@ namespace Evoria.Exploration
     {
         [SerializeField] private Camera view;
         [SerializeField] private ExplorationCameraSettings settings;
+        [SerializeField] private ImmersiveLocomotion locomotion;
 
         private const float GroundingSpeed = -2f;
 
         private CharacterController body;
         private float pitch;
         private float verticalSpeed;
+        public bool HasLocomotion => locomotion != null;
 
         private void Awake()
         {
@@ -60,8 +62,23 @@ namespace Evoria.Exploration
             if (captured && mouse != null)
                 RotateView(mouse.delta.ReadValue());
 
-            Move(captured ? ReadMovement(keyboard) : Vector2.zero);
+            Vector2 movement = captured ? ReadMovement(keyboard) : Vector2.zero;
+            if (locomotion != null && locomotion.isActiveAndEnabled)
+            {
+                bool activeKeyboard = captured && keyboard != null;
+                locomotion.Tick(body, view, settings, pitch, movement,
+                    activeKeyboard && (keyboard.leftShiftKey.isPressed || keyboard.rightShiftKey.isPressed),
+                    activeKeyboard && keyboard.spaceKey.wasPressedThisFrame,
+                    activeKeyboard && keyboard.spaceKey.isPressed,
+                    activeKeyboard && (keyboard.leftCtrlKey.isPressed || keyboard.rightCtrlKey.isPressed),
+                    captured, Time.deltaTime);
+                return;
+            }
+
+            Move(movement);
         }
+
+        public void BindLocomotion(ImmersiveLocomotion controller) => locomotion = controller;
 
         private void OnApplicationFocus(bool focused)
         {
@@ -71,6 +88,8 @@ namespace Evoria.Exploration
 
         private void OnDisable()
         {
+            if (locomotion != null)
+                locomotion.Suspend();
             SetCursorCapture(false);
         }
 

@@ -21,6 +21,8 @@ La direction horizontale est bornée à une longueur de 1 pour garder la même v
 
 Le `CharacterController` offre une capsule de collision avec gestion des marches et pentes. Il est haut de 1,80 m, large de 0,60 m, avec `Step Offset` de 0,28 m et une pente maximale de 48°. Le mouvement vertical utilise la gravité en l’air et une vitesse vers le sol de 2 m/s au contact pour suivre les pentes. La caméra est à 1,65 m du pied du rig. La scène comporte un sol de 48 × 48 m, une rampe de 12°, trois obstacles dont une plateforme et quatre colliders de bordure.
 
+Le générateur de `L_FirstValley` équipe le rig de `ImmersiveLocomotion`. La distance parcourue par la capsule après collision donne la cadence des appuis. Chaque contact commande le mouvement de tête, le son du sol et le sillage éventuel. La nage lit la hauteur locale des surfaces d’eau. Le son sous-marin suit la profondeur de la caméra avec un fondu. `LocomotionAudio` reprend les sons CC0 existants et le pack de respiration. [Contrôles de la vallée](SETUP.md#ouvrir-et-jouer-dans-unity)
+
 ## Rendu
 
 Le projet utilise l’espace couleur linéaire. Le Volume global compose le ciel physique avec l’éclairage ambiant dynamique, la brume volumétrique, l’exposition fixe et ACES. Le soleil directionnel est réglé à 30 000 lux et 5 300 K. Les surfaces de test utilisent `HDRP/Lit` et la caméra utilise le TAA à résolution native. Les passes SSGI, SSR, eau et DXR sont désactivées pour établir la référence de rastérisation. [Plan d’essais pour la vallée](ARCHITECTURE_TECHNIQUE.md)

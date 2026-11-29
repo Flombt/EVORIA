@@ -26,7 +26,9 @@ git lfs pull
 1. Dans Unity Hub, sélectionne **Projects → Add → Add project from disk**, puis le dossier qui contient `Assets`, `Packages` et `ProjectSettings`.
 2. Ouvre-le avec **6000.6.2f1**. Attends la fin de l’import et de la compilation C#.
 3. Choisis **EVORIA → First Valley → Create or open HDRP scene**. Le menu crée ou complète `L_FirstValley` avec l’assemblage de la vallée, les modèles du pack, l’éclairage, la météo et l’eau interactive. Si la vallée était déjà créée, enregistre les ajouts avec **Ctrl+S** ou **Cmd+S**.
-4. Clique dans la vue Game pour capturer la souris. Déplace-toi avec **ZQSD** sur AZERTY ou **WASD** sur QWERTY. **Échap** libère le curseur et suspend la marche et la rotation. Un nouveau clic reprend le contrôle.
+4. Lance **Play** et clique dans la vue Game pour capturer la souris. Déplace-toi avec **ZQSD** sur AZERTY ou **WASD** sur QWERTY. Maintiens **Maj** pour courir et appuie sur **Espace** pour sauter. Dans le bassin, le personnage passe à la nage avec la profondeur. Maintiens **Ctrl** pour plonger ou **Espace** pour remonter. **Échap** libère le curseur et suspend les commandes. Un nouveau clic reprend le contrôle.
+
+Le réglage **Camera Motion** du composant **Immersive Locomotion** réduit le balancement et les mouvements d’impact. Les sons gardent leur cadence quand l’effet caméra est ramené à zéro.
 
 ## Compiler la vallée sur PC et Mac
 

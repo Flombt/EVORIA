@@ -57,8 +57,7 @@ namespace Evoria.Environment.Editor
             GameObject valley, MeshRenderer basin)
         {
             var controller = FindOrCreate(scene, null, "First Valley environment cycle");
-            var cycle = controller.GetComponent<FirstValleyEnvironmentCycle>() ??
-                        Undo.AddComponent<FirstValleyEnvironmentCycle>(controller);
+            var cycle = FirstValleySetup.GetOrAddComponent<FirstValleyEnvironmentCycle>(controller);
             var moon = ConfigureMoon(scene, controller.transform);
             var rain = ConfigureRain(scene, rig.transform);
             var rainAudio = ConfigureRainSound(scene, controller.transform);
@@ -93,8 +92,7 @@ namespace Evoria.Environment.Editor
             light.color = new Color(.58f, .70f, .92f);
             light.shadows = LightShadows.None;
 
-            var hdr = body.GetComponent<HDAdditionalLightData>() ??
-                      Undo.AddComponent<HDAdditionalLightData>(body);
+            var hdr = FirstValleySetup.GetOrAddComponent<HDAdditionalLightData>(body);
             hdr.angularDiameter = .52f;
             hdr.interactsWithSky = true;
             light.enabled = false;
@@ -206,7 +204,7 @@ namespace Evoria.Environment.Editor
         private static AudioSource ConfigureRainSound(Scene scene, Transform parent)
         {
             var go = FindOrCreate(scene, parent, "Rain ambience");
-            var source = go.GetComponent<AudioSource>() ?? Undo.AddComponent<AudioSource>(go);
+            var source = FirstValleySetup.GetOrAddComponent<AudioSource>(go);
             Undo.RecordObject(source, UndoLabel);
             source.clip = AssetDatabase.LoadAssetAtPath<AudioClip>(RainClip);
             source.loop = true;

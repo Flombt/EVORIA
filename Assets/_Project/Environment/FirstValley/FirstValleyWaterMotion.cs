@@ -1,3 +1,4 @@
+using Evoria.Exploration;
 using UnityEngine;
 using UnityEngine.Rendering;
 using UnityEngine.Rendering.HighDefinition;
@@ -6,7 +7,7 @@ namespace Evoria.Environment
 {
     [DisallowMultipleComponent]
     [RequireComponent(typeof(MeshFilter), typeof(MeshRenderer))]
-    public sealed class FirstValleyWaterMotion : MonoBehaviour
+    public sealed class FirstValleyWaterMotion : LocomotionWater
     {
         private const int WakeCount = 10;
         private const float FootClearance = .035f;
@@ -35,6 +36,7 @@ namespace Evoria.Environment
         private Volume submergedVolume;
         private VolumeProfile submergedProfile;
         private Bounds bounds;
+        private ImmersiveLocomotion locomotion;
         private Vector3[] points;
         private int[] triangles;
         private Vector2 lastStep;
@@ -68,6 +70,7 @@ namespace Evoria.Environment
                 return;
 
             surface = GetComponent<MeshRenderer>();
+            locomotion = player != null ? player.GetComponent<ImmersiveLocomotion>() : null;
             var mesh = GetComponent<MeshFilter>().sharedMesh;
             if (mesh == null || !mesh.isReadable)
             {
@@ -119,9 +122,6 @@ namespace Evoria.Environment
             float immersion = DepthAt(view.transform.position);
             submergedVolume.weight = Mathf.SmoothStep(0f, 1f, Mathf.InverseLerp(.025f, .26f, immersion));
 
-            if (normalGenerator == null)
-                return;
-
             if (player != null && player.enabled)
             {
                 Bounds body = player.bounds;
@@ -129,17 +129,15 @@ namespace Evoria.Environment
                 float depth = DepthAt(feet);
                 bool inWater = depth > FootClearance && depth < 4f;
                 var step = new Vector2(feet.x, feet.z);
+                bool usesContactTiming = locomotion != null && locomotion.isActiveAndEnabled;
                 if (inWater && (!wading ||
-                    (now - lastStepTime >= StepInterval && (step - lastStep).sqrMagnitude >= StepDistance * StepDistance)))
+                    (!usesContactTiming && now - lastStepTime >= StepInterval &&
+                     (step - lastStep).sqrMagnitude >= StepDistance * StepDistance)))
                 {
                     float strength = wading ? Mathf.Lerp(.25f, .62f, Mathf.InverseLerp(.04f, .75f, depth)) : .78f;
-                    wakes[nextWake] = new Vector4(step.x, step.y, now, strength);
-                    nextWake = (nextWake + 1) % WakeCount;
-                    lastStep = step;
-                    lastStepTime = now;
+                    RecordWake(step, now, strength);
                     if (!wading)
                     {
-                        nextDrawTime = now;
                         if (HasEntryAudio && !entryAudio.isPlaying)
                             entryAudio.Play();
                     }
@@ -151,7 +149,7 @@ namespace Evoria.Environment
                 wading = false;
             }
 
-            if (now >= nextDrawTime)
+            if (normalGenerator != null && now >= nextDrawTime)
             {
                 bool nearby = bounds.SqrDistance(view.transform.position) < 40f * 40f;
                 float interval = nearby ? 1f / 30f : 1f / 10f;
@@ -160,12 +158,15 @@ namespace Evoria.Environment
             }
         }
 
-        private float DepthAt(Vector3 position)
+        private float DepthAt(Vector3 position) =>
+            TryGetHeight(position, out float height) ? height - position.y : 0f;
+
+        public override bool TryGetHeight(Vector3 position, out float height)
         {
-            if (position.x < bounds.min.x || position.x > bounds.max.x ||
-                position.z < bounds.min.z || position.z > bounds.max.z ||
-                position.y > bounds.max.y || position.y < bounds.min.y - 4f)
-                return 0f;
+            height = 0f;
+            if (points == null || position.x < bounds.min.x || position.x > bounds.max.x ||
+                position.z < bounds.min.z || position.z > bounds.max.z)
+                return false;
 
             for (int i = 0; i < triangles.Length; i += 3)
             {
@@ -180,9 +181,27 @@ namespace Evoria.Environment
                 float u = (p.x * c.z - p.z * c.x) / determinant;
                 float v = (b.x * p.z - b.z * p.x) / determinant;
                 if (u >= -.00001f && v >= -.00001f && u + v <= 1.00001f)
-                    return a.y + u * b.y + v * c.y - position.y;
+                {
+                    height = a.y + u * b.y + v * c.y;
+                    return true;
+                }
             }
-            return 0f;
+            return false;
+        }
+
+        public override void EmitWake(Vector3 position, float strength)
+        {
+            if (wading && normalGenerator != null)
+                RecordWake(new Vector2(position.x, position.z), Time.timeSinceLevelLoad, strength);
+        }
+
+        private void RecordWake(Vector2 position, float now, float strength)
+        {
+            wakes[nextWake] = new Vector4(position.x, position.y, now, strength);
+            nextWake = (nextWake + 1) % WakeCount;
+            lastStep = position;
+            lastStepTime = now;
+            nextDrawTime = now;
         }
 
         private void CreateSubmergedVolume()

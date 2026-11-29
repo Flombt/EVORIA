@@ -62,6 +62,17 @@ namespace Evoria.Environment.Editor
                 return existing;
             }
 
+            var untitled = Enumerable.Range(0, SceneManager.sceneCount).Select(SceneManager.GetSceneAt)
+                .Where(scene => scene.isLoaded && string.IsNullOrEmpty(scene.path)).ToArray();
+            var modified = untitled.Where(scene => scene.isDirty).ToArray();
+            if (modified.Length > 0)
+            {
+                if (Application.isBatchMode)
+                    throw new InvalidOperationException("Save the modified untitled scenes before generating First Valley.");
+                if (!EditorSceneManager.SaveModifiedScenesIfUserWantsTo(modified))
+                    return default;
+            }
+
             var assembly = Load<GameObject>(Art + "/FirstValleyAssembly.fbx");
             var palette = JsonUtility.FromJson<Palette>(Load<TextAsset>(Art + "/Editor/FirstValleyPalette.json").text);
             var sky = ImportSky();
@@ -79,6 +90,10 @@ namespace Evoria.Environment.Editor
             bool saved = false;
             try
             {
+                foreach (var pending in untitled)
+                    if (pending.isLoaded && string.IsNullOrEmpty(pending.path))
+                        EditorSceneManager.CloseScene(pending, true);
+
                 scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Additive);
                 SceneManager.SetActiveScene(scene);
                 var rig = CopyFromFoundation<ExplorationCamera>(foundation, scene);
@@ -104,6 +119,7 @@ namespace Evoria.Environment.Editor
                 AddAmbience(basin, terrain.bounds);
                 FirstValleyWeatherSetup.Bind(scene, rig.gameObject, sun, volume, valley, basinRenderer);
                 ValleyAssetPack.Populate(scene, terrain, basin, FindRenderer(valley, "RiverSurface").bounds);
+                FirstValleyLocomotionSetup.Bind(scene, rig, valley, terrain);
 
                 AssetDatabase.SaveAssets();
                 if (!EditorSceneManager.SaveScene(scene, ScenePath))
@@ -115,7 +131,7 @@ namespace Evoria.Environment.Editor
             {
                 if (!saved && scene.IsValid() && scene.isLoaded)
                     EditorSceneManager.CloseScene(scene, true);
-                if (openedFoundation && foundation.isLoaded)
+                if (openedFoundation && foundation.isLoaded && SceneManager.sceneCount > 1)
                     EditorSceneManager.CloseScene(foundation, true);
                 if (!saved && previousScene.IsValid() && previousScene.isLoaded)
                     SceneManager.SetActiveScene(previousScene);
@@ -187,6 +203,7 @@ namespace Evoria.Environment.Editor
                 FirstValleyWeatherSetup.Bind(scene, rig.gameObject, sun, sky, valley, basin);
                 changed = true;
             }
+            changed |= FirstValleyLocomotionSetup.Bind(scene, rig, valley, terrain);
             if (!changed)
                 return;
 
@@ -414,7 +431,7 @@ namespace Evoria.Environment.Editor
                 {
                     var start = basin.center - inward * distance + right * side;
                     start.y = ground.bounds.max.y + 5f;
-                    if (!ground.Raycast(new Ray(start, Vector3.down), ground.bounds.size.y + 10f, out var hit))
+                    if (!ground.Raycast(new Ray(start, Vector3.down), out var hit, ground.bounds.size.y + 10f))
                         continue;
                     if (hit.normal.y < .85f || hit.point.y < basin.max.y + .4f)
                         continue;
@@ -459,6 +476,9 @@ namespace Evoria.Environment.Editor
             source.maxDistance = far;
             source.rolloffMode = AudioRolloffMode.Linear;
         }
+
+        internal static T GetOrAddComponent<T>(GameObject target) where T : Component =>
+            target.TryGetComponent<T>(out var existing) ? existing : Undo.AddComponent<T>(target);
 
         private static T Load<T>(string path) where T : UnityEngine.Object
         {

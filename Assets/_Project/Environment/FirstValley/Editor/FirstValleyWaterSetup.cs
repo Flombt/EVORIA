@@ -110,7 +110,7 @@ namespace Evoria.Environment.Editor
                 emitter.transform.localPosition = Vector3.zero;
             }
 
-            var audio = emitter.GetComponent<AudioSource>() ?? Undo.AddComponent<AudioSource>(emitter);
+            var audio = FirstValleySetup.GetOrAddComponent<AudioSource>(emitter);
             Undo.RecordObject(audio, UndoLabel);
             audio.clip = clip;
             audio.playOnAwake = false;
@@ -130,8 +130,7 @@ namespace Evoria.Environment.Editor
                 throw new InvalidOperationException($"The {renderer.name} needs a water mesh with horizontal area.");
 
             string suffix = stream ? "Stream" : "Basin";
-            var motion = renderer.GetComponent<FirstValleyWaterMotion>() ??
-                         Undo.AddComponent<FirstValleyWaterMotion>(renderer.gameObject);
+            var motion = FirstValleySetup.GetOrAddComponent<FirstValleyWaterMotion>(renderer.gameObject);
             Undo.RecordObjects(new UnityEngine.Object[] { filter, renderer, motion }, UndoLabel);
             filter.sharedMesh = CreateWaterMesh(mesh, renderer.transform, renderer.bounds, suffix);
             renderer.sharedMaterial = ConfigureMaterial(lit, neutralNormal, stream, suffix);

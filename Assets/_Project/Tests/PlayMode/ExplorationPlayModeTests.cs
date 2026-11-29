@@ -112,6 +112,22 @@ namespace Evoria.Tests
         }
 
         [UnityTest]
+        public IEnumerator ImmersiveCameraSettlesWhileSprintInputContinuesAgainstAWall()
+        {
+            rig.enabled = false;
+            rig.BindLocomotion(rig.gameObject.AddComponent<ImmersiveLocomotion>());
+            SetKeys(Key.W, Key.LeftShift);
+            yield return DriveFrames(45);
+            Assert.That(Camera.main.transform.localPosition.z, Is.GreaterThan(.012f));
+
+            yield return DriveFrames(175);
+            Assert.That(rig.transform.position.z, Is.InRange(-1.4f, -1.2f));
+            Assert.That(Camera.main.transform.localPosition.x, Is.EqualTo(0f).Within(.003f));
+            Assert.That(Camera.main.transform.localPosition.y, Is.EqualTo(1.65f).Within(.004f));
+            Assert.That(Camera.main.transform.localPosition.z, Is.EqualTo(0f).Within(.003f));
+        }
+
+        [UnityTest]
         public IEnumerator WalksUpAndDownTheRampWithoutLosingTheGround()
         {
             rig.enabled = false;
