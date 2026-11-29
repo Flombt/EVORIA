@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ingénierie avancée des fluides Evoria"
+  short_description: "Simulation et rendu physique des fluides"
+  default_prompt: "Utilise $evoria-advanced-fluid-engineering pour choisir et valider une approche de simulation et de rendu pour ce fluide."

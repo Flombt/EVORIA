@@ -1,0 +1,16 @@
+# Rendu sous-marin et franchissement de la surface
+
+## Définir le volume et le signal optique
+
+Construis une surface d’entrée et un volume valide, cohérents avec la position réelle de l’eau. Échantillonne la hauteur au point de caméra et sur les rayons si la ligne d’eau est visible. Utilise absorptions par canal et distance dans le milieu. La diffusion vers la caméra dépend de la lumière incidente, de la profondeur et de la turbidité. Les particules en suspension donnent des repères d’échelle et de déplacement. Les rayons lumineux demandent une source et de la diffusion ainsi que l’ombre pertinente. Calibre les caustiques au fond seulement si la surface et la clarté permettent leur lecture. [Optique](fluid-optics.md)
+
+Commence par le mode Underwater de HDRP pour une surface compatible. Configure profondeur d’océan ou Volume Bounds dans les eaux finies. Le rendu utilise un effet plein écran d’absorption ou l’intégration dans le buffer volumétrique si les conditions de fog sont remplies. Pour une caméra à cheval sur la ligne d’eau, utilise le signal de surface par pixel et vérifie son raccord au volume. Un volume personnalisé peut nécessiter un masque d’entrée/sortie et une distance d’intégration tenant compte du near plane. Confirme le comportement des maillages personnalisés, des objets transparents et du fog de matériau sur la version résolue. [Underwater HDRP 17.6](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.6/manual/water-underwater-view.html)
+
+## Stabiliser l’entrée et la sortie
+
+1. Relève la distance signée de la caméra ou de l’auditeur à la surface en mouvement. Une hystérésis et un fondu courts peuvent stabiliser l’audio et les paramètres globaux quand la caméra oscille. Une ligne d’eau visible garde un masque spatial qui suit la surface, avec filtrage à l’échelle d’un pixel.
+2. Traite le plan proche, la reconstruction de profondeur et la cohérence TAA. Sur une vague qui traverse la caméra, compare positions juste au-dessus, à l’interface et juste au-dessous. Contrôle rayons de bord du champ, caméra inclinée et accélération du mouvement. Garde un repli stable lorsque la surface ou un récepteur quitte l’écran.
+3. Donne des références de couleur avec objets clairs à distances connues et silhouette du fond. En milieu clair, la transmission peut rester élevée à faible trajet. Dans un marais trouble, la décroissance de visibilité peut dominer avant le changement chromatique. Vérifie le changement de direction du Fresnel et la réflexion interne totale à la remontée.
+4. Publie un état d’immersion continu ou discret avec une transition temporelle pour le bus audio. Réduis les aigus et adapte niveaux, occlusion et réverbération à l’environnement. Associe bulles, nage ou remous seulement si la scène les produit. [Audio](fluid-audio.md)
+
+Pour un repli de qualité, utilise un brouillard et une atténuation analytique compatibles avec le volume, un reflet de surface stable et un sous-ensemble des détails. Compare un plan de 2 m de profondeur et un plan d’eau plus profond, sous une lumière stable avec rochers et végétation. Consigne les défauts au franchissement, la profondeur échantillonnée, les passes, la résolution et la configuration du Player. [Intégration HDRP](hdrp-integration.md) · [Laboratoire](validation-benchmarks.md)
