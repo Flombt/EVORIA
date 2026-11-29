@@ -1,0 +1,44 @@
+{
+  "id": "fagus_sylvatica",
+  "position": 2,
+  "scientific": "Fagus sylvatica",
+  "common": "Hêtre commun",
+  "asset_id": "TREE_BEECH_HERO_01",
+  "biome": "Forêt tempérée humide, sols drainés et sous-bois ombragés",
+  "dimensions": "30 m de hauteur, diamètre à 1,30 m de 1,1 m, couronne 18 m; individu mature de clairière",
+  "dimensions_scope": "Cible artistique du cahier Evoria",
+  "anatomy": {
+    "architecture": "Fût gris élancé, couronne ovoïde à large dôme irrégulier, étages de branches latérales et rameaux en éventails. Laisser quelques fenêtres dans la couronne et conserver des branches basses plus longues sur le côté ouvert.",
+    "roots": "Collet évasé à plusieurs côtes, racines obliques et latérales suivant un sol peu profond; trois racines principales visibles sur la pente, ramifications plus fines replongeant dans l'humus. Faire une variante de sol profond sans racines excessivement exposées.",
+    "bark_and_wood": "Gris argenté mat, relief discret, cicatrices elliptiques, renflements autour des insertions et stries délicates; quelques taches de lichen sans imiter les profondes crevasses du chêne. Bois clair exposé dans une ancienne blessure localisée.",
+    "foliage": "Feuilles simples alternes ovales, marge légèrement ondulée, nervures latérales bien lisibles, bord cilié des jeunes feuilles; construire 5 silhouettes, pétioles courts, faces supérieures satinées et inférieures plus douces. Rameaux fins en éventails, bourgeons fuselés pointus.",
+    "reproduction": "Faînes triangulaires dans cupules hérissées, bourgeons allongés, fleurs discrètes à saison correcte; cupule ouverte et fermée, faînes au sol en modules séparés.",
+    "microhabitats": "Mousse au collet humide, lichen crustacé gris et verdâtre, cavité optionnelle, champignon en console sur bois dégradé, litière de feuilles cuivrées; aucun accessoire obligatoire sur tous les individus.",
+    "weather_and_seasons": "Printemps vert tendre, été feuillage dense, automne cuivre et brun, hiver branches nues avec possibilité de marcescence localisée sur jeunes individus; neige sur branches horizontales, pluie assombrissant l'écorce lisse.",
+    "graphics_pipeline": "Créer les collections SOURCE_GUIDES, HIGH_POLY, GAME_LOD, FOLIAGE_MODULES, ROOT_MODULES, ACCESSORIES, COLLISION, EXPORT et REVIEW, ou adopter la convention existante. Conserver les courbes, Geometry Nodes et profils paramétriques en source. Isoler les objets de baking et les configurations de rendu. La scène de travail ne doit pas exporter les caméras, lumières ni objets de référence.",
+    "materials": "Créer des UV cohérents, orientés selon les structures biologiques. Mesurer la densité de texels sur tronc, racines, feuilles et accessoires ; éviter les étirements aux jonctions. Combiner tuilage orienté et masques uniques lorsque pertinent. Réserver les textures de haute résolution aux zones qui en bénéficient. Commencer par 2K/4K selon usage, et justifier toute texture 8K par une comparaison réelle et son coût VRAM. Prévoir padding des îlots et tests de mipmaps.",
+    "rendering": "Reconstruire les matériaux Unity à partir des textures et des données exportées ; les nodes complexes Blender ne se transfèrent pas automatiquement. Utiliser HDRP Lit, Shader Graph ou un shader ciblé lorsque nécessaire. Pour le feuillage, tester matériau double face, orientation des normales, alpha clipping, transmission et diffusion profile selon capacités réelles de la version. Éviter l'émission artificielle verte et l'usage de transparence alpha blend non nécessaire. Contrôler les silhouettes des feuilles à différents mip levels et contre-jours.",
+    "age_and_variants": "HERO mature ouvert; FOREST élancé avec couronne haute; YOUNG à écorce fine; ANCIENT à cavité; DEAD à branches réduites.",
+    "validation": "Silhouette sans matériau distincte du chêne; gros plan écorce sans relief de chêne; feuille ovale non lobée; contre-jour avec nervures; test du vent sous la couronne dense."
+  },
+  "references": [
+    "https://forest.jrc.ec.europa.eu/en/european-atlas/atlas-download-page/",
+    "https://powo.science.kew.org/",
+    "https://docs.blender.org/manual/en/latest/",
+    "https://docs.unity3d.com/"
+  ],
+  "source": {
+    "path": "EVORIA_Tree_Library/02_hetre_commun/README.md",
+    "sha256": "4f7666bb95a0d1ca1ca029018c95a06e78e318871258d983f6b84af93929894f"
+  },
+  "prompt_traits": {
+    "cycle": "deciduous",
+    "station": "mesic European woodland on well-drained leaf mould",
+    "crown": "tall silver-grey bole, irregular broad ovoid dome, layered lateral limbs and finely spread sprays",
+    "roots": "several asymmetrical ribbed flares flowing into shallow lateral roots with smaller forks entering humus",
+    "bark": "matte silver-grey smooth surface, restrained embossed scars and fine streaks",
+    "foliage": "alternate oval leaves with gently wavy margins and strongly legible lateral veins, short petioles and fine hairs on young margins",
+    "reproductive": "triangular beechnuts in a prickly four-valved husk in autumn",
+    "micro": "patches of basal moss on shaded humid flares, small crustose lichen and copper beech litter"
+  }
+}

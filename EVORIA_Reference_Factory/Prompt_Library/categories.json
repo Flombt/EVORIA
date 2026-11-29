@@ -1,0 +1,331 @@
+{
+  "silhouette": {
+    "label": "Silhouette",
+    "quota": 40,
+    "aspect": "portrait",
+    "traits": [
+      "crown"
+    ],
+    "views": [
+      [
+        "profile",
+        "full tree in profile with the basal flare and shaped crown visible"
+      ],
+      [
+        "three_quarter",
+        "three-quarter whole tree view, enough empty background to read the silhouette"
+      ],
+      [
+        "canopy_outline",
+        "whole tree from the habitat edge, with irregular openings legible"
+      ],
+      [
+        "isolated",
+        "full specimen against a quiet natural background with only a little context"
+      ]
+    ]
+  },
+  "trunk": {
+    "label": "Tronc et morphologie",
+    "quota": 40,
+    "aspect": "portrait",
+    "traits": [
+      "bark",
+      "crown"
+    ],
+    "views": [
+      [
+        "bole",
+        "view from root collar up the main bole to first major scaffold limb"
+      ],
+      [
+        "fork",
+        "full fork and adjoining uninterrupted trunk surface"
+      ],
+      [
+        "flare",
+        "low trunk with asymmetric flare and its rising load-bearing axes"
+      ],
+      [
+        "base_to_middle",
+        "mid-distance from ground to first major bifurcation with real proportional transitions"
+      ]
+    ]
+  },
+  "roots": {
+    "label": "Racines et ancrage",
+    "quota": 40,
+    "aspect": "landscape",
+    "traits": [
+      "roots",
+      "bark"
+    ],
+    "views": [
+      [
+        "collar",
+        "close three-quarter view of the root collar into visible tapering roots"
+      ],
+      [
+        "exposed",
+        "low angle side view of roots partly exposed by a small eroded slope"
+      ],
+      [
+        "half_buried",
+        "close view of an emerging root that disappears again under earth and litter"
+      ],
+      [
+        "surface_curve",
+        "show a shallow curving lateral beside stones and soil"
+      ],
+      [
+        "junction",
+        "asymmetrical fork between two exposed laterals with ground contact"
+      ]
+    ]
+  },
+  "bark": {
+    "label": "Écorce et microreliefs",
+    "quota": 40,
+    "aspect": "square",
+    "traits": [
+      "bark"
+    ],
+    "views": [
+      [
+        "macro",
+        "close texture study of mature bark with real relief and few background elements"
+      ],
+      [
+        "fissures",
+        "oblique light across several fissures and intervening ridges"
+      ],
+      [
+        "scar",
+        "old local scar with readable scar edge and surrounding species-typical bark"
+      ],
+      [
+        "grain",
+        "fine bark grain and transitions in a small knot or crotch"
+      ],
+      [
+        "wet_patch",
+        "surface detail including only one darker patch of damp bark"
+      ]
+    ]
+  },
+  "branches": {
+    "label": "Branches et ramifications",
+    "quota": 30,
+    "aspect": "landscape",
+    "traits": [
+      "crown",
+      "foliage"
+    ],
+    "views": [
+      [
+        "scaffold",
+        "low-angle view showing scaffold separation, junction and taper"
+      ],
+      [
+        "canopy",
+        "side-to-upward study underneath canopy where secondary axes remain legible"
+      ],
+      [
+        "silhouette",
+        "profile of a major limb and its natural branching rhythm"
+      ],
+      [
+        "twigs",
+        "last orders of branching clearly separated against shaded background"
+      ]
+    ]
+  },
+  "foliage": {
+    "label": "Feuilles ou aiguilles",
+    "quota": 40,
+    "aspect": "square",
+    "traits": [
+      "foliage"
+    ],
+    "views": [
+      [
+        "upper",
+        "show the upper side of one intact diagnostic leaf or leafy shoot in place, already filling the frame"
+      ],
+      [
+        "underside",
+        "under-side orientation of one intact diagnostic leaf or leafy shoot, show fine anatomical details"
+      ],
+      [
+        "veins",
+        "sharp detail of surface and margin, with realistic organic variation"
+      ],
+      [
+        "attachment",
+        "clear attachment of foliage to one short intact twig, preserve visual scale"
+      ],
+      [
+        "cluster",
+        "several attached foliage units on the same shoot in backlit open shade"
+      ]
+    ]
+  },
+  "reproduction": {
+    "label": "Fleurs, fruits, graines ou cônes",
+    "quota": 20,
+    "aspect": "square",
+    "traits": [
+      "reproductive"
+    ],
+    "views": [
+      [
+        "attached",
+        "close view of a single intact reproductive structure with natural attachment"
+      ],
+      [
+        "cluster",
+        "one representative naturally attached cluster with believable spacing"
+      ],
+      [
+        "detail",
+        "macro of the scales, shell, petals or other distinctive visible structure for the current phase"
+      ]
+    ]
+  },
+  "moss_lichen": {
+    "label": "Mousses et lichens",
+    "quota": 20,
+    "aspect": "square",
+    "traits": [
+      "micro",
+      "bark"
+    ],
+    "views": [
+      [
+        "moss_basal",
+        "close detail of sparse basal moss or a damp bark patch on a plausible sheltered substrate"
+      ],
+      [
+        "lichen_crust",
+        "macro of an irregular local crustose lichen patch on readable bark"
+      ],
+      [
+        "transition",
+        "edge of a localized colonized patch and bare bark in the same image"
+      ]
+    ]
+  },
+  "deadwood": {
+    "label": "Cavités et bois mort",
+    "quota": 20,
+    "aspect": "square",
+    "traits": [
+      "bark",
+      "micro"
+    ],
+    "views": [
+      [
+        "cavity",
+        "one natural small old tree hollow with visible wall thickness, shaded inside and living tissue around it"
+      ],
+      [
+        "dead_limb",
+        "localized dead limb break with real directional split fibres"
+      ],
+      [
+        "weathering",
+        "one area of old weathered exposed wood connected to surrounding living bark"
+      ]
+    ]
+  },
+  "microhabitats": {
+    "label": "Microhabitats",
+    "quota": 20,
+    "aspect": "landscape",
+    "traits": [
+      "micro",
+      "roots"
+    ],
+    "views": [
+      [
+        "base",
+        "small plausible ground habitat beside the collar and local substrate"
+      ],
+      [
+        "crevice",
+        "sheltered natural crevice and its immediate moist or dry surroundings"
+      ],
+      [
+        "oldwood",
+        "localized deadwood niche next to living bark"
+      ],
+      [
+        "litter",
+        "contacts between litter, soil and wood, focus on a small habitat"
+      ]
+    ]
+  },
+  "season": {
+    "label": "Variations saisonnières",
+    "quota": 30,
+    "aspect": "portrait",
+    "traits": [
+      "crown"
+    ],
+    "views": [
+      [
+        "full_view",
+        "whole tree in its indicated seasonal state"
+      ],
+      [
+        "seasonal_crown",
+        "document the lateral crown with continuous structure and season visible in surrounding ground"
+      ]
+    ]
+  },
+  "weather": {
+    "label": "Pluie, neige et humidité",
+    "quota": 20,
+    "aspect": "landscape",
+    "traits": [
+      "crown",
+      "bark"
+    ],
+    "views": [
+      [
+        "weather",
+        "wider view including branches, ground contact and visible response to the stated weather"
+      ]
+    ]
+  },
+  "light": {
+    "label": "Éclairage solaire et nocturne",
+    "quota": 20,
+    "aspect": "landscape",
+    "traits": [
+      "bark",
+      "crown"
+    ],
+    "views": [
+      [
+        "material",
+        "three-quarter documentary photograph concentrating on readable light response of trunk and main limbs"
+      ]
+    ]
+  },
+  "age": {
+    "label": "Variations d’âge",
+    "quota": 20,
+    "aspect": "portrait",
+    "traits": [
+      "crown",
+      "bark"
+    ],
+    "views": [
+      [
+        "age",
+        "document the silhouette and bark proportion for the named growth stage"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+evoria:
+  base_path: ../Models
+  diffusion_models: diffusion_models
+  text_encoders: text_encoders
+  vae: vae
+  upscale_models: upscale_models

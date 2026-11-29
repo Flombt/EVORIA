@@ -1,0 +1,44 @@
+{
+  "id": "rhizophora_mangle",
+  "position": 15,
+  "scientific": "Rhizophora mangle",
+  "common": "Palétuvier rouge",
+  "asset_id": "TREE_RED_MANGROVE_HERO_01",
+  "biome": "Mangrove tropicale intertidale, eau saumâtre ou salée, sédiments",
+  "dimensions": "12 m, diamètre 0,38 m, couronne 8 m, emprise des racines 7 m; adulte de bord de chenal",
+  "dimensions_scope": "Cible artistique du cahier Evoria",
+  "anatomy": {
+    "architecture": "Couronne compacte irrégulière, tronc mince à moyen, branches pouvant porter des racines aériennes; forêt basse à moyenne selon contexte, pas arbre géant universel.",
+    "roots": "Racines-échasses arquées partant du tronc et parfois des branches, descendant en oblique, ramifications à la base, ancrage dans vase et immersion variable. Ne pas ajouter par défaut les pneumatophores en crayons typiques d'autres genres. Prévoir trois niveaux d'eau et raccords de berge.",
+    "bark_and_wood": "Écorce gris-brun irrégulière, racines exposées différentes selon âge, lignes d'humidité et dépôts localisés, zone de submersion sans texture d'algues uniforme.",
+    "foliage": "Feuilles opposées coriaces elliptiques à marge entière, dessus vert plus brillant, revers plus clair; stipules et pointes selon référence, variation d'orientation vers lumière.",
+    "reproduction": "Petites fleurs pâles à quatre pétales, propagules allongées issues de germination sur l'arbre, pendantes et attachées de façon correcte; modules flottants séparés.",
+    "microhabitats": "Biofilm, algues et organismes fixés comme accessoires selon durée de submersion et salinité; crabes et faune en points d'attache seulement. Éviter la mousse de forêt tempérée généralisée.",
+    "weather_and_seasons": "Persistant; variations de précipitations et salinité, marées pilotées par système d'eau, racines immergées changeant de rugosité, tempêtes et flexion du feuillage sans déplacer les ancrages.",
+    "graphics_pipeline": "Créer les collections SOURCE_GUIDES, HIGH_POLY, GAME_LOD, FOLIAGE_MODULES, ROOT_MODULES, ACCESSORIES, COLLISION, EXPORT et REVIEW, ou adopter la convention existante. Conserver les courbes, Geometry Nodes et profils paramétriques en source. Isoler les objets de baking et les configurations de rendu. La scène de travail ne doit pas exporter les caméras, lumières ni objets de référence.",
+    "materials": "Créer des UV cohérents, orientés selon les structures biologiques. Mesurer la densité de texels sur tronc, racines, feuilles et accessoires ; éviter les étirements aux jonctions. Combiner tuilage orienté et masques uniques lorsque pertinent. Réserver les textures de haute résolution aux zones qui en bénéficient. Commencer par 2K/4K selon usage, et justifier toute texture 8K par une comparaison réelle et son coût VRAM. Prévoir padding des îlots et tests de mipmaps.",
+    "rendering": "Reconstruire les matériaux Unity à partir des textures et des données exportées ; les nodes complexes Blender ne se transfèrent pas automatiquement. Utiliser HDRP Lit, Shader Graph ou un shader ciblé lorsque nécessaire. Pour le feuillage, tester matériau double face, orientation des normales, alpha clipping, transmission et diffusion profile selon capacités réelles de la version. Éviter l'émission artificielle verte et l'usage de transparence alpha blend non nécessaire. Contrôler les silhouettes des feuilles à différents mip levels et contre-jours.",
+    "age_and_variants": "HERO réseau racinaire visible; JUVENILE; CHANNEL racines immergées; MUD_FLAT racines plus exposées; DENSE peuplement.",
+    "validation": "Racines-échasses distinctes du banian; immersion variable sans z-fighting; propagules crédibles; colliders laissant des passages; aucune racine flottante à marée basse."
+  },
+  "references": [
+    "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A30061148-2/general-information",
+    "https://powo.science.kew.org/",
+    "https://docs.blender.org/manual/en/latest/",
+    "https://docs.unity3d.com/"
+  ],
+  "source": {
+    "path": "EVORIA_Tree_Library/15_paletuvier_rouge/README.md",
+    "sha256": "0f5180c0b442b9c92a0d0a7cc1b4c010e51a3456a6b4d083f0e0f508e8df2a33"
+  },
+  "prompt_traits": {
+    "cycle": "mangrove",
+    "station": "tropical tidal mangrove channel on brackish silty mud, gently varying tide",
+    "crown": "irregular compact mangrove crown with slender trunks and branch-borne prop roots",
+    "roots": "arched stilt roots rising from trunks or low branches and descending diagonally into tidal mud, tapered forks at the base, varying submergence",
+    "bark": "grey-brown uneven bark and mottled wet-and-dry marks at tidal height on the stilt roots",
+    "foliage": "opposite leathery glossy elliptical leaves with smooth margins and paler undersides",
+    "reproductive": "slender pendant propagules growing from attached fruits, or inconspicuous pale four-petalled flowers",
+    "micro": "thin wet biofilm and small attached organisms on regularly submerged root sections, tidal silt and leaf litter"
+  }
+}

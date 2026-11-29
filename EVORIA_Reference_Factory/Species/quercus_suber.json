@@ -1,0 +1,44 @@
+{
+  "id": "quercus_suber",
+  "position": 9,
+  "scientific": "Quercus suber",
+  "common": "Chêne-liège",
+  "asset_id": "TREE_CORK_OAK_HERO_01",
+  "biome": "Forêt méditerranéenne, suberaie, sols adaptés; hors vallée tempérée sauf justification",
+  "dimensions": "15 m, diamètre 0,95 m, couronne 14 m; arbre adulte à liège intact",
+  "dimensions_scope": "Cible artistique du cahier Evoria",
+  "anatomy": {
+    "architecture": "Tronc ramifié et couronne arrondie irrégulière, silhouette de feuillu persistant méditerranéen; branches noueuses mais pas la copie d'un olivier.",
+    "roots": "Collet large et racines latérales/obliques suivant sol sec et rocheux, quelques émergences naturelles, aucun tapis humide généralisé.",
+    "bark_and_wood": "Écorce épaisse liégeuse en plaques volumineuses, crevasses profondes et texture poreuse; créer géométrie de bordures, relief intermédiaire et pores. Prévoir variante de récolte humaine distincte avec limite irrégulière et surface exposée rouge-brun évoluant avec le temps, jamais présentée comme écorce naturelle standard.",
+    "foliage": "Petites feuilles persistantes alternes, coriaces ovales, marge parfois dentée, dessus vert sombre et dessous plus clair tomenteux; courbure et épaisseur plus visibles que chez chêne caduc.",
+    "reproduction": "Glands et cupules propres à l'espèce, bourgeons, chatons saisonniers; glands et feuilles coriaces sèches au sol.",
+    "microhabitats": "Lichens adaptés aux conditions, mousse seulement dans niches humides, liège détaché naturel et bois mort, cavité optionnelle; traces de récolte séparées des blessures naturelles.",
+    "weather_and_seasons": "Feuillage persistant avec renouvellement progressif; sécheresse et humidité localisée, exposition chaude, pas de défoliation automnale systématique; scénario après pluie pour accentuer la profondeur des fissures.",
+    "graphics_pipeline": "Créer les collections SOURCE_GUIDES, HIGH_POLY, GAME_LOD, FOLIAGE_MODULES, ROOT_MODULES, ACCESSORIES, COLLISION, EXPORT et REVIEW, ou adopter la convention existante. Conserver les courbes, Geometry Nodes et profils paramétriques en source. Isoler les objets de baking et les configurations de rendu. La scène de travail ne doit pas exporter les caméras, lumières ni objets de référence.",
+    "materials": "Créer des UV cohérents, orientés selon les structures biologiques. Mesurer la densité de texels sur tronc, racines, feuilles et accessoires ; éviter les étirements aux jonctions. Combiner tuilage orienté et masques uniques lorsque pertinent. Réserver les textures de haute résolution aux zones qui en bénéficient. Commencer par 2K/4K selon usage, et justifier toute texture 8K par une comparaison réelle et son coût VRAM. Prévoir padding des îlots et tests de mipmaps.",
+    "rendering": "Reconstruire les matériaux Unity à partir des textures et des données exportées ; les nodes complexes Blender ne se transfèrent pas automatiquement. Utiliser HDRP Lit, Shader Graph ou un shader ciblé lorsque nécessaire. Pour le feuillage, tester matériau double face, orientation des normales, alpha clipping, transmission et diffusion profile selon capacités réelles de la version. Éviter l'émission artificielle verte et l'usage de transparence alpha blend non nécessaire. Contrôler les silhouettes des feuilles à différents mip levels et contre-jours.",
+    "age_and_variants": "HERO liège intact; MATURE forêt; HARVESTED gestion humaine; OLD épais et creux; YOUNG écorce plus mince.",
+    "validation": "Gros plan du liège reconnaissable sans couleur; crevasses réellement volumétriques; comparer sec/mouillé; feuille persistante distincte du chêne pédonculé; limite de récolte non répétitive et optionnelle."
+  },
+  "references": [
+    "https://forest.jrc.ec.europa.eu/en/european-atlas/atlas-download-page/",
+    "https://powo.science.kew.org/",
+    "https://docs.blender.org/manual/en/latest/",
+    "https://docs.unity3d.com/"
+  ],
+  "source": {
+    "path": "EVORIA_Tree_Library/09_chene_liege/README.md",
+    "sha256": "5b49ea9b87736a133db99b489ffa6743eab25719f36e2bb1d585bb4c1cdbba1c"
+  },
+  "prompt_traits": {
+    "cycle": "mediterranean",
+    "station": "dry Mediterranean cork oak woodland with rocky sandy soil",
+    "crown": "rounded irregular evergreen broadleaf crown, spreading gnarled boughs, modest trunk flare",
+    "roots": "lateral and oblique roots between dry stones, asymmetrical broad collar with intermittent exposed crowns",
+    "bark": "thick unharvested cork in bulky cracked porous plates, deeply shadowed fissures and coarse warm grey edges",
+    "foliage": "small leathery oval evergreen leaves, sometimes toothed, dark green above and pale felted below",
+    "reproductive": "acorns in cork oak cupules, or inconspicuous spring catkins in an appropriate view",
+    "micro": "patchy drought-tolerant lichens, dry fallen cork fragments and scattered leathery leaves"
+  }
+}

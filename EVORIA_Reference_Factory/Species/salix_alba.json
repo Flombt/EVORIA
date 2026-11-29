@@ -1,0 +1,44 @@
+{
+  "id": "salix_alba",
+  "position": 5,
+  "scientific": "Salix alba",
+  "common": "Saule blanc",
+  "asset_id": "TREE_WHITE_WILLOW_HERO_01",
+  "biome": "Berges de rivière, plaines alluviales, sols humides",
+  "dimensions": "21 m, diamètre 1,0 m, couronne 15 m; arbre riverain naturel non taillé",
+  "dimensions_scope": "Cible artistique du cahier Evoria",
+  "anatomy": {
+    "architecture": "Couronne ample et irrégulière, branches principales ascendantes à obliques, rameaux souples; quelques extrémités retombantes sans reproduire automatiquement le saule pleureur horticole. Asymétrie vers l'eau.",
+    "roots": "Racines étendues dans alluvions; grosses racines exposées par une berge érodée, radicelles visibles en limite humide, une branche racinaire partiellement immergée; prévoir version de berge en coupe et version à sol plat.",
+    "bark_and_wood": "Écorce grise à brunâtre fissurée sur arbre mature, jeunes tiges souples brun-jaune ou olivâtres selon référence, bois humide dans petite fracture. Transition mouillé/sec le long de la berge.",
+    "foliage": "Feuilles alternes étroites lancéolées, fines dents, face inférieure plus pâle et soyeuse; orienter les feuilles sur les rameaux, créer des variations de reflet argenté au vent sans métal.",
+    "reproduction": "Chatons mâles et femelles sur individus distincts; choisir sexe du modèle et ne pas afficher les deux arbitrairement; capsules et graines à aigrettes pour variante femelle.",
+    "microhabitats": "Mousse et algues près des racines humides selon submersion, lichen au-dessus de l'eau, cavité d'arbre ancien facultative, bois flotté et débris en accessoires séparés.",
+    "weather_and_seasons": "Caduc; jeune feuillage clair, été argenté, automne jaune, hiver rameaux nus; vent très visible dans extrémités, pluie ruisselant le long du feuillage, variation du niveau d'eau indépendante.",
+    "graphics_pipeline": "Créer les collections SOURCE_GUIDES, HIGH_POLY, GAME_LOD, FOLIAGE_MODULES, ROOT_MODULES, ACCESSORIES, COLLISION, EXPORT et REVIEW, ou adopter la convention existante. Conserver les courbes, Geometry Nodes et profils paramétriques en source. Isoler les objets de baking et les configurations de rendu. La scène de travail ne doit pas exporter les caméras, lumières ni objets de référence.",
+    "materials": "Créer des UV cohérents, orientés selon les structures biologiques. Mesurer la densité de texels sur tronc, racines, feuilles et accessoires ; éviter les étirements aux jonctions. Combiner tuilage orienté et masques uniques lorsque pertinent. Réserver les textures de haute résolution aux zones qui en bénéficient. Commencer par 2K/4K selon usage, et justifier toute texture 8K par une comparaison réelle et son coût VRAM. Prévoir padding des îlots et tests de mipmaps.",
+    "rendering": "Reconstruire les matériaux Unity à partir des textures et des données exportées ; les nodes complexes Blender ne se transfèrent pas automatiquement. Utiliser HDRP Lit, Shader Graph ou un shader ciblé lorsque nécessaire. Pour le feuillage, tester matériau double face, orientation des normales, alpha clipping, transmission et diffusion profile selon capacités réelles de la version. Éviter l'émission artificielle verte et l'usage de transparence alpha blend non nécessaire. Contrôler les silhouettes des feuilles à différents mip levels et contre-jours.",
+    "age_and_variants": "HERO riverain incliné; ADULT de rive; YOUNG; ERODED racines dénudées; POLLARD têtard uniquement contexte de gestion humaine.",
+    "validation": "Feuille mince argentée sans effet métallique; éviter port de saule pleureur; test à plusieurs hauteurs d'eau; racines ancrées au terrain; déformation des rameaux et contacts près de la caméra."
+  },
+  "references": [
+    "https://forest.jrc.ec.europa.eu/en/european-atlas/atlas-download-page/",
+    "https://powo.science.kew.org/",
+    "https://docs.blender.org/manual/en/latest/",
+    "https://docs.unity3d.com/"
+  ],
+  "source": {
+    "path": "EVORIA_Tree_Library/05_saule_blanc/README.md",
+    "sha256": "7ff728044326e11484c9073a038ba9964b880378d4f17108312631afeacf8572"
+  },
+  "prompt_traits": {
+    "cycle": "deciduous",
+    "station": "alluvial stream bank with damp silt and high-water marks",
+    "crown": "wide irregular crown with oblique ascending axes and pliable tips over water, an uncultivated white willow",
+    "roots": "large irregular exposed laterals follow the eroded bank, fine roots below in moist silt, one root meets the water line on low banks",
+    "bark": "grey-brown fissured mature bark with younger flexible yellow-brown to olive stems",
+    "foliage": "alternate narrow lanceolate finely serrated leaves with paler silky undersides, attached on flexible twigs",
+    "reproductive": "slender willow catkins in spring, or later small dehiscent capsules with silky seeds",
+    "micro": "shaded moss, wet leaf litter and small flotsam caught between roots near the water line"
+  }
+}

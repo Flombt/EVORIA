@@ -1,0 +1,44 @@
+{
+  "id": "betula_pendula",
+  "position": 3,
+  "scientific": "Betula pendula",
+  "common": "Bouleau verruqueux",
+  "asset_id": "TREE_BIRCH_HERO_01",
+  "biome": "Clairières et lisières tempérées, terrains plutôt lumineux et drainés",
+  "dimensions": "20 m, diamètre 0,48 m, couronne 9 m; individu adulte élancé",
+  "dimensions_scope": "Cible artistique du cahier Evoria",
+  "anatomy": {
+    "architecture": "Fût relativement mince et clair, couronne légère, branches ascendantes puis rameaux retombants fins; conserver des zones transparentes dans le volume. Ne pas confondre avec Betula pubescens.",
+    "roots": "Racines latérales ramifiées proches du terrain selon le substrat; collet discret, racines fines visibles sur une légère érosion, sans gros contreforts tropicaux.",
+    "bark_and_wood": "Écorce blanche argentée ponctuée de lenticelles sombres horizontales, fines pelures papyracées, fissures noirâtres plus fortes à la base mature. Rameaux brun rougeâtre avec petites verrucosités. Pelures en géométrie locale, sans motifs blancs répétitifs.",
+    "foliage": "Feuilles alternes triangulaires à losangiques, pointe allongée et bord doublement denté; petits pétioles, variation de courbure et teintes fraîches. Rameaux délicats pendants; éviter un feuillage trop massif.",
+    "reproduction": "Chatons mâles pendants, structures femelles et infrutescences à saison cohérente, graines ailées simplifiées, petits bourgeons.",
+    "microhabitats": "Lichens crustacés sur plages grises, mousse plutôt basale, bois mort et polypore optionnel sur individu dégradé; feuilles dorées au sol.",
+    "weather_and_seasons": "Printemps feuillage tendre, été couronne claire, automne jaune, hiver silhouette fine et écorce contrastée; neige localisée, rameaux flexibles au vent, écorce mouillée non plastique.",
+    "graphics_pipeline": "Créer les collections SOURCE_GUIDES, HIGH_POLY, GAME_LOD, FOLIAGE_MODULES, ROOT_MODULES, ACCESSORIES, COLLISION, EXPORT et REVIEW, ou adopter la convention existante. Conserver les courbes, Geometry Nodes et profils paramétriques en source. Isoler les objets de baking et les configurations de rendu. La scène de travail ne doit pas exporter les caméras, lumières ni objets de référence.",
+    "materials": "Créer des UV cohérents, orientés selon les structures biologiques. Mesurer la densité de texels sur tronc, racines, feuilles et accessoires ; éviter les étirements aux jonctions. Combiner tuilage orienté et masques uniques lorsque pertinent. Réserver les textures de haute résolution aux zones qui en bénéficient. Commencer par 2K/4K selon usage, et justifier toute texture 8K par une comparaison réelle et son coût VRAM. Prévoir padding des îlots et tests de mipmaps.",
+    "rendering": "Reconstruire les matériaux Unity à partir des textures et des données exportées ; les nodes complexes Blender ne se transfèrent pas automatiquement. Utiliser HDRP Lit, Shader Graph ou un shader ciblé lorsque nécessaire. Pour le feuillage, tester matériau double face, orientation des normales, alpha clipping, transmission et diffusion profile selon capacités réelles de la version. Éviter l'émission artificielle verte et l'usage de transparence alpha blend non nécessaire. Contrôler les silhouettes des feuilles à différents mip levels et contre-jours.",
+    "age_and_variants": "HERO adulte élancé; GROVE individu de bosquet; YOUNG brun plus marqué; WIND exposé asymétrique; DEAD écorce dégradée.",
+    "validation": "Écorce reconnaissable à 20 m et à 20 cm; pelures sans z-fighting; feuille doublement dentée; rameaux retombants distincts du saule; l'alpha clipping ne détruit pas la couronne fine."
+  },
+  "references": [
+    "https://forest.jrc.ec.europa.eu/en/european-atlas/atlas-download-page/",
+    "https://powo.science.kew.org/",
+    "https://docs.blender.org/manual/en/latest/",
+    "https://docs.unity3d.com/"
+  ],
+  "source": {
+    "path": "EVORIA_Tree_Library/03_bouleau_verruqueux/README.md",
+    "sha256": "8c9fc13d5c062b3a177fca66da6959906953fd2f61d410bd6002820ca19ab71f"
+  },
+  "prompt_traits": {
+    "cycle": "deciduous",
+    "station": "light-filled temperate woodland edge on freely drained mineral soil",
+    "crown": "slim light trunk and open crown with ascending branches and very fine hanging tips",
+    "roots": "shallow branched laterals, a subtle root collar, narrow roots emerging locally through eroded soil",
+    "bark": "silvery white papery bark with horizontal dark lenticels and fissured black patches at an older base",
+    "foliage": "alternate triangular to rhombic pointed leaves with doubly serrate margins on fine hanging twigs",
+    "reproductive": "pendulous male catkins in spring or separate mature infructescences and tiny winged seeds later",
+    "micro": "spotty crustose lichen on grey bark and basal moss near fallen golden leaves"
+  }
+}

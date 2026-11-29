@@ -1,0 +1,176 @@
+{
+  "dashboard_port": 8765,
+  "comfy_port": 8191,
+  "comfy_version": "v0.46.0+a277b5bf213e8a44fa34817b7770b54f86ef4cea",
+  "reserve_vram_gib": 1.1,
+  "defaults": {
+    "model": "z-nvfp4",
+    "timeout_seconds": 300,
+    "retries": 2,
+    "max_consecutive_failures": 3
+  },
+  "profiles": {
+    "FAST": {
+      "steps": 8,
+      "portrait": [
+        832,
+        1216
+      ],
+      "landscape": [
+        1216,
+        832
+      ],
+      "square": [
+        1024,
+        1024
+      ]
+    },
+    "QUALITY": {
+      "steps": 10,
+      "portrait": [
+        960,
+        1344
+      ],
+      "landscape": [
+        1344,
+        960
+      ],
+      "square": [
+        1152,
+        1152
+      ]
+    },
+    "ULTRA": {
+      "long_edge": 2048,
+      "method": "Lanczos",
+      "source_status": "Selected"
+    }
+  },
+  "night": {
+    "hours": 8,
+    "max_images": 2700,
+    "max_gib": 25,
+    "min_free_gib": 30,
+    "require_ac": true,
+    "prevent_sleep": true,
+    "soft_c": 80,
+    "resume_c": 74,
+    "hard_c": 85,
+    "max_cooldowns": 3,
+    "cooldown_seconds": 8,
+    "sample_seconds": 2,
+    "auto_select": true,
+    "rest_seconds": 2,
+    "generation_profile": "QUALITY",
+    "species_rotation": "all_species",
+    "continuous": true
+  },
+  "priority_species": [
+    "fagus_sylvatica",
+    "betula_pendula",
+    "pinus_sylvestris",
+    "salix_alba",
+    "alnus_glutinosa"
+  ],
+  "lm_studio": {
+    "port": 1234,
+    "text_model": "evoria-reference",
+    "vision_model": "evoria-reference",
+    "model_key": "google/gemma-4-e4b"
+  },
+  "models": {
+    "z-nvfp4": {
+      "label": "Z-Image Turbo · NVFP4",
+      "version": "6fc90a3b1b653e935a0d175e260736de25b84df5",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/Comfy-Org/Z-Image-Turbo",
+      "workflow": "z-image-turbo.api.json",
+      "diffusion": "z_image_turbo_nvfp4.safetensors",
+      "encoder": "qwen_3_4b_fp8_mixed.safetensors",
+      "vae": "ae.safetensors",
+      "quantization": "NVFP4",
+      "sampler": "res_multistep",
+      "scheduler": "simple",
+      "shift": 3,
+      "cfg": 1
+    },
+    "z-int8": {
+      "label": "Z-Image Turbo · INT8 ConvRot",
+      "version": "6fc90a3b1b653e935a0d175e260736de25b84df5",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/Comfy-Org/Z-Image-Turbo",
+      "workflow": "z-image-turbo.api.json",
+      "diffusion": "z_image_turbo_int8_convrot.safetensors",
+      "encoder": "qwen_3_4b_fp8_mixed.safetensors",
+      "vae": "ae.safetensors",
+      "quantization": "INT8 ConvRot",
+      "sampler": "res_multistep",
+      "scheduler": "simple",
+      "shift": 3,
+      "cfg": 1
+    },
+    "flux-klein-fp8": {
+      "label": "FLUX.2 Klein 4B · FP8",
+      "version": "5b4408e59397a4a37ccb46afe426d8ed86379441",
+      "license": "Apache-2.0",
+      "source": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4b-fp8",
+      "workflow": "flux2-klein.api.json",
+      "diffusion": "flux-2-klein-4b-fp8.safetensors",
+      "encoder": "qwen_3_4b_fp8_mixed.safetensors",
+      "vae": "flux2-vae.safetensors",
+      "quantization": "FP8",
+      "family": "flux2",
+      "sampler": "euler",
+      "steps": 4,
+      "cfg": 1
+    }
+  },
+  "weights": [
+    {
+      "path": "diffusion_models/z_image_turbo_int8_convrot.safetensors",
+      "bytes": 6201001296,
+      "sha256": "be517ebd47c912a5626a588e1aeea43e6be4a43c0cdcd2b48a2a780d9f358635",
+      "url": "https://huggingface.co/Comfy-Org/Z-Image-Turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/diffusion_models/z_image_turbo_int8_convrot.safetensors?download=true"
+    },
+    {
+      "path": "diffusion_models/z_image_turbo_nvfp4.safetensors",
+      "bytes": 4509509600,
+      "sha256": "a553c889dbcb910de4c98293237573219a37007c1074a3f04576646a088bd5c8",
+      "url": "https://huggingface.co/Comfy-Org/Z-Image-Turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/diffusion_models/z_image_turbo_nvfp4.safetensors?download=true"
+    },
+    {
+      "path": "text_encoders/qwen_3_4b_fp8_mixed.safetensors",
+      "bytes": 5631994051,
+      "sha256": "72450b19758172c5a7273cf7de729d1c17e7f434a104a00167624cba94f68f15",
+      "url": "https://huggingface.co/Comfy-Org/Z-Image-Turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/text_encoders/qwen_3_4b_fp8_mixed.safetensors?download=true"
+    },
+    {
+      "path": "vae/ae.safetensors",
+      "bytes": 335304388,
+      "sha256": "afc8e28272cd15db3919bacdb6918ce9c1ed22e96cb12c4d5ed0fba823529e38",
+      "url": "https://huggingface.co/Comfy-Org/Z-Image-Turbo/resolve/6fc90a3b1b653e935a0d175e260736de25b84df5/split_files/vae/ae.safetensors?download=true"
+    },
+    {
+      "path": "diffusion_models/flux-2-klein-4b-fp8.safetensors",
+      "bytes": 4070624520,
+      "sha256": "97ed34fe0567e436200f2faee3939b88f2b5d99f8af2a4dc16532c4245c0ccb6",
+      "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4b-fp8/resolve/5b4408e59397a4a37ccb46afe426d8ed86379441/flux-2-klein-4b-fp8.safetensors?download=true"
+    },
+    {
+      "path": "vae/flux2-vae.safetensors",
+      "bytes": 336211292,
+      "sha256": "868fe7b343cc8f3a19dbcfcafbc3d5f888802be3f89bd81b65b3621a066ce8f3",
+      "url": "https://huggingface.co/Comfy-Org/Flux-2-Klein-4B/resolve/5b3abca5c0dc1ecd4eaf3340868d09063fc1c965/split_files/vae/flux2-vae.safetensors?download=true"
+    }
+  ],
+  "capacity": {
+    "images": 2230,
+    "seconds_per_image": 10.1,
+    "p90_seconds": 8.3025,
+    "average_image_bytes": 2171183,
+    "startup_seconds": 75,
+    "margin_factor": 0.8,
+    "source": "session-b33985d4f56b",
+    "method": "QUALITY, P90 conservateur, repos de 2 s et marge de 20 %"
+  }
+}

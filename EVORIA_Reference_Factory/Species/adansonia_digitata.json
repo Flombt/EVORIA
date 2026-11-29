@@ -1,0 +1,45 @@
+{
+  "id": "adansonia_digitata",
+  "position": 17,
+  "scientific": "Adansonia digitata",
+  "common": "Baobab africain",
+  "asset_id": "TREE_BAOBAB_HERO_01",
+  "biome": "Savane et forêts sèches tropicales d'Afrique; climat saisonnier",
+  "dimensions": "18 m, diamètre 5 m, couronne 19 m; adulte monumental en forme de bouteille",
+  "dimensions_scope": "Cible artistique du cahier Evoria",
+  "anatomy": {
+    "architecture": "Tronc renflé massif et irrégulier, couronne ouverte de grosses branches tortueuses, axes terminaux plus fins évoquant racines en période sans feuilles; proportions non assimilables à un arbre normal gonflé uniformément.",
+    "roots": "Système étendu dans substrat sec, racines latérales et collet massif, quelques racines apparentes discrètes; pas de contreforts tropicaux hauts copiés du kapokier.",
+    "bark_and_wood": "Écorce gris-brun à surface relativement lisse et fibreuse, plis doux, zones cicatrisées et fissures localisées, pas de mosaïque de liège; bois intérieur spécifique sur blessure optionnelle.",
+    "foliage": "Feuilles composées palmées, souvent cinq à sept folioles chez adulte, pédoncules et pétioles proportionnés; feuilles saisonnières regroupées en extrémités, pas de canopée dense permanente.",
+    "reproduction": "Grandes fleurs pendantes blanches, étamines nombreuses et pétales souples, fruits ovoïdes à coque veloutée pendus par pédoncule long; fruit ouvert en accessoire d'étude, saison adaptée.",
+    "microhabitats": "Lichens et cavité possible sur vieux individu, nids selon contexte, poussière et débris secs; mousse uniquement si niche crédible et humidité locale, pas de tapis forestier tempéré.",
+    "weather_and_seasons": "Saison sèche généralement sans feuilles, saison humide avec feuillage; floraison et fructification selon données locales. Pluie assombrissant écorce puis séchage, vent sur grandes folioles, pas de neige par défaut.",
+    "graphics_pipeline": "Créer les collections SOURCE_GUIDES, HIGH_POLY, GAME_LOD, FOLIAGE_MODULES, ROOT_MODULES, ACCESSORIES, COLLISION, EXPORT et REVIEW, ou adopter la convention existante. Conserver les courbes, Geometry Nodes et profils paramétriques en source. Isoler les objets de baking et les configurations de rendu. La scène de travail ne doit pas exporter les caméras, lumières ni objets de référence.",
+    "materials": "Créer des UV cohérents, orientés selon les structures biologiques. Mesurer la densité de texels sur tronc, racines, feuilles et accessoires ; éviter les étirements aux jonctions. Combiner tuilage orienté et masques uniques lorsque pertinent. Réserver les textures de haute résolution aux zones qui en bénéficient. Commencer par 2K/4K selon usage, et justifier toute texture 8K par une comparaison réelle et son coût VRAM. Prévoir padding des îlots et tests de mipmaps.",
+    "rendering": "Reconstruire les matériaux Unity à partir des textures et des données exportées ; les nodes complexes Blender ne se transfèrent pas automatiquement. Utiliser HDRP Lit, Shader Graph ou un shader ciblé lorsque nécessaire. Pour le feuillage, tester matériau double face, orientation des normales, alpha clipping, transmission et diffusion profile selon capacités réelles de la version. Éviter l'émission artificielle verte et l'usage de transparence alpha blend non nécessaire. Contrôler les silhouettes des feuilles à différents mip levels et contre-jours.",
+    "age_and_variants": "HERO bouteille; MULTISTEM massif; YOUNG moins renflé; DRY état défeuillé; HOLLOW vieux sujet.",
+    "validation": "Silhouette sans feuilles caractéristique; échelle du tronc et absence de texture étirée; macro fleur et fruit; comparaison au kapokier; éclairage chaud naturel sans saturation artificielle."
+  },
+  "references": [
+    "https://pza.sanbi.org/adansonia-digitata",
+    "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A558628-1/general-information",
+    "https://powo.science.kew.org/",
+    "https://docs.blender.org/manual/en/latest/",
+    "https://docs.unity3d.com/"
+  ],
+  "source": {
+    "path": "EVORIA_Tree_Library/17_baobab_africain/README.md",
+    "sha256": "195ffb040234d2f1761cd5bef9bb3a27f145773ad1af6f9db7cd83929e914755"
+  },
+  "prompt_traits": {
+    "cycle": "savanna",
+    "station": "dry tropical African savanna with bare mineral patches and sparse grasses",
+    "crown": "irregular massive bottle-like trunk tapering into open bent branches, sparse leafy tips in wet season",
+    "roots": "broad substantial collar and low inconspicuous radial laterals entering dry soil",
+    "bark": "smooth grey-brown fibrous bark with broad shallow folds and localized scars",
+    "foliage": "palmately compound leaves with five to seven leaflets on adult leafy shoots in wet season",
+    "reproductive": "pending white flowers with conspicuous stamens on long stalks, or oval velvety fruits on long peduncles",
+    "micro": "sparse lichen and dust in sheltered crevices, old hollow with dry leaf litter on appropriate veterans"
+  }
+}

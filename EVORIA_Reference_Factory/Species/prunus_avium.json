@@ -1,0 +1,44 @@
+{
+  "id": "prunus_avium",
+  "position": 18,
+  "scientific": "Prunus avium",
+  "common": "Cerisier sauvage / merisier",
+  "asset_id": "TREE_WILD_CHERRY_HERO_01",
+  "biome": "Lisières et forêt tempérée, sols drainés, clairières",
+  "dimensions": "20 m, diamètre 0,65 m, couronne 12 m; arbre adulte sauvage non cultivar ornemental",
+  "dimensions_scope": "Cible artistique du cahier Evoria",
+  "anatomy": {
+    "architecture": "Fût relativement droit, couronne ovoïde à pyramidale puis étalée, branches irrégulières, rameaux courts florifères distincts; silhouette élégante et moins dense que hêtre.",
+    "roots": "Racines obliques et latérales variables, collet plutôt discret, quelques émergences sur pente; prévoir une variante sans grosses racines apparentes.",
+    "bark_and_wood": "Écorce jeune brun rouge brillant modéré, lenticelles horizontales et bandes exfoliantes; vieux tronc plus sombre et fissuré par zones, gomme ambrée localisée sur blessure plausible distincte de résine de pin.",
+    "foliage": "Feuilles simples alternes ovales à pointe allongée, bords dentés, pétiole et petites glandes souvent visibles près de la base du limbe; courbure et couleurs naturelles.",
+    "reproduction": "Fleurs blanches à cinq pétales en groupes, étamines et pistil détaillés, boutons fermés et ouverts; cerises petites rouges à noirâtres à maturité, pédoncules et fruits tombés; ne pas confondre merisier et sakura rose double horticole.",
+    "microhabitats": "Lichen local, mousse basale en milieu humide, pollinisateurs optionnels en floraison, oiseaux sur perchoirs, pétales et fruits au sol; gomme en module rare.",
+    "weather_and_seasons": "Caduc; floraison blanche au printemps selon climat, feuillage estival, fructification, automne jaune/orange/rouge variable puis hiver nu; chute de pétales localisée en VFX seulement après validation.",
+    "graphics_pipeline": "Créer les collections SOURCE_GUIDES, HIGH_POLY, GAME_LOD, FOLIAGE_MODULES, ROOT_MODULES, ACCESSORIES, COLLISION, EXPORT et REVIEW, ou adopter la convention existante. Conserver les courbes, Geometry Nodes et profils paramétriques en source. Isoler les objets de baking et les configurations de rendu. La scène de travail ne doit pas exporter les caméras, lumières ni objets de référence.",
+    "materials": "Créer des UV cohérents, orientés selon les structures biologiques. Mesurer la densité de texels sur tronc, racines, feuilles et accessoires ; éviter les étirements aux jonctions. Combiner tuilage orienté et masques uniques lorsque pertinent. Réserver les textures de haute résolution aux zones qui en bénéficient. Commencer par 2K/4K selon usage, et justifier toute texture 8K par une comparaison réelle et son coût VRAM. Prévoir padding des îlots et tests de mipmaps.",
+    "rendering": "Reconstruire les matériaux Unity à partir des textures et des données exportées ; les nodes complexes Blender ne se transfèrent pas automatiquement. Utiliser HDRP Lit, Shader Graph ou un shader ciblé lorsque nécessaire. Pour le feuillage, tester matériau double face, orientation des normales, alpha clipping, transmission et diffusion profile selon capacités réelles de la version. Éviter l'émission artificielle verte et l'usage de transparence alpha blend non nécessaire. Contrôler les silhouettes des feuilles à différents mip levels et contre-jours.",
+    "age_and_variants": "HERO adulte sauvage; FLOWER état saisonnier; FRUIT état saisonnier; YOUNG; OLD fissuré.",
+    "validation": "Floraison blanche à cinq pétales et non pompons roses; lenticelles horizontales; feuilles dentées et glandes; variation florale sans masquer toute la branche; test pétales au vent et transparence HDRP."
+  },
+  "references": [
+    "https://forest.jrc.ec.europa.eu/en/european-atlas/atlas-download-page/",
+    "https://powo.science.kew.org/",
+    "https://docs.blender.org/manual/en/latest/",
+    "https://docs.unity3d.com/"
+  ],
+  "source": {
+    "path": "EVORIA_Tree_Library/18_cerisier_sauvage/README.md",
+    "sha256": "359d970b1697d948afa8af108c2cb99d0d192af43bf8ba5d211b6c587c11ab0d"
+  },
+  "prompt_traits": {
+    "cycle": "deciduous",
+    "station": "European deciduous woodland edge with filtered light",
+    "crown": "relatively straight bole and ovoid to spreading irregular crown with short flowering spur shoots",
+    "roots": "subtle root flare and smaller laterals intermittently exposed where the woodland slope erodes",
+    "bark": "reddish brown young bark with horizontal lenticels and bands, older bark darkens and fissures locally",
+    "foliage": "alternate pointed ovate serrated leaves with petiole glands visible near the blade base",
+    "reproductive": "small white five-petalled wild cherry flowers on spurs in spring, or attached red-to-dark cherries later",
+    "micro": "local lichens and basal moss in humid shade, scattered light petals or fallen fruit in the corresponding season"
+  }
+}

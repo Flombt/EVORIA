@@ -1,0 +1,44 @@
+{
+  "id": "acer_pseudoplatanus",
+  "position": 7,
+  "scientific": "Acer pseudoplatanus",
+  "common": "Érable sycomore",
+  "asset_id": "TREE_SYCAMORE_MAPLE_HERO_01",
+  "biome": "Forêt tempérée fraîche, ravins, pentes et lisières",
+  "dimensions": "26 m, diamètre 0,95 m, couronne 16 m; mature en clairière",
+  "dimensions_scope": "Cible artistique du cahier Evoria",
+  "anatomy": {
+    "architecture": "Couronne arrondie et étalée, branches principales divergentes et rameaux opposés; silhouette moins noueuse que le chêne, irrégularités dues à la compétition lumineuse.",
+    "roots": "Collet élargi, racines latérales et obliques sur pente, quelques zones affleurantes au milieu de pierres; éviter de garantir une architecture pivotante universelle.",
+    "bark_and_wood": "Écorce jeune grise assez lisse, mature gris-brun se détachant par plaques irrégulières; variations locales ocre sous les plaques, cicatrices et bois exposé ponctuel. Ne pas reproduire le motif tricolore du platane.",
+    "foliage": "Feuilles opposées à cinq lobes palmés et bords dentés, nervures rayonnantes et long pétiole; créer des lobes et sinus variables, face inférieure plus mate, dégâts d'insectes légers.",
+    "reproduction": "Doubles samares ailées attachées en paires, grappes de fleurs verdâtres pendantes, bourgeons opposés; prévoir samares sèches au sol et variante de rotation en chute.",
+    "microhabitats": "Lichen en plaques, mousse dans collet humide, champignon sur branche morte, litière de grandes feuilles et samares; taches foliaires optionnelles non diagnostiques.",
+    "weather_and_seasons": "Caduc; printemps jeunes feuilles, floraison discrète, été feuillage plein, automne souvent jaune à brun selon individu, hiver sans feuilles; pluie sur grandes surfaces foliaires.",
+    "graphics_pipeline": "Créer les collections SOURCE_GUIDES, HIGH_POLY, GAME_LOD, FOLIAGE_MODULES, ROOT_MODULES, ACCESSORIES, COLLISION, EXPORT et REVIEW, ou adopter la convention existante. Conserver les courbes, Geometry Nodes et profils paramétriques en source. Isoler les objets de baking et les configurations de rendu. La scène de travail ne doit pas exporter les caméras, lumières ni objets de référence.",
+    "materials": "Créer des UV cohérents, orientés selon les structures biologiques. Mesurer la densité de texels sur tronc, racines, feuilles et accessoires ; éviter les étirements aux jonctions. Combiner tuilage orienté et masques uniques lorsque pertinent. Réserver les textures de haute résolution aux zones qui en bénéficient. Commencer par 2K/4K selon usage, et justifier toute texture 8K par une comparaison réelle et son coût VRAM. Prévoir padding des îlots et tests de mipmaps.",
+    "rendering": "Reconstruire les matériaux Unity à partir des textures et des données exportées ; les nodes complexes Blender ne se transfèrent pas automatiquement. Utiliser HDRP Lit, Shader Graph ou un shader ciblé lorsque nécessaire. Pour le feuillage, tester matériau double face, orientation des normales, alpha clipping, transmission et diffusion profile selon capacités réelles de la version. Éviter l'émission artificielle verte et l'usage de transparence alpha blend non nécessaire. Contrôler les silhouettes des feuilles à différents mip levels et contre-jours.",
+    "age_and_variants": "HERO mature; ADULT de forêt; SLOPE racines exposées; YOUNG; AUTUMN profil saisonnier partagé.",
+    "validation": "Disposition opposée visible en macro; feuille à cinq lobes non générique; paire de samares plausible; écorce mature exfoliée sans confusion avec platane; test d'ombre des grandes feuilles."
+  },
+  "references": [
+    "https://forest.jrc.ec.europa.eu/en/european-atlas/atlas-download-page/",
+    "https://powo.science.kew.org/",
+    "https://docs.blender.org/manual/en/latest/",
+    "https://docs.unity3d.com/"
+  ],
+  "source": {
+    "path": "EVORIA_Tree_Library/07_erable_sycomore/README.md",
+    "sha256": "f897d7a501040396ce8faeb3ba4e0102821dfc0b30ffdcea5c69bc19e517b62d"
+  },
+  "prompt_traits": {
+    "cycle": "deciduous",
+    "station": "cool temperate mixed woodland with rocky slopes",
+    "crown": "large rounded crown and strong opposite branching with an upright grey stem",
+    "roots": "broad collar and oblique roots threading over moist stones, portions vanish into soil",
+    "bark": "grey-brown bark breaking into uneven plates with subtle ochre patches underneath",
+    "foliage": "opposite five-lobed palmate leaves with serrated edges, radiating veins and a long red-tinged petiole",
+    "reproductive": "paired winged samaras or hanging racemes of small green flowers at the appropriate stage",
+    "micro": "patches of lichen and local moss at a damp root flare, large leaves and samaras on the ground"
+  }
+}

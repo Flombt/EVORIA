@@ -1,0 +1,44 @@
+{
+  "id": "castanea_sativa",
+  "position": 8,
+  "scientific": "Castanea sativa",
+  "common": "Châtaignier commun",
+  "asset_id": "TREE_CHESTNUT_HERO_01",
+  "biome": "Forêt tempérée douce et méditerranéenne humide, sols drainés",
+  "dimensions": "25 m, diamètre 1,25 m, couronne 17 m; arbre mature non greffé",
+  "dimensions_scope": "Cible artistique du cahier Evoria",
+  "anatomy": {
+    "architecture": "Fût robuste, couronne étendue à branches obliques, vieux individus parfois cannelés et tortueux; prévoir une silhouette de forêt différente de celle d'un arbre de verger.",
+    "roots": "Collet puissant, racines latérales irrégulières suivant un sol profond ou une pente, arches basses optionnelles; racines émergentes non uniformément réparties.",
+    "bark_and_wood": "Écorce jeune relativement lisse, mature brun-gris à sillons longitudinaux souvent spiralés; grandes crêtes géométriques près du pied, microfissures via baking. Bois clair à brun chaud exposé, cavités sur variante âgée.",
+    "foliage": "Feuilles alternes longues lancéolées, dents régulières marquées, nervures latérales allant vers les dents, pétiole court; courbures naturelles et densité en extrémité de rameaux.",
+    "reproduction": "Longs chatons floraux, fleurs femelles localisées, bogues épineuses fermées et ouvertes, châtaignes à coque brune et cicatrice basale; ne pas confondre avec marronnier et feuilles palmées.",
+    "microhabitats": "Mousse au pied, lichens, bois dégradé et champignons sur ancien individu, bogues et feuilles mortes au sol, cavité ancienne optionnelle.",
+    "weather_and_seasons": "Caduc; floraison saisonnière, bogues vertes puis brunes, chute des fruits, feuillage automnal jaune-brun, hiver architecture apparente; vent et pluie adaptés à de longues feuilles.",
+    "graphics_pipeline": "Créer les collections SOURCE_GUIDES, HIGH_POLY, GAME_LOD, FOLIAGE_MODULES, ROOT_MODULES, ACCESSORIES, COLLISION, EXPORT et REVIEW, ou adopter la convention existante. Conserver les courbes, Geometry Nodes et profils paramétriques en source. Isoler les objets de baking et les configurations de rendu. La scène de travail ne doit pas exporter les caméras, lumières ni objets de référence.",
+    "materials": "Créer des UV cohérents, orientés selon les structures biologiques. Mesurer la densité de texels sur tronc, racines, feuilles et accessoires ; éviter les étirements aux jonctions. Combiner tuilage orienté et masques uniques lorsque pertinent. Réserver les textures de haute résolution aux zones qui en bénéficient. Commencer par 2K/4K selon usage, et justifier toute texture 8K par une comparaison réelle et son coût VRAM. Prévoir padding des îlots et tests de mipmaps.",
+    "rendering": "Reconstruire les matériaux Unity à partir des textures et des données exportées ; les nodes complexes Blender ne se transfèrent pas automatiquement. Utiliser HDRP Lit, Shader Graph ou un shader ciblé lorsque nécessaire. Pour le feuillage, tester matériau double face, orientation des normales, alpha clipping, transmission et diffusion profile selon capacités réelles de la version. Éviter l'émission artificielle verte et l'usage de transparence alpha blend non nécessaire. Contrôler les silhouettes des feuilles à différents mip levels et contre-jours.",
+    "age_and_variants": "HERO mature; FOREST élancé; ANCIENT creux et torsadé; COPPICE cépée plausible; YOUNG.",
+    "validation": "Macro de dents foliaires et bogues non sphères lisses; sillons d'écorce orientés sans répétition; silhouette sans confusion marronnier; collision des racines; bogues indépendantes du prefab."
+  },
+  "references": [
+    "https://forest.jrc.ec.europa.eu/en/european-atlas/atlas-download-page/",
+    "https://powo.science.kew.org/",
+    "https://docs.blender.org/manual/en/latest/",
+    "https://docs.unity3d.com/"
+  ],
+  "source": {
+    "path": "EVORIA_Tree_Library/08_chataignier/README.md",
+    "sha256": "fa798f64d5f23d9e2ae9e6346a186a738f4d096a83f6ac797775fb99ab95af84"
+  },
+  "prompt_traits": {
+    "cycle": "deciduous",
+    "station": "warm temperate chestnut woodland with deep well-drained soils",
+    "crown": "wide crown and oblique heavy limbs rising from a robust bole, slight twisting on old stems",
+    "roots": "powerful irregular root collar with shallow projecting arches between earth and leaf litter",
+    "bark": "grey-brown old bark with winding and sometimes spiralling longitudinal fissures, clear pale wood near old damage",
+    "foliage": "alternate elongated lanceolate leaves with sharply regular teeth and straight veins reaching the teeth",
+    "reproductive": "spherical spiny chestnut burrs opening around glossy brown chestnuts, or long cream flower catkins in season",
+    "micro": "local basal moss and lichen, fallen spiny burrs and dry long leaves in the litter"
+  }
+}

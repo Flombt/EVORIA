@@ -1,0 +1,22 @@
+{
+  "traits_from_brief": [
+    "Feuilles simples alternes ovales",
+    "marge légèrement ondulée",
+    "nervures latérales bien lisibles",
+    "bord cilié des jeunes feuilles",
+    "pétioles courts",
+    "faces supérieures satinées et inférieures plus douces"
+  ],
+  "prompt": "Single photorealistic botanical field photograph of European beech (Fagus sylvatica) (representative mature living specimen). Document one clearly distinguishable botanical specimen in situ. Focus on a single, intact diagnostic leaf or small shoot cluster. The leaf must be simple, alternate, and oval-shaped, featuring a slightly wavy margin and strongly legible lateral veins. Pay close attention to the visible traits: short petioles, upper surfaces appearing satiny, lower surfaces softer, and evidence of a ciliate edge on any younger foliage present. Show the upper side of the diagnostic leaf or shoot in place, already filling the frame. Functional reference for tree modelling. Visible traits must include alternate oval leaves with gently wavy margins and strongly legible lateral veins, short petioles, and satiny upper surfaces. Habitat: mesic European woodland on well-drained leaf mould. Fresh live foliage in the active growing season. Calm dry surface after mild weather. Bright overcast natural light. Framing: 105 mm macro lens, oblique plane of focus on the named feature. Anatomical structures separated from background, credible scale, natural restrained colours and fine surface variation. Documentary field photography, no collage, labels, borders or lettering. (Note: The precise degree of leaf waviness and the visibility of ciliation are subject to seasonal variability.)",
+  "uncertainties": [
+    "The exact appearance of the margin's wave pattern can vary based on maturity.",
+    "The presence and density of visible cilia on young leaves may be difficult to capture consistently."
+  ],
+  "mode": "local_llm",
+  "species": "fagus_sylvatica",
+  "category": "foliage",
+  "source": {
+    "path": "C:\\Users\\mauba\\OneDrive\\Desktop\\EVORIA\\EVORIA_Tree_Library\\02_hetre_commun\\README.md",
+    "sha256": "4f7666bb95a0d1ca1ca029018c95a06e78e318871258d983f6b84af93929894f"
+  }
+}

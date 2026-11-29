@@ -1,0 +1,44 @@
+{
+  "id": "alnus_glutinosa",
+  "position": 6,
+  "scientific": "Alnus glutinosa",
+  "common": "Aulne glutineux",
+  "asset_id": "TREE_BLACK_ALDER_HERO_01",
+  "biome": "Ripisylve, sols engorgés, bassin humide, eaux douces",
+  "dimensions": "19 m, diamètre 0,65 m, couronne 10 m; adulte de bord de bassin",
+  "dimensions_scope": "Cible artistique du cahier Evoria",
+  "anatomy": {
+    "architecture": "Fût plutôt droit ou plusieurs axes sur variante, silhouette ovoïde à conique irrégulière, branches assez fines et couronne moins massive qu'un chêne. Créer une base adaptée aux berges.",
+    "roots": "Réseau latéral dans sol humide, racines exposées dans la boue; nodules de symbiose Frankia possibles sur module racinaire de coupe, non sur tronc. Pas de racines-échasses de palétuvier génériques.",
+    "bark_and_wood": "Écorce jeune lisse gris-brun puis sombre et fissurée en petites plaques avec l'âge; bois frais exposé pouvant évoluer vers des tons orangés après coupe, sans teinte orange permanente sur tout le tronc.",
+    "foliage": "Feuilles alternes arrondies à obovales, apex souvent échancré ou obtus, marges dentées, nervures visibles; jeune feuillage parfois collant, variations mates/satinées. Rameaux à bourgeons pédonculés.",
+    "reproduction": "Chatons mâles allongés, structures femelles plus petites puis infrutescences ligneuses sombres persistantes ressemblant à de petits cônes; elles ne sont pas des cônes de conifères.",
+    "microhabitats": "Mousse basale, dépôts humides sur racines, lichen local, débris végétaux et infrutescences tombées, cavité ou champignon seulement si état ancien plausible.",
+    "weather_and_seasons": "Caduc; bourgeons et chatons de fin hiver/printemps selon climat, feuilles vertes pouvant tomber sans grand spectacle automnal; crues et humidité du pied, gel localisé sans modifier automatiquement le tronc.",
+    "graphics_pipeline": "Créer les collections SOURCE_GUIDES, HIGH_POLY, GAME_LOD, FOLIAGE_MODULES, ROOT_MODULES, ACCESSORIES, COLLISION, EXPORT et REVIEW, ou adopter la convention existante. Conserver les courbes, Geometry Nodes et profils paramétriques en source. Isoler les objets de baking et les configurations de rendu. La scène de travail ne doit pas exporter les caméras, lumières ni objets de référence.",
+    "materials": "Créer des UV cohérents, orientés selon les structures biologiques. Mesurer la densité de texels sur tronc, racines, feuilles et accessoires ; éviter les étirements aux jonctions. Combiner tuilage orienté et masques uniques lorsque pertinent. Réserver les textures de haute résolution aux zones qui en bénéficient. Commencer par 2K/4K selon usage, et justifier toute texture 8K par une comparaison réelle et son coût VRAM. Prévoir padding des îlots et tests de mipmaps.",
+    "rendering": "Reconstruire les matériaux Unity à partir des textures et des données exportées ; les nodes complexes Blender ne se transfèrent pas automatiquement. Utiliser HDRP Lit, Shader Graph ou un shader ciblé lorsque nécessaire. Pour le feuillage, tester matériau double face, orientation des normales, alpha clipping, transmission et diffusion profile selon capacités réelles de la version. Éviter l'émission artificielle verte et l'usage de transparence alpha blend non nécessaire. Contrôler les silhouettes des feuilles à différents mip levels et contre-jours.",
+    "age_and_variants": "HERO berge humide; ADULT droit; MULTISTEM à plusieurs tiges; YOUNG; ERODED.",
+    "validation": "Feuille arrondie distincte du bouleau; infrutescences ligneuses persistantes identifiables; immersion sans racines tropicales; texture sombre détaillée; test du drainage et du terrain humide."
+  },
+  "references": [
+    "https://forest.jrc.ec.europa.eu/en/european-atlas/atlas-download-page/",
+    "https://powo.science.kew.org/",
+    "https://docs.blender.org/manual/en/latest/",
+    "https://docs.unity3d.com/"
+  ],
+  "source": {
+    "path": "EVORIA_Tree_Library/06_aulne_glutineux/README.md",
+    "sha256": "6c461a6a6187a1684b050e59b1adbab389b5ac43876afbae15873d3a20b3567e"
+  },
+  "prompt_traits": {
+    "cycle": "deciduous",
+    "station": "wet European stream woodland on oxygen-poor alluvial soils",
+    "crown": "upright branching stem, initially conical then an open irregular crown with fine lateral sprays",
+    "roots": "extensive shallow laterals in damp silt with partially exposed forks and fine root mesh close to water",
+    "bark": "dark brown-grey fissured and scaly mature bark, fresher shoots visibly smoother",
+    "foliage": "alternate broadly rounded shiny leaves with a shallow notch at the blunt apex and unevenly toothed margins",
+    "reproductive": "long hanging male catkins or small dark woody female infructescences on stalks, botanically distinct from conifer cones",
+    "micro": "basal moss and decaying woody fragments in wet shade, fine mud and alder litter"
+  }
+}
