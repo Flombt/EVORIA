@@ -388,7 +388,7 @@ namespace Evoria.Trees.Editor
             summary.AppendLine($"Textures: {textureSet.Count}. Runtime bytes reported by Unity: {textureSet.Sum(Profiler.GetRuntimeMemorySizeLong)}.");
             Debug.Log(summary.ToString());
             const string output = "-evoria-banyan-audit";
-            string[] arguments = Environment.GetCommandLineArgs();
+            string[] arguments = System.Environment.GetCommandLineArgs();
             int where = Array.IndexOf(arguments, output);
             if (where >= 0 && where + 1 < arguments.Length)
                 File.WriteAllText(arguments[where + 1], summary.ToString());

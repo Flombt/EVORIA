@@ -409,7 +409,7 @@ namespace Evoria.Trees.Editor
                     .Select(asset => Load<Texture2D>(AssetDatabase.GUIDToAssetPath(asset))).ToArray();
                 summary.AppendLine($"Runtime size in editor for {maps.Length} shared textures: {maps.Sum(UnityEngine.Profiling.Profiler.GetRuntimeMemorySizeLong)} bytes");
                 Debug.Log(summary.ToString());
-                var args = Environment.GetCommandLineArgs();
+                var args = System.Environment.GetCommandLineArgs();
                 int indexOfReport = Array.IndexOf(args, "-wild-cherry-import-report");
                 if (indexOfReport >= 0 && indexOfReport + 1 < args.Length)
                     File.WriteAllText(args[indexOfReport + 1], summary.ToString(), Encoding.UTF8);

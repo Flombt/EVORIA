@@ -1,0 +1,9 @@
+# Material Library for amas_rochers_clairs (EVORIA Unity/Blender)
+
+newmtl roche_calcaire_clair
+Kd 0.6800 0.6500 0.6000
+Ka 0.1360 0.1300 0.1200
+Ks 0.1200 0.1200 0.1200
+Ns 32.0
+d 1.0
+illum 2

@@ -1,0 +1,33 @@
+# Material Library for mur_briques_ruine_lierre (EVORIA Unity/Blender)
+
+newmtl brique_ancienne
+Kd 0.5800 0.3000 0.2100
+Ka 0.1160 0.0600 0.0420
+Ks 0.1100 0.1100 0.1100
+Ns 28.0
+d 1.0
+illum 2
+
+newmtl mortier_gris
+Kd 0.6000 0.5800 0.5400
+Ka 0.1200 0.1160 0.1080
+Ks 0.0900 0.0900 0.0900
+Ns 20.0
+d 1.0
+illum 2
+
+newmtl ecorce_chene_brun
+Kd 0.2800 0.2200 0.1600
+Ka 0.0560 0.0440 0.0320
+Ks 0.0900 0.0900 0.0900
+Ns 20.0
+d 1.0
+illum 2
+
+newmtl feuille_lierre
+Kd 0.1600 0.3400 0.1300
+Ka 0.0320 0.0680 0.0260
+Ks 0.2650 0.2650 0.2650
+Ns 90.0
+d 1.0
+illum 2

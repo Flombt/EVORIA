@@ -1,0 +1,41 @@
+# Material Library for terrier_blaireau_champignons (EVORIA Unity/Blender)
+
+newmtl terre_humus
+Kd 0.2800 0.2000 0.1400
+Ka 0.0560 0.0400 0.0280
+Ks 0.0650 0.0650 0.0650
+Ns 10.0
+d 1.0
+illum 2
+
+newmtl mousse_verte
+Kd 0.2500 0.3900 0.1400
+Ka 0.0500 0.0780 0.0280
+Ks 0.0650 0.0650 0.0650
+Ns 10.0
+d 1.0
+illum 2
+
+newmtl truffe_yeux_noir
+Kd 0.0500 0.0500 0.0500
+Ka 0.0100 0.0100 0.0100
+Ks 0.4300 0.4300 0.4300
+Ns 156.0
+d 1.0
+illum 2
+
+newmtl champi_cepe_pied
+Kd 0.7600 0.6800 0.5600
+Ka 0.1520 0.1360 0.1120
+Ks 0.1500 0.1500 0.1500
+Ns 44.0
+d 1.0
+illum 2
+
+newmtl champi_pores_jaune
+Kd 0.7200 0.6600 0.3800
+Ka 0.1440 0.1320 0.0760
+Ks 0.1000 0.1000 0.1000
+Ns 24.0
+d 1.0
+illum 2

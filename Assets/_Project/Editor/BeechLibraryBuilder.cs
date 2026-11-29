@@ -430,7 +430,7 @@ namespace Evoria.Trees.Editor
                 .Append($"Wind joints {bones} | Largest vertex stream {largestBuffer} bytes | Collider {collider.GetIndexCount(0) / 3} triangles")
                 .Append($"Shared textures {texturePaths.Length} | Editor runtime size {textureBytes} bytes | Reusable botanical renderers {pieces}"));
             Debug.Log("Beech prefab verified. Threshold, renderer count and triangles:\n" + output);
-            string[] args = Environment.GetCommandLineArgs();
+            string[] args = System.Environment.GetCommandLineArgs();
             int file = Array.IndexOf(args, "-beech-audit");
             if (file >= 0 && file + 1 < args.Length)
                 File.WriteAllText(args[file + 1], output + "\n");

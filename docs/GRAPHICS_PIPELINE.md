@@ -34,6 +34,47 @@ Les libellés High et Ultra de Quality Settings existent dans la Fondation et ut
 
 Pour les cibles d’Evoria, évaluer DXR dans le Player Windows avec DirectX 12 et garder un chemin en rastérisation pour Metal. Relever les restrictions de l’eau sur le package et tester les transitions sur l’API cible. [Démarrer avec le ray tracing HDRP](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.6/manual/Ray-Tracing-Getting-Started.html), [Eau HDRP](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.6/manual/water.html)
 
+### Premier réglage Ultra de la vallée
+
+Le générateur de L_FirstValley applique ce réglage à la création de la scène. Pour une vallée déjà générée, ouvrir L_FirstValley puis choisir **EVORIA → First Valley → Apply Ultra rendering**. L’outil affecte à la vallée un profil HDRP dédié, en reprenant son ciel et ses réglages d’exposition.
+
+| Effet | Réglage initial | Contrôle dans le Player |
+| --- | --- | --- |
+| Bassin | Sonde planaire de 512 px près du plan d’eau, capture des objets opaques et atténuation à 75 m. Matériau HDRP Lit transparent avec réflexion spéculaire et réfraction plane. | Regarder le bassin depuis une rive ensoleillée et une rive ombragée. Faire sortir un arbre du champ et vérifier que son reflet reste lisible dans la zone couverte par la sonde. |
+| Ombres | Soleil doux, quatre cascades d’ombres de 2 048 px jusqu’à 135 m, ombres de contact au premier plan et micro-ombres sur les matériaux. | Observer les racines, galets et troncs proches en courbe de sentier, puis suivre une ombre pendant un déplacement. |
+| Soleil | Flare SRP discret, posé sur le soleil avec occlusion et atténuation au bord de l’écran. Bloom léger sur les hautes lumières. | Vérifier l’alignement avec le disque du panorama et faire passer le soleil derrière la canopée. Ajuster la rotation du ciel ou du soleil en fonction de la capture Unity. |
+
+Pour mesurer le coût du bassin, comparer le même trajet avec la sonde planaire active puis désactivée. Avec le ciel HDRI, l’eau garde une réflexion de l’environnement sur le second passage. Ce réglage emploie la rastérisation sur les deux plateformes. [Sondes planaires HDRP](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.6/manual/Planar-Reflection-Probe.html)
+
+### Cycle jour-nuit et météo
+
+La création de L_FirstValley installe le cycle. Pour une scène déjà ouverte, utiliser **EVORIA → First Valley → Add or refresh day-night and weather** et enregistrer la scène. Les durées et les phases se règlent sur l’objet **First Valley environment cycle** dans l’Inspecteur.
+
+- **Jour et nuit** — 24 minutes réelles pour une journée complète, avec un départ à 16 h. Pendant Play, le soleil, la lune, l’exposition et le ciel physique HDRP suivent l’heure. Le soleil pilote aussi l’intensité du flare déjà présent.
+- **Météo** — une boucle de 8 minutes fait passer le ciel clair au couvert, puis à la pluie et à l’éclaircie. La couche de nuages légère, la brume et le vent utilisent la même phase météo. Le vent fait dériver la pluie et module la canopée sonore.
+- **Sous la pluie** — la boucle sonore vient du [pack audio](https://github.com/Flombt/EVORIA/pull/4), des rides apparaissent sur le ruisseau et le bassin et les rochers proches gagnent progressivement en brillance. Leur séchage se poursuit pendant l’éclaircie.
+- **Référence fixe** — désactiver le composant **First Valley Environment Cycle** pour retrouver le HDRI et l’éclairage de fin d’après-midi. Cette configuration permet de répéter les comparaisons du profil Ultra sur un même cadrage.
+
+Pour un contrôle court, lancer à 6 h, 12 h, 18 h et minuit avec une météo claire, puis à la phase météo 0,55 pour l’averse. Refaire ensuite le parcours complet avec les cycles actifs et comparer le coût du ciel, des particules et du reflet du bassin. [Ciel HDRP](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.6/manual/index.html)
+
+### Eau de la vallée
+
+Une scène neuve reçoit l’eau à sa création. Pour une scène déjà générée, ouvrir `L_FirstValley` puis choisir **EVORIA → First Valley → Apply procedural water**, enregistrer et passer en Play. Le menu crée ou actualise les matériaux et les maillages Unity dans le dossier `FirstValley/Unity`.
+
+- Les normales sont calculées sur l’emprise réelle de chaque plan d’eau, avec plusieurs longueurs d’onde et des variations en mètres. Le bassin est plus calme et le ruisseau porte les rides vers l’aval. Les rubans d’écume statiques répétés sur le ruisseau sont masqués.
+- Les deux matériaux emploient un indice de réfraction de 1,333. Le bassin reprend sa sonde planaire Ultra. Le ruisseau conserve les reflets de l’environnement et des réglages adaptés à sa faible profondeur.
+- Les pieds déclenchent un premier sillage et une éclaboussure sonore à l’entrée, puis de nouvelles rides pendant la marche. Les anneaux s’étendent, dérivent avec le courant et s’amortissent. La hauteur est interpolée sur le maillage du bassin ou du ruisseau à la position du joueur. La brume et la couleur sous l’eau se fondent progressivement à partir de la profondeur des yeux.
+- Les normales sont rafraîchies jusqu’à 30 Hz près de la caméra et 10 Hz au loin, avec des mipmaps pour les vues rasantes. En cas d’indisponibilité du shader de normales, le matériau HDRP Lit conserve la transparence et les reflets. Le choix du maillage local garde les cotes du ruisseau en pente et permet d’échantillonner exactement son contour. [Validation de l’eau](VALIDATION.md#eau-procédurale-et-interactive-de-the-first-valley)
+
+### Herbe interactive de la vallée
+
+Le menu **EVORIA → First Valley → Create or open HDRP scene** installe l’herbe à la création ou à la prochaine ouverture par le menu. Enregistre la scène après la mise à jour. Les touffes de prairie reprennent les emplacements du FBX avec quatre variantes. En Play, une couverture instanciée par tuiles de 16 m s’étend sur les 256 × 256 m du relief explorable et rejoint progressivement la parcelle dense du départ.
+
+- Chaque brin présente un profil effilé avec une nervure, une courbure et une teinte propres. Le matériau Lit double face combine des verts mats, quelques tiges sèches et une transmission colorée en contre-jour.
+- La hauteur varie par touffe et par brin. Les prairies sont plus hautes et plus fournies. La couverture s’éclaircit sur les crêtes et les pentes en fonction de l’altitude et de la normale du terrain. Le tracé du sentier et les surfaces d’eau restent dégagés.
+- Le vent suit le cycle météo. En marchant, la capsule au niveau du sol couche les brins autour des pieds dans un rayon de 72 cm. La base reste en place et les pointes se redressent progressivement en environ une seconde après le passage. En l’air, le contact courant s’interrompt.
+- La déformation de sommets alimente la couleur, la profondeur, les ombres des touffes du FBX et les vecteurs de mouvement. La couverture instanciée reçoit les ombres de la scène. Les brins secondaires s’effacent entre 23 et 34 m, puis la couverture de proximité se fond dans le sol entre 78 et 104 m. [Instanciation Unity](https://docs.unity.com/en-us/engine/6000.6/script-reference/unityengine/graphics/rendermeshinstanced)
+
 ## Vues et parcours de référence
 
 | Vue | Pose à relever | Critères |

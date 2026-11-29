@@ -3,7 +3,6 @@ using System.Collections.Generic;
 using System.Globalization;
 using System.IO;
 using System.Linq;
-using Evoria.Exploration;
 using UnityEditor;
 using UnityEditor.Build.Reporting;
 using UnityEditor.SceneManagement;
@@ -24,7 +23,7 @@ namespace Evoria.Trees.Editor
         private const string PrefabPath = AssetRoot + "/" + TreeId + ".prefab";
         private const string ProfilePath = AssetRoot + "/TreeLaboratoryVolume.asset";
         private const string ScenePath = "Assets/_Project/Scenes/TreeLaboratory.unity";
-        private const string FoundationScene = "Assets/_Project/Scenes/L_PrototypeValley.unity";
+        private const string ExplorationRigPrefab = "Assets/_Project/Resources/ExplorationRig.prefab";
         private const string FoundationVolume = "Assets/_Project/Settings/PrototypeValleyVolume.asset";
 
         [MenuItem("Evoria/Tree Laboratory/Import Oak and Create Laboratory")]
@@ -37,7 +36,7 @@ namespace Evoria.Trees.Editor
             var profile = DiffusionProfile();
             var materials = Materials(profile);
             var prefab = CreatePrefab(Load<GameObject>(TreeModel), materials);
-            if (AssetDatabase.LoadAssetAtPath<SceneAsset>(ScenePath) == null || Environment.GetCommandLineArgs().Contains("-tree-lab-refresh-scene"))
+            if (AssetDatabase.LoadAssetAtPath<SceneAsset>(ScenePath) == null || System.Environment.GetCommandLineArgs().Contains("-tree-lab-refresh-scene"))
                 CreateScene(prefab, Load<GameObject>(LabModel), materials, profile);
             AssetDatabase.SaveAssets();
             Validate();
@@ -278,9 +277,19 @@ namespace Evoria.Trees.Editor
         private static void CreateScene(GameObject prefab, GameObject setModel, Dictionary<string, Material> materials, DiffusionProfileSettings diffusion)
         {
             Scene previous = SceneManager.GetActiveScene();
-            if (Application.isBatchMode && string.IsNullOrEmpty(previous.path))
-                previous = EditorSceneManager.OpenScene(FoundationScene, OpenSceneMode.Single);
-            Scene scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Additive);
+            bool replaceUntitled = SceneManager.sceneCount == 1 && string.IsNullOrEmpty(previous.path);
+            if (replaceUntitled && previous.isDirty)
+            {
+                if (Application.isBatchMode)
+                    throw new InvalidOperationException("Save the untitled scene before generating Tree Laboratory.");
+                if (!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo())
+                    return;
+                replaceUntitled = string.IsNullOrEmpty(previous.path);
+            }
+
+            var untitledSetup = previous.rootCount == 0 ? NewSceneSetup.EmptyScene : NewSceneSetup.DefaultGameObjects;
+            var mode = replaceUntitled ? NewSceneMode.Single : NewSceneMode.Additive;
+            Scene scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, mode);
             SceneManager.SetActiveScene(scene);
             try
             {
@@ -294,7 +303,7 @@ namespace Evoria.Trees.Editor
                 Vector3 right = Find(set, "Axis_Right").position.normalized;
                 Vector3 Point(float x, float y, float z) => right * x - front * y + Vector3.up * z;
 
-                var rig = CopyRig(scene);
+                var rig = (GameObject)PrefabUtility.InstantiatePrefab(Load<GameObject>(ExplorationRigPrefab), scene);
                 var exploration = rig.GetComponentInChildren<Camera>();
                 rig.transform.SetPositionAndRotation(Point(5.6f, -10f, 0.3f), Quaternion.LookRotation(Vector3.ProjectOnPlane(-Point(5.6f, -10f, 0f), Vector3.up)));
                 exploration.transform.localRotation = Quaternion.Euler(-13f, 0, 0);
@@ -357,31 +366,16 @@ namespace Evoria.Trees.Editor
             }
             finally
             {
-                if (previous.IsValid() && previous.isLoaded)
-                    SceneManager.SetActiveScene(previous);
-                EditorSceneManager.CloseScene(scene, true);
-            }
-        }
-
-        private static GameObject CopyRig(Scene target)
-        {
-            Scene foundation = SceneManager.GetSceneByPath(FoundationScene);
-            bool alreadyOpen = foundation.IsValid() && foundation.isLoaded;
-            if (!alreadyOpen)
-                foundation = EditorSceneManager.OpenScene(FoundationScene, OpenSceneMode.Additive);
-            try
-            {
-                var source = foundation.GetRootGameObjects().Single(root => root.GetComponent<ExplorationCamera>() != null);
-                var rig = Object.Instantiate(source);
-                rig.name = "Exploration Rig";
-                SceneManager.MoveGameObjectToScene(rig, target);
-                return rig;
-            }
-            finally
-            {
-                if (!alreadyOpen)
-                    EditorSceneManager.CloseScene(foundation, true);
-                SceneManager.SetActiveScene(target);
+                if (replaceUntitled)
+                {
+                    EditorSceneManager.NewScene(untitledSetup, NewSceneMode.Single);
+                }
+                else
+                {
+                    if (previous.IsValid() && previous.isLoaded)
+                        SceneManager.SetActiveScene(previous);
+                    EditorSceneManager.CloseScene(scene, true);
+                }
             }
         }
 
@@ -451,7 +445,7 @@ namespace Evoria.Trees.Editor
         {
             if (AssetDatabase.LoadAssetAtPath<SceneAsset>(ScenePath) == null)
                 throw new InvalidOperationException("Create TreeLaboratory before building the diagnostic Player.");
-            string[] args = Environment.GetCommandLineArgs();
+            string[] args = System.Environment.GetCommandLineArgs();
             int where = Array.IndexOf(args, "-tree-lab-build-path");
             if (where < 0 || where + 1 >= args.Length)
                 throw new ArgumentException("Specify -tree-lab-build-path <path/to/TreeLaboratory.exe>.");

@@ -1,0 +1,17 @@
+# Material Library for arbre_mort_perchoir (EVORIA Unity/Blender)
+
+newmtl bois_mort_gris
+Kd 0.4600 0.4300 0.3800
+Ka 0.0920 0.0860 0.0760
+Ks 0.1000 0.1000 0.1000
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl mousse_verte
+Kd 0.2500 0.3900 0.1400
+Ka 0.0500 0.0780 0.0280
+Ks 0.0650 0.0650 0.0650
+Ns 10.0
+d 1.0
+illum 2

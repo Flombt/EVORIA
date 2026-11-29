@@ -1,4 +1,5 @@
 using System.Collections;
+using System.Linq;
 using Evoria.Exploration;
 using NUnit.Framework;
 using UnityEngine;
@@ -14,29 +15,42 @@ namespace Evoria.Tests
         private Keyboard keyboard;
         private Mouse mouse;
         private ExplorationCamera rig;
+        private Scene previousScene;
+        private Scene fixture;
         private float previousCaptureDelta;
         private InputSettings.UpdateMode previousInputUpdateMode;
         private InputSettings.BackgroundBehavior previousBackgroundBehavior;
 
         [UnitySetUp]
-        public IEnumerator LoadValley()
+        public IEnumerator CreateTraversalFixture()
         {
             previousCaptureDelta = Time.captureDeltaTime;
             Time.captureDeltaTime = 1f / 60f;
-            yield return SceneManager.LoadSceneAsync(0);
             previousInputUpdateMode = InputSystem.settings.updateMode;
             previousBackgroundBehavior = InputSystem.settings.backgroundBehavior;
             InputSystem.settings.updateMode = InputSettings.UpdateMode.ProcessEventsManually;
             InputSystem.settings.backgroundBehavior = InputSettings.BackgroundBehavior.IgnoreFocus;
             keyboard = InputSystem.AddDevice<Keyboard>();
             mouse = InputSystem.AddDevice<Mouse>();
-            rig = Object.FindAnyObjectByType<ExplorationCamera>();
-            Assert.That(rig, Is.Not.Null);
+            previousScene = SceneManager.GetActiveScene();
+            fixture = SceneManager.CreateScene("Exploration traversal fixture");
+            SceneManager.SetActiveScene(fixture);
+            AddCollider("Ground", new Vector3(0f, -0.5f, 0f), new Vector3(48f, 1f, 48f));
+            AddCollider("Center Obstacle", new Vector3(0f, 1.05f, 0f), new Vector3(3f, 2.1f, 2f));
+            AddCollider("East Boundary", new Vector3(24f, 2f, 0f), new Vector3(0.5f, 5f, 48.5f));
+            AddCollider("Ramp", new Vector3(8f, 0.2f, 1.08f), new Vector3(4f, 0.34f, 5f), -12f);
+            AddCollider("Platform", new Vector3(8f, 0.45f, 6.4f), new Vector3(5f, 0.9f, 6f));
+
+            var prefab = Resources.Load<GameObject>("ExplorationRig");
+            Assert.That(prefab, Is.Not.Null);
+            rig = Object.Instantiate(prefab, new Vector3(0f, 0.05f, -12f), Quaternion.identity)
+                .GetComponent<ExplorationCamera>();
+            Physics.SyncTransforms();
             yield return Frames(16);
         }
 
-        [TearDown]
-        public void ReleaseTestDevices()
+        [UnityTearDown]
+        public IEnumerator ReleaseTraversalFixture()
         {
             Time.captureDeltaTime = previousCaptureDelta;
             if (keyboard != null)
@@ -45,12 +59,15 @@ namespace Evoria.Tests
                 InputSystem.RemoveDevice(mouse);
             InputSystem.settings.updateMode = previousInputUpdateMode;
             InputSystem.settings.backgroundBehavior = previousBackgroundBehavior;
+            if (previousScene.IsValid() && previousScene.isLoaded)
+                SceneManager.SetActiveScene(previousScene);
+            if (fixture.IsValid() && fixture.isLoaded)
+                yield return SceneManager.UnloadSceneAsync(fixture);
         }
 
         [UnityTest]
         public IEnumerator StartsAtEyeHeightAndSettlesOnGround()
         {
-            Assert.That(SceneManager.GetActiveScene().name, Is.EqualTo("L_PrototypeValley"));
             Assert.That(Camera.allCamerasCount, Is.EqualTo(1));
             Assert.That(rig.GetComponentsInChildren<Renderer>(), Is.Empty);
             Assert.That(rig.transform.position.z, Is.EqualTo(-12f).Within(0.01f));
@@ -112,6 +129,22 @@ namespace Evoria.Tests
         }
 
         [UnityTest]
+        public IEnumerator ImmersiveCameraSettlesWhileSprintInputContinuesAgainstAWall()
+        {
+            rig.enabled = false;
+            rig.BindLocomotion(rig.gameObject.AddComponent<ImmersiveLocomotion>());
+            SetKeys(Key.W, Key.LeftShift);
+            yield return DriveFrames(45);
+            Assert.That(Camera.main.transform.localPosition.z, Is.GreaterThan(.012f));
+
+            yield return DriveFrames(175);
+            Assert.That(rig.transform.position.z, Is.InRange(-1.4f, -1.2f));
+            Assert.That(Camera.main.transform.localPosition.x, Is.EqualTo(0f).Within(.003f));
+            Assert.That(Camera.main.transform.localPosition.y, Is.EqualTo(1.65f).Within(.004f));
+            Assert.That(Camera.main.transform.localPosition.z, Is.EqualTo(0f).Within(.003f));
+        }
+
+        [UnityTest]
         public IEnumerator WalksUpAndDownTheRampWithoutLosingTheGround()
         {
             rig.enabled = false;
@@ -154,6 +187,13 @@ namespace Evoria.Tests
             Assert.That(rig.transform.eulerAngles.y, Is.EqualTo(20f).Within(0.25f));
         }
 
+        private static void AddCollider(string name, Vector3 position, Vector3 size, float pitch = 0f)
+        {
+            var obstacle = new GameObject(name);
+            obstacle.transform.SetPositionAndRotation(position, Quaternion.Euler(pitch, 0f, 0f));
+            obstacle.AddComponent<BoxCollider>().size = size;
+        }
+
         private static IEnumerator Frames(int count)
         {
             for (int frame = 0; frame < count; frame++)
@@ -182,6 +222,39 @@ namespace Evoria.Tests
         private void SetKeys(params Key[] keys)
         {
             InputSystem.QueueStateEvent(keyboard, new KeyboardState(keys));
+        }
+    }
+
+    public sealed class FirstValleyStartupPlayModeTests
+    {
+        private Scene previous;
+        private Scene valley;
+
+        [UnityTest]
+        public IEnumerator LoadsTheFirstValleyFromBuildIndexZero()
+        {
+            previous = SceneManager.GetActiveScene();
+            yield return SceneManager.LoadSceneAsync(0, LoadSceneMode.Additive);
+            valley = SceneManager.GetSceneByBuildIndex(0);
+            Assert.That(valley.name, Is.EqualTo("L_FirstValley"));
+            SceneManager.SetActiveScene(valley);
+
+            var rig = valley.GetRootGameObjects().Select(root => root.GetComponent<ExplorationCamera>())
+                .Single(component => component != null);
+            Assert.That(rig.HasLocomotion, Is.True);
+            for (int frame = 0; frame < 30; frame++)
+                yield return null;
+            Assert.That(rig.GetComponent<CharacterController>().isGrounded, Is.True);
+            Assert.That(Camera.main, Is.SameAs(rig.GetComponentInChildren<Camera>()));
+        }
+
+        [UnityTearDown]
+        public IEnumerator UnloadValley()
+        {
+            if (previous.IsValid() && previous.isLoaded)
+                SceneManager.SetActiveScene(previous);
+            if (valley.IsValid() && valley.isLoaded)
+                yield return SceneManager.UnloadSceneAsync(valley);
         }
     }
 }

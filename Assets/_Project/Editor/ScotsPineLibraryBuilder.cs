@@ -493,7 +493,7 @@ namespace Evoria.Trees.Editor
             results.Add("Metre reference and prefab placement in an empty Unity preview scene passed.");
             string summary = string.Join("\n", results);
             Debug.Log(summary);
-            string[] args = Environment.GetCommandLineArgs();
+            string[] args = System.Environment.GetCommandLineArgs();
             int flag = Array.IndexOf(args, "-scots-pine-audit");
             if (flag >= 0 && flag + 1 < args.Length)
                 File.WriteAllText(args[flag + 1], summary + "\n");

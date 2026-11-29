@@ -1,0 +1,49 @@
+# Pack Complet - Sons de Respiration du Personnage (44 fichiers WAV - Licence CC0)
+
+Tous les fichiers audio (.wav, 44.1 kHz, 16-bit mono) de ce pack ont ete generes par synthese acoustique de conduit vocal (formants + turbulence glottique) pour votre jeu EVORIA.
+Licence : 100% Libre de droits (CC0 / Domaine Public). Utilisable librement sur un depot GitHub public ou commercial sans restriction.
+
+Astuce Moteur de Jeu (Godot / Unity / Unreal) :
+- Les fichiers se terminant par `_boucle.wav` possedent un fondu enchaine parfait (zero clic) pour tourner en boucle continue.
+- Appliquez une legere variation aleatoire de hauteur (Pitch Randomization +/- 5%) sur les fichiers courts (`01`, `02`, etc.) pour un rendu encore plus organique !
+
+## Detail des 5 sous-dossiers (44 fichiers .wav)
+
+1. `01_Respiration_Calme_Repos` (8 sons)
+   - `respi_calme_inspiration_01.wav` a `03.wav` : Inspirations douces par le nez au repos
+   - `respi_calme_expiration_01.wav` a `03.wav` : Expirations calmes au repos
+   - `respi_calme_boucle.wav` : Boucle continue de respiration calme (etat Idle)
+   - `respi_profonde_meditation.wav` : Grande inspiration lente suivie d'une longue expiration apaisante
+
+2. `02_Course_Effort_Essoufflement` (11 sons)
+   - `respi_jogging_rythmee_boucle.wav` : Respiration moderee et reguliere en courant (boucle)
+   - `respi_sprint_rapide_boucle.wav` : Haletement rapide pendant un sprint intense (boucle)
+   - `respi_haletement_court_01.wav` a `04.wav` : Petits souffles courts a declencher a l'unite pendant l'effort
+   - `respi_epuisement_endurance_vide_boucle.wav` : Essoufflement lourd quand l'endurance est vide (boucle)
+   - `respi_reprise_souffle_recuperation.wav` : Retour progressif au calme apres une course intense
+   - `respi_souffle_effort_saut_01.wav` et `02.wav` : Expiration vive d'impulsion (saut, escalade)
+   - `respi_souffle_effort_lourd.wav` : Souffle force (pousser ou soulever une charge lourde)
+
+3. `03_Apnee_Eau_Noyade` (7 sons)
+   - `respi_inspiration_avant_plongee.wav` : Grande prise d'air juste avant de plonger sous l'eau
+   - `respi_bloquer_souffle_apnee.wav` : Blocage de la respiration (entree en apnee)
+   - `respi_manque_air_sous_eau_01.wav` et `02.wav` : Spasme etouffe avec bulles d'oxygene sous l'eau
+   - `respi_sortie_eau_reprise_air_01.wav` et `02.wav` : Grande reprise d'air haletante en sortant la tete de l'eau
+   - `respi_toux_eau_recrachee.wav` : Toux et reprise de souffle apres avoir bu la tasse
+
+4. `04_Emotions_Peur_Furtivite` (7 sons)
+   - `respi_furtive_retenue_boucle.wav` : Respiration tres discrete et tendue (infiltration / cachette, boucle)
+   - `respi_sursaut_inspiration_choc_01.wav` et `02.wav` : Inspiration brusque de surprise ou de danger (gasp)
+   - `respi_peur_panique_boucle.wav` : Respiration saccadee et tremblante de peur / panique (boucle)
+   - `respi_soupir_soulagement_01.wav` et `02.wav` : Grand soupir de soulagement (danger ecarte / feu de camp)
+   - `respi_soupir_fatigue_lassitude.wav` : Long soupir de fatigue
+
+5. `05_Froid_Douleur_Survie_Sommeil` (11 sons)
+   - `respi_froid_grelottement_01.wav` et `02.wav` : Respiration tremblante avec frissons dans la neige / le froid
+   - `respi_froid_souffler_mains.wav` : Souffle chaud pour se rechauffer les mains
+   - `respi_blesse_douleur_sifflement_01.wav` et `02.wav` : Sifflement d'inspiration entre les dents apres un coup recu
+   - `respi_blesse_agonie_faible_boucle.wav` : Respiration rauque et sifflante quand la vie est critique (boucle)
+   - `respi_toux_fumee_poussiere_01.wav` et `02.wav` : Toux d'irritation (fumee, poussiere, poison)
+   - `respi_sommeil_paisible_boucle.wav` : Respiration lente et profonde de personnage endormi (boucle)
+   - `respi_baillement_fatigue.wav` : Baillement naturel de fatigue
+   - `respi_reveil_inspiration.wav` : Inspiration de reveil

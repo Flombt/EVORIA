@@ -422,7 +422,7 @@ namespace Evoria.Trees.Editor
                 }
                 details.AppendLine(FormattableString.Invariant(
                     $"Marker={unit:F3} m; colliders={colliders.Length}; LOD bounds={lod.size:F3} m; textures={textures.Count}; texture_memory={textures.Sum(Profiler.GetRuntimeMemorySizeLong)} B"));
-                string[] args = Environment.GetCommandLineArgs();
+                string[] args = System.Environment.GetCommandLineArgs();
                 int indexArg = Array.IndexOf(args, "-sequoia-import-audit");
                 if (indexArg >= 0 && indexArg + 1 < args.Length)
                     File.WriteAllText(args[indexArg + 1], details.ToString());

@@ -22,7 +22,7 @@ namespace Evoria.Trees.Editor
 
         public static void BuildPlayer()
         {
-            string[] args = Environment.GetCommandLineArgs();
+            string[] args = System.Environment.GetCommandLineArgs();
             int parameter = Array.IndexOf(args, "-sycamore-player-path");
             if (parameter < 0 || parameter + 1 == args.Length)
                 throw new ArgumentException("Pass -sycamore-player-path followed by a Windows player path.");

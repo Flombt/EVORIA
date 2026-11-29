@@ -551,7 +551,7 @@ namespace Evoria.Trees.Editor
 
         private static string Argument(string name)
         {
-            string[] args = Environment.GetCommandLineArgs();
+            string[] args = System.Environment.GetCommandLineArgs();
             int position = Array.IndexOf(args, name);
             return position >= 0 && position + 1 < args.Length ? args[position + 1] : null;
         }

@@ -1,0 +1,49 @@
+# Material Library for cerf_elaphe (EVORIA Unity/Blender)
+
+newmtl fourrure_cerf
+Kd 0.4800 0.3000 0.1800
+Ka 0.0960 0.0600 0.0360
+Ks 0.1200 0.1200 0.1200
+Ns 32.0
+d 1.0
+illum 2
+
+newmtl corne_noire
+Kd 0.1200 0.1100 0.1000
+Ka 0.0240 0.0220 0.0200
+Ks 0.3150 0.3150 0.3150
+Ns 110.0
+d 1.0
+illum 2
+
+newmtl fourrure_blanc_creme
+Kd 0.8800 0.8600 0.8100
+Ka 0.1760 0.1720 0.1620
+Ks 0.1200 0.1200 0.1200
+Ns 32.0
+d 1.0
+illum 2
+
+newmtl truffe_yeux_noir
+Kd 0.0500 0.0500 0.0500
+Ka 0.0100 0.0100 0.0100
+Ks 0.4300 0.4300 0.4300
+Ns 156.0
+d 1.0
+illum 2
+
+newmtl fourrure_ours_brun
+Kd 0.2600 0.1700 0.1100
+Ka 0.0520 0.0340 0.0220
+Ks 0.1000 0.1000 0.1000
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl corne_bois_cerf
+Kd 0.5200 0.4200 0.3100
+Ka 0.1040 0.0840 0.0620
+Ks 0.2000 0.2000 0.2000
+Ns 64.0
+d 1.0
+illum 2

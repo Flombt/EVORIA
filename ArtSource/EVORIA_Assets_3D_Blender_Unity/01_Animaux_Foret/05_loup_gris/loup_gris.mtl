@@ -1,0 +1,25 @@
+# Material Library for loup_gris (EVORIA Unity/Blender)
+
+newmtl fourrure_loup_dos
+Kd 0.3400 0.3200 0.2900
+Ka 0.0680 0.0640 0.0580
+Ks 0.1100 0.1100 0.1100
+Ns 28.0
+d 1.0
+illum 2
+
+newmtl fourrure_loup_ventre
+Kd 0.6800 0.6500 0.6000
+Ka 0.1360 0.1300 0.1200
+Ks 0.1150 0.1150 0.1150
+Ns 30.0
+d 1.0
+illum 2
+
+newmtl truffe_yeux_noir
+Kd 0.0500 0.0500 0.0500
+Ka 0.0100 0.0100 0.0100
+Ks 0.4300 0.4300 0.4300
+Ns 156.0
+d 1.0
+illum 2

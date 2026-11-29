@@ -23,3 +23,7 @@ La caméra à hauteur d’yeux et une vallée tempérée d’environ 256 × 256 
 ### 2026-11-28 — Initialisation du jalon Fondation
 
 HDRP est le pipeline exclusif d’Evoria. Le projet verrouille la version stable installée `6000.6.2f1`. Le premier profil fonctionne en rastérisation avec DirectX 12 comme API cible sur Windows. Le contrôle passe par Input System et le `CharacterController` de la scène `L_PrototypeValley`. La [présentation de l’architecture](ARCHITECTURE.md) répertorie les fichiers qui portent ces choix.
+
+### 2026-11-29 — The First Valley devient la scène de démarrage
+
+`L_FirstValley` prend la première place dans les scènes de build. La caméra et le soleil du prototype sont disponibles sous forme de prefabs pour reconstruire la vallée et le laboratoire d’arbres. La scène prototype est retirée et les tests de déplacement reconstruisent leurs colliders au lancement.

@@ -2,6 +2,16 @@
 
 Vérifications du 28 novembre 2026 sur Windows 11. Unity `6000.6.2f1` avec HDRP `17.6.0` et Input System `1.19.0`. La machine dispose d’une NVIDIA GeForce RTX 5070 Ti Laptop (11 944 Mo de mémoire vidéo détectés par Unity), de 32 Go de RAM et du pilote NVIDIA `32.0.16.2124`. Git `2.56.0.windows.3` et Git LFS `3.8.1` sont installés. Visual Studio Build Tools 2022 `17.14.37710.0` et Windows SDK `10.0.26100.0` ont été détectés. Le Player Windows utilise Mono.
 
+## Démarrage de la vallée dans l’éditeur sur macOS
+
+Vérification manuelle du 29 novembre 2026 sur Apple M5, avec Unity `6000.6.2f1`, HDRP `17.6.0` et Metal, dans l’éditeur Intel sous Rosetta. La copie ouverte depuis le Bureau présentait une scène `Untitled` qui contenait uniquement la caméra et la lumière directionnelle. Le mode Play de `L_PrototypeValley` a affiché le sol, les obstacles et la rampe dans cette copie.
+
+1. Ouvrir la racine du projet de travail dans Unity et attendre la fin de l’import. La compilation C# s’est achevée sans erreur `CS` dans le journal de cette vérification.
+2. Choisir **EVORIA → First Valley → Create or open HDRP scene**. Unity a créé et ouvert `Assets/_Project/Scenes/L_FirstValley.unity`.
+3. Lancer **Play**. La vue Game a affiché le bassin, le terrain et le ciel depuis la caméra du joueur. Un arbre masque une partie de la vue au point de départ.
+
+Le journal signale un refus d’exécution du linker de Burst pendant l’import. La génération et le rendu dans la vue Game ont abouti. Le Player autonome et les performances restent à vérifier. [Procédure d’ouverture](SETUP.md#ouvrir-et-jouer-dans-unity)
+
 ## Compilation du projet et références
 
 | Vérification | Statut | Preuve |
@@ -61,11 +71,39 @@ foreach ($suite in 'EditMode','PlayMode') {
 
 ## Vérifier le Player sur un autre poste
 
-1. Suis [SETUP.md](SETUP.md) pour construire le Player. Il doit ouvrir `L_PrototypeValley`, au milieu du bord sud et face à l’obstacle central.
+1. Suis [SETUP.md](SETUP.md) pour construire le Player. Il doit ouvrir `L_FirstValley` au point de départ près du bassin.
 2. Clique dans la fenêtre. Oriente la vue et teste les quatre positions de déplacement avec les touches imprimées sur le clavier. Monte jusqu’au bloc central et vérifie que la caméra s’arrête.
 3. Contourne le bloc par la droite, rejoins la rampe et monte sur la plateforme. Redescends et rejoins une bordure. La capsule doit rester sur le sol et dans la zone.
 4. Presse Échap. Vérifie que les entrées de déplacement et de rotation cessent et que le curseur redevient accessible. Clique de nouveau pour reprendre le contrôle. Passe dans une autre fenêtre et reviens pour vérifier la libération après perte de focus.
 5. Vérifie le rendu et le journal du Player sur chaque plateforme. Consigne les erreurs de shaders, les références manquantes et les écarts lumineux observés.
+
+
+## Ciel HDRI et conversion de la vallée sous Unity
+
+Le panorama a été décodé en RGBE, pixel par pixel. Ses dimensions, sa dynamique et sa continuité sur la jonction à 360° ont été vérifiées. L’aperçu est généré depuis le même panorama avec une courbe adaptée à l’écran.
+
+Unity `6000.6.2f1` n’était pas installé sur le poste macOS utilisé. La création de `L_FirstValley.unity`, l’apparence du HDRI, les transitions de LOD, les collisions et les performances restent à vérifier dans l’éditeur verrouillé. En plus du menu Unity, la génération est accessible depuis l’éditeur en ligne de commande avec `-executeMethod Evoria.Environment.Editor.FirstValleySetup.CreateScene`. [Instructions de la vallée](ASSET_REGISTER.md#ciel-hdri-et-intégration-unity)
+
+## Reflets, ombres et flare solaire de The First Valley
+
+Les API de la sonde planaire, des paramètres de caméra, des ombres de contact, du matériau HDRP Lit et du flare solaire ont été recoupées avec les sources Unity 6.6. La syntaxe des scripts C# et le périmètre du changement ont été vérifiés.
+
+La compilation dans Unity, l’alignement du flare avec le disque HDRI, la présence du reflet hors champ et le coût des ombres restent à vérifier. Exécuter les contrôles du [réglage Ultra](GRAPHICS_PIPELINE.md#premier-réglage-ultra-de-la-vallée) dans les Players Windows DirectX 12 et macOS Metal. Relever le temps GPU avec et sans sonde planaire au bassin.
+
+## Cycle jour-nuit et météo de The First Valley
+
+La syntaxe C#, les API HDRP 17.6 utilisées, la dépendance Particle System, les continuités du cycle et l’identité de la boucle de pluie ont été contrôlées hors moteur.
+
+Unity `6000.6.2f1` était absent du Mac utilisé. En Player, vérifier le passage par l’aube, midi, le coucher et minuit, puis la transition sec–averse–séchage. Contrôler le ciel, le flare, le son, les reflets et le retour à la référence fixe lorsque le composant est désactivé. Refaire le parcours sur Windows DirectX 12 et macOS Metal, avec un relevé du coût GPU pendant l’averse. [Scénarios de vérification](GRAPHICS_PIPELINE.md#cycle-jour-nuit-et-météo)
+
+## Eau procédurale et interactive de The First Valley
+
+Les contrôles hors moteur couvrent la syntaxe C#, le fragment HLSL isolé, l’encodage des normales lu par HDRP Lit, les hauteurs d’eau interpolées sur les triangles du relief source et les points situés hors du bassin et du ruisseau. Les vérifications numériques ont contrôlé la variation des normales à 5, 10 et 16 m de décalage, l’expansion et l’amortissement du sillage, sa dérive et l’extinction des impacts de pluie avant la limite de leur cellule. L’éditeur Unity `6000.6.2f1` était absent du Mac utilisé.
+
+1. Générer ou actualiser `L_FirstValley` suivant le [pipeline graphique](GRAPHICS_PIPELINE.md#eau-de-la-vallée). Contrôler la compilation du shader et l’apparition des normales animées en Play. Depuis la rive, comparer le reflet rasant du bassin et la lecture des galets dans le ruisseau. Refaire l’observation à deux endroits et au raccord entre les surfaces.
+2. Marcher de la berge vers le ruisseau. Suivre le premier anneau, reculer sur la rive, puis entrer dans le bassin et s’immobiliser. Vérifier que les anneaux s’étendent et s’éteignent, que le courant déplace ceux du ruisseau vers l’aval et que les pas sur la berge restent secs.
+3. Descendre vers le centre du bassin et observer le passage progressif de la caméra sous la ligne d’eau, puis ressortir. Déclencher l’averse à la phase météo 0,55 et comparer les petites rides par temps sec et sous la pluie.
+4. Rejouer en Player Windows DirectX 12 et macOS Metal, avec TAA et le profil Ultra. Relever les temps GPU au bassin et au ruisseau, par temps sec et pendant l’averse. Contrôler la lecture des reflets et la stabilité des rides en mouvement.
 
 ## Contrôle Git et Git LFS
 
@@ -100,6 +138,14 @@ La revue indépendante a confronté les descriptions, l’index et les procédur
 | Rapport Python sur les dimensions et doublons des textures | `evoria-python-automation` |
 
 Cette livraison valide la bibliothèque et ses procédures de sélection. Les mesures dans le Player et les captures de The First Valley relèvent de la production des prochains jalons. Le comportement de sélection implicite peut être observé lors de ces premières tâches.
+
+## Bibliothèque naturelle de The First Valley
+
+Vérifications réalisées sur macOS avec Blender 4.5.16 LTS. Les 25 FBX se réimportent avec leurs UV et leurs emplacements de matériaux. Le relief mesure 256 × 256 m et l’assemblage contient 2 797 objets de maillage. Les textures PNG, les boucles WAV et les GUID Unity ont été vérifiés. Le rendu de présentation est réalisé dans Cycles.
+
+Pour reproduire, générer les fichiers suivant le [registre des assets](ASSET_REGISTER.md#reproduction), puis importer les 25 FBX dans Blender. Vérifier les dimensions du relief avec le panneau **Object > Transform** et compter les maillages de l’assemblage.
+
+L’éditeur Unity `6000.6.2f1` était absent de ce Mac. L’import de la bibliothèque dans HDRP, l’intégration à une scène de jeu et les mesures sur Windows et macOS restent à effectuer. Voir la [fiche du chantier](journal-de-bord/2026-11-28-nature-first-valley-codex.md) pour le détail.
 
 ## Compétence avancée des fluides
 
@@ -210,3 +256,61 @@ Le menu d’import du hêtre a régénéré son prefab avec une enveloppe LOD de
 Le 29 novembre 2026, le JPEG du kit média EVORIA a été vérifié sur macOS. Il mesure 2 064 × 512 pixels et correspond octet pour octet au fichier fourni. Le chemin relatif de la bannière se résout depuis le README.
 
 Depuis la racine du dépôt, lancer `sips -g pixelWidth -g pixelHeight docs/media/EVORIA_GitHub_Banner_4x1.jpg` pour vérifier les dimensions, puis `git check-attr filter -- docs/media/EVORIA_GitHub_Banner_4x1.jpg` pour confirmer que le JPEG est disponible sans Git LFS. Sur GitHub, ouvrir la page du dépôt et vérifier le chargement de l’image au-dessus du titre EVORIA.
+
+## Intégration du pack 3D dans la vallée
+
+Sur macOS, les 63 FBX binaires ont été comparés aux originaux et leur géométrie et leurs 201 matériaux embarqués ont été vérifiés. Les 96 fichiers WAV du pack ont été récupérés et reconnus au format RIFF. Les GUID, la syntaxe C# et les emplacements LFS ont été contrôlés. Une vérification numérique des 63 placements a utilisé le relief triangulé et les obstacles principaux du plan source, dans les deux orientations possibles de l’axe longitudinal.
+
+Unity `6000.6.2f1` était absent du poste Mac utilisé. Dans l’éditeur verrouillé, il reste à vérifier les matériaux HDRP, les collisions, les performances et les deux Players.
+
+1. Récupérer les binaires, puis ouvrir ou compléter la vallée avec **EVORIA → First Valley → Create or open HDRP scene**. Vérifier les 63 instances sous **First Valley supplied assets** et les matériaux à l’ouverture. Relancer le menu et vérifier que les objets déjà placés gardent leur position.
+2. En Play, passer près des arbres, des ruines et des rochers, puis traverser le ruisseau. Observer les collisions, le premier sillage et son éclaboussure sonore. Refaire le trajet sous la pluie et en fin de journée.
+3. Construire depuis **EVORIA → First Valley → Build playable valley**, puis lancer le Player produit sur Windows DirectX 12 et sur macOS Metal. Vérifier que les deux démarrent dans la vallée et relever la fréquence d’images avec les modèles, le cycle et les reflets actifs.
+
+## Caméra et sons de locomotion
+
+Les 96 effets déjà versionnés ont été comparés au dossier fourni et les 44 WAV de respiration ont été contrôlés. Les 34 références utilisées par la locomotion sont lisibles. Les vérifications hors Unity ont contrôlé la syntaxe C#, la cadence calculée à partir de la distance entre 30 et 144 Hz, et les seuils de marche, nage et immersion sur le relief source. Le test PlayMode `ImmersiveCameraSettlesWhileSprintInputContinuesAgainstAWall` complète la suite de la Fondation.
+
+Contrôles dans Unity `6000.6.2f1` sur macOS, Apple M5. La génération sous Metal a créé `L_FirstValley` avec les 63 modèles. Les huit essais PlayMode sous Metal ont réussi, dont les six tests de la Fondation, la nage avec plongée et remontée, et le départ d’un clip de pas à la même image que l’impact caméra. Les deux tests EditMode ont réussi. Burst a été désactivé pour ces sessions batch après une erreur de liaison du compilateur sur le poste. L’écoute de confort et les Players Windows et macOS restent à vérifier.
+
+1. Générer ou compléter `L_FirstValley`. Alterner marche, sprint, arrêt et saut. Vérifier l’accord des impacts caméra et audio, puis pousser contre un obstacle en maintenant **Maj**. Observer les contacts qui cessent lorsque la capsule se bloque.
+2. Marcher sur l’herbe et sur un élément solide marqué bois ou pierre. Traverser le ruisseau à pied. Vérifier que les sons changent en fonction du sol et que les rides démarrent au contact.
+3. Entrer dans la partie profonde du bassin, nager, plonger avec **Ctrl** et remonter avec **Espace**. Vérifier le rythme des mouvements, la coupure du souffle, le fondu des ambiances et la reprise d’air à la surface. Rejouer au bord de la surface pour contrôler les déclenchements répétés.
+4. Refaire le parcours avec **Camera Motion** à zéro, puis à sa valeur initiale. Relever les crêtes et le nombre de voix dans Audio Profiler. [Guide de démarrage](SETUP.md#ouvrir-et-jouer-dans-unity)
+
+## Herbe interactive de The First Valley
+
+Contrôles du 29 novembre 2026 sur Apple M5, Unity `6000.6.2f1` sous Rosetta et HDRP `17.6.0`. Burst a été désactivé pour les sessions batch. La génération de `L_FirstValley` depuis une copie sans scène dérivée a abouti. Relancer le menu sur la vallée déjà configurée a conservé le même contenu de scène sur disque.
+
+Les deux tests EditMode et les sept tests PlayMode ont réussi. Les captures PlayMode sont rendues sous Metal en 1 280 × 720 avec le profil de la vallée. L’essai de marche vérifie la flexion près de la capsule, le déplacement de la trace, le redressement, l’interruption du contact en l’air et l’activation de la passe de vecteurs de mouvement. La couverture du départ comprend 14 tuiles et 215 936 sommets avant culling. Les mesures de performance en Player et la vérification DirectX 12 restent à effectuer.
+
+1. Ouvrir la vallée avec **EVORIA → First Valley → Create or open HDRP scene**, puis lancer **Play**. Depuis le départ, incliner le regard vers le sol et avancer à travers les touffes.
+2. S’arrêter, regarder derrière soi et attendre une seconde. La trace s’atténue progressivement et les brins se redressent. Refaire l’essai en quittant le sol, puis à l’atterrissage.
+3. Refaire le parcours en lumière rasante. Contrôler les silhouettes, les ombres des touffes animées et la stabilité au mouvement. [Réglages et emplacement](GRAPHICS_PIPELINE.md#herbe-interactive-de-la-vallée)
+
+Les captures et les rapports XML locaux se trouvent dans `Logs/grass-validation/`.
+
+## Couverture d’herbe sur toute la vallée
+
+Contrôles du 29 novembre 2026 sur Apple M5, dans Unity `6000.6.2f1` sous Rosetta avec HDRP `17.6.0` et Burst désactivé pour les sessions batch. La création depuis une copie sans scène dérivée et la mise à jour de la vallée locale ont produit le même fichier de placements. Une réouverture a conservé les empreintes de la scène et des placements.
+
+La couverture ajoute 47 531 touffes réparties dans 255 tuiles. Le test contrôle les quatre quadrants, l’écart de hauteur entre les touffes et les exclusions du sentier et de l’eau par échantillonnage. Le coefficient d’échelle verticale couvre 0,26 à 1,72, avec 0,43 au 10e centile et 1,16 au 90e. Les deux tests EditMode et les huit tests PlayMode ont réussi. Les vues Metal à 1 280 × 720 montrent une clairière et un versant hors de la parcelle du départ.
+
+Pour reproduire, ouvrir ou mettre à jour `L_FirstValley` avec **EVORIA → First Valley → Create or open HDRP scene**, puis lancer **Play**. Comparer la clairière depuis X = −52 m et Z = 28 m et le versant depuis X = −108 m et Z = −69 m, à hauteur d’yeux. Traverser une lisière et longer le ruisseau pour vérifier la variation des tailles, la flexion proche et la transition vers le sol lointain. Les mesures de performance en Player et le rendu DirectX 12 restent à vérifier. [Réglages](GRAPHICS_PIPELINE.md#herbe-interactive-de-la-vallée)
+
+Les journaux, rapports et captures locaux se trouvent dans `Logs/meadow-validation/`.
+
+## The First Valley comme scène de démarrage
+
+Vérifications du 29 novembre 2026 sur Apple M5, avec Unity `6000.6.2f1` (`770e33f6875c`) sous Rosetta, HDRP `17.6.0` et Metal. L’option `--burst-disable-compilation` permet de lancer les contrôles sur ce poste après l’erreur du linker Burst.
+
+| Vérification | Résultat |
+|---|---|
+| Compilation et EditMode | 3 tests réussis. Les contrôles couvrent les réglages HDRP, les références de la scène de démarrage et le laboratoire d’arbres. |
+| PlayMode | 7 tests réussis. L’index 0 charge `L_FirstValley` avec le rig de locomotion, sa caméra principale et le contact au sol. Les contrôles de la caméra, des entrées et des collisions utilisent des colliders créés en mémoire. |
+| Reconstruction | `L_FirstValley` a été reconstruite dans une copie sans scène de vallée ni scène prototype. Le générateur du laboratoire d’arbres a aussi recréé sa scène dans cette copie. |
+| Assets | Les 713 GUID sous `Assets` sont uniques. Les fichiers ont leurs `.meta` et les binaires Git LFS nécessaires sont matérialisés. La scène versionnée reprend le fichier de la sauvegarde de la prairie. |
+
+Pour rejouer les suites, lancer `-batchmode -runTests -testPlatform EditMode`, puis la même commande avec `PlayMode`. Fournir `-projectPath`, `-testResults` et `-logFile` à chaque commande. Les résultats locaux sont dans `Logs/first-valley-integration/`.
+
+Pour vérifier la reconstruction, copier `Assets`, `Packages` et `ProjectSettings` dans un dossier séparé, déplacer `L_FirstValley.unity` et son `.meta` hors de son dossier `Assets`, puis lancer Unity avec `-batchmode -quit -executeMethod Evoria.Environment.Editor.FirstValleySetup.CreateScene`. Rejouer avec `-executeMethod Evoria.Trees.Editor.TreeLaboratoryBuilder.Create -tree-lab-refresh-scene` pour vérifier le laboratoire. Fournir le chemin de la copie via `-projectPath`.

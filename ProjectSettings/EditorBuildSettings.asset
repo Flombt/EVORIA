@@ -6,6 +6,6 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/_Project/Scenes/L_PrototypeValley.unity
-    guid: ce883a69aa9ba5a448212f115d1a912e
+    path: Assets/_Project/Scenes/L_FirstValley.unity
+    guid: b4b5422c7534a4c5d979abed0161a8a6
   m_configObjects: {}

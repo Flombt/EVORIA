@@ -48,7 +48,7 @@ namespace Evoria.Trees.Editor
             Validate();
             PlaceInLaboratory(Load<GameObject>(PrefabPath));
             Debug.Log("Cork oak imported and placed in TreeLaboratory.");
-            if (Application.isBatchMode && Environment.GetCommandLineArgs().Contains("-cork-oak-build-path"))
+            if (Application.isBatchMode && System.Environment.GetCommandLineArgs().Contains("-cork-oak-build-path"))
                 BuildPlayer();
         }
 
@@ -473,7 +473,7 @@ namespace Evoria.Trees.Editor
 
         public static void BuildPlayer()
         {
-            string[] args = Environment.GetCommandLineArgs();
+            string[] args = System.Environment.GetCommandLineArgs();
             int index = Array.IndexOf(args, "-cork-oak-build-path");
             if (index < 0 || index + 1 >= args.Length)
                 throw new ArgumentException("Specify -cork-oak-build-path <Player.exe>.");

@@ -1,0 +1,17 @@
+# Material Library for feuille_chene (EVORIA Unity/Blender)
+
+newmtl herbe_verte
+Kd 0.2900 0.4900 0.1600
+Ka 0.0580 0.0980 0.0320
+Ks 0.2000 0.2000 0.2000
+Ns 64.0
+d 1.0
+illum 2
+
+newmtl feuille_chene_vert
+Kd 0.2900 0.4400 0.1900
+Ka 0.0580 0.0880 0.0380
+Ks 0.2400 0.2400 0.2400
+Ns 80.0
+d 1.0
+illum 2

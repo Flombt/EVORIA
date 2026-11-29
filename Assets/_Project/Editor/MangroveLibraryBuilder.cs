@@ -459,7 +459,7 @@ namespace Evoria.Editor
 
         private static string Argument(string key)
         {
-            string[] args = Environment.GetCommandLineArgs();
+            string[] args = System.Environment.GetCommandLineArgs();
             int i = Array.IndexOf(args, key);
             return i >= 0 && i + 1 < args.Length ? args[i + 1] : null;
         }

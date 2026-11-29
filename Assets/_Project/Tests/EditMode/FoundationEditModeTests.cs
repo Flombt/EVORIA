@@ -12,7 +12,7 @@ namespace Evoria.Tests
 {
     public sealed class FoundationEditModeTests
     {
-        private const string ScenePath = "Assets/_Project/Scenes/L_PrototypeValley.unity";
+        private const string ScenePath = "Assets/_Project/Scenes/L_FirstValley.unity";
 
         [Test]
         public void UsesHdrpAndReproducibleProjectSettings()
@@ -44,27 +44,25 @@ namespace Evoria.Tests
                     Assert.That(GameObjectUtility.GetMonoBehavioursWithMissingScriptCount(transform.gameObject), Is.Zero, transform.name);
 
                 var rig = roots.SelectMany(root => root.GetComponentsInChildren<ExplorationCamera>()).Single();
+                Assert.That(rig.HasLocomotion, Is.True);
                 var camera = rig.GetComponentInChildren<Camera>();
                 var controller = new SerializedObject(rig);
                 Assert.That(controller.FindProperty("view").objectReferenceValue, Is.SameAs(camera));
                 Assert.That(controller.FindProperty("settings").objectReferenceValue, Is.TypeOf<ExplorationCameraSettings>());
                 Assert.That(camera.GetComponent<HDAdditionalCameraData>().antialiasing, Is.EqualTo(HDAdditionalCameraData.AntialiasingMode.TemporalAntialiasing));
 
-                var renderers = roots.SelectMany(root => root.GetComponentsInChildren<Renderer>()).ToArray();
-                Assert.That(renderers.Length, Is.EqualTo(5));
-                foreach (var renderer in renderers)
-                {
-                    Assert.That(renderer.sharedMaterial, Is.Not.Null, renderer.name);
-                    Assert.That(renderer.sharedMaterial.shader.name, Is.EqualTo("HDRP/Lit"), renderer.name);
-                }
+                var environment = roots.Single(root => root.name == "First Valley environment");
+                Assert.That(environment.GetComponentsInChildren<MeshCollider>(), Is.Not.Empty);
+                var meadow = environment.GetComponentsInChildren<Transform>().Single(child => child.name == "Meadow ground cover");
+                Assert.That(meadow.GetComponentsInChildren<MeshRenderer>(), Is.Not.Empty);
 
-                var sun = roots.SelectMany(root => root.GetComponentsInChildren<Light>()).Single();
-                Assert.That(sun.type, Is.EqualTo(LightType.Directional));
+                var sun = roots.SelectMany(root => root.GetComponentsInChildren<Light>())
+                    .Single(light => light.type == LightType.Directional && light.name == "Sun");
                 Assert.That(sun.shadows, Is.EqualTo(LightShadows.Soft));
-                var volume = roots.SelectMany(root => root.GetComponentsInChildren<Volume>()).Single();
+                var volume = roots.Single(root => root.name == "First Valley HDRP volume").GetComponent<Volume>();
                 Assert.That(volume.isGlobal, Is.True);
                 Assert.That(volume.sharedProfile.TryGet(out VisualEnvironment sky), Is.True);
-                Assert.That(sky.skyType.value, Is.EqualTo((int)SkyType.PhysicallyBased));
+                Assert.That(sky.skyType.value, Is.EqualTo(SkySettings.GetUniqueID<HDRISky>()));
                 Assert.That(sky.skyAmbientMode.value, Is.EqualTo(SkyAmbientMode.Dynamic));
                 Assert.That(volume.sharedProfile.TryGet(out Fog fog), Is.True);
                 Assert.That(fog.enableVolumetricFog.value, Is.True);

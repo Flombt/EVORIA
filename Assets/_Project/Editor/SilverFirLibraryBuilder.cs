@@ -400,7 +400,7 @@ namespace Evoria.Trees.Editor
 
         private static string Argument(string name)
         {
-            var args = Environment.GetCommandLineArgs();
+            var args = System.Environment.GetCommandLineArgs();
             int i = Array.IndexOf(args, name);
             return i >= 0 && i + 1 < args.Length ? args[i + 1] : null;
         }

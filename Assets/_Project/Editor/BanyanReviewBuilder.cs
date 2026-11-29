@@ -18,7 +18,7 @@ namespace Evoria.Trees.Editor
 
         public static void BuildPlayer()
         {
-            string[] args = Environment.GetCommandLineArgs();
+            string[] args = System.Environment.GetCommandLineArgs();
             int pathIndex = Array.IndexOf(args, "-evoria-banyan-build");
             if (pathIndex < 0 || pathIndex + 1 == args.Length)
                 throw new ArgumentException("Specify -evoria-banyan-build followed by the Windows Player path.");

@@ -1,0 +1,9 @@
+# Material Library for roche_volcanique_poreuse (EVORIA Unity/Blender)
+
+newmtl roche_volcanique
+Kd 0.2000 0.1600 0.1400
+Ka 0.0400 0.0320 0.0280
+Ks 0.0600 0.0600 0.0600
+Ns 8.0
+d 1.0
+illum 2

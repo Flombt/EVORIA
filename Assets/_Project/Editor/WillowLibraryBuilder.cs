@@ -476,7 +476,7 @@ namespace Evoria.Trees.Editor
 
         public static void BuildPlayer()
         {
-            string[] arguments = Environment.GetCommandLineArgs();
+            string[] arguments = System.Environment.GetCommandLineArgs();
             int index = Array.IndexOf(arguments, "-willow-build-path");
             if (index < 0 || index + 1 >= arguments.Length)
                 throw new ArgumentException("Missing -willow-build-path.");

@@ -50,7 +50,7 @@ namespace Evoria.Trees.Editor
             CreateAccessoryPrefabs();
             Validate();
             RegisterDiffusionProfile(diffusion);
-            if (!Environment.GetCommandLineArgs().Contains("-olive-independent-only"))
+            if (!System.Environment.GetCommandLineArgs().Contains("-olive-independent-only"))
                 PlaceInLaboratory(prefab);
             AssetDatabase.SaveAssets();
         }
@@ -501,7 +501,7 @@ namespace Evoria.Trees.Editor
 
         private static string Argument(string name, bool required)
         {
-            string[] args = Environment.GetCommandLineArgs();
+            string[] args = System.Environment.GetCommandLineArgs();
             int index = Array.IndexOf(args, name);
             if (index >= 0 && index < args.Length - 1)
                 return args[index + 1];

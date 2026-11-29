@@ -9,7 +9,7 @@
 
 **Document de vision et README principal — préproduction**
 
-Le jalon **v0.0.1 — Fondation** contient un projet Unity 6 HDRP et une scène technique d’exploration. *The First Valley*, la faune et les systèmes de restauration restent des objectifs des jalons suivants. Les résultats par plateforme figurent dans le [rapport de validation](docs/VALIDATION.md).
+**The First Valley** est la scène d’exploration disponible sur `main`. Cette première version réunit la vallée, sa prairie interactive, son bassin et la locomotion en vue subjective. Les résultats par plateforme figurent dans le [rapport de validation](docs/VALIDATION.md).
 
 `TreeLaboratory` présente le chêne pédonculé et le hêtre commun côte à côte. Le registre donne accès aux sources Blender, aux prefabs HDRP, aux captures et aux mesures. [Registre des arbres](docs/art/trees/README.md)
 
@@ -49,7 +49,7 @@ Le relief guide naturellement le déplacement. Éviter les limites visuellement 
 
 ### Direction artistique
 
-La cible est un réalisme cinématographique en temps réel, avec une sensibilité picturale proche des paysages naturels colorés de Terra Nil. Le prototype privilégie un seul biome et un moment de journée : lumière de fin d'après-midi, ciel légèrement nuageux, ombres douces et quelques rayons lumineux dans le sous-bois. Pas de cycle jour/nuit en V0.1.
+La cible est un réalisme cinématographique en temps réel, avec une sensibilité picturale proche des paysages naturels colorés de Terra Nil. La référence graphique privilégie un biome tempéré et une lumière fixe de fin d’après-midi, avec un ciel légèrement nuageux, des ombres douces et quelques rayons lumineux dans le sous-bois. La scène d’exploration de la vallée permet aussi d’essayer un [cycle jour-nuit et météo](docs/GRAPHICS_PIPELINE.md#cycle-jour-nuit-et-météo).
 
 | Élément | Attendu artistique |
 |---|---|
@@ -70,9 +70,11 @@ La caméra est placée à **1,65 m** et son champ de vision horizontal est régl
 
 ## 4. Périmètre et feuille de route
 
+La [checklist de production](docs/PRODUCTION_CHECKLIST.md) détaille le travail à effectuer pour chaque jalon, les vérifications et la répartition des chantiers.
+
 | Version | Objectif | Définition du résultat |
 |---|---|---|
-| v0.0.1 — Fondation | Dépôt, moteur, caméra, carte de test | Projet compilable, scène `L_PrototypeValley`, contrôles et collisions vérifiés sur les plateformes disponibles |
+| v0.0.1 — Fondation | Dépôt, moteur, caméra, carte de test | Projet compilable, caméra et collisions vérifiées sur les plateformes disponibles |
 | v0.1 — Environment | Première vallée | Terrain, éclairage, eau et végétation cohérents ; déplacement et collisions valides |
 | v0.2 — Living World | Vie et ambiance | Faune simple, sons naturels, vent et polish graphique |
 | v0.3 — Visual Showcase | Démo présentable | Captures originales, optimisation, builds macOS & Windows si possible, mode photo optionnel |
@@ -107,7 +109,7 @@ EVORIA/
 │   ├── HDRPDefaultResources/
 │   └── _Project/
 │       ├── Environment/Materials/
-│       ├── Scenes/L_PrototypeValley.unity
+│       ├── Scenes/L_FirstValley.unity
 │       ├── Scripts/Exploration/
 │       ├── Settings/
 │       └── Tests/{EditMode,PlayMode}/
@@ -132,7 +134,7 @@ git lfs install --local
 git lfs pull
 ```
 
-Ajoute le dossier racine dans Unity Hub, ouvre le projet avec la version indiquée, puis ouvre `Assets/_Project/Scenes/L_PrototypeValley.unity` et lance **Play**. La scène est aussi la première entrée des **Build Profiles**. La [procédure de démarrage](docs/SETUP.md) décrit la compilation Windows et le lancement du build.
+Ajoute le dossier racine dans Unity Hub et ouvre le projet avec la version indiquée. Dans Unity, ouvre `Assets/_Project/Scenes/L_FirstValley.unity`, puis lance **Play**. La vallée regroupe le terrain, les 63 modèles du pack, le ciel HDRI, le rendu Ultra, les cycles, l’eau interactive et les ambiances. Le menu **Build playable valley** compile cette scène pour Windows ou macOS suivant la cible sélectionnée. [Guide de démarrage](docs/SETUP.md#ouvrir-et-jouer-dans-unity)
 
 ## 8. Critères d'acceptation
 
@@ -149,6 +151,8 @@ Une seule branche principale stable (`main`) et des branches courtes si nécessa
 Tenir un registre des assets (source, auteur, licence, version, restrictions, chemin, méthode d'installation). Les droits sur les assets tiers et le moteur ne sont pas ceux du code du projet. Aucune licence open source n'est choisie sans décision du propriétaire. Ne pas utiliser le nom commercial Terra Nil dans le titre ni copier son identité. La disponibilité du nom Evoria comme marque et titre Steam n'a pas été vérifiée.
 
 À chaque jalon, mettre à jour le README, la feuille de route, le journal des changements et les preuves de validation. Les fonctionnalités non testées doivent rester indiquées comme telles. Toute évolution importante du périmètre ou de la direction artistique doit être validée avant d'être engagée.
+
+Le [journal de bord](docs/journal-de-bord/README.md) recense les périmètres de travail, les vérifications et les intégrations entre les équipes.
 
 ## 10. Références
 

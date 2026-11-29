@@ -482,7 +482,7 @@ namespace Evoria.Trees.Editor
 
         public static void BuildProbe()
         {
-            string[] args = Environment.GetCommandLineArgs();
+            string[] args = System.Environment.GetCommandLineArgs();
             int index = Array.IndexOf(args, "-baobab-build-path");
             if (index < 0 || index + 1 == args.Length)
                 throw new ArgumentException("Specify -baobab-build-path <output.exe>.");

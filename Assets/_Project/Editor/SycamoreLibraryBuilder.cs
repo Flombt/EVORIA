@@ -31,7 +31,7 @@ namespace Evoria.Trees.Editor
             var prefab = CreateHero(materialProfiles);
             CreateAccessories(materialProfiles);
             Validate();
-            if (!Environment.GetCommandLineArgs().Contains("-sycamore-import-only"))
+            if (!System.Environment.GetCommandLineArgs().Contains("-sycamore-import-only"))
                 PlaceInLaboratory(prefab);
             AssetDatabase.SaveAssets();
         }
