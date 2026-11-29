@@ -124,3 +124,9 @@ python "$skill/scripts/check_mass_balance.py" "$skill/assets/templates/fluid-mas
 Pour vérifier les refus, utiliser des copies des exemples. Une rugosité à 1,1 doit être rejetée. Dans le CSV, changer la masse du relevé à `t = 1 s` de 12 à 11,9 kg doit déclencher un échec malgré un bilan final correct.
 
 Les 20 scénarios du futur [Fluid Laboratory](../.agents/skills/evoria-advanced-fluid-engineering/references/validation-benchmarks.md) définissent les essais à réaliser une fois les scènes construites. Leur rendu, leurs performances et leur comportement sous Metal restent à mesurer.
+
+## Bannière du README GitHub
+
+Le 29 novembre 2026, le JPEG du kit média EVORIA a été vérifié sur macOS. Il mesure 2 064 × 512 pixels et correspond octet pour octet au fichier fourni. Le chemin relatif de la bannière se résout depuis le README.
+
+Depuis la racine du dépôt, lancer `sips -g pixelWidth -g pixelHeight docs/media/EVORIA_GitHub_Banner_4x1.jpg` pour vérifier les dimensions, puis `git check-attr filter -- docs/media/EVORIA_GitHub_Banner_4x1.jpg` pour confirmer que le JPEG est disponible sans Git LFS. Sur GitHub, ouvrir la page du dépôt et vérifier le chargement de l’image au-dessus du titre EVORIA.

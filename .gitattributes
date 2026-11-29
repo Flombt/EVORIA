@@ -65,3 +65,6 @@
 
 # Small validation screenshots remain viewable with a regular clone.
 docs/images/*.png binary -filter
+
+# Keep the README banner available without Git LFS.
+docs/media/EVORIA_GitHub_Banner_4x1.jpg binary -filter
