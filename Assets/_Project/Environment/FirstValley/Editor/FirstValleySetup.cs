@@ -45,17 +45,22 @@ namespace Evoria.Environment.Editor
         private static bool CanCreateScene() => !EditorApplication.isPlayingOrWillChangePlaymode;
 
         [MenuItem(Menu)]
-        public static void CreateScene()
-        {
-            if (AssetDatabase.LoadAssetAtPath<SceneAsset>(ScenePath) != null)
-            {
-                OpenValleyForPlay();
-                Debug.Log($"First Valley scene already exists at {ScenePath}.");
-                return;
-            }
+        public static void CreateScene() => PrepareScene();
 
+        internal static Scene PrepareScene()
+        {
             if (!(GraphicsSettings.currentRenderPipeline is HDRenderPipelineAsset))
                 throw new InvalidOperationException("Open EVORIA with its HDRP render pipeline active.");
+
+            if (AssetDatabase.LoadAssetAtPath<SceneAsset>(ScenePath) != null)
+            {
+                if (!OpenValleyForPlay())
+                    return default;
+
+                var existing = SceneManager.GetSceneByPath(ScenePath);
+                UpdateExistingValley(existing);
+                return existing;
+            }
 
             var assembly = Load<GameObject>(Art + "/FirstValleyAssembly.fbx");
             var palette = JsonUtility.FromJson<Palette>(Load<TextAsset>(Art + "/Editor/FirstValleyPalette.json").text);
@@ -98,6 +103,7 @@ namespace Evoria.Environment.Editor
                 SetSpawn(rig.transform, terrain, basin, valley.GetComponentsInChildren<Collider>());
                 AddAmbience(basin, terrain.bounds);
                 FirstValleyWeatherSetup.Bind(scene, rig.gameObject, sun, volume, valley, basinRenderer);
+                ValleyAssetPack.Populate(scene, terrain, basin, FindRenderer(valley, "RiverSurface").bounds);
 
                 AssetDatabase.SaveAssets();
                 if (!EditorSceneManager.SaveScene(scene, ScenePath))
@@ -120,17 +126,74 @@ namespace Evoria.Environment.Editor
                 EditorSceneManager.CloseScene(scene, true);
                 if (previousScene.IsValid() && previousScene.isLoaded)
                     SceneManager.SetActiveScene(previousScene);
+                return default;
             }
+            return SceneManager.GetSceneByPath(ScenePath);
         }
 
         private static bool OpenValleyForPlay()
         {
-            if (Application.isBatchMode || (SceneManager.sceneCount == 1 && SceneManager.GetActiveScene().path == ScenePath))
+            if (Application.isBatchMode)
+            {
+                var valley = SceneManager.GetSceneByPath(ScenePath);
+                if (!valley.isLoaded)
+                    EditorSceneManager.OpenScene(ScenePath, OpenSceneMode.Additive);
+                return true;
+            }
+            if (SceneManager.sceneCount == 1 && SceneManager.GetActiveScene().path == ScenePath)
                 return true;
             if (!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo())
                 return false;
             EditorSceneManager.OpenScene(ScenePath, OpenSceneMode.Single);
             return true;
+        }
+
+        private static void UpdateExistingValley(Scene scene)
+        {
+            var roots = scene.GetRootGameObjects();
+            var valley = Require(roots.FirstOrDefault(root => root.name == "First Valley environment"), "First Valley environment");
+            var rig = Require(roots.Select(root => root.GetComponent<ExplorationCamera>()).FirstOrDefault(component => component != null),
+                "exploration rig");
+            var camera = Require(rig.GetComponentInChildren<Camera>(true), "exploration camera");
+            var sun = Require(roots.Select(root => root.GetComponent<Light>())
+                .FirstOrDefault(light => light != null && light.type == LightType.Directional), "valley sun");
+            var sky = Require(roots.FirstOrDefault(root => root.name == "First Valley HDRP volume")?.GetComponent<Volume>(), "valley sky");
+            var basin = FindRenderer(valley, "BasinSurface");
+            var stream = FindRenderer(valley, "RiverSurface");
+            var terrain = Require(FindRenderer(valley, "ValleyTerrain").GetComponent<MeshCollider>(), "valley ground collider");
+            bool changed = ValleyAssetPack.Populate(scene, terrain, basin.bounds, stream.bounds);
+
+            if (!roots.Any(root => root.GetComponent<PlanarReflectionProbe>() != null))
+            {
+                FirstValleyUltraRendering.Apply(scene, camera, sun, sky, valley, basin);
+                changed = true;
+            }
+            var cycle = roots.Select(root => root.GetComponent<FirstValleyEnvironmentCycle>())
+                .FirstOrDefault(component => component != null);
+            var basinMotion = basin.GetComponent<FirstValleyWaterMotion>();
+            var streamMotion = stream.GetComponent<FirstValleyWaterMotion>();
+            bool addWater = basinMotion?.IsConfigured != true || streamMotion?.IsConfigured != true;
+            if (addWater)
+            {
+                FirstValleyWaterSetup.Bind(valley, rig.GetComponent<CharacterController>(), camera, sky);
+                changed = true;
+            }
+            else if (!basinMotion.HasEntryAudio || !streamMotion.HasEntryAudio)
+            {
+                changed |= FirstValleyWaterSetup.BindEntryAudio(rig.transform, valley);
+            }
+            if (cycle == null || addWater)
+            {
+                FirstValleyWeatherSetup.Bind(scene, rig.gameObject, sun, sky, valley, basin);
+                changed = true;
+            }
+            if (!changed)
+                return;
+
+            AssetDatabase.SaveAssets();
+            EditorSceneManager.MarkSceneDirty(scene);
+            if (Application.isBatchMode && !EditorSceneManager.SaveScene(scene))
+                throw new IOException($"Could not save {ScenePath}.");
         }
 
         private static Cubemap ImportSky()

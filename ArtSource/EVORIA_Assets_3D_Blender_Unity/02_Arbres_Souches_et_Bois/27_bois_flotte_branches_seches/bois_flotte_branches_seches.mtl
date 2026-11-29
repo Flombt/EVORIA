@@ -1,0 +1,9 @@
+# Material Library for bois_flotte_branches_seches (EVORIA Unity/Blender)
+
+newmtl bois_flotte_clair
+Kd 0.6400 0.5900 0.5200
+Ka 0.1280 0.1180 0.1040
+Ks 0.1150 0.1150 0.1150
+Ns 30.0
+d 1.0
+illum 2

@@ -1,0 +1,33 @@
+# Material Library for chat_forestier (EVORIA Unity/Blender)
+
+newmtl fourrure_chat_sauvage
+Kd 0.4500 0.4000 0.3300
+Ka 0.0900 0.0800 0.0660
+Ks 0.1150 0.1150 0.1150
+Ns 30.0
+d 1.0
+illum 2
+
+newmtl fourrure_blanc_creme
+Kd 0.8800 0.8600 0.8100
+Ka 0.1760 0.1720 0.1620
+Ks 0.1200 0.1200 0.1200
+Ns 32.0
+d 1.0
+illum 2
+
+newmtl truffe_yeux_noir
+Kd 0.0500 0.0500 0.0500
+Ka 0.0100 0.0100 0.0100
+Ks 0.4300 0.4300 0.4300
+Ns 156.0
+d 1.0
+illum 2
+
+newmtl fourrure_noir_patte
+Kd 0.0900 0.0800 0.0800
+Ka 0.0180 0.0160 0.0160
+Ks 0.1400 0.1400 0.1400
+Ns 40.0
+d 1.0
+illum 2

@@ -160,3 +160,13 @@ python "$skill/scripts/check_mass_balance.py" "$skill/assets/templates/fluid-mas
 Pour vérifier les refus, utiliser des copies des exemples. Une rugosité à 1,1 doit être rejetée. Dans le CSV, changer la masse du relevé à `t = 1 s` de 12 à 11,9 kg doit déclencher un échec malgré un bilan final correct.
 
 Les 20 scénarios du futur [Fluid Laboratory](../.agents/skills/evoria-advanced-fluid-engineering/references/validation-benchmarks.md) définissent les essais à réaliser une fois les scènes construites. Leur rendu, leurs performances et leur comportement sous Metal restent à mesurer.
+
+## Intégration du pack 3D dans la vallée
+
+Sur macOS, les 63 FBX binaires ont été comparés aux originaux et leur géométrie et leurs 201 matériaux embarqués ont été vérifiés. Les 96 fichiers WAV du pack ont été récupérés et reconnus au format RIFF. Les GUID, la syntaxe C# et les emplacements LFS ont été contrôlés. Une vérification numérique des 63 placements a utilisé le relief triangulé et les obstacles principaux du plan source, dans les deux orientations possibles de l’axe longitudinal.
+
+Unity `6000.6.2f1` était absent du poste Mac utilisé. Dans l’éditeur verrouillé, il reste à vérifier les matériaux HDRP, les collisions, les performances et les deux Players.
+
+1. Récupérer les binaires, puis ouvrir ou compléter la vallée avec **EVORIA → First Valley → Create or open HDRP scene**. Vérifier les 63 instances sous **First Valley supplied assets** et les matériaux à l’ouverture. Relancer le menu et vérifier que les objets déjà placés gardent leur position.
+2. En Play, passer près des arbres, des ruines et des rochers, puis traverser le ruisseau. Observer les collisions, le premier sillage et son éclaboussure sonore. Refaire le trajet sous la pluie et en fin de journée.
+3. Construire depuis **EVORIA → First Valley → Build playable valley**, puis lancer le Player produit sur Windows DirectX 12 et sur macOS Metal. Vérifier que les deux démarrent dans la vallée et relever la fréquence d’images avec les modèles, le cycle et les reflets actifs.

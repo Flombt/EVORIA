@@ -22,6 +22,7 @@ namespace Evoria.Environment
         [SerializeField] private Shader normalShader;
         [SerializeField] private CharacterController player;
         [SerializeField] private Camera view;
+        [SerializeField] private AudioSource entryAudio;
         [SerializeField] private int volumeLayer;
         [SerializeField] private bool stream;
         [SerializeField] private Vector2 downstream;
@@ -44,19 +45,22 @@ namespace Evoria.Environment
         private bool wading;
 
         public bool IsConfigured => normalShader != null;
+        public bool HasEntryAudio => entryAudio != null && entryAudio.clip != null;
 
         public void Bind(Shader shader, CharacterController body, Camera camera,
-            int layer, bool isStream, Vector2 flowDirection)
+            AudioSource splash, int layer, bool isStream, Vector2 flowDirection)
         {
             normalShader = shader;
             player = body;
             view = camera;
+            entryAudio = splash;
             volumeLayer = layer;
             stream = isStream;
             downstream = flowDirection;
         }
 
         public void SetRainIntensity(float intensity) => rainIntensity = Mathf.Clamp01(intensity);
+        public void SetEntryAudio(AudioSource source) => entryAudio = source;
 
         private void OnEnable()
         {
@@ -134,7 +138,11 @@ namespace Evoria.Environment
                     lastStep = step;
                     lastStepTime = now;
                     if (!wading)
+                    {
                         nextDrawTime = now;
+                        if (HasEntryAudio && !entryAudio.isPlaying)
+                            entryAudio.Play();
+                    }
                 }
                 wading = inWater;
             }

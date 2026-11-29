@@ -127,7 +127,7 @@ git lfs install --local
 git lfs pull
 ```
 
-Ajoute le dossier racine dans Unity Hub, ouvre le projet avec la version indiquée, puis ouvre `Assets/_Project/Scenes/L_PrototypeValley.unity` et lance **Play**. La scène est aussi la première entrée des **Build Profiles**. La [procédure de démarrage](docs/SETUP.md) décrit la compilation Windows et le lancement du build.
+Ajoute le dossier racine dans Unity Hub et ouvre le projet avec la version indiquée. Dans Unity, lance **EVORIA → First Valley → Create or open HDRP scene**, puis **Play**. La vallée regroupe le terrain, les 63 modèles du pack, le ciel HDRI, le rendu Ultra, les cycles, l’eau interactive et les ambiances. Le menu **Build playable valley** compile cette scène pour Windows ou macOS suivant la cible sélectionnée. [Guide de démarrage](docs/SETUP.md#ouvrir-et-jouer-dans-unity)
 
 ## 8. Critères d'acceptation
 
@@ -144,6 +144,8 @@ Une seule branche principale stable (`main`) et des branches courtes si nécessa
 Tenir un registre des assets (source, auteur, licence, version, restrictions, chemin, méthode d'installation). Les droits sur les assets tiers et le moteur ne sont pas ceux du code du projet. Aucune licence open source n'est choisie sans décision du propriétaire. Ne pas utiliser le nom commercial Terra Nil dans le titre ni copier son identité. La disponibilité du nom Evoria comme marque et titre Steam n'a pas été vérifiée.
 
 À chaque jalon, mettre à jour le README, la feuille de route, le journal des changements et les preuves de validation. Les fonctionnalités non testées doivent rester indiquées comme telles. Toute évolution importante du périmètre ou de la direction artistique doit être validée avant d'être engagée.
+
+Le [journal de bord](docs/journal-de-bord/README.md) recense les périmètres de travail, les vérifications et les intégrations entre les équipes.
 
 ## 10. Références
 

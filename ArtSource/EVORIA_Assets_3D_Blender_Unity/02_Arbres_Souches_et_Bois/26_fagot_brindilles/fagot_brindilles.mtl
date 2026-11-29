@@ -1,0 +1,9 @@
+# Material Library for fagot_brindilles (EVORIA Unity/Blender)
+
+newmtl ecorce_chene_brun
+Kd 0.2800 0.2200 0.1600
+Ka 0.0560 0.0440 0.0320
+Ks 0.0900 0.0900 0.0900
+Ns 20.0
+d 1.0
+illum 2

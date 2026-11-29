@@ -1,0 +1,33 @@
+# Material Library for groupe_cepes_girolles (EVORIA Unity/Blender)
+
+newmtl champi_cepe_pied
+Kd 0.7600 0.6800 0.5600
+Ka 0.1520 0.1360 0.1120
+Ks 0.1500 0.1500 0.1500
+Ns 44.0
+d 1.0
+illum 2
+
+newmtl champi_pores_jaune
+Kd 0.7200 0.6600 0.3800
+Ka 0.1440 0.1320 0.0760
+Ks 0.1000 0.1000 0.1000
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl champi_cepe_chapeau
+Kd 0.4200 0.2600 0.1500
+Ka 0.0840 0.0520 0.0300
+Ks 0.2500 0.2500 0.2500
+Ns 84.0
+d 1.0
+illum 2
+
+newmtl champi_girolle_or
+Kd 0.8600 0.6200 0.1800
+Ka 0.1720 0.1240 0.0360
+Ks 0.2300 0.2300 0.2300
+Ns 76.0
+d 1.0
+illum 2

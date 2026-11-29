@@ -1,0 +1,33 @@
+# Material Library for chouette_effraie (EVORIA Unity/Blender)
+
+newmtl plumes_effraie_blanc
+Kd 0.9200 0.9000 0.8600
+Ka 0.1840 0.1800 0.1720
+Ks 0.1300 0.1300 0.1300
+Ns 36.0
+d 1.0
+illum 2
+
+newmtl plumes_effraie_dos
+Kd 0.6800 0.5000 0.3000
+Ka 0.1360 0.1000 0.0600
+Ks 0.1200 0.1200 0.1200
+Ns 32.0
+d 1.0
+illum 2
+
+newmtl bec_serres_jaune
+Kd 0.6500 0.5200 0.2500
+Ka 0.1300 0.1040 0.0500
+Ks 0.3000 0.3000 0.3000
+Ns 104.0
+d 1.0
+illum 2
+
+newmtl truffe_yeux_noir
+Kd 0.0500 0.0500 0.0500
+Ka 0.0100 0.0100 0.0100
+Ks 0.4300 0.4300 0.4300
+Ns 156.0
+d 1.0
+illum 2

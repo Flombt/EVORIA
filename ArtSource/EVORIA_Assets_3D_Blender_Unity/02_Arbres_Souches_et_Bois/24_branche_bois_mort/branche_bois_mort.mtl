@@ -1,0 +1,17 @@
+# Material Library for branche_bois_mort (EVORIA Unity/Blender)
+
+newmtl bois_mort_gris
+Kd 0.4600 0.4300 0.3800
+Ka 0.0920 0.0860 0.0760
+Ks 0.1000 0.1000 0.1000
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl ecorce_sombre
+Kd 0.2000 0.1600 0.1200
+Ka 0.0400 0.0320 0.0240
+Ks 0.0750 0.0750 0.0750
+Ns 14.0
+d 1.0
+illum 2

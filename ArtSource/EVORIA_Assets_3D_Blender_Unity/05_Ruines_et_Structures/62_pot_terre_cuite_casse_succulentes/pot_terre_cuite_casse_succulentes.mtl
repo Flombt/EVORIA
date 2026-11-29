@@ -1,0 +1,25 @@
+# Material Library for pot_terre_cuite_casse_succulentes (EVORIA Unity/Blender)
+
+newmtl terre_cuite_pot
+Kd 0.6800 0.3600 0.2200
+Ka 0.1360 0.0720 0.0440
+Ks 0.1700 0.1700 0.1700
+Ns 52.0
+d 1.0
+illum 2
+
+newmtl terre_humus
+Kd 0.2800 0.2000 0.1400
+Ka 0.0560 0.0400 0.0280
+Ks 0.0650 0.0650 0.0650
+Ns 10.0
+d 1.0
+illum 2
+
+newmtl succulente_vert_rose
+Kd 0.3400 0.4800 0.3400
+Ka 0.0680 0.0960 0.0680
+Ks 0.2800 0.2800 0.2800
+Ns 96.0
+d 1.0
+illum 2

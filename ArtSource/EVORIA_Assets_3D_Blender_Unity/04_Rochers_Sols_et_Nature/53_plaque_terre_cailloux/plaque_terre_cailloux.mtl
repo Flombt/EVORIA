@@ -1,0 +1,25 @@
+# Material Library for plaque_terre_cailloux (EVORIA Unity/Blender)
+
+newmtl terre_seche_sable
+Kd 0.5800 0.4600 0.3400
+Ka 0.1160 0.0920 0.0680
+Ks 0.0800 0.0800 0.0800
+Ns 16.0
+d 1.0
+illum 2
+
+newmtl galet_beige
+Kd 0.6400 0.5800 0.4900
+Ka 0.1280 0.1160 0.0980
+Ks 0.2800 0.2800 0.2800
+Ns 96.0
+d 1.0
+illum 2
+
+newmtl roche_grise
+Kd 0.4400 0.4300 0.4000
+Ka 0.0880 0.0860 0.0800
+Ks 0.1100 0.1100 0.1100
+Ns 28.0
+d 1.0
+illum 2

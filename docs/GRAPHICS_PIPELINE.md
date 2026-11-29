@@ -63,7 +63,7 @@ Une scène neuve reçoit l’eau à sa création. Pour une scène déjà génér
 
 - Les normales sont calculées sur l’emprise réelle de chaque plan d’eau, avec plusieurs longueurs d’onde et des variations en mètres. Le bassin est plus calme et le ruisseau porte les rides vers l’aval. Les rubans d’écume statiques répétés sur le ruisseau sont masqués.
 - Les deux matériaux emploient un indice de réfraction de 1,333. Le bassin reprend sa sonde planaire Ultra. Le ruisseau conserve les reflets de l’environnement et des réglages adaptés à sa faible profondeur.
-- Les pieds déclenchent un premier sillage à l’entrée, puis de nouvelles rides pendant la marche. Les anneaux s’étendent, dérivent avec le courant et s’amortissent. La hauteur est interpolée sur le maillage du bassin ou du ruisseau à la position du joueur. La brume et la couleur sous l’eau se fondent progressivement à partir de la profondeur des yeux.
+- Les pieds déclenchent un premier sillage et une éclaboussure sonore à l’entrée, puis de nouvelles rides pendant la marche. Les anneaux s’étendent, dérivent avec le courant et s’amortissent. La hauteur est interpolée sur le maillage du bassin ou du ruisseau à la position du joueur. La brume et la couleur sous l’eau se fondent progressivement à partir de la profondeur des yeux.
 - Les normales sont rafraîchies jusqu’à 30 Hz près de la caméra et 10 Hz au loin, avec des mipmaps pour les vues rasantes. En cas d’indisponibilité du shader de normales, le matériau HDRP Lit conserve la transparence et les reflets. Le choix du maillage local garde les cotes du ruisseau en pente et permet d’échantillonner exactement son contour. [Validation de l’eau](VALIDATION.md#eau-procédurale-et-interactive-de-the-first-valley)
 
 ## Vues et parcours de référence

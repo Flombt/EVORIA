@@ -15,6 +15,8 @@ namespace Evoria.Environment.Editor
         private const string Menu = "EVORIA/First Valley/Apply procedural water";
         private const string UndoLabel = "Set up First Valley water";
         private const string Output = FirstValleySetup.Output;
+        private const string EntryClip = "Assets/_Project/Audio/Pack_Complet_Sons_Jeu_Libre_De_Droits/" +
+                                         "02_Eau_et_Nage/eau_entrer_plouf.wav";
 
         [MenuItem(Menu, true)]
         private static bool CanApply() => !EditorApplication.isPlayingOrWillChangePlaymode &&
@@ -60,10 +62,11 @@ namespace Evoria.Environment.Editor
             var slope = basin.bounds.center - river.bounds.center;
             var current = new Vector2(slope.x, slope.z).normalized;
             var neutralNormal = GetNeutralNormal();
+            var splash = ConfigureEntryAudio(player.transform);
             ConfigureSurface(basin, FirstValleySetup.FindRenderer(assembly, "BasinSurface"), player,
-                camera, sky.gameObject.layer, normalShader, lit, neutralNormal, false, new Vector2(.82f, .57f).normalized);
+                camera, splash, sky.gameObject.layer, normalShader, lit, neutralNormal, false, new Vector2(.82f, .57f).normalized);
             ConfigureSurface(river, FirstValleySetup.FindRenderer(assembly, "RiverSurface"), player,
-                camera, sky.gameObject.layer, normalShader, lit, neutralNormal, true, current);
+                camera, splash, sky.gameObject.layer, normalShader, lit, neutralNormal, true, current);
 
             foreach (var renderer in valley.GetComponentsInChildren<MeshRenderer>(true))
             {
@@ -75,8 +78,51 @@ namespace Evoria.Environment.Editor
             }
         }
 
+        internal static bool BindEntryAudio(Transform rig, GameObject valley)
+        {
+            var source = ConfigureEntryAudio(rig);
+            if (source == null)
+                return false;
+
+            foreach (var motion in valley.GetComponentsInChildren<FirstValleyWaterMotion>())
+            {
+                Undo.RecordObject(motion, UndoLabel);
+                motion.SetEntryAudio(source);
+                EditorUtility.SetDirty(motion);
+            }
+            return true;
+        }
+
+        private static AudioSource ConfigureEntryAudio(Transform rig)
+        {
+            var clip = AssetDatabase.LoadAssetAtPath<AudioClip>(EntryClip);
+            if (clip == null)
+                return null;
+
+            var existing = rig.Find("Water entry");
+            var emitter = existing != null ? existing.gameObject : new GameObject("Water entry");
+            if (existing == null)
+            {
+                if (emitter.scene != rig.gameObject.scene)
+                    SceneManager.MoveGameObjectToScene(emitter, rig.gameObject.scene);
+                Undo.RegisterCreatedObjectUndo(emitter, UndoLabel);
+                Undo.SetTransformParent(emitter.transform, rig, UndoLabel);
+                emitter.transform.localPosition = Vector3.zero;
+            }
+
+            var audio = emitter.GetComponent<AudioSource>() ?? Undo.AddComponent<AudioSource>(emitter);
+            Undo.RecordObject(audio, UndoLabel);
+            audio.clip = clip;
+            audio.playOnAwake = false;
+            audio.loop = false;
+            audio.spatialBlend = 0f;
+            audio.volume = .34f;
+            return audio;
+        }
+
         private static void ConfigureSurface(MeshRenderer renderer, MeshRenderer source, CharacterController player,
-            Camera camera, int volumeLayer, Shader normalShader, Shader lit, Texture2D neutralNormal, bool stream, Vector2 current)
+            Camera camera, AudioSource splash, int volumeLayer, Shader normalShader, Shader lit, Texture2D neutralNormal,
+            bool stream, Vector2 current)
         {
             var filter = renderer.GetComponent<MeshFilter>();
             var mesh = source.GetComponent<MeshFilter>().sharedMesh;
@@ -90,7 +136,7 @@ namespace Evoria.Environment.Editor
             filter.sharedMesh = CreateWaterMesh(mesh, renderer.transform, renderer.bounds, suffix);
             renderer.sharedMaterial = ConfigureMaterial(lit, neutralNormal, stream, suffix);
             renderer.shadowCastingMode = ShadowCastingMode.Off;
-            motion.Bind(normalShader, player, camera, volumeLayer, stream, current);
+            motion.Bind(normalShader, player, camera, splash, volumeLayer, stream, current);
             EditorUtility.SetDirty(motion);
         }
 

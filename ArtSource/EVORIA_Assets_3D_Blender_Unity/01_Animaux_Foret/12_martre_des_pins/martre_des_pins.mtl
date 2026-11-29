@@ -1,0 +1,33 @@
+# Material Library for martre_des_pins (EVORIA Unity/Blender)
+
+newmtl fourrure_martre
+Kd 0.2700 0.1800 0.1200
+Ka 0.0540 0.0360 0.0240
+Ks 0.1200 0.1200 0.1200
+Ns 32.0
+d 1.0
+illum 2
+
+newmtl fourrure_noir_patte
+Kd 0.0900 0.0800 0.0800
+Ka 0.0180 0.0160 0.0160
+Ks 0.1400 0.1400 0.1400
+Ns 40.0
+d 1.0
+illum 2
+
+newmtl fourrure_martre_bavette
+Kd 0.8600 0.7200 0.3800
+Ka 0.1720 0.1440 0.0760
+Ks 0.1300 0.1300 0.1300
+Ns 36.0
+d 1.0
+illum 2
+
+newmtl truffe_yeux_noir
+Kd 0.0500 0.0500 0.0500
+Ka 0.0100 0.0100 0.0100
+Ks 0.4300 0.4300 0.4300
+Ns 156.0
+d 1.0
+illum 2

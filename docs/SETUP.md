@@ -14,7 +14,7 @@ Les versions stables `6000.6.2f1` et `6000.2.13f1` étaient installées sur la m
 
 Le Package Manager résout les dépendances depuis `Packages/manifest.json` et `Packages/packages-lock.json` au premier import. Les fichiers de scène et les matériaux du jalon sont dans le dépôt. [Registre des assets](ASSET_REGISTER.md)
 
-## Ouvrir et compiler dans Unity
+## Ouvrir et jouer dans Unity
 
 ```bash
 git clone https://github.com/Flombt/EVORIA.git
@@ -25,12 +25,12 @@ git lfs pull
 
 1. Dans Unity Hub, sélectionne **Projects → Add → Add project from disk**, puis le dossier qui contient `Assets`, `Packages` et `ProjectSettings`.
 2. Ouvre-le avec **6000.6.2f1**. Attends la fin de l’import et de la compilation C#.
-3. Dans la fenêtre Project, ouvre `Assets/_Project/Scenes/L_PrototypeValley.unity`, puis lance **Play**. L’éditeur rouvre ensuite la dernière scène utilisée dans la session locale.
+3. Choisis **EVORIA → First Valley → Create or open HDRP scene**. Le menu crée ou complète `L_FirstValley` avec l’assemblage de la vallée, les modèles du pack, l’éclairage, la météo et l’eau interactive. Si la vallée était déjà créée, enregistre les ajouts avec **Ctrl+S** ou **Cmd+S**.
 4. Clique dans la vue Game pour capturer la souris. Déplace-toi avec **ZQSD** sur AZERTY ou **WASD** sur QWERTY. **Échap** libère le curseur et suspend la marche et la rotation. Un nouveau clic reprend le contrôle.
 
-## Compiler et lancer le Player Windows
+## Compiler la vallée sur PC et Mac
 
-Dans Unity, ouvre **File → Build Profiles**, sélectionne **Windows**, architecture **Intel 64-bit**, et vérifie que `L_PrototypeValley` est la première scène de la liste. Lance **Build And Run** vers `Builds/Windows/Evoria.exe`. Conserve l’exécutable et son dossier `Evoria_Data` ensemble.
+Choisis **Windows** avec l’architecture **Intel 64-bit** ou **macOS** avec **Apple Silicon** dans **File → Build Profiles**. Une fois la cible active, lance **EVORIA → First Valley → Build playable valley**, choisis la sortie et confirme l’enregistrement de la scène si Unity le demande. Le Player démarre dans `L_FirstValley`. Conserve l’exécutable Windows et son dossier `Evoria_Data` ensemble.
 
 Pour compiler depuis PowerShell, ferme la session Unity du projet, puis exécute les commandes suivantes à la racine. Adapte `$unity` si Unity Hub utilise un autre emplacement d’installation. [Arguments de l’éditeur Unity](https://docs.unity.com/en-us/engine/6000.6/manual/unity-editor/command-line-arguments/editor)
 
@@ -39,8 +39,8 @@ $unity = Join-Path $env:ProgramFiles 'Unity/Hub/Editor/6000.6.2f1/Editor/Unity.e
 $project = (Get-Location).Path
 New-Item -ItemType Directory -Force -Path 'Logs','Builds/Windows' | Out-Null
 $build = Start-Process -FilePath $unity -ArgumentList @(
-    '-batchmode', '-nographics', '-quit', '-projectPath', "`"$project`"",
-    '-buildTarget', 'win64', '-buildWindows64Player', 'Builds/Windows/Evoria.exe',
+    '-batchmode', '-quit', '-projectPath', "`"$project`"",
+    '-buildTarget', 'win64', '-executeMethod', 'Evoria.Environment.Editor.FirstValleyPlayerBuild.Build',
     '-logFile', 'Logs/windows-build.log'
 ) -WorkingDirectory $project -WindowStyle Hidden -PassThru -Wait
 if ($build.ExitCode -ne 0) { throw "Unity a échoué. Consulte Logs/windows-build.log." }
@@ -51,4 +51,4 @@ Le Player s’ouvre dans une fenêtre de 1280 × 720 par défaut. **Alt+F4** fer
 
 ## Vérifier sur macOS
 
-Sur un Mac Apple Silicon, ajoute le même dépôt dans Unity Hub et ouvre-le avec la même version d’éditeur et Metal. Dans **Build Profiles**, sélectionne **macOS**, puis **Apple Silicon** ou **Intel 64-bit + Apple Silicon** selon la cible. Lance un build vers `Builds/macOS/Evoria.app`. Vérifie la Console, le rendu et les contrôles dans le Player selon le [protocole de validation](VALIDATION.md). [Compatibilité des pipelines Unity](https://docs.unity.com/en-us/engine/6000.6/manual/render-pipelines/choose-a-render-pipeline/feature-comparison)
+Sur un Mac Apple Silicon, utilise le menu de build pour produire `Builds/macOS/Evoria.app`. Vérifie la Console, le parcours et le rendu Metal dans le Player. La scène `L_PrototypeValley` reste disponible pour rejouer les tests de Fondation. [Protocole de validation](VALIDATION.md#intégration-du-pack-3d-dans-la-vallée)

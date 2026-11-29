@@ -1,0 +1,25 @@
+# Material Library for gland_chene (EVORIA Unity/Blender)
+
+newmtl gland_coque
+Kd 0.4800 0.3100 0.1600
+Ka 0.0960 0.0620 0.0320
+Ks 0.3600 0.3600 0.3600
+Ns 128.0
+d 1.0
+illum 2
+
+newmtl gland_cupule
+Kd 0.3500 0.2600 0.1700
+Ka 0.0700 0.0520 0.0340
+Ks 0.0900 0.0900 0.0900
+Ns 20.0
+d 1.0
+illum 2
+
+newmtl ecorce_chene_brun
+Kd 0.2800 0.2200 0.1600
+Ka 0.0560 0.0440 0.0320
+Ks 0.0900 0.0900 0.0900
+Ns 20.0
+d 1.0
+illum 2

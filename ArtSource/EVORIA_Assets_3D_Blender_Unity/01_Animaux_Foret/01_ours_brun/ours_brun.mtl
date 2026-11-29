@@ -1,0 +1,33 @@
+# Material Library for ours_brun (EVORIA Unity/Blender)
+
+newmtl fourrure_ours_brun
+Kd 0.2600 0.1700 0.1100
+Ka 0.0520 0.0340 0.0220
+Ks 0.1000 0.1000 0.1000
+Ns 24.0
+d 1.0
+illum 2
+
+newmtl fourrure_noir_patte
+Kd 0.0900 0.0800 0.0800
+Ka 0.0180 0.0160 0.0160
+Ks 0.1400 0.1400 0.1400
+Ns 40.0
+d 1.0
+illum 2
+
+newmtl fourrure_ours_museau
+Kd 0.4400 0.3200 0.2200
+Ka 0.0880 0.0640 0.0440
+Ks 0.1300 0.1300 0.1300
+Ns 36.0
+d 1.0
+illum 2
+
+newmtl truffe_yeux_noir
+Kd 0.0500 0.0500 0.0500
+Ka 0.0100 0.0100 0.0100
+Ks 0.4300 0.4300 0.4300
+Ns 156.0
+d 1.0
+illum 2

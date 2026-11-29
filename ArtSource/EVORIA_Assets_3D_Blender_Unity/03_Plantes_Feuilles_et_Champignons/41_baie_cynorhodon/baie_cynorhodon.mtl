@@ -1,0 +1,17 @@
+# Material Library for baie_cynorhodon (EVORIA Unity/Blender)
+
+newmtl herbe_verte
+Kd 0.2900 0.4900 0.1600
+Ka 0.0580 0.0980 0.0320
+Ks 0.2000 0.2000 0.2000
+Ns 64.0
+d 1.0
+illum 2
+
+newmtl baie_rouge_cynorhodon
+Kd 0.7200 0.1100 0.1000
+Ka 0.1440 0.0220 0.0200
+Ks 0.4200 0.4200 0.4200
+Ns 152.0
+d 1.0
+illum 2
