@@ -2,11 +2,22 @@
 
 ## Rendu studio du sujet
 
-1. Cadrer le taxon demandé seul. Prévoir une vue entière en trois quarts avec une marge autour de la silhouette, puis les angles et macros nécessaires à l’identification. Conserver un fond blanc continu et opaque avec une lumière diffuse. Un plan blanc mat peut recevoir une ombre de contact douce.
-2. Garder la base visible et les organes d’ancrage du sujet. Écarter du montage studio les accessoires, sols naturels, litières, rochers, plans d’eau et plantes voisines. Placer le fond blanc, les caméras et les lumières dans une collection distincte de la collection d’export. En cas de reprise, isoler la géométrie du sujet avant de cadrer le nouveau rendu.
-3. Examiner l’image rendue en entier, puis les détails. Vérifier le fond blanc, l’isolement du sujet et la lisibilité de l’attache. Corriger le cadrage ou le montage et refaire la vue si un élément étranger apparaît.
+1. Installer un **plan blanc mat visible dans le fichier Blender**, sous la base réelle du sujet. Le plan se prolonge hors cadre et reçoit une ombre de contact douce. Ajuster sa hauteur à l’ancrage pour que la plante repose naturellement. Garder le plan, la caméra et les lumières dans la scène de présentation et exporter la collection du taxon seul.
+2. Partir d’un **éclairage de studio à trois sources**. Placer une grande source diffuse en hauteur et en trois quarts pour révéler les volumes. Ajouter un remplissage plus faible du côté opposé pour lire les ombres, puis un contre-jour doux pour détacher les bords et faire apparaître les reflets. Adapter la taille, la direction et la puissance des sources à la plante. Garder les couleurs naturelles, les détails fins lisibles et les reflets cohérents avec la rugosité ou la transmission des organes.
+3. Composer la première vue en trois quarts, avec la silhouette entière, une marge et l’attache lisible au-dessus du plan blanc. Activer la caméra de présentation et l’éclairage de la scène dans la vue qui s’ouvre avec le .blend. Garder le fond blanc pour les macros et les vues diagnostiques, en ajustant le plan ou le cadrage si l’attache doit être vue par dessous.
+4. Livrer le rendu de présentation en PNG opaque. Viser 1 920 px sur le grand côté, avec un éclairage et un échantillonnage qui gardent les bords fins nets. Ajuster l’exposition pour conserver les détails dans les zones claires et sombres. Rouvrir le .blend, vérifier la caméra active, le plan blanc sous la base et les éclairages, puis examiner le PNG à sa taille réelle.
 
-Reprendre le cadrage et l’éclairage doux de la couronne de la fougère mâle. [Rendu de référence](../../../../docs/art/vegetation/media/FLORA_MALE_FERN_BLOCKOUT_01_Crown.png)
+Reprendre le cadrage et la douceur de la lumière de la couronne de la fougère mâle. [Rendu de référence](../../../../docs/art/vegetation/media/FLORA_MALE_FERN_BLOCKOUT_01_Crown.png)
+
+### Générer le montage dans Blender
+
+Le [script de studio](../scripts/build_white_studio.py) ajoute une scène avec le taxon, le plan blanc, les trois lumières et la caméra. Il calibre le cadrage et l’éclairage d’après les dimensions du sujet et utilise Cycles avec débruitage. Depuis la racine du dossier ouvert, adapter le fichier source et le nom de la collection du sujet.
+
+```powershell
+blender --disable-autoexec --background "Sorties/flore.blend" --python-exit-code 1 --python ".agents/skills/evoria-advanced-forest-flora-engineering/scripts/build_white_studio.py" -- --collection FLORA_EXPORT --output "Sorties/flore-studio.blend" --render
+```
+
+Ajuster ensuite le cadrage, le niveau de sol et la lumière au modèle. L’option `--floor-z` fixe la hauteur du plan aux coordonnées de la source. L’option `--render` écrit le PNG à côté du .blend de présentation.
 
 ## Source métrique et graphe d’organes
 

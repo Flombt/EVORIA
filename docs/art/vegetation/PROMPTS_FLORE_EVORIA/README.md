@@ -4,7 +4,7 @@
 
 Ouvre `D:/EVORIA` dans Codex. Choisis une catégorie, puis copie le bloc du taxon à produire. Chaque bloc demande une planche botanique sourcée, un blockout Blender éditable et des vues de contrôle adaptées.
 
-Présente chaque taxon seul sur fond blanc uni, avec une ombre de contact douce si utile. Garde ce format pour la vue d’ensemble et les détails. [Rendu de référence de la fougère mâle](../media/FLORA_MALE_FERN_BLOCKOUT_01_Crown.png)
+Présente chaque taxon seul sur fond blanc. Dans Blender, installe un plan blanc mat sous la base et prépare un éclairage studio qui révèle le relief et les reflets. Ouvre le .blend sur la caméra de trois quarts et livre le PNG de cette vue. [Rendu de référence de la fougère mâle](../media/FLORA_MALE_FERN_BLOCKOUT_01_Crown.png)
 
 ## Sommaire
 
@@ -56,8 +56,10 @@ silhouette, les organes en macro, les variantes du taxon et les matériaux PBR. 
 bakes et les niveaux de détail. Préserve les caractères diagnostiques et le point d’ancrage à chaque
 niveau.
 
-Produis les vues d’ensemble et les macros avec le sujet seul sur fond blanc uni sous un éclairage
-doux. Inspecte chaque rendu et écarte tout décor. Rejoue les contrôles du taxon dans ce format.
+Installe un plan blanc mat sous la base. Utilise une lumière principale diffuse, un remplissage
+doux et un contre-jour subtil pour mettre en valeur relief, matière et reflets. Enregistre le
+.blend sur la caméra studio de trois quarts et produis le PNG haute définition. Inspecte le
+contact au sol, les reflets, la silhouette et les macros du taxon isolé sur fond blanc.
 Livre le .blend éditable, les cartes et exports utiles et les preuves de vérification.
 ```
 
@@ -69,7 +71,8 @@ Ajoute ce bloc pour retravailler un modèle présent dans EVORIA.
 Inspecte les sources, la planche et les rendus déjà disponibles pour ce taxon. Conserve la première
 version et ses réglages de revue. Corrige les écarts constatés avec la fiche. Pour comparer les deux
 versions, présente le sujet seul sur fond blanc à échelle et lumière constantes.
-Livre la révision éditable et les preuves qui permettent de reproduire la vérification.
+Livre la révision éditable ouverte sur la caméra studio de trois quarts, avec le plan blanc et
+l’éclairage dans le .blend, ainsi que le PNG de présentation et les preuves de vérification.
 ```
 
 ### Intégration Unity HDRP

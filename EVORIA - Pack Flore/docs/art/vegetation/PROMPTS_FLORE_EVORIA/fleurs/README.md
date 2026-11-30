@@ -29,12 +29,16 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 (Anemone nemorosa, flora-anemone-nemorosa). Ouvre la fiche correspondante. Vérifie et crédite les
 références de la planche. Relève le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
-opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
-est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
-litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
-sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
-données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
+Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
+une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
+contre-jour subtil pour faire ressortir le relief et les reflets naturels.
+Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
+Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
+Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
+organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
+la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
+comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
 
 Forme et ancrage dans Blender — Sur le rhizome rampant, distinguer départ des feuilles basales et
 hampes. Représenter le tapis au printemps, puis libérer progressivement les vides. Dissocier
@@ -59,12 +63,16 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 (Viola reichenbachiana, flora-viola-reichenbachiana). Ouvre la fiche correspondante. Vérifie et
 crédite les références de la planche. Relève le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
-opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
-est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
-litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
-sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
-données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
+Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
+une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
+contre-jour subtil pour faire ressortir le relief et les reflets naturels.
+Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
+Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
+Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
+organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
+la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
+comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
 
 Forme et ancrage dans Blender — Construire un petit collet avec tiges couchées ou dressées selon la
 référence. La silhouette du fruit doit rester différente de celle de V. odorata. Créer la corolle
@@ -89,12 +97,16 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 (Viola odorata, flora-viola-odorata). Ouvre la fiche correspondante. Vérifie et crédite les
 références de la planche. Relève le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
-opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
-est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
-litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
-sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
-données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
+Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
+une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
+contre-jour subtil pour faire ressortir le relief et les reflets naturels.
+Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
+Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
+Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
+organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
+la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
+comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
 
 Forme et ancrage dans Blender — Faire ramper les stolons au sol et relier les rosettes dans la
 variante d’expansion. Isoler la phase fruitière basse. Varier grosseur des feuilles sans transformer
@@ -118,12 +130,16 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 (Hyacinthoides non-scripta, flora-hyacinthoides-non-scripta). Ouvre la fiche correspondante. Vérifie
 et crédite les références de la planche. Relève le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
-opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
-est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
-litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
-sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
-données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
+Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
+une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
+contre-jour subtil pour faire ressortir le relief et les reflets naturels.
+Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
+Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
+Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
+organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
+la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
+comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
 
 Forme et ancrage dans Blender — Point d’ancrage sur le bulbe à documenter hors surface. Préparer
 feuilles seules, hampe inclinée en fleur et état de fin de tapis. Courber la hampe sous la
@@ -148,12 +164,16 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 (Convallaria majalis, flora-convallaria-majalis). Ouvre la fiche correspondante. Vérifie et crédite
 les références de la planche. Relève le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
-opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
-est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
-litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
-sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
-données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
+Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
+une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
+contre-jour subtil pour faire ressortir le relief et les reflets naturels.
+Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
+Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
+Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
+organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
+la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
+comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
 
 Forme et ancrage dans Blender — Installer les départs sur une souche rampante et séparer l’état
 feuillé, la grappe de cloches et la variante à baies. Modéliser deux lames lancéolées dont la base
@@ -178,12 +198,16 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 (Allium ursinum, flora-allium-ursinum). Ouvre la fiche correspondante. Vérifie et crédite les
 références de la planche. Relève le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
-opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
-est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
-litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
-sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
-données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
+Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
+une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
+contre-jour subtil pour faire ressortir le relief et les reflets naturels.
+Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
+Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
+Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
+organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
+la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
+comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
 
 Forme et ancrage dans Blender — Concevoir une émergence en coussinet de bulbes sous terre, feuilles
 séparées et floraison de printemps. Spathes de l’ombelle transitoires. Poser les pédicelles à une
@@ -208,12 +232,16 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 (Primula elatior, flora-primula-elatior). Ouvre la fiche correspondante. Vérifie et crédite les
 références de la planche. Relève le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
-opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
-est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
-litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
-sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
-données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
+Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
+une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
+contre-jour subtil pour faire ressortir le relief et les reflets naturels.
+Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
+Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
+Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
+organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
+la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
+comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
 
 Forme et ancrage dans Blender — Garder le collet au niveau du sol. Préparer les états rosette,
 ombelle en boutons puis corolles pendantes, et vérifier la répartition locale des rangs. Construire
@@ -238,12 +266,16 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 (Primula vulgaris, flora-primula-vulgaris). Ouvre la fiche correspondante. Vérifie et crédite les
 références de la planche. Relève le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
-opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
-est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
-litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
-sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
-données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
+Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
+une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
+contre-jour subtil pour faire ressortir le relief et les reflets naturels.
+Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
+Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
+Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
+organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
+la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
+comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
 
 Forme et ancrage dans Blender — Ancrer rosette et pédicelles individuels au même niveau bas.
 Préparer un cœur de feuilles neuves puis une vague de fleurs entre les feuilles. Modéliser chaque
@@ -268,12 +300,16 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 (Circaea lutetiana, flora-circaea-lutetiana). Ouvre la fiche correspondante. Vérifie et crédite les
 références de la planche. Relève le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
-opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
-est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
-litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
-sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
-données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
+Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
+une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
+contre-jour subtil pour faire ressortir le relief et les reflets naturels.
+Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
+Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
+Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
+organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
+la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
+comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
 
 Forme et ancrage dans Blender — Garder une tige à inflorescence ramifiée au-dessus de la strate
 feuillée, capsules seulement au stade correspondant. Utiliser de fins pédicelles en éventail,
@@ -297,12 +333,16 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 (Lamium galeobdolon, flora-lamium-galeobdolon). Ouvre la fiche correspondante. Vérifie et crédite
 les références de la planche. Relève le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
-opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
-est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
-litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
-sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
-données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
+Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
+une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
+contre-jour subtil pour faire ressortir le relief et les reflets naturels.
+Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
+Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
+Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
+organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
+la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
+comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
 
 Forme et ancrage dans Blender — Construire des axes bas à extrémités florifères redressées. Choisir
 un matériel non horticole lorsque le biotope est sauvage. Former des modules opposés de feuillage et
@@ -326,12 +366,16 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 holostée (Stellaria holostea, flora-stellaria-holostea). Ouvre la fiche correspondante. Vérifie et
 crédite les références de la planche. Relève le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
-opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
-est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
-litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
-sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
-données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
+Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
+une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
+contre-jour subtil pour faire ressortir le relief et les reflets naturels.
+Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
+Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
+Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
+organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
+la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
+comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
 
 Forme et ancrage dans Blender — Guider les tiges avec des rejets bas sans fleur. Examiner le point
 de contact au sol avant d’expliciter un organe souterrain. Créer cinq pétales bilobés lisibles comme
@@ -355,12 +399,16 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 larges feuilles (Epipactis helleborine, flora-epipactis-helleborine). Ouvre la fiche correspondante.
 Vérifie et crédite les références de la planche. Relève le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
-opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
-est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
-litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
-sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
-données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
+Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
+une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
+contre-jour subtil pour faire ressortir le relief et les reflets naturels.
+Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
+Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
+Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
+organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
+la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
+comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
 
 Forme et ancrage dans Blender — Prendre une photo entière avec repère avant de calibrer hauteur et
 bulbe/rhizome éventuel. Garder l’inflorescence comme état rare, fleurs à ouvertures décalées. Former
@@ -385,12 +433,16 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 nid-d’oiseau (Neottia nidus-avis, flora-neottia-nidus-avis). Ouvre la fiche correspondante. Vérifie
 et crédite les références de la planche. Relève le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
-opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
-est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
-litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
-sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
-données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
+Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
+une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
+contre-jour subtil pour faire ressortir le relief et les reflets naturels.
+Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
+Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
+Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
+organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
+la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
+comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
 
 Forme et ancrage dans Blender — Documenter un point d’ancrage sous la litière et garder le couple
 mycorhizien dans les données écologiques. Le modèle ne représente pas un réseau fongique. Disposer
@@ -417,12 +469,16 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 (Digitalis purpurea, flora-digitalis-purpurea). Ouvre la fiche correspondante. Vérifie et crédite
 les références de la planche. Relève le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
-opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
-est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
-litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
-sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
-données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
+Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
+une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
+contre-jour subtil pour faire ressortir le relief et les reflets naturels.
+Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
+Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
+Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
+organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
+la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
+comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
 
 Forme et ancrage dans Blender — Séparer rosette, hampe en boutons, grappe ouverte et axe en
 capsules. Enlever graduellement les clochettes. Monter chaque tube courbe sur un pédicelle court,
@@ -446,12 +502,16 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 (Chamaenerion angustifolium, flora-chamaenerion-angustifolium). Ouvre la fiche correspondante.
 Vérifie et crédite les références de la planche. Relève le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
-opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
-est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
-litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
-sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
-données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
+Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
+une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
+contre-jour subtil pour faire ressortir le relief et les reflets naturels.
+Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
+Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
+Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
+organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
+la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
+comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
 
 Forme et ancrage dans Blender — Préparer des tiges à ancrages distincts et des capsules intactes
 puis ouvertes. Les fleurs et la dissémination sont des états datables. Construire une tige simple et
@@ -476,12 +536,16 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 (Silene dioica, flora-silene-dioica). Ouvre la fiche correspondante. Vérifie et crédite les
 références de la planche. Relève le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
-opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
-est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
-litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
-sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
-données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
+Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
+une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
+contre-jour subtil pour faire ressortir le relief et les reflets naturels.
+Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
+Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
+Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
+organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
+la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
+comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
 
 Forme et ancrage dans Blender — Préparer pieds mâles et femelles selon matériel identifié. Garder la
 rosette et les liaisons du calice au pédicelle. Ramifier la cyme par bifurcations, avec ports
@@ -505,12 +569,16 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 commune (Leucanthemum vulgare, flora-leucanthemum-vulgare). Ouvre la fiche correspondante. Vérifie
 et crédite les références de la planche. Relève le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
-opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
-est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
-litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
-sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
-données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
+Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
+une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
+contre-jour subtil pour faire ressortir le relief et les reflets naturels.
+Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
+Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
+Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
+organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
+la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
+comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
 
 Forme et ancrage dans Blender — Ancrer la pousse au ras d’un couvert discontinu. Préparer bouton à
 bractées visibles, disque en anthèse graduée, puis capitule sec. Construire un involucre chevauchant
@@ -534,12 +602,16 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 millefeuille (Achillea millefolium, flora-achillea-millefolium). Ouvre la fiche correspondante.
 Vérifie et crédite les références de la planche. Relève le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
-opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
-est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
-litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
-sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
-données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
+Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
+une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
+contre-jour subtil pour faire ressortir le relief et les reflets naturels.
+Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
+Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
+Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
+organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
+la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
+comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
 
 Forme et ancrage dans Blender — Préparer plusieurs classes de tiges, des bouquets frais puis
 brunissants. Ancrage souterrain à vérifier pour une variante d’expansion. Construire feuilles en
@@ -563,12 +635,16 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 (Centaurea jacea, flora-centaurea-jacea). Ouvre la fiche correspondante. Vérifie et crédite les
 références de la planche. Relève le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
-opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
-est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
-litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
-sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
-données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
+Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
+une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
+contre-jour subtil pour faire ressortir le relief et les reflets naturels.
+Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
+Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
+Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
+organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
+la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
+comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
 
 Forme et ancrage dans Blender — Garder une base feuillée et quelques têtes de stades différents.
 Vérifier le groupe et le matériel local avant de verrouiller les feuilles. Modéliser involucre à
@@ -592,12 +668,16 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 (Trifolium pratense, flora-trifolium-pratense). Ouvre la fiche correspondante. Vérifie et crédite
 les références de la planche. Relève le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
-opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
-est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
-litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
-sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
-données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
+Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
+une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
+contre-jour subtil pour faire ressortir le relief et les reflets naturels.
+Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
+Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
+Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
+organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
+la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
+comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
 
 Forme et ancrage dans Blender — Préparer tige feuillée, tête rose jeune puis vieillie.
 Échantillonner le motif clair des folioles sur la provenance cible. Modéliser la tête faite de
@@ -621,12 +701,16 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 (Trifolium repens, flora-trifolium-repens). Ouvre la fiche correspondante. Vérifie et crédite les
 références de la planche. Relève le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
-opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
-est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
-litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
-sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
-données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
+Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
+une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
+contre-jour subtil pour faire ressortir le relief et les reflets naturels.
+Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
+Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
+Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
+organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
+la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
+comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
 
 Forme et ancrage dans Blender — Semer des points d’ancrage discontinus pour les stolons. Préparer
 têtes blanches, têtes fanées et patches végétatifs. Relier feuilles à des courbes horizontales et
@@ -650,12 +734,16 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 (Lotus corniculatus, flora-lotus-corniculatus). Ouvre la fiche correspondante. Vérifie et crédite
 les références de la planche. Relève le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
-opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
-est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
-litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
-sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
-données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
+Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
+une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
+contre-jour subtil pour faire ressortir le relief et les reflets naturels.
+Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
+Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
+Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
+organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
+la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
+comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
 
 Forme et ancrage dans Blender — Préparer pousse en fleur et petites gousses rayonnantes suivant
 observation. Mesurer position de la souche sur la station retenue. Assembler étendard, ailes et
@@ -680,12 +768,16 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 feuilles d’ortie (Campanula trachelium, flora-campanula-trachelium). Ouvre la fiche correspondante.
 Vérifie et crédite les références de la planche. Relève le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
-opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
-est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
-litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
-sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
-données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
+Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
+une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
+contre-jour subtil pour faire ressortir le relief et les reflets naturels.
+Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
+Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
+Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
+organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
+la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
+comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
 
 Forme et ancrage dans Blender — Préparer une tige dressée et plusieurs états de fleurs et capsule.
 Étalonner la périphérie de la touffe depuis la base. Construire plusieurs cloches par pédoncule,
@@ -709,12 +801,16 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 perforé (Hypericum perforatum, flora-hypericum-perforatum). Ouvre la fiche correspondante. Vérifie
 et crédite les références de la planche. Relève le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
-opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
-est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
-litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
-sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
-données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
+Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
+une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
+contre-jour subtil pour faire ressortir le relief et les reflets naturels.
+Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
+Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
+Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
+organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
+la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
+comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
 
 Forme et ancrage dans Blender — Prévoir plusieurs tiges basales ramifiées et conserver des boutons
 serrés avec floraison décalée. Modeler les deux lignes de la tige, les étamines en faisceaux et les
@@ -738,12 +834,16 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 herbe-à-Robert (Geranium robertianum, flora-geranium-robertianum). Ouvre la fiche correspondante.
 Vérifie et crédite les références de la planche. Relève le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
-opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
-est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
-litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
-sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
-données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
+Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
+une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
+contre-jour subtil pour faire ressortir le relief et les reflets naturels.
+Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
+Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
+Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
+organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
+la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
+comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
 
 Forme et ancrage dans Blender — Préparer plante étalée à ancrages photographiés et variantes bouton,
 corolle et fruit. Modéliser trois à cinq divisions découpées par feuille, pédicelles fins et fruit
@@ -768,12 +868,16 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 correspondante. Vérifie et crédite les références de la planche. Relève le stade et l’échelle
 documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
-opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
-est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
-litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
-sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
-données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
+Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
+une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
+contre-jour subtil pour faire ressortir le relief et les reflets naturels.
+Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
+Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
+Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
+organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
+la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
+comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
 
 Forme et ancrage dans Blender — Conserve la représentation au rang d’agrégat. Relie la rosette,
 l’involucre et l’akène au même témoin ou à la même provenance. Représenter une forme de groupe, avec
@@ -799,12 +903,16 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 (Centaurea nigra, flora-centaurea-nigra). Ouvre la fiche correspondante. Vérifie et crédite les
 références de la planche. Relève le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
-opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
-est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
-litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
-sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
-données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
+Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
+une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
+contre-jour subtil pour faire ressortir le relief et les reflets naturels.
+Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
+Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
+Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
+organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
+la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
+comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
 
 Forme et ancrage dans Blender — Séparer jeune bouton et tête ouverte. Garder la provenance
 atlantique documentée avant implantation, type d’ancrage à mesurer. Construire un involucre avec
@@ -831,12 +939,16 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 granulée (Saxifraga granulata, flora-saxifraga-granulata). Ouvre la fiche correspondante. Vérifie et
 crédite les références de la planche. Relève le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
-opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
-est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
-litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
-sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
-données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
+Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
+une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
+contre-jour subtil pour faire ressortir le relief et les reflets naturels.
+Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
+Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
+Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
+organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
+la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
+comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
 
 Forme et ancrage dans Blender — Placer les bulbilles sous la surface ou dans une coupe de référence,
 avec rosette stable. Garder les tiges florales aérées. Construire limbe basal rond crénelé et
@@ -861,12 +973,16 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 (Prunella vulgaris, flora-prunella-vulgaris). Ouvre la fiche correspondante. Vérifie et crédite les
 références de la planche. Relève le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
-opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
-est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
-litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
-sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
-données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
+Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
+une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
+contre-jour subtil pour faire ressortir le relief et les reflets naturels.
+Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
+Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
+Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
+organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
+la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
+comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
 
 Forme et ancrage dans Blender — Ancrer certaines portions du trajet des stolons et préparer de
 courts axes florifères. Garder une variante après chute des corolles. Construire tête serrée à faux
@@ -890,12 +1006,16 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 scabieuse (Centaurea scabiosa, flora-centaurea-scabiosa). Ouvre la fiche correspondante. Vérifie et
 crédite les références de la planche. Relève le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
-opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
-est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
-litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
-sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
-données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
+Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
+une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
+contre-jour subtil pour faire ressortir le relief et les reflets naturels.
+Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
+Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
+Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
+organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
+la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
+comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
 
 Forme et ancrage dans Blender — Ancrer une touffe en retrait sur sol mince mais suffisant. Préparer
 des modules de capitule ouvert et sec, avec certains rameaux nus. Découper la feuille et modeler une

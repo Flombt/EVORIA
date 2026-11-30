@@ -12,6 +12,7 @@ Distinguer la validation documentaire, technique, visuelle et écologique. Une p
 
 ## Conditions de passage
 
+- Le .blend rouvert affiche la scène studio avec sa caméra de trois quarts et un plan blanc mat sous la base. Le PNG de présentation montre la silhouette entière, une ombre de contact douce, du relief lisible et des reflets qui respectent la matière.
 - Chaque vue studio montre un seul sujet sur fond blanc. Corriger avant livraison tout arbre voisin, sol naturel, litière, rocher, eau ou autre décor visible. Vérifier que la géométrie exportée appartient au taxon demandé.
 - Le taxon et le stade sont reconnaissables sur les images visibles. La structure conserve les traits déterminants lors des transitions. Les plages botaniques et les choix d’art sont justifiés à leur niveau de preuve.
 - Le modèle a une taille, un ancrage et des matériaux cohérents. Les LOD préservent silhouette et densité sans sursauts gênants sur le trajet de test, et les joints organiques tiennent sous flexion. Les attaches suivent la surface ou l’hôte. En eau, les zones immergées et émergées restent lisibles à hauteur de surface.

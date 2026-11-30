@@ -5,6 +5,8 @@
 - Fichier Blender, export, prefab, GUID et état du registre
 - Versions Blender, Unity, HDRP et pipeline
 - Build, plateforme/API, GPU/CPU, résolution interne, profil et options de temporalité
+- Réouverture de la scène studio Blender, caméra active, plan blanc sous la base et éclairage à trois sources
+- PNG de présentation, contrôle de l’ombre de contact, des reflets et de la lisibilité de la silhouette
 - Vues studio sur fond blanc, isolement du sujet et éléments inclus dans l’export
 - Scène, zone, poses caméra, presets d’eau, vent et lumière lors d’un essai demandé
 
