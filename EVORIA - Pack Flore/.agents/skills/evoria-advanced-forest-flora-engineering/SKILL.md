@@ -2,15 +2,23 @@
 name: evoria-advanced-forest-flora-engineering
 description: >-
   Dans EVORIA, créer, auditer, optimiser et intégrer la flore forestière non
-  arborée dans Blender et Unity 6 HDRP. Consulter les fiches par taxon,
-  modéliser les organes et les stades, régler les matériaux et les LOD,
-  placer les communautés selon leurs habitats et les animer avec les états
-  de l’environnement. Inclut mousses, hépatiques, lichens et champignons.
+  arborée dans Blender et Unity 6 HDRP. Produire des vues du sujet isolé
+  sur fond blanc. Consulter les fiches par taxon, modéliser les organes et
+  les stades, régler les matériaux et les LOD, placer les communautés
+  selon leurs habitats et les animer avec les états de l’environnement.
+  Inclut mousses, hépatiques, lichens et champignons.
 ---
 
 # Flore forestière avancée d’EVORIA
 
 Choisir cette compétence quand le livrable porte sur un taxon non arboré, une colonie, un microhabitat végétal ou une collection de ces assets. Pour la composition globale des strates, partir de végétation (`evoria-vegetation-engineering` dans le projet EVORIA). Pour une feuille, une racine ou la structure d’un arbre, partir des arbres (`evoria-advanced-tree-ecosystem-engineering` dans le projet EVORIA). Les tâches de jardinage et les projets étrangers à EVORIA sont hors périmètre.
+
+## Présentation sur fond blanc
+
+- **Un sujet par image.** Montrer le taxon demandé au stade choisi. Cadrer un individu ou une unité naturelle du même taxon, comme une touffe, une colonie ou un thalle. Pour les comparaisons, garder une image par sujet au même cadrage et à la même échelle.
+- **Rendu studio blanc.** Appliquer un fond blanc uni, opaque, sans texture ni horizon aux concepts, illustrations générées, vues Blender et gros plans. Cadrer la silhouette entière pour la vue d’ensemble, avec lumière diffuse et une ombre de contact douce facultative. Écarter du cadre les arbres voisins, les autres plantes, le sol naturel, les mottes, la litière, les rochers, les cailloux, l’eau, les pots et le décor.
+- **Ancrage.** Garder les racines, le rhizome, le collet ou les structures de fixation propres au sujet. Consigner le support et le milieu dans les données de placement. Le modèle exporté contient la géométrie du seul taxon et ses données d’animation.
+- **Contrôle.** Appliquer ce format aux contrôles d’organe et de silhouette des fiches et des prompts. Traiter les indications d’habitat de ces ressources comme des données de placement. Réserver les scènes avec décor aux demandes explicites d’une vue d’habitat ou d’un test de placement. Inspecter chaque rendu studio et corriger toute présence de décor ou de taxon voisin avant livraison. [Montage studio et référence de la fougère](references/blender-pipeline.md#rendu-studio-du-sujet)
 
 ## À l’ouverture
 
@@ -18,7 +26,7 @@ Choisir cette compétence quand le livrable porte sur un taxon non arboré, une 
 2. Identifier le taxon ou la communauté, le stade et le cadrage, et préciser la sortie attendue (étude, asset, série, audit ou placement). Pour un taxon, utiliser la recherche ciblée de l’index, ouvrir sa fiche et prendre le guide de construction indiqué. [Index](references/catalog-index.md)
 3. Fixer les caractères indispensables, le support réel et les observations à acquérir. Conserver le rang et la clé catalogue. Enregistrer les sources au niveau du caractère, les données manquantes et les choix artistiques. Une référence synthétique sert de concept. [Provenance et observations](references/botanical-evidence.md)
 4. Produire dans l’ordre silhouette métrique, architecture, organes, variantes, surfaces, réduction. Partager les organes réutilisables d’un même taxon et contrôler base, pivots, échelle et attaches à chaque passage. [Anatomie et états](references/anatomy-phenology.md) · [Blender et export](references/blender-pipeline.md)
-5. Pour une intégration ou un audit, tester les vues et l’échelle demandées dans le laboratoire approprié. Rapporter version, état des mesures et captures réelles. Distinguer un protocole prêt à exécuter d’un résultat obtenu. [Critères](references/validation.md)
+5. Contrôler les nouvelles vues et leur échelle avec le sujet isolé sur fond blanc. Pour un essai d’habitat demandé, utiliser le laboratoire approprié. Rapporter version, état des mesures et captures réelles. Distinguer un protocole prêt à exécuter d’un résultat obtenu. [Critères](references/validation.md)
 
 ## Ouvrir uniquement la référence qui répond à la demande
 

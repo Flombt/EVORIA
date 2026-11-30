@@ -2,6 +2,8 @@
 
 Ce dossier regroupe tout le nécessaire pour préparer une planche botanique, créer un blockout Blender et contrôler une plante d’EVORIA. Il contient le skill complet, 152 fiches, 152 prompts par plante, quatre prompts complémentaires et deux études Blender éditables.
 
+Les nouvelles études montrent **la plante seule sur fond blanc**, des vues d’ensemble jusqu’aux gros plans. Le cadrage de la fougère mâle sert de référence. [Rendu de la fougère](docs/art/vegetation/media/FLORA_MALE_FERN_BLOCKOUT_01_Crown.png)
+
 ## Générer une plante dans Codex
 
 1. Copie le dossier entier sur ton ordinateur et ouvre sa racine dans Codex.

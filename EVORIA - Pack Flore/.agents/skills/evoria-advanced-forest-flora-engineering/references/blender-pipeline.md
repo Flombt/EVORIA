@@ -1,8 +1,16 @@
 # Production Blender
 
+## Rendu studio du sujet
+
+1. Cadrer le taxon demandé seul. Prévoir une vue entière en trois quarts avec une marge autour de la silhouette, puis les angles et macros nécessaires à l’identification. Conserver un fond blanc continu et opaque avec une lumière diffuse. Un plan blanc mat peut recevoir une ombre de contact douce.
+2. Garder la base visible et les organes d’ancrage du sujet. Écarter du montage studio les accessoires, sols naturels, litières, rochers, plans d’eau et plantes voisines. Placer le fond blanc, les caméras et les lumières dans une collection distincte de la collection d’export. En cas de reprise, isoler la géométrie du sujet avant de cadrer le nouveau rendu.
+3. Examiner l’image rendue en entier, puis les détails. Vérifier le fond blanc, l’isolement du sujet et la lisibilité de l’attache. Corriger le cadrage ou le montage et refaire la vue si un élément étranger apparaît.
+
+Reprendre le cadrage et l’éclairage doux de la couronne de la fougère mâle. [Rendu de référence](../../../../docs/art/vegetation/media/FLORA_MALE_FERN_BLOCKOUT_01_Crown.png)
+
 ## Source métrique et graphe d’organes
 
-Relever la version et ouvrir une source isolée pour le blockout. Utiliser les unités Metric à échelle 1, Z haut et un pivot au point d’ancrage (collet, rhizome repéré, attache locale d’hôte ou plan pour flottante libre). Conserver les courbes et réglages artistiques dans une collection source. Les collections d’export gardent le même repère. Ajouter un repère métrique et un objet de test asymétrique pour vérifier les axes.
+Relever la version et ouvrir une source isolée pour le blockout. Utiliser les unités Metric à échelle 1, Z haut et un pivot au point d’ancrage (collet, rhizome repéré, attache locale d’hôte ou plan pour flottante libre). Conserver les courbes et réglages artistiques dans une collection source. Les collections d’export gardent le même repère. Dans une vue technique dédiée, utiliser un repère métrique et un objet de test asymétrique pour vérifier les axes.
 
 Les données d’un générateur portent `stable_id`, variante, seed, stade, nom/source des cotes, volume d’emprise et un graphe `parent → organe`. Un nœud du graphe stocke type, repère d’insertion, longueur et profil, angle/torsion, stade, zone de matériau et ancrage d’animation. Employer des unités explicites et garder les coefficients artistiques hors des mesures scientifiques. Une seed par organe stable ou par sous-arbre permet d’ajouter un module sans modifier toute la couronne. Éviter `hash()` Python pour une seed interprocessus. Dériver les sous-seeds avec un hachage stable de l’ID, de la seed de variante et de l’identifiant du parent.
 
@@ -31,4 +39,4 @@ Sur une copie réduite, contrôler les faces dégénérées, les normales et UV,
 blender --background "Sorties/plante.blend" --python-exit-code 1 --python .agents/skills/evoria-advanced-forest-flora-engineering/scripts/audit_blender.py -- --collection FLORA_EXPORT --expected-height-m 0.7 --height-tolerance-m 0.05 --wind-color FloraWind
 ```
 
-L’exemple illustre le nom de collection, la hauteur et le canal à remplacer par ceux de l’asset. L’audit de forme et de photoréalisme reste visuel. Utiliser le [laboratoire](laboratory-scenarios.md) pour comparer en exposition contrôlée, soleil rasant et silhouettes en mouvement.
+L’exemple illustre le nom de collection, la hauteur et le canal à remplacer par ceux de l’asset. L’audit de forme et de photoréalisme reste visuel. Pour un essai en contexte demandé, utiliser le [laboratoire](laboratory-scenarios.md) et documenter l’exposition, le soleil rasant ou le mouvement selon le cas.

@@ -25,12 +25,19 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 (Hypnum cupressiforme, flora-hypnum-cupressiforme). Ouvre la fiche correspondante. Vérifie et
 crédite les références de la planche. Relève le stade et l’échelle documentés.
 
+Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
+opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
+est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
+litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
+sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
+données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+
 Forme et ancrage dans Blender — Prévoir des extrémités fraîches et du brun à l’intérieur du tapis.
 Fixer la colonie par rhizoïdes au support. L’opercule n’est modélisé que sur référence fertile du
 bon taxon. Déployer un réseau de courbes aplaties suivant la topologie et remplir les feuilles le
 long des axes avec courbure récurrente. Alterner pointes alignées et zones clairsemées.
 
-Vues de contrôle dans Blender — Tester écorce poreuse, bois dégradé et roche de niche humide.
+Contrôles du taxon et données de placement — Tester écorce poreuse, bois dégradé et roche de niche humide.
 Vérifier taille au réglet, profil rasant et gros plan d’une capsule pour éliminer la confusion avec
 H. andoi.
 
@@ -49,12 +56,19 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 (Polytrichastrum formosum, flora-polytrichastrum-formosum). Ouvre la fiche correspondante. Vérifie
 et crédite les références de la planche. Relève le stade et l’échelle documentés.
 
+Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
+opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
+est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
+litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
+sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
+données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+
 Forme et ancrage dans Blender — Ancrer une nappe de petites pousses par rhizoïdes. Préparer axe
 végétatif puis capsules espacées, à partir des vues de la même détermination. Assembler tiges
 distinctes et étoiles foliaires rigides, avec hauteur et orientation légèrement différentes. Garder
 la base pâle autour du gamétophyte.
 
-Vues de contrôle dans Blender — Tester le sol forestier acide bien drainé et le bois dégradé.
+Contrôles du taxon et données de placement — Tester le sol forestier acide bien drainé et le bois dégradé.
 Documenter en photo bases de feuilles et lamelles pour contrôler l’écart à P. commune.
 
 Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
@@ -72,12 +86,19 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 (Polytrichum commune, flora-polytrichum-commune). Ouvre la fiche correspondante. Vérifie et crédite
 les références de la planche. Relève le stade et l’échelle documentés.
 
+Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
+opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
+est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
+litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
+sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
+données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+
 Forme et ancrage dans Blender — Fixer des pousses robustes par rhizoïdes, préparer des stades avec
 et sans sporophytes selon photo. Documenter localement la hauteur des bosses. Construire un front
 végétal étoilé sur axes plutôt verticaux et assembler un petit microrelief de bosses. Angles des
 feuilles changent légèrement entre pousses.
 
-Vues de contrôle dans Blender — Placer dans une poche très humide d’un sol acide compatible.
+Contrôles du taxon et données de placement — Placer dans une poche très humide d’un sol acide compatible.
 Comparer la gaine, le port et la taille avec P. formosum.
 
 Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
@@ -95,12 +116,19 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 (Dicranum scoparium, flora-dicranum-scoparium). Ouvre la fiche correspondante. Vérifie et crédite
 les références de la planche. Relève le stade et l’échelle documentés.
 
+Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
+opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
+est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
+litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
+sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
+données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+
 Forme et ancrage dans Blender — Grouper les axes en reliefs et repérer l’ancrage sur l’humus ou
 autre substrat. Préparer une forme plutôt bouclée et une autre moins marquée, comme variation
 cadrée. Corbeilles de pousses dressées dont les feuilles forment des balayages incurvés. Tirer une
 direction locale par grappe, puis la décaler entre touffes.
 
-Vues de contrôle dans Blender — Tester terre ou bois de station. Documenter en photo une touffe et
+Contrôles du taxon et données de placement — Tester terre ou bois de station. Documenter en photo une touffe et
 un limbe en section si le port est peu courbe, pour éviter les ressemblances.
 
 Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
@@ -118,12 +146,19 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 glauque (Leucobryum glaucum, flora-leucobryum-glaucum). Ouvre la fiche correspondante. Vérifie et
 crédite les références de la planche. Relève le stade et l’échelle documentés.
 
+Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
+opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
+est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
+litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
+sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
+données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+
 Forme et ancrage dans Blender — Fixer un coussin par sa surface de contact, avec pousses plus
 serrées sur le dôme et bords irréguliers. Le sporophyte demande une référence vérifiée. Sculpter
 dômes asymétriques, y disposer petites pousses épaisses puis quelques feuilles rayonnantes à la
 macro. Préparer photos hydratée et sèche avec éclairage constant.
 
-Vues de contrôle dans Blender — Réserver un support acide compatible. Vérifier la détermination des
+Contrôles du taxon et données de placement — Réserver un support acide compatible. Vérifier la détermination des
 petits coussins forestiers et le profil des feuilles au bord de la colonie.
 
 Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
@@ -141,12 +176,19 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 brillante (Hylocomium splendens, flora-hylocomium-splendens). Ouvre la fiche correspondante. Vérifie
 et crédite les références de la planche. Relève le stade et l’échelle documentés.
 
+Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
+opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
+est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
+litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
+sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
+données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+
 Forme et ancrage dans Blender — Fixer des segments proches du sol par rhizoïdes. Préparer étages
 d’âges différents avec plus vieux vers la base et jeunes ramifications visibles. Former un module
 aplati à ramifications et le faire repartir à des hauteurs distinctes. Garder les jonctions des
 étages, mailles vides sous la ramure.
 
-Vues de contrôle dans Blender — Tester une niche fraîche plutôt acide d’après la BBS. Comparer axe
+Contrôles du taxon et données de placement — Tester une niche fraîche plutôt acide d’après la BBS. Comparer axe
 et architecture à Thuidium, puis vérifier un ancien étage vu de profil.
 
 Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
@@ -165,12 +207,19 @@ feuilles de tamaris (Thuidium tamariscinum, flora-thuidium-tamariscinum). Ouvre 
 correspondante. Vérifie et crédite les références de la planche. Relève le stade et l’échelle
 documentés.
 
+Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
+opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
+est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
+litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
+sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
+données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+
 Forme et ancrage dans Blender — Installer des modules en tapis plaqué. Capsules selon preuve de
 terrain, garder le tapis végétatif comme état principal. Déployer trois niveaux de rameaux avec axes
 différents et rapprocher l’ensemble du sol. Réserver la subdivision la plus fine au module
 rapproché.
 
-Vues de contrôle dans Blender — Tester sol frais couvert, talus possibles. Vérifier une pousse
+Contrôles du taxon et données de placement — Tester sol frais couvert, talus possibles. Vérifier une pousse
 étalée avec repère et séparer la fronde miniature de l’architecture à étages d’Hylocomium.
 
 Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
@@ -189,12 +238,19 @@ triquètre (Hylocomiadelphus triquetrus, flora-hylocomiadelphus-triquetrus). Ouv
 correspondante. Vérifie et crédite les références de la planche. Relève le stade et l’échelle
 documentés.
 
+Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
+opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
+est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
+litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
+sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
+données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+
 Forme et ancrage dans Blender — Utilise aussi l’alias Rhytidiadelphus triquetrus pour retrouver les
 références portant l’ancien nom. Ancrer les tiges dans un patch de sol. Préparer rameaux ouverts et
 variantes un peu plus couchées après observation. Disposer des modules autour de chaque pousse avec
 des feuilles déployées angulaires, sans convertir le port en nappe de fines frondes plates.
 
-Vues de contrôle dans Blender — Placer sur talus frais abrité ou bois clair de substrat compatible.
+Contrôles du taxon et données de placement — Placer sur talus frais abrité ou bois clair de substrat compatible.
 Documenter en photo port et support, enregistrer Rhytidiadelphus triquetrus comme alias documenté.
 
 Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
@@ -212,12 +268,19 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 (Plagiomnium undulatum, flora-plagiomnium-undulatum). Ouvre la fiche correspondante. Vérifie et
 crédite les références de la planche. Relève le stade et l’échelle documentés.
 
+Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
+opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
+est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
+litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
+sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
+données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+
 Forme et ancrage dans Blender — Ancrer la base contre sol humide, conserver jeunes pousses dont les
 feuilles sont moins ondulées. Préparer une variante fertile uniquement sur photo. Construire des
 feuilles proportionnellement grandes et ondulations propres à chacune, en évitant de plier toute la
 pousse dans une seule direction.
 
-Vues de contrôle dans Blender — Choisir bois ombragé humide neutre à basique suivant portrait.
+Contrôles du taxon et données de placement — Choisir bois ombragé humide neutre à basique suivant portrait.
 Vérifier l’absence de lamelles longitudinales caractéristiques du sosie Atrichum dans la vue de
 diagnostic.
 
@@ -239,12 +302,19 @@ antipyrétique (Fontinalis antipyretica, flora-fontinalis-antipyretica). Ouvre l
 correspondante. Vérifie et crédite les références de la planche. Relève le stade et l’échelle
 documentés.
 
+Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
+opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
+est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
+litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
+sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
+données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+
 Forme et ancrage dans Blender — Fixer les pousses au relief immergé par structures d’ancrage du
 gamétophyte. Enregistrer sous-espèce si déterminée et largeur de feuille obtenue sur source.
 Assembler trois rangées de V le long d’axes parallèles. Maintenir un seuil de flexion plus élevé sur
 l’écorce ou le rocher d’ancrage que sur les parties libres.
 
-Vues de contrôle dans Blender — Tester rocher immergé en rivière avec un champ de courant partagé.
+Contrôles du taxon et données de placement — Tester rocher immergé en rivière avec un champ de courant partagé.
 La vitesse seuil reste inconnue. Documenter en photo profil de carène et fixation au support, puis
 vérifier un arrêt du flux.
 
@@ -265,12 +335,19 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 polymorphe (Marchantia polymorpha, flora-marchantia-polymorpha). Ouvre la fiche correspondante.
 Vérifie et crédite les références de la planche. Relève le stade et l’échelle documentés.
 
+Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
+opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
+est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
+litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
+sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
+données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+
 Forme et ancrage dans Blender — Fixer le thalle par rhizoïdes et préserver dessous à écailles.
 Mettre corbeilles, porteurs mâles et femelles sur variantes adéquates selon les clichés. Construire
 une lame ramifiée régulièrement puis déformer ses bords et épaissir le milieu. Placer les corbeilles
 en volumes peu profonds, avec coupes de détail.
 
-Vues de contrôle dans Blender — Choisir une station nue humide. En eau temporairement montée,
+Contrôles du taxon et données de placement — Choisir une station nue humide. En eau temporairement montée,
 réserver le profil à la sous-espèce et au site documentés. Documenter en photo dessus, écailles et
 structures.
 
@@ -289,13 +366,20 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 conique (Conocephalum conicum, flora-conocephalum-conicum). Ouvre la fiche correspondante. Vérifie
 et crédite les références de la planche. Relève le stade et l’échelle documentés.
 
+Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
+opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
+est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
+litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
+sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
+données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+
 Forme et ancrage dans Blender — Pour la planche, documente les critères qui distinguent les témoins
 au sens strict de Conocephalum salebrosum. Fixer par rhizoïdes au substrat et préparer un thalle
 fertile seulement d’après documents attribués après séparation des espèces. Lames lobées à relief
 dermique polygonal comme texture de base, relevé doux des marges et attaches discrètes. Mesurer
 taille des pores en macrophotographie.
 
-Vues de contrôle dans Blender — Tester zone ombragée de suintement sur roche humide. Comparer
+Contrôles du taxon et données de placement — Tester zone ombragée de suintement sur roche humide. Comparer
 thalles à lumière identique et examen des sections. Conserver une provenance au sens strict pour
 l’admission.
 

@@ -1,5 +1,7 @@
 # VegetationLaboratory
 
+Pour une étude standard, faire les contrôles d’anatomie, de silhouette et d’ancrage sur le sujet isolé sur fond blanc. Comparer les taxons et les stades dans des images distinctes. Utiliser les montages avec sol, eau, rocher, hôte ou végétation d’accompagnement uniquement pour une demande explicite de test d’habitat ou de placement.
+
 Montage futur indépendant de la carte. Créer un fond neutre avec mire métrique, chemins de caméra enregistrés à 0,20 m, 1 m, 5 m et à la limite de chaque LOD, vue macro et profil. Utiliser une version de caméra d’inspection sans effets variables pour les plans comparatifs et le rig d’exploration réel pour la revue du parcours. Préparer en cases un sol forestier, sol mince incliné, roche humide, tronc vivant et bois mort, croisement lisière/ravin, berge avec zones de niveau et segment de courant, puis bassin calme. Fournir soleil rasant, midi, couvert, contre-jour, nuit lunaire, calme/rafale, pluie et quand pertinent neige/gel, en tant que presets identifiés.
 
 Rejouer chaque essai en conservant prefab, variante, seed, position des caméras et preset. Depuis l’état de départ, appliquer la manipulation à vitesse connue, enregistrer une image fixe et un court extrait pour les transitions. Dans le [rapport](../assets/validation-report.template.md) consigner détails du setup, mesure, résultat et différence observée. Les cas ci-dessous sont des protocoles.

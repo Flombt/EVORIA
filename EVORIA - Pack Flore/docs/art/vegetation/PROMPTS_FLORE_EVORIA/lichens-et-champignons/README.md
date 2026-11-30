@@ -23,12 +23,19 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 (Lobaria pulmonaria, flora-lobaria-pulmonaria). Ouvre la fiche correspondante. Vérifie et crédite
 les références de la planche. Relève le stade et l’échelle documentés.
 
+Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
+opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
+est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
+litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
+sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
+données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+
 Forme et ancrage dans Blender — Accrocher une partie du thalle et laisser quelques bords relevés,
 morphologies humide et sèche mesurées séparément. Vérifier soralies ou apothécies sur le spécimen.
 Sculpter plis de réseau à mailles irrégulières et lames à pointes arrondies, avec attaches définies
 sur une copie de l’écorce.
 
-Vues de contrôle dans Blender — Seulement sur un hôte et une forêt humide compatibles. Contrôler âge
+Contrôles du taxon et données de placement — Seulement sur un hôte et une forêt humide compatibles. Contrôler âge
 du point de pose et champ visuel des bords flottants, préserver une présence rare.
 
 Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
@@ -46,12 +53,19 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 sillonnée (Parmelia sulcata, flora-parmelia-sulcata). Ouvre la fiche correspondante. Vérifie et
 crédite les références de la planche. Relève le stade et l’échelle documentés.
 
+Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
+opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
+est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
+litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
+sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
+données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+
 Forme et ancrage dans Blender — Accrocher la rosette en quelques points à l’écorce et garder revers
 et rhizines pour une portion visible. Préparer éclats d’âges différents dans la rosette. Déployer
 des lobes aplatis en géométrie, graver un réseau irrégulier de traits clairs, puis parsèmer des
 soralies granuleuses densifiées vers le centre.
 
-Vues de contrôle dans Blender — Disperser sur branches et écorces documentées. Documenter en photo
+Contrôles du taxon et données de placement — Disperser sur branches et écorces documentées. Documenter en photo
 lignes claires et granulations, vérifier le profil face à P. saxatilis.
 
 Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
@@ -69,11 +83,18 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 murailles (Xanthoria parietina, flora-xanthoria-parietina). Ouvre la fiche correspondante. Vérifie
 et crédite les références de la planche. Relève le stade et l’échelle documentés.
 
+Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
+opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
+est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
+litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
+sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
+données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+
 Forme et ancrage dans Blender — Lier la surface au support, varier âge et densité de disques sur
 photo source. Échantillonner des lobes moins pigmentés si la scène le demande. Créer une rosette de
 lames chevauchantes et de petites coupes d’apothécies centrées, avec marges non identiques.
 
-Vues de contrôle dans Blender — Utiliser écorce éclairée et enrichie ou support attesté. Éviter le
+Contrôles du taxon et données de placement — Utiliser écorce éclairée et enrichie ou support attesté. Éviter le
 fond de ravin sombre. Comparer largeur des lobes, hauteur des apothécies et gradient de lumière.
 
 Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
@@ -91,11 +112,18 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 rennes (Cladonia rangiferina, flora-cladonia-rangiferina). Ouvre la fiche correspondante. Vérifie et
 crédite les références de la planche. Relève le stade et l’échelle documentés.
 
+Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
+opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
+est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
+litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
+sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
+données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+
 Forme et ancrage dans Blender — Positionner de petits buissons sur un sol maigre. Calibrer base,
 pointes et fructifications sur spécimen identifié. Construire une hiérarchie de tubes et varier leur
 longueur, divergence et orientation des extrémités. Garder des vides au cœur de la touffe.
 
-Vues de contrôle dans Blender — Placer sur sol acide exposé seulement après validation. Étalonner
+Contrôles du taxon et données de placement — Placer sur sol acide exposé seulement après validation. Étalonner
 densité de touffe et examiner orientation des rameaux et surface à fort grossissement.
 
 Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
@@ -115,12 +143,19 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 (Boletus edulis, flora-boletus-edulis). Ouvre la fiche correspondante. Vérifie et crédite les
 références de la planche. Relève le stade et l’échelle documentés.
 
+Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
+opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
+est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
+litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
+sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
+données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+
 Forme et ancrage dans Blender — Asseoir le pied sur la litière au-dessus d’une zone racinaire d’hôte
 compatible. Préparer jeune chapeau convexe et adulte plus ouvert, sans simuler le mycélium. Tourner
 une silhouette asymétrique de pied et chapeau, garder volumes séparés pour peau et tubes. Découper
 une tranche de revue si l’art en a besoin.
 
-Vues de contrôle dans Blender — Poser sur sol en voisinage d’hôte compatible, pas sur le tronc.
+Contrôles du taxon et données de placement — Poser sur sol en voisinage d’hôte compatible, pas sur le tronc.
 Vérifier pied en coupe latérale et dessous sous lumière rasante, avec une étude des proches
 européens.
 
@@ -139,12 +174,19 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 (Cantharellus cibarius, flora-cantharellus-cibarius). Ouvre la fiche correspondante. Vérifie et
 crédite les références de la planche. Relève le stade et l’échelle documentés.
 
+Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
+opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
+est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
+litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
+sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
+données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+
 Forme et ancrage dans Blender — Poser un pied sur le sol dans une station à hôte mycorhizien
 documenté. Préparer jeune et mature suivant la même provenance. Sculpter un bord ondulé puis
 raccorder des plis émoussés au pied sans rupture franche. Varier le nombre de bifurcations et la
 courbure de la marge.
 
-Vues de contrôle dans Blender — Réserver aux sous-bois où l’hôte convient. Plan de contrôle dessous
+Contrôles du taxon et données de placement — Réserver aux sous-bois où l’hôte convient. Plan de contrôle dessous
 oblique et profil, comparaison à une géométrie lamellaire pour repérer l’erreur.
 
 Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
@@ -162,12 +204,19 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 tue-mouches (Amanita muscaria, flora-amanita-muscaria). Ouvre la fiche correspondante. Vérifie et
 crédite les références de la planche. Relève le stade et l’échelle documentés.
 
+Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
+opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
+est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
+litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
+sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
+données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+
 Forme et ancrage dans Blender — Installer le bulbe au niveau de la litière et n’exposer les reliefs
 basaux que selon photo. Préparer bouton, chapeau étalé et spécimens à restes de voile réduits.
 Construire chapeau bombé puis ouvert, pied et lamelles fines, fragments irréguliers du voile et
 anneau fixé naturellement.
 
-Vues de contrôle dans Blender — Poser au sol à côté d’hôtes compatibles. Vérifier la jonction
+Contrôles du taxon et données de placement — Poser au sol à côté d’hôtes compatibles. Vérifier la jonction
 anneau/pied et la base avec photo d’un sujet entier documenté.
 
 Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
@@ -185,12 +234,19 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 fomentarius, flora-fomes-fomentarius). Ouvre la fiche correspondante. Vérifie et crédite les
 références de la planche. Relève le stade et l’échelle documentés.
 
+Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
+opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
+est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
+litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
+sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
+données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+
 Forme et ancrage dans Blender — Décider fixation latérale en tissu ligneux affaibli ou mort. Suivre
 orientation relative du tronc et conserver le dessous vers le bas dans le scénario d’attache choisi.
 Sculpter des bourrelets épais sur la partie haute et une surface hyméniale distincte. Personnaliser
 l’interface entre écorce et console.
 
-Vues de contrôle dans Blender — Appuyer le placement sur le type de bois et une détermination
+Contrôles du taxon et données de placement — Appuyer le placement sur le type de bois et une détermination
 régionale. Vérifier le dessous et le profil du sabot, à comparer aux éventails fins de Trametes.
 
 Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
@@ -208,11 +264,18 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 versicolore (Trametes versicolor, flora-trametes-versicolor). Ouvre la fiche correspondante. Vérifie
 et crédite les références de la planche. Relève le stade et l’échelle documentés.
 
+Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
+opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
+est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
+litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
+sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
+données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+
 Forme et ancrage dans Blender — Fixer de petits groupes latéraux qui se recouvrent. Les contacts
 ligneux suivent les zones de pourriture et l’orientation du support. Créer un éventail mince à bord
 irrégulier, le superposer en gradins par petites grappes. Préserver profondeur entre les consoles.
 
-Vues de contrôle dans Blender — Tester un bois feuillu mort, vérifier poursuite des pores sur une
+Contrôles du taxon et données de placement — Tester un bois feuillu mort, vérifier poursuite des pores sur une
 vue du dessous et éviter un modèle de console massive.
 
 Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
@@ -230,12 +293,19 @@ botanique, le blockout Blender éditable et les vues de contrôle du taxon suiva
 (Hericium erinaceus, flora-hericium-erinaceus). Ouvre la fiche correspondante. Vérifie et crédite
 les références de la planche. Relève le stade et l’échelle documentés.
 
+Rendu studio — Montre un seul sujet du taxon demandé par image, sur fond blanc uni et
+opaque. Applique ce cadrage à la vue d’ensemble et aux détails. Une ombre de contact douce
+est possible. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel, la
+litière, les rochers, les cailloux, l’eau et tout décor. Limite la géométrie du modèle au
+sujet et à ses organes d’ancrage. Traite les indications de milieu ci-dessous comme des
+données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+
 Forme et ancrage dans Blender — Cacher la base d’attache dans une cavité compatible, conserver une
 masse compacte. Préparer de jeunes aiguillons courts puis des sporophores mûrs et vieillissants
 d’après relevés. Sculpter un corps compact et des groupes d’aiguillons orientés vers le bas, qui se
 séparent visuellement en silhouette.
 
-Vues de contrôle dans Blender — Réserver aux hôtes sénescents ou bois dégradé documenté. Vérifier
+Contrôles du taxon et données de placement — Réserver aux hôtes sénescents ou bois dégradé documenté. Vérifier
 orientation des aiguillons près et à 1 m, avec photo d’attache sur un arbre.
 
 Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.

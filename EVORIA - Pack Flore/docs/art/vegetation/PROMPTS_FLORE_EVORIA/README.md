@@ -4,6 +4,8 @@
 
 Ouvre la racine de ce dossier de partage dans Codex. Choisis une catégorie, puis copie le bloc du taxon à produire. Chaque bloc demande une planche botanique sourcée, un blockout Blender éditable et des vues de contrôle adaptées.
 
+Présente chaque taxon seul sur fond blanc uni, avec une ombre de contact douce si utile. Garde ce format pour la vue d’ensemble et les détails. [Rendu de référence de la fougère mâle](../media/FLORA_MALE_FERN_BLOCKOUT_01_Crown.png)
+
 ## Sommaire
 
 | Catégorie | Prompts | Contenu |
@@ -39,6 +41,7 @@ Pour demander la planche seule, ajoute le nom scientifique, l’identifiant et l
 ```text
 Utilise $evoria-advanced-forest-flora-engineering dans le dossier ouvert pour réaliser la planche botanique
 du taxon indiqué ci-dessous. Montre le port, l’attache, le stade et les détails anatomiques choisis.
+Pour chaque illustration générée, isole le sujet sur fond blanc uni. Écarte tout décor du cadre.
 Attribue les références avec auteur, source et licence. Indique les dimensions sourcées, les données
 ouvertes et les critères de revue du futur modèle.
 ```
@@ -49,13 +52,13 @@ Ajoute ce bloc au prompt du taxon pour demander le modèle détaillé.
 
 ```text
 Poursuis la production du taxon en partant de sa planche et de son blockout. Développe la
-silhouette, les organes en macro, les variantes du biotope et les matériaux PBR. Prépare les UV, les
+silhouette, les organes en macro, les variantes du taxon et les matériaux PBR. Prépare les UV, les
 bakes et les niveaux de détail. Préserve les caractères diagnostiques et le point d’ancrage à chaque
 niveau.
 
-Produis des rendus de revue en ensemble et en macro sous des éclairages adaptés. Inspecte-les,
-corrige les défauts et rejoue les contrôles du taxon. Livre le .blend éditable, les cartes et
-exports utiles, ainsi que les preuves de vérification.
+Produis les vues d’ensemble et les macros avec le sujet seul sur fond blanc uni sous un éclairage
+doux. Inspecte chaque rendu et écarte tout décor. Rejoue les contrôles du taxon dans ce format.
+Livre le .blend éditable, les cartes et exports utiles et les preuves de vérification.
 ```
 
 ### Reprise et contrôle du modèle
@@ -64,9 +67,9 @@ Ajoute ce bloc pour retravailler un modèle présent dans EVORIA.
 
 ```text
 Inspecte les sources, la planche et les rendus déjà disponibles pour ce taxon. Conserve la première
-version et ses réglages de revue. Corrige les écarts constatés avec la fiche, puis compare les deux
-versions dans les vues du prompt à échelle et lumière constantes. Livre la révision éditable et les
-preuves qui permettent de reproduire la vérification.
+version et ses réglages de revue. Corrige les écarts constatés avec la fiche. Pour comparer les deux
+versions, présente le sujet seul sur fond blanc à échelle et lumière constantes.
+Livre la révision éditable et les preuves qui permettent de reproduire la vérification.
 ```
 
 ### Intégration Unity HDRP
@@ -78,7 +81,7 @@ Vérifie les versions de Unity et HDRP résolues dans la copie de travail. Intè
 prefab indépendant, avec matériaux, LOD, pivot et données de placement. Branche les réactions utiles
 aux systèmes existants selon le milieu et préserve les GUID.
 
-Dans une scène d’essai, vérifie l’échelle, l’ancrage, les vues de référence et les transitions de
-LOD. Mesure le coût si la scène ou le Player de référence sont disponibles. Livre le prefab et le
-relevé des vérifications réellement effectuées.
+Dans une scène d’essai, vérifie l’échelle, l’ancrage et les transitions de LOD. Présente les vues de
+référence avec le taxon seul sur fond blanc. Mesure le coût si la scène ou le Player de référence
+sont disponibles. Livre le prefab et le relevé des vérifications réellement effectuées.
 ```

@@ -38,6 +38,8 @@ Relever sur un témoin de station la provenance, l’étendue et la profondeur d
 
 ## Vues rendues
 
+Les vues de colonie humide et de témoin plus sec documentent les essais d’habitat de cette étude. Pour cadrer une nouvelle étude en studio, prendre la fougère mâle comme référence. [Rendu sur fond blanc](./media/FLORA_MALE_FERN_BLOCKOUT_01_Crown.png)
+
 | Vue | Contrôle |
 |---|---|
 | [01 · Colonie humide](media/FLORA_WOOD_HORSETAIL_BLOCKOUT_01/01-colonie-humide.png) · [02 · Témoin plus sec](media/FLORA_WOOD_HORSETAIL_BLOCKOUT_01/02-colonie-temoin-sec.png) | Caméra et lumière communes. Quatre silhouettes et points d’émergence visibles sur la litière. |

@@ -14,4 +14,4 @@
 | | Concept IA, workflow/seed et version | | | | |
 | | Rendu de modèle, build et preset | | | | |
 
-Regrouper les vues du même individu. Pour un caractère partiellement caché, ajouter une annotation et l’observation à rechercher. Indiquer dans le registre les preuves qui soutiennent une cote ou une décision de forme, puis montrer le résultat depuis la caméra de revue.
+Présenter les illustrations générées et les rendus avec un seul sujet par image sur fond blanc uni. Renseigner le sol, l’hôte ou le milieu dans la légende ou la fiche. Regrouper les vues du même individu. Pour un caractère partiellement caché, ajouter une annotation et l’observation à rechercher. Indiquer dans le registre les preuves qui soutiennent une cote ou une décision de forme, puis montrer le résultat depuis la caméra de revue.

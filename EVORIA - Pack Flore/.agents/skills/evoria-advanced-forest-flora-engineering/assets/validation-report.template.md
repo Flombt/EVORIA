@@ -5,7 +5,8 @@
 - Fichier Blender, export, prefab, GUID et état du registre
 - Versions Blender, Unity, HDRP et pipeline
 - Build, plateforme/API, GPU/CPU, résolution interne, profil et options de temporalité
-- Scène, zone, poses caméra, presets d’eau, vent et lumière
+- Vues studio sur fond blanc, isolement du sujet et éléments inclus dans l’export
+- Scène, zone, poses caméra, presets d’eau, vent et lumière lors d’un essai demandé
 
 | Scénario | Préconditions réelles et action | Reproduction et capture | Résultat attendu et résultat mesuré | État et écarts |
 |---|---|---|---|---|
