@@ -26,6 +26,7 @@ Les compétences sont disponibles dans `.agents/skills/`. Chaque `SKILL.md` port
 | [evoria-terrain-worldbuilding](../.agents/skills/evoria-terrain-worldbuilding/SKILL.md) | Topographie, heightmap, pentes, parcours, berges et masques environnementaux | `evoria-cinematic-camera` pour la marche, `evoria-water-simulation` pour le débit et le niveau |
 | [evoria-procedural-generation](../.agents/skills/evoria-procedural-generation/SKILL.md) | Règles de distribution, seed, contraintes de voisinage, masques et retouches conservées | `evoria-terrain-worldbuilding` pour les entrées, `evoria-editor-tooling` pour l’aperçu et l’application |
 | [evoria-vegetation-engineering](../.agents/skills/evoria-vegetation-engineering/SKILL.md) | Espèces, strates, matériaux de feuillage, réaction au vent, LOD et densité | `evoria-procedural-generation` pour le placement, `evoria-shaderlab-materials` et `evoria-hlsl-graphics` selon la déformation, `evoria-performance-engineering` pour le coût |
+| [evoria-advanced-forest-flora-engineering](../.agents/skills/evoria-advanced-forest-flora-engineering/SKILL.md) | Taxon non arboré, organes et stades, placement écologique, animation ou revue d’un asset de flore, mousse, hépatique, lichen ou champignon | Végétation pour les strates, Blender pour la chaîne source, terrain, arbres, météo et fluides selon les données consommées |
 | [evoria-advanced-tree-ecosystem-engineering](../.agents/skills/evoria-advanced-tree-ecosystem-engineering/SKILL.md) | Arbres par espèce et par âge, racines, écorces, feuillage, microhabitats et rendu HDRP | `evoria-vegetation-engineering` pour le peuplement, `evoria-terrain-worldbuilding` pour l’ancrage, `evoria-blender-pipeline` pour les assets et `evoria-performance-engineering` pour les mesures |
 | [evoria-water-simulation](../.agents/skills/evoria-water-simulation/SKILL.md) | Placement et réglage des bassins, ruisseaux, berges et cascades | `evoria-terrain-worldbuilding`, `evoria-hlsl-graphics`, `evoria-vfx-graph` ou `evoria-environmental-audio` selon la section, `evoria-advanced-fluid-engineering` pour approfondir l’hydrodynamique ou l’optique |
 | [evoria-advanced-fluid-engineering](../.agents/skills/evoria-advanced-fluid-engineering/SKILL.md) | Choix et validation d’une simulation ou d’un rendu physique pour l’eau, les liquides visqueux, les matières fondues, les changements de phase ou les gaz | `evoria-water-simulation` pour l’eau des paysages, `evoria-weather-environment` pour les états partagés, `evoria-gpu-compute` et `evoria-hdrp-rendering` si la réalisation les mobilise |
@@ -52,6 +53,8 @@ Les compétences sont disponibles dans `.agents/skills/`. Chaque `SKILL.md` port
 | [evoria-documentation-management](../.agents/skills/evoria-documentation-management/SKILL.md) | Actualisation des guides, des décisions, des preuves ou de cet index | Compétence du domaine documenté pour vérifier les faits et les méthodes |
 
 ## Scénarios de sélection
+
+Pour une fougère, un nénuphar ou une mousse de rivière, sélectionner le skill de flore avancée et ouvrir les fiches par nom, puis le guide de milieu ou de modélisation. Pour la transmission d’une feuille de hêtre, commencer par les arbres et compléter par les matériaux HDRP.
 
 | Demande | Compétence principale | Compétences associées et raison |
 |---|---|---|

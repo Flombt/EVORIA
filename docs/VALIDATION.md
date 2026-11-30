@@ -314,3 +314,11 @@ Vérifications du 29 novembre 2026 sur Apple M5, avec Unity `6000.6.2f1` (`770e3
 Pour rejouer les suites, lancer `-batchmode -runTests -testPlatform EditMode`, puis la même commande avec `PlayMode`. Fournir `-projectPath`, `-testResults` et `-logFile` à chaque commande. Les résultats locaux sont dans `Logs/first-valley-integration/`.
 
 Pour vérifier la reconstruction, copier `Assets`, `Packages` et `ProjectSettings` dans un dossier séparé, déplacer `L_FirstValley.unity` et son `.meta` hors de son dossier `Assets`, puis lancer Unity avec `-batchmode -quit -executeMethod Evoria.Environment.Editor.FirstValleySetup.CreateScene`. Rejouer avec `-executeMethod Evoria.Trees.Editor.TreeLaboratoryBuilder.Create -tree-lab-refresh-scene` pour vérifier le laboratoire. Fournir le chemin de la copie via `-projectPath`.
+
+## Fougère mâle adulte
+
+Le 29 novembre 2026, la source Blender 5.2.1 LTS a été rouverte et auditée. Les contrôles FL-01 (couronne adulte) et FL-02 (fronde fertile) couvrent les ancrages, 13 frondes dont 4 fertiles, et 6 402 points de contrôle au revers. Les vues à échelle contrôlée et la provenance sont conservées dans le [dossier fougère mâle](art/vegetation/FLORA_MALE_FERN_BLOCKOUT_01.md).
+
+## Prêle des bois
+
+Le 30 novembre 2026, la source Blender 5.2.1 LTS a été rouverte et auditée. Le contrôle FL-04 couvre deux poses de l’axe fertile, quatre axes stériles et le profil intégral d’un verticille à 11 rameaux primaires. Le rhizome et les attaches ont été mesurés. Le réglage humide est resté stable sur trois images de contrôle. Les sept rendus, les cotes et la provenance figurent dans le [dossier prêle des bois](art/vegetation/FLORA_WOOD_HORSETAIL_BLOCKOUT_01.md).

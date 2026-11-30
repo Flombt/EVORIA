@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "stable_id": "flora-dryopteris-filix-mas",
+  "variant_id": "mature-baseline",
+  "seed": null,
+  "source_blend": null,
+  "model_export": null,
+  "material_refs": [],
+  "texture_refs": [],
+  "prefab_ref": null,
+  "prefab_guid": null,
+  "lods": [],
+  "toolchain": {
+    "blender": null,
+    "unity": null,
+    "hdrp": null
+  },
+  "validation_status": "draft",
+  "report_ref": null,
+  "known_issues": [
+    "Renseigner les chemins et mesures après production."
+  ]
+}
