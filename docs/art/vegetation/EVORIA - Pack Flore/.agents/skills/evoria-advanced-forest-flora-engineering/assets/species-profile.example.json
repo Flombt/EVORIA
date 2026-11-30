@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "stable_id": "flora-dryopteris-filix-mas",
+  "source_taxon": "Dryopteris filix-mas",
+  "accepted_taxon": "Dryopteris filix-mas",
+  "common_names": [
+    "Fougère mâle"
+  ],
+  "category": "01-ferns-horsetails",
+  "rank": "espèce",
+  "taxonomy_status": "accepted",
+  "family": "Dryopteridaceae",
+  "source_entry": 1,
+  "aliases": [],
+  "biome_ids": [
+    "temperate-humid-forest"
+  ],
+  "sources": [
+    {
+      "id": "infoflora",
+      "label": "Info Flora / Flora Helvetica 2018",
+      "url": "https://www.infoflora.ch/fr/flore/dryopteris-filix-mas.html",
+      "accessed_on": "2026-11-29",
+      "scope": "Morphologie de la fronde et contexte régional"
+    }
+  ],
+  "provenance": {
+    "research_status": "documented",
+    "region": "Suisse pour le portrait et les indices",
+    "notes": "Profil de démonstration partiel. Les observations et choix de production suivent la station."
+  },
+  "habitat_constraints": {},
+  "habitat_preferences": {
+    "light": {
+      "status": "inferred",
+      "value": "sous-bois ombragé",
+      "unit": null,
+      "source_ids": [
+        "infoflora"
+      ],
+      "notes": "Position de départ issue du contexte forestier et de l’indice Landolt L2. Lux à mesurer sur la parcelle."
+    }
+  },
+  "morphology": {
+    "sori": {
+      "status": "verified",
+      "value": "Sores près de la nervure médiane, indusie réniforme.",
+      "unit": null,
+      "source_ids": [
+        "infoflora"
+      ],
+      "notes": "Observer la face inférieure sur une fronde fertile."
+    },
+    "flowers": {
+      "status": "not_applicable",
+      "value": null,
+      "unit": null,
+      "source_ids": [],
+      "notes": "Fougère à spores."
+    },
+    "root_extent": {
+      "status": "unknown",
+      "value": null,
+      "unit": "m",
+      "source_ids": [],
+      "notes": "Extension souterraine du témoin à relever."
+    }
+  },
+  "dimensions_m": {
+    "frond_length": {
+      "status": "verified",
+      "value": {
+        "min": 0.3,
+        "max": 1.2,
+        "organ": "fronde",
+        "stage": "déployée"
+      },
+      "unit": "m",
+      "source_ids": [
+        "infoflora"
+      ],
+      "notes": "Plage de la fronde rapportée par la flore, à vérifier sur le témoin choisi."
+    }
+  },
+  "phenology": {
+    "window_of_sporulation": {
+      "status": "inferred",
+      "value": [
+        7,
+        8,
+        9
+      ],
+      "unit": "mois",
+      "source_ids": [
+        "infoflora"
+      ],
+      "notes": "Interprétation du champ saisonnier de la flore pour ce groupe. Confirmer la fenêtre sur la provenance de production."
+    }
+  },
+  "variant_ids": [
+    "mature-baseline"
+  ],
+  "visual_profile": {
+    "underside": {
+      "status": "art_direction",
+      "value": "détail des sores en macro et masque séparé au LOD1",
+      "unit": null,
+      "source_ids": [],
+      "notes": "Vérifier le relief à 0,20 m."
+    }
+  },
+  "wind_profile": {},
+  "water_profile": {},
+  "interaction_profile": {},
+  "placement_profile": {},
+  "asset_manifest": null,
+  "validation_status": "draft",
+  "known_issues": [
+    "Témoin et calibration pour la vallée à définir."
+  ]
+}

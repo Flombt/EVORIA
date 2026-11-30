@@ -1,0 +1,17 @@
+# Planche documentaire
+
+- ID de taxon et nom de travail
+- Variante, provenance, individu ou agrégat, rang et stade
+- Auteur de la planche et date
+- Mesure de référence et unité
+- Degré de confiance et caractères à départager
+
+| Fichier ou lien permanent | Type | Organe, vue et échelle | Attribution, année et date d’accès | Droit de copie, dérivé et redistribution | Usage et limites |
+|---|---|---|---|---|---|
+| | Photo authentique | | | | |
+| | Notes de collection ou planche publiée | | | | |
+| | Texture mesurée | | | | |
+| | Concept IA, workflow/seed et version | | | | |
+| | Rendu de modèle, build et preset | | | | |
+
+Regrouper les vues du même individu. Pour un caractère partiellement caché, ajouter une annotation et l’observation à rechercher. Indiquer dans le registre les preuves qui soutiennent une cote ou une décision de forme, puis montrer le résultat depuis la caméra de revue.

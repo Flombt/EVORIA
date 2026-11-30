@@ -1,0 +1,439 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:evoria:flora:species-profile:1",
+  "title": "EVORIA Flora Species Profile",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "stable_id": {
+      "type": "string",
+      "pattern": "^flora-[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "source_taxon": {
+      "type": "string",
+      "minLength": 1
+    },
+    "accepted_taxon": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "common_names": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "category": {
+      "type": "string",
+      "pattern": "^[0-9]{2}-[a-z0-9-]+$"
+    },
+    "rank": {
+      "enum": [
+        "espèce",
+        "sous-espèce",
+        "agrégat"
+      ]
+    },
+    "taxonomy_status": {
+      "enum": [
+        "accepted",
+        "synonym",
+        "aggregate",
+        "conflicting_treatments",
+        "unresolved"
+      ]
+    },
+    "family": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "source_entry": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "biome_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "accessed_on": {
+            "type": "string",
+            "format": "date"
+          },
+          "scope": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "label",
+          "url",
+          "accessed_on",
+          "scope"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "properties": {
+        "research_status": {
+          "enum": [
+            "documented",
+            "review"
+          ]
+        },
+        "region": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "research_status",
+        "region",
+        "notes"
+      ],
+      "additionalProperties": false
+    },
+    "habitat_constraints": {
+      "$ref": "#/$defs/facts"
+    },
+    "habitat_preferences": {
+      "$ref": "#/$defs/facts"
+    },
+    "morphology": {
+      "$ref": "#/$defs/facts"
+    },
+    "dimensions_m": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/metre_range"
+      }
+    },
+    "phenology": {
+      "$ref": "#/$defs/facts"
+    },
+    "variant_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "visual_profile": {
+      "$ref": "#/$defs/facts"
+    },
+    "wind_profile": {
+      "$ref": "#/$defs/facts"
+    },
+    "water_profile": {
+      "$ref": "#/$defs/facts"
+    },
+    "interaction_profile": {
+      "$ref": "#/$defs/facts"
+    },
+    "placement_profile": {
+      "$ref": "#/$defs/facts"
+    },
+    "asset_manifest": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "validation_status": {
+      "enum": [
+        "draft",
+        "review",
+        "asset_validated"
+      ]
+    },
+    "known_issues": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "schema_version",
+    "stable_id",
+    "source_taxon",
+    "accepted_taxon",
+    "common_names",
+    "category",
+    "rank",
+    "taxonomy_status",
+    "family",
+    "source_entry",
+    "aliases",
+    "biome_ids",
+    "sources",
+    "provenance",
+    "habitat_constraints",
+    "habitat_preferences",
+    "morphology",
+    "dimensions_m",
+    "phenology",
+    "variant_ids",
+    "visual_profile",
+    "wind_profile",
+    "water_profile",
+    "interaction_profile",
+    "placement_profile",
+    "asset_manifest",
+    "validation_status",
+    "known_issues"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "taxonomy_status": {
+            "enum": [
+              "aggregate",
+              "conflicting_treatments",
+              "unresolved"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "accepted_taxon": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "rank": {
+            "const": "agrégat"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "taxonomy_status": {
+            "const": "aggregate"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "validation_status": {
+            "const": "asset_validated"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "asset_manifest": {
+            "type": "string",
+            "minLength": 1
+          },
+          "variant_ids": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "facts": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/fact"
+      }
+    },
+    "fact": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": [
+            "verified",
+            "inferred",
+            "art_direction",
+            "unknown",
+            "not_applicable"
+          ]
+        },
+        "value": {},
+        "unit": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "status",
+        "value",
+        "unit",
+        "source_ids",
+        "notes"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "verified"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "source_ids": {
+                "minItems": 1
+              },
+              "value": {
+                "not": {
+                  "type": "null"
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "enum": [
+                  "unknown",
+                  "not_applicable"
+                ]
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "metre_range": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/fact"
+        },
+        {
+          "properties": {
+            "unit": {
+              "const": "m"
+            },
+            "value": {
+              "oneOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "min": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "max": {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    "organ": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "stage": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "required": [
+                    "min",
+                    "max",
+                    "organ",
+                    "stage"
+                  ],
+                  "additionalProperties": false
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+}

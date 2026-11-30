@@ -1,0 +1,221 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:evoria:flora:asset-manifest:1",
+  "title": "EVORIA Flora Asset Manifest",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "stable_id": {
+      "type": "string",
+      "pattern": "^flora-[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "variant_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "seed": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "source_blend": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[A-Za-z0-9_][^\\\\]*$"
+    },
+    "model_export": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[A-Za-z0-9_][^\\\\]*$"
+    },
+    "material_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "texture_refs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "prefab_ref": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[A-Za-z0-9_][^\\\\]*$"
+    },
+    "prefab_guid": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9a-f]{32}$"
+    },
+    "lods": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "level": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "mesh_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "triangles": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "screen_relative_height": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 1
+          }
+        },
+        "required": [
+          "level",
+          "mesh_ref",
+          "triangles",
+          "screen_relative_height"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "toolchain": {
+      "type": "object",
+      "properties": {
+        "blender": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "unity": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "hdrp": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [
+        "blender",
+        "unity",
+        "hdrp"
+      ],
+      "additionalProperties": false
+    },
+    "validation_status": {
+      "enum": [
+        "draft",
+        "review",
+        "asset_validated"
+      ]
+    },
+    "report_ref": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[A-Za-z0-9_][^\\\\]*$"
+    },
+    "known_issues": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "schema_version",
+    "stable_id",
+    "variant_id",
+    "seed",
+    "source_blend",
+    "model_export",
+    "material_refs",
+    "texture_refs",
+    "prefab_ref",
+    "prefab_guid",
+    "lods",
+    "toolchain",
+    "validation_status",
+    "report_ref",
+    "known_issues"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "validation_status": {
+            "const": "asset_validated"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "source_blend": {
+            "type": "string",
+            "minLength": 1
+          },
+          "model_export": {
+            "type": "string",
+            "minLength": 1
+          },
+          "material_refs": {
+            "minItems": 1
+          },
+          "prefab_ref": {
+            "type": "string",
+            "minLength": 1
+          },
+          "prefab_guid": {
+            "type": "string",
+            "minLength": 1
+          },
+          "lods": {
+            "minItems": 1
+          },
+          "report_ref": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  ]
+}
