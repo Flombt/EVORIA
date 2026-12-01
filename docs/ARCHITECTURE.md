@@ -2,7 +2,7 @@
 
 ## Démarrage et données
 
-`ProjectSettings/EditorBuildSettings.asset` inscrit `Assets/_Project/Scenes/L_FirstValley.unity` à l’index 0. Unity charge directement cette scène dans le Player. `Exploration Rig` porte le `CharacterController` et la caméra principale enfant. La scène assigne explicitement la caméra et `ExplorationCameraSettings.asset` au composant C#. Le générateur instancie le rig et le soleil, puis place le rig sur le relief.
+`ProjectSettings/EditorBuildSettings.asset` inscrit `Assets/_Project/Scenes/L_FirstValley.unity` à l’index 0. Unity charge directement cette scène dans le Player. `Exploration Rig` porte le `CharacterController` et la caméra principale enfant. La scène assigne explicitement la caméra et `ExplorationCameraSettings.asset` au composant C#. Le générateur instancie le rig et le soleil, puis place le rig sur le relief. Le composant de navigation `WildlifeLaboratory` permet d’ouvrir la scène d’essai de la faune avec **F6** et de revenir par la même touche. [Commandes du laboratoire](SETUP.md#observer-le-chevreuil)
 
 | Élément | Responsabilité |
 |---|---|
@@ -31,4 +31,4 @@ Le projet utilise l’espace couleur linéaire. Le Volume de la vallée configur
 
 ## Organisation future
 
-Les scènes de production seront dans `Assets/_Project/Scenes/`. Le relief, les rochers, les textures, la végétation et l’eau iront sous `Environment/`, par type de contenu. Les dossiers `Wildlife/`, `Audio/`, `VFX/` et `Cinematics/` seront créés à l’arrivée des premiers assets correspondants. Les systèmes de restauration auront leur propre scène d’essai à partir de v0.4.
+Les scènes de production seront dans `Assets/_Project/Scenes/`. Le relief, les rochers, les textures, la végétation et l’eau iront sous `Environment/`, par type de contenu. Le prototype de faune et ses matériaux sont dans `Assets/_Project/Wildlife/`. Les dossiers `Audio/`, `VFX/` et `Cinematics/` seront créés à l’arrivée des premiers assets correspondants. Les systèmes de restauration auront leur propre scène d’essai à partir de v0.4.

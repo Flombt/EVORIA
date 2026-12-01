@@ -32,6 +32,12 @@ Pour reconstruire ou compléter la scène, utilise **EVORIA → First Valley →
 
 Le réglage **Camera Motion** du composant **Immersive Locomotion** réduit le balancement et les mouvements d’impact. Les sons gardent leur cadence quand l’effet caméra est ramené à zéro.
 
+## Observer le chevreuil
+
+Depuis la vallée en cours de jeu, appuie sur **F6** pour entrer dans `WildlifeLaboratory`. **F6** ramène à la vallée. Dans Unity, tu peux aussi ouvrir le laboratoire via **Evoria → Wildlife → Open Laboratory**, puis lancer **Play**.
+
+À l’arrivée, le chevreuil mange devant toi. Tes pas peuvent l’alerter même s’il ne te voit pas. **Espace** permet aussi de simuler un bruit à ta position. Approche-toi à découvert pour provoquer une fuite, puis arrête-toi pour voir quelle activité il choisit une fois au calme. En restant au point de départ, tu peux observer sa tournée vers l’eau et son couchage. [Conception et périmètre du prototype](WILDLIFE_DESIGN.md)
+
 ## Compiler la vallée sur PC et Mac
 
 Choisis **Windows** avec l’architecture **Intel 64-bit** ou **macOS** avec **Apple Silicon** dans **File → Build Profiles**. Une fois la cible active, lance **EVORIA → First Valley → Build playable valley**, choisis la sortie et confirme l’enregistrement de la scène si Unity le demande. Le Player démarre dans `L_FirstValley`. Conserve l’exécutable Windows et son dossier `Evoria_Data` ensemble.

@@ -89173,6 +89173,7 @@ GameObject:
   - component: {fileID: 1764924696}
   - component: {fileID: 1764924695}
   - component: {fileID: 1764924698}
+  - component: {fileID: 1764924699}
   m_Layer: 0
   m_Name: Exploration Rig
   m_TagString: Untagged
@@ -89329,6 +89330,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Evoria.Environment.FirstValleyGrassMotion
   weather: {fileID: 1188263480}
+--- !u!114 &1764924699
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1764924692}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 794c7063b323a48169f34169f0808e33, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Evoria.Wildlife::Evoria.Wildlife.WildlifeLaboratory
+  deer: {fileID: 0}
+  observer: {fileID: 0}
 --- !u!1 &1773969520
 GameObject:
   m_ObjectHideFlags: 0

@@ -1,0 +1,598 @@
+[
+  {
+    "num": "69",
+    "nom": "ruisseau_troncon_droit",
+    "triangles": {
+      "ruisseau_troncon_droit_eau": 2054,
+      "ruisseau_troncon_droit_ecume": 1188,
+      "ruisseau_troncon_droit_solide_LOD0": 13480,
+      "ruisseau_troncon_droit_solide_LOD1": 6066,
+      "ruisseau_troncon_droit_solide_LOD2": 2426
+    },
+    "dimensions_m": [
+      9.0,
+      8.0,
+      1.67
+    ],
+    "bbox_min": [
+      -4.5,
+      0.0,
+      -0.76
+    ],
+    "bbox_max": [
+      4.5,
+      8.0,
+      0.91
+    ],
+    "empties": [
+      "raccord_amont",
+      "raccord_aval"
+    ],
+    "sons": [],
+    "notes": {
+      "longueur_m": 8.0,
+      "denivele_m": 0.0,
+      "largeur_mouillee_m": 3.0
+    },
+    "glb_materials": [
+      "eau_ruisseau",
+      "ecume_blanche",
+      "sol_humus_berge",
+      "mousse_verte",
+      "terre_berge",
+      "terre_berge_humide",
+      "sable_lit",
+      "gravier_lit",
+      "galet_ardoise",
+      "galet_gris",
+      "galet_beige",
+      "roche_humide",
+      "jonc_vert",
+      "roche_grise"
+    ],
+    "glb_alpha": {
+      "eau_ruisseau": "BLEND",
+      "ecume_blanche": "BLEND",
+      "sol_humus_berge": "OPAQUE",
+      "mousse_verte": "OPAQUE",
+      "terre_berge": "OPAQUE",
+      "terre_berge_humide": "OPAQUE",
+      "sable_lit": "OPAQUE",
+      "gravier_lit": "OPAQUE",
+      "galet_ardoise": "OPAQUE",
+      "galet_gris": "OPAQUE",
+      "galet_beige": "OPAQUE",
+      "roche_humide": "OPAQUE",
+      "jonc_vert": "OPAQUE",
+      "roche_grise": "OPAQUE"
+    }
+  },
+  {
+    "num": "70",
+    "nom": "ruisseau_troncon_courbe",
+    "triangles": {
+      "ruisseau_troncon_courbe_eau": 2010,
+      "ruisseau_troncon_courbe_ecume": 668,
+      "ruisseau_troncon_courbe_solide_LOD0": 11420,
+      "ruisseau_troncon_courbe_solide_LOD1": 5138,
+      "ruisseau_troncon_courbe_solide_LOD2": 2054
+    },
+    "dimensions_m": [
+      10.03,
+      8.84,
+      1.81
+    ],
+    "bbox_min": [
+      -4.5,
+      0.0,
+      -0.89
+    ],
+    "bbox_max": [
+      5.53,
+      8.84,
+      0.93
+    ],
+    "empties": [
+      "raccord_amont",
+      "raccord_aval"
+    ],
+    "sons": [],
+    "notes": {
+      "longueur_axe_m": 6.283,
+      "rayon_m": 8.0,
+      "angle_deg": 45,
+      "denivele_m": 0.0
+    },
+    "glb_materials": [
+      "eau_ruisseau",
+      "ecume_blanche",
+      "sol_humus_berge",
+      "mousse_verte",
+      "terre_berge",
+      "terre_berge_humide",
+      "sable_lit",
+      "gravier_lit",
+      "galet_beige",
+      "galet_ardoise",
+      "galet_gris",
+      "roche_humide",
+      "roche_grise",
+      "jonc_vert"
+    ],
+    "glb_alpha": {
+      "eau_ruisseau": "BLEND",
+      "ecume_blanche": "BLEND",
+      "sol_humus_berge": "OPAQUE",
+      "mousse_verte": "OPAQUE",
+      "terre_berge": "OPAQUE",
+      "terre_berge_humide": "OPAQUE",
+      "sable_lit": "OPAQUE",
+      "gravier_lit": "OPAQUE",
+      "galet_beige": "OPAQUE",
+      "galet_ardoise": "OPAQUE",
+      "galet_gris": "OPAQUE",
+      "roche_humide": "OPAQUE",
+      "roche_grise": "OPAQUE",
+      "jonc_vert": "OPAQUE"
+    }
+  },
+  {
+    "num": "71",
+    "nom": "ruisseau_rapide_galets",
+    "triangles": {
+      "ruisseau_rapide_galets_eau": 5242,
+      "ruisseau_rapide_galets_ecume": 2444,
+      "ruisseau_rapide_galets_solide_LOD0": 14440,
+      "ruisseau_rapide_galets_solide_LOD1": 6498,
+      "ruisseau_rapide_galets_solide_LOD2": 2598
+    },
+    "dimensions_m": [
+      9.0,
+      8.37,
+      1.86
+    ],
+    "bbox_min": [
+      -4.5,
+      -0.37,
+      -0.7
+    ],
+    "bbox_max": [
+      4.5,
+      8.0,
+      1.16
+    ],
+    "empties": [
+      "raccord_amont",
+      "raccord_aval"
+    ],
+    "sons": [],
+    "notes": {
+      "longueur_m": 8.0,
+      "denivele_m": 0.5,
+      "pente_pct": 6.25,
+      "profondeur_max_m": 0.16,
+      "blocs_emergents": 13
+    },
+    "glb_materials": [
+      "eau_ruisseau",
+      "ecume_blanche",
+      "sol_humus_berge",
+      "mousse_verte",
+      "terre_berge",
+      "terre_berge_humide",
+      "sable_lit",
+      "gravier_lit",
+      "galet_gris",
+      "galet_beige",
+      "galet_ardoise",
+      "roche_humide",
+      "jonc_vert",
+      "roche_grise"
+    ],
+    "glb_alpha": {
+      "eau_ruisseau": "BLEND",
+      "ecume_blanche": "BLEND",
+      "sol_humus_berge": "OPAQUE",
+      "mousse_verte": "OPAQUE",
+      "terre_berge": "OPAQUE",
+      "terre_berge_humide": "OPAQUE",
+      "sable_lit": "OPAQUE",
+      "gravier_lit": "OPAQUE",
+      "galet_gris": "OPAQUE",
+      "galet_beige": "OPAQUE",
+      "galet_ardoise": "OPAQUE",
+      "roche_humide": "OPAQUE",
+      "jonc_vert": "OPAQUE",
+      "roche_grise": "OPAQUE"
+    }
+  },
+  {
+    "num": "72",
+    "nom": "ruisseau_remous_bloc",
+    "triangles": {
+      "ruisseau_remous_bloc_eau": 2862,
+      "ruisseau_remous_bloc_ecume": 849,
+      "ruisseau_remous_bloc_solide_LOD0": 12592,
+      "ruisseau_remous_bloc_solide_LOD1": 5666,
+      "ruisseau_remous_bloc_solide_LOD2": 2266
+    },
+    "dimensions_m": [
+      9.0,
+      8.0,
+      1.77
+    ],
+    "bbox_min": [
+      -4.5,
+      0.0,
+      -0.86
+    ],
+    "bbox_max": [
+      4.5,
+      8.0,
+      0.91
+    ],
+    "empties": [
+      "raccord_amont",
+      "raccord_aval"
+    ],
+    "sons": [],
+    "notes": {
+      "longueur_m": 8.0,
+      "bloc_m": "1.3 x 1.5 x 1.1 (0.60 m hors d'eau)",
+      "denivele_m": 0.0
+    },
+    "glb_materials": [
+      "eau_ruisseau",
+      "ecume_blanche",
+      "feuille_morte",
+      "sol_humus_berge",
+      "mousse_verte",
+      "terre_berge",
+      "terre_berge_humide",
+      "sable_lit",
+      "gravier_lit",
+      "roche_humide",
+      "roche_grise",
+      "galet_gris",
+      "galet_beige",
+      "galet_ardoise",
+      "jonc_vert"
+    ],
+    "glb_alpha": {
+      "eau_ruisseau": "BLEND",
+      "ecume_blanche": "BLEND",
+      "feuille_morte": "OPAQUE",
+      "sol_humus_berge": "OPAQUE",
+      "mousse_verte": "OPAQUE",
+      "terre_berge": "OPAQUE",
+      "terre_berge_humide": "OPAQUE",
+      "sable_lit": "OPAQUE",
+      "gravier_lit": "OPAQUE",
+      "roche_humide": "OPAQUE",
+      "roche_grise": "OPAQUE",
+      "galet_gris": "OPAQUE",
+      "galet_beige": "OPAQUE",
+      "galet_ardoise": "OPAQUE",
+      "jonc_vert": "OPAQUE"
+    }
+  },
+  {
+    "num": "73",
+    "nom": "cascade_haute_4m",
+    "triangles": {
+      "cascade_haute_4m_eau": 11968,
+      "cascade_haute_4m_ecume": 9739,
+      "cascade_haute_4m_solide_LOD0": 30916,
+      "cascade_haute_4m_solide_LOD1": 13912,
+      "cascade_haute_4m_solide_LOD2": 5564
+    },
+    "dimensions_m": [
+      9.0,
+      14.0,
+      6.61
+    ],
+    "bbox_min": [
+      -4.5,
+      0.0,
+      -1.68
+    ],
+    "bbox_max": [
+      4.5,
+      14.0,
+      4.92
+    ],
+    "empties": [
+      "raccord_amont",
+      "raccord_aval",
+      "emetteur_brume_pied",
+      "emetteur_embruns_impact",
+      "source_son_cascade"
+    ],
+    "sons": [
+      "son_pied_cascade.wav"
+    ],
+    "notes": {
+      "hauteur_chute_m": 3.9,
+      "vitesse_rebord_m_s": 1.5,
+      "largeur_lame_m": 1.7,
+      "epaisseur_lame_rebord_m": 0.118,
+      "temps_chute_s": 0.89,
+      "impact_depuis_rebord_m": 1.34,
+      "vitesse_verticale_impact_m_s": 8.7,
+      "longueur_module_m": 14.0,
+      "denivele_m": 4.0
+    },
+    "glb_materials": [
+      "eau_ruisseau",
+      "eau_lame_cascade",
+      "ecume_lame_aeree",
+      "ecume_blanche",
+      "sol_humus_berge",
+      "mousse_verte",
+      "terre_berge",
+      "terre_berge_humide",
+      "sable_lit",
+      "gravier_lit",
+      "roche_humide",
+      "roche_grise",
+      "galet_ardoise",
+      "galet_gris",
+      "galet_beige",
+      "jonc_vert"
+    ],
+    "glb_alpha": {
+      "eau_ruisseau": "BLEND",
+      "eau_lame_cascade": "BLEND",
+      "ecume_lame_aeree": "BLEND",
+      "ecume_blanche": "BLEND",
+      "sol_humus_berge": "OPAQUE",
+      "mousse_verte": "OPAQUE",
+      "terre_berge": "OPAQUE",
+      "terre_berge_humide": "OPAQUE",
+      "sable_lit": "OPAQUE",
+      "gravier_lit": "OPAQUE",
+      "roche_humide": "OPAQUE",
+      "roche_grise": "OPAQUE",
+      "galet_ardoise": "OPAQUE",
+      "galet_gris": "OPAQUE",
+      "galet_beige": "OPAQUE",
+      "jonc_vert": "OPAQUE"
+    }
+  },
+  {
+    "num": "74",
+    "nom": "cascade_en_gradins",
+    "triangles": {
+      "cascade_en_gradins_eau": 6778,
+      "cascade_en_gradins_ecume": 4378,
+      "cascade_en_gradins_solide_LOD0": 15038,
+      "cascade_en_gradins_solide_LOD1": 6766,
+      "cascade_en_gradins_solide_LOD2": 2706
+    },
+    "dimensions_m": [
+      9.0,
+      8.0,
+      3.2
+    ],
+    "bbox_min": [
+      -4.5,
+      0.0,
+      -0.87
+    ],
+    "bbox_max": [
+      4.5,
+      8.0,
+      2.33
+    ],
+    "empties": [
+      "raccord_amont",
+      "raccord_aval",
+      "emetteur_embruns_marche_1",
+      "emetteur_embruns_marche_2a",
+      "emetteur_embruns_marche_2b",
+      "emetteur_embruns_marche_3",
+      "source_son_cascade"
+    ],
+    "sons": [
+      "son_cascade_gradins.wav"
+    ],
+    "notes": {
+      "longueur_m": 8.0,
+      "marches": 3,
+      "hauteur_marche_m": 0.5,
+      "denivele_m": 1.5,
+      "vitesse_seuil_m_s": 1.2,
+      "temps_chute_s": 0.3
+    },
+    "glb_materials": [
+      "eau_ruisseau",
+      "eau_lame_cascade",
+      "ecume_lame_aeree",
+      "ecume_blanche",
+      "sol_humus_berge",
+      "mousse_verte",
+      "terre_berge",
+      "terre_berge_humide",
+      "sable_lit",
+      "gravier_lit",
+      "roche_grise",
+      "roche_humide",
+      "galet_beige",
+      "galet_gris",
+      "galet_ardoise",
+      "jonc_vert"
+    ],
+    "glb_alpha": {
+      "eau_ruisseau": "BLEND",
+      "eau_lame_cascade": "BLEND",
+      "ecume_lame_aeree": "BLEND",
+      "ecume_blanche": "BLEND",
+      "sol_humus_berge": "OPAQUE",
+      "mousse_verte": "OPAQUE",
+      "terre_berge": "OPAQUE",
+      "terre_berge_humide": "OPAQUE",
+      "sable_lit": "OPAQUE",
+      "gravier_lit": "OPAQUE",
+      "roche_grise": "OPAQUE",
+      "roche_humide": "OPAQUE",
+      "galet_beige": "OPAQUE",
+      "galet_gris": "OPAQUE",
+      "galet_ardoise": "OPAQUE",
+      "jonc_vert": "OPAQUE"
+    }
+  },
+  {
+    "num": "75",
+    "nom": "bassin_calme_reception",
+    "triangles": {
+      "bassin_calme_reception_eau": 4436,
+      "bassin_calme_reception_ecume": 3596,
+      "bassin_calme_reception_solide_LOD0": 29280,
+      "bassin_calme_reception_solide_LOD1": 13176,
+      "bassin_calme_reception_solide_LOD2": 5270
+    },
+    "dimensions_m": [
+      12.0,
+      16.0,
+      2.68
+    ],
+    "bbox_min": [
+      -6.0,
+      0.0,
+      -1.8
+    ],
+    "bbox_max": [
+      6.0,
+      16.0,
+      0.88
+    ],
+    "empties": [
+      "raccord_amont",
+      "raccord_aval"
+    ],
+    "sons": [],
+    "notes": {
+      "longueur_m": 16.0,
+      "bassin_m": "8.4 x 10.0",
+      "profondeur_max_m": 1.4,
+      "denivele_m": 0.0
+    },
+    "glb_materials": [
+      "eau_ruisseau",
+      "eau_bassin_calme",
+      "ecume_blanche",
+      "feuille_morte",
+      "sol_humus_berge",
+      "mousse_verte",
+      "terre_berge",
+      "terre_berge_humide",
+      "sable_lit",
+      "gravier_lit",
+      "roche_humide",
+      "roche_grise",
+      "galet_beige",
+      "galet_gris",
+      "galet_ardoise",
+      "jonc_vert"
+    ],
+    "glb_alpha": {
+      "eau_ruisseau": "BLEND",
+      "eau_bassin_calme": "BLEND",
+      "ecume_blanche": "BLEND",
+      "feuille_morte": "OPAQUE",
+      "sol_humus_berge": "OPAQUE",
+      "mousse_verte": "OPAQUE",
+      "terre_berge": "OPAQUE",
+      "terre_berge_humide": "OPAQUE",
+      "sable_lit": "OPAQUE",
+      "gravier_lit": "OPAQUE",
+      "roche_humide": "OPAQUE",
+      "roche_grise": "OPAQUE",
+      "galet_beige": "OPAQUE",
+      "galet_gris": "OPAQUE",
+      "galet_ardoise": "OPAQUE",
+      "jonc_vert": "OPAQUE"
+    }
+  },
+  {
+    "num": "76",
+    "nom": "section_ruisseau_cascade_bassin",
+    "triangles": {
+      "section_ruisseau_cascade_bassin_eau": 18458,
+      "section_ruisseau_cascade_bassin_ecume": 14523,
+      "section_ruisseau_cascade_bassin_solide_LOD0": 73676,
+      "section_ruisseau_cascade_bassin_solide_LOD1": 33154,
+      "section_ruisseau_cascade_bassin_solide_LOD2": 13260
+    },
+    "dimensions_m": [
+      12.0,
+      38.0,
+      6.72
+    ],
+    "bbox_min": [
+      -6.0,
+      0.0,
+      -1.8
+    ],
+    "bbox_max": [
+      6.0,
+      38.0,
+      4.92
+    ],
+    "empties": [
+      "raccord_aval",
+      "emetteur_brume_pied",
+      "emetteur_embruns_impact",
+      "source_son_cascade",
+      "raccord_amont"
+    ],
+    "sons": [
+      "son_pied_cascade.wav"
+    ],
+    "notes": {
+      "longueur_m": 38.0,
+      "denivele_m": 4.0,
+      "composition": "69 (amont, +4 m) + 73 + 75"
+    },
+    "glb_materials": [
+      "eau_ruisseau",
+      "eau_bassin_calme",
+      "eau_lame_cascade",
+      "ecume_lame_aeree",
+      "ecume_blanche",
+      "feuille_morte",
+      "sol_humus_berge",
+      "mousse_verte",
+      "terre_berge",
+      "terre_berge_humide",
+      "sable_lit",
+      "gravier_lit",
+      "roche_humide",
+      "roche_grise",
+      "galet_beige",
+      "galet_gris",
+      "galet_ardoise",
+      "jonc_vert"
+    ],
+    "glb_alpha": {
+      "eau_ruisseau": "BLEND",
+      "eau_bassin_calme": "BLEND",
+      "eau_lame_cascade": "BLEND",
+      "ecume_lame_aeree": "BLEND",
+      "ecume_blanche": "BLEND",
+      "feuille_morte": "OPAQUE",
+      "sol_humus_berge": "OPAQUE",
+      "mousse_verte": "OPAQUE",
+      "terre_berge": "OPAQUE",
+      "terre_berge_humide": "OPAQUE",
+      "sable_lit": "OPAQUE",
+      "gravier_lit": "OPAQUE",
+      "roche_humide": "OPAQUE",
+      "roche_grise": "OPAQUE",
+      "galet_beige": "OPAQUE",
+      "galet_gris": "OPAQUE",
+      "galet_ardoise": "OPAQUE",
+      "jonc_vert": "OPAQUE"
+    }
+  }
+]

@@ -8,4 +8,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/_Project/Scenes/L_FirstValley.unity
     guid: b4b5422c7534a4c5d979abed0161a8a6
+  - enabled: 1
+    path: Assets/_Project/Scenes/WildlifeLaboratory.unity
+    guid: 34022d330cf30483cbf6d53a9a555e0f
   m_configObjects: {}

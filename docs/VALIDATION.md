@@ -322,3 +322,77 @@ Le 29 novembre 2026, la source Blender 5.2.1 LTS a été rouverte et auditée. L
 ## Prêle des bois
 
 Le 30 novembre 2026, la source Blender 5.2.1 LTS a été rouverte et auditée. Le contrôle FL-04 couvre deux poses de l’axe fertile, quatre axes stériles et le profil intégral d’un verticille à 11 rameaux primaires. Le rhizome et les attaches ont été mesurés. Le réglage humide est resté stable sur trois images de contrôle. Les sept rendus, les cotes et la provenance figurent dans le [dossier prêle des bois](art/vegetation/FLORA_WOOD_HORSETAIL_BLOCKOUT_01.md).
+
+## Ruisseaux, rivières et cascades du pack 3D
+
+Le 1er décembre 2026, Blender 5.3 a généré les assets 69 à 76 dans `ArtSource/EVORIA_Assets_3D_LOD0_68/06_Eau_Rivieres_et_Cascades/` en 39 s, avec `blender -b --factory-startup --python 00_Outils_Unity_et_GitHub/EVORIA_construire_eau_rivieres_cascades.py`. Les contrôles hors moteur ont rouvert chaque `.blend` et réimporté chaque `.fbx` dans Blender :
+
+- Couches présentes dans chaque FBX : `_solide_LOD0`, `_solide_LOD1`, `_solide_LOD2`, `_eau` et `_ecume`, avec les empties de raccord et d'émetteurs. Aucune caméra ni lumière.
+- Raccords : la section d'extrémité garde les mêmes 79 sommets en LOD0, LOD1 et LOD2 (77 pour `74`). `raccord_amont` est à (0 ; 8 ; 0) pour `69`, à (2,34 ; 5,66 ; 0) pour le virage `70`, à (0 ; 14 ; 4) pour `73` et à (0 ; 38 ; 4) pour la section `76`.
+- Les GLB déclarent `alphaMode: BLEND` pour les matériaux d'eau et d'écume.
+- Cascade `73` : chute de 3,9 m, impact à 1,34 m du rebord après 0,89 s, vitesse verticale de 8,7 m/s. La référence `waterfall-simulation.md` donne 4 m, 1,35 m et 0,90 s.
+- Triangles LOD0 du solide : de 11 420 (`70`) à 30 916 (`73`), et 73 676 pour la section `76`. Le détail figure dans `rapport_generation_eau.json`.
+
+### Intégration HDRP des modules d'eau
+
+Le 1er décembre 2026, Unity `6000.6.2f1` sous Windows, en Direct3D 12 sur une NVIDIA GeForce RTX 4060 Laptop GPU, a exécuté `-executeMethod Evoria.Environment.Editor.WaterModules.BuildFromCommandLine`, l'équivalent des menus `EVORIA/Water`. Le premier import complet du projet a pris 8 min, les reconstructions suivantes 17 s. Le journal ne contient aucune erreur.
+
+- Sources copiées depuis `ArtSource` vers `Assets/_Project/Environment/Water/Models/` et `Assets/_Project/Audio/Water/`. Les FBX sont importés en mètres avec les axes cuits, sans caméra ni lumière, en Read/Write pour la hauteur d'eau.
+- 13 matériaux `HDRP/Lit` dans `Environment/Water/Materials/`. L'eau est transparente et réfractive, avec un IOR de 1,333 et les couleurs et épaisseurs de The First Valley. L'écume a une priorité de tri de 2. Roches et sols reprennent les cartes de granite, schiste, terre, gravier, mousse et jonc de The First Valley.
+- Textures périodiques générées dans `Environment/Water/Textures/` : normales et détail de courant, écume, goutte, et masque 3D de brume.
+- 8 prefabs `Environment/Water/Prefabs/Water_69_StreamStraight` … `Water_76_SectionStreamWaterfallPool`. Chacun a un `LODGroup` à 3 niveaux et un seul `MeshCollider` sur `_solide_LOD0`, avec `FootstepSurface` en gravier. Le composant `WaterModuleFlow` fait défiler les normales dans le sens du courant et fournit la hauteur d'eau à `ImmersiveLocomotion`.
+- Cascades : `Local Volumetric Fog` sur `emetteur_brume_pied`, embruns en `ParticleSystem`, `AudioSource` 3D en boucle sur `source_son_cascade`. Les tronçons et le bassin jouent `ShallowStream.wav`.
+- Scène `Assets/_Project/Scenes/WaterLaboratory.unity` : les 8 modules dans un sol troué à leur emprise, le soleil et le volume `FirstValleyHDRP`, et le rig d'exploration avec la locomotion de The First Valley branchée sur l'eau des modules.
+- Captures réelles du moteur, en 1600 × 900 après 24 rendus : [cascade de 4 m](images/water-waterfall-4m.png), [section ruisseau–cascade–bassin](images/water-section-stream-waterfall-pool.png), [plan de la section](images/water-section-plan.png), [vue d'ensemble](images/water-laboratory-overview.png).
+
+Tests : `-runTests -testPlatform EditMode` donne 19 réussites sur 19. Ce total comprend les 16 cas de `WaterModulePrefabTests` (couches, LOD, collision unique, matériaux HDRP transparents, longueur et dénivelé des raccords, eau 0,40 m sous la berge, cuvette distincte du bief amont, brume, embruns et son), plus les tests Foundation et hêtre existants. `-testPlatform PlayMode -testFilter Evoria.Tests.WaterModulePlayModeTests` donne 2 réussites sur 2 : défilement de toutes les surfaces de la cascade, embruns émis, laboratoire chargé en Play avec 8 modules et le rig, sans erreur. Les autres suites PlayMode n'ont pas été relancées, car aucun fichier existant n'a été modifié.
+
+Restent à faire : les vues rasantes en mouvement, la mesure GPU par couche (surfaces, brume, particules) en Player Windows DirectX 12 et macOS Metal décrite dans [stream-and-waterfall.md](../.agents/skills/evoria-water-simulation/references/stream-and-waterfall.md), et la comparaison avec une surface HDRP Water `River`.
+
+## Prototype de faune
+
+Vérification du 29 novembre 2026 sur macOS Apple Silicon avec l’éditeur `6000.6.2f1`, HDRP `17.6.0` et Input System `1.19.0`. Le laboratoire de faune est inscrit dans les scènes du Player après la vallée.
+
+| Contrôle | Résultat |
+|---|---|
+| Import et EditMode | Compilation réussie et 3 tests réussis, dont l’ouverture de la scène de démarrage et le contrôle des références. |
+| PlayMode | 8 tests réussis. Les 3 scénarios de faune vérifient l’écoute suivie d’un retour au repas, la fuite jusqu’au couvert et les besoins de soif et de fatigue satisfaits en autonomie. |
+| Rendu HDRP | Capture de la scène en PlayMode sur Apple M5 avec Metal, 1 280 × 720, après 18 images de rendu dans la caméra de revue. Image locale `Logs/wildlife-validation/WildlifeLaboratory.png`. Le modèle géométrique sert aux essais d’articulation. |
+| Player macOS | Build Apple Silicon terminé avec le code 0. L’application contient les deux scènes et démarre sur Metal à 1 280 × 720. Journaux locaux `BuildMac.log` et `PlayerMac.log`. |
+
+Pour reproduire les tests depuis la racine du dépôt, fermer Unity puis lancer les deux suites séparément avec l’éditeur exact. Le poste de validation a utilisé `--burst-disable-compilation` pour contourner un défaut de permission du linker natif Burst de cette installation. Les rapports XML et journaux restent dans `Logs/wildlife-validation/`.
+
+```bash
+unity_evoria=/Applications/Unity/Unity-6000.6.2f1/Unity.app/Contents/MacOS/Unity
+mkdir -p Logs/wildlife-validation
+for suite in EditMode PlayMode; do
+  "$unity_evoria" -batchmode -nographics --burst-disable-compilation \
+    -projectPath "$PWD" -runTests -testPlatform "$suite" \
+    -testResults "$PWD/Logs/wildlife-validation/$suite.xml" \
+    -logFile "$PWD/Logs/wildlife-validation/$suite.log" || break
+done
+```
+
+Pour rejouer les réactions à la caméra du joueur, entrer dans le laboratoire avec **F6**, utiliser **Espace** depuis le point de départ, puis approcher à découvert. Pour la routine autonome, relancer la scène et observer depuis le point de départ. [Commandes](SETUP.md#observer-le-chevreuil) · [Conception](WILDLIFE_DESIGN.md)
+
+### Perception, mémoire et choix de trajet
+
+Le 29 novembre 2026 sur macOS Apple Silicon, Unity `6000.6.2f1` et HDRP `17.6.0`, les suites complètes ont réussi avec 3 tests EditMode et 12 tests PlayMode, dont 7 pour le chevreuil. Les nouveaux scénarios vérifient que l’animal entend des pas hors de son champ de vision, choisit une activité ailleurs après avoir fui, rejoint la berge par un détour et ne satisfait pas sa faim lorsque le site de nourriture est indisponible. Ces résultats concernent `WildlifeLaboratory` sur `main`. La branche `codex/valley-asset-pack` génère `L_FirstValley`, avec 17 animaux du pack de modèles et trois animaux de l’assemblage de la vallée.
+
+Les rapports XML du rejeu des deux suites effectué avant le commit sont dans `Logs/wildlife-ai-validation/recheck/`.
+
+Rejouer la commande ci-dessus avec `Logs/wildlife-ai-validation/` comme dossier de sortie. Le filtre PlayMode `Evoria.Tests.WildlifePlayModeTests` exécute uniquement les scénarios de faune.
+
+Le Player Apple Silicon `Builds/macOS/EvoriaWildlifeAI.app` a été compilé avec Unity `6000.6.2f1`. Le build contient la vallée, le laboratoire et l’assembly de faune actualisée. Sa commande utilise `-buildTarget osxuniversal -buildOSXUniversalPlayer` et le journal local `Logs/wildlife-ai-validation/BuildMac.log` confirme la réussite.
+
+## Source Blender du grizzly
+
+Le 30 novembre 2026 sur macOS Apple Silicon, Blender `5.3.0` a ouvert la scène `Grizzly` et son armature de 105 os. Le fichier contient les deux cartes de couleur, sans bibliothèque externe liée. Les cinq cartes PNG de 2 048 × 2 048 accompagnent le modèle. Le fichier s’ouvre avec des avertissements de dépendances Blender pour `Grizzly_Wind` et `Grizzly_Turbulence`. La syntaxe du script Python a été vérifiée sans l’exécuter. Cette vérification porte sur les sources Blender déposées dans `ArtSource`.
+
+Depuis la racine du dépôt, ouvrir le fichier et contrôler les armatures avec Blender `5.3.0`.
+
+```bash
+blender --background --factory-startup --disable-autoexec \
+  ArtSource/Wildlife/Grizzly/grizzly.blend --python-exit-code 1 \
+  --python-expr 'import bpy; print([(a.name, len(a.bones)) for a in bpy.data.armatures])'
+```

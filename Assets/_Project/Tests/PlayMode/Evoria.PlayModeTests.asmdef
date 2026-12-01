@@ -1,6 +1,6 @@
 {
   "name": "Evoria.PlayModeTests",
   "rootNamespace": "Evoria.Tests",
-  "references": ["Evoria.Exploration", "Unity.InputSystem"],
+  "references": ["Evoria.Exploration", "Evoria.Wildlife", "Unity.InputSystem"],
   "optionalUnityReferences": ["TestAssemblies"]
 }

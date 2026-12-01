@@ -13,6 +13,8 @@
 
 `TreeLaboratory` présente le chêne pédonculé et le hêtre commun côte à côte. Le registre donne accès aux sources Blender, aux prefabs HDRP, aux captures et aux mesures. [Registre des arbres](docs/art/trees/README.md)
 
+**F6** ouvre `WildlifeLaboratory` depuis la scène d’exploration. On peut y observer le premier chevreuil articulé d’Evoria et ses réactions à la présence du joueur. [Commandes du laboratoire](docs/SETUP.md#observer-le-chevreuil)
+
 ## 1. Présentation
 
 Evoria est un projet de jeu vidéo solo en 3D à la première personne, centré sur l'immersion dans des écosystèmes naturels, leur beauté et, à terme, leur restauration. Le projet s'inspire de l'approche écologique et contemplative de Terra Nil (Free Lives), sans reproduire ses cartes, ses assets, son interface ni ses règles de jeu. Evoria doit acquérir une identité originale : le joueur n'observe plus la nature d'en haut, il se trouve au milieu d'elle.

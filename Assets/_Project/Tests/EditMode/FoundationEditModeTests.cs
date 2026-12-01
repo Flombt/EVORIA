@@ -30,7 +30,7 @@ namespace Evoria.Tests
         [Test]
         public void OpensTheStartupSceneWithIntactReferences()
         {
-            Assert.That(EditorBuildSettings.scenes.Where(entry => entry.enabled).Select(entry => entry.path), Is.EqualTo(new[] { ScenePath }));
+            Assert.That(EditorBuildSettings.scenes.Where(entry => entry.enabled).Select(entry => entry.path).First(), Is.EqualTo(ScenePath));
             Assert.That(AssetDatabase.LoadAssetAtPath<SceneAsset>(ScenePath), Is.Not.Null);
             var scene = SceneManager.GetSceneByPath(ScenePath);
             bool openedForTest = !scene.IsValid() || !scene.isLoaded;

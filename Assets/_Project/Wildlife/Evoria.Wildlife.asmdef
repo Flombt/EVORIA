@@ -1,0 +1,5 @@
+{
+  "name": "Evoria.Wildlife",
+  "rootNamespace": "Evoria.Wildlife",
+  "references": ["Unity.InputSystem"]
+}

@@ -24,6 +24,8 @@ La Fondation établit une référence HDRP avec soleil directionnel, ciel physiq
 5. Donner au ruisseau un tracé cohérent avec le dénivelé et un bassin calme. Comparer HDRP Water à un mesh de ruisseau avec matériau HDRP lorsque le débit, les berges et la profondeur seront définis.
 6. Positionner le soleil de fin d’après-midi et valider l’exposition à la clairière, dans le sous-bois et depuis le belvédère. [Direction artistique](ART_DIRECTION.md)
 
+Pour le jalon de faune, le [dossier de conception](WILDLIFE_DESIGN.md) propose un chevreuil de lisière et les essais de locomotion, de perception et de comportement associés.
+
 ## 3. Validation par plateforme
 
 Utiliser HDRP/Lit ou Shader Graph pour les matériaux à vérifier sous DirectX 12 et Metal. Adapter les réglages d’import de texture à la plateforme et à la distance d’observation. Réserver les textures 4K aux surfaces dont le détail est visible. Enregistrer les sons spatialisés du futur jalon en WAV source dans LFS et choisir la compression dans Unity.
