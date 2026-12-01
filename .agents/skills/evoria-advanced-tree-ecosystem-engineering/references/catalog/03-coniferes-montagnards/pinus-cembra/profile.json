@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "assetId": "TREE_SWISS_STONE_PINE_HERO_01",
+  "scientificName": "Pinus cembra",
+  "nameFr": "Pin cembro / arolle",
+  "taxonId": "pinus-cembra",
+  "synonyms": [],
+  "category": "03-coniferes-montagnards",
+  "origin": "alpine-candidate",
+  "factorySpeciesKey": null,
+  "atlasId": "pinus-cembra",
+  "historicalSource": null,
+  "registryStatus": null,
+  "registryVariantIds": [],
+  "sourceEvidence": [
+    {
+      "kind": "botanical",
+      "url": "https://www.infoflora.ch/fr/flore/pinus-cembra.html"
+    }
+  ],
+  "artTarget": {
+    "heightM": 15.0,
+    "trunkDiameterM": null,
+    "crownDiameterM": null,
+    "status": "art-direction"
+  },
+  "availableAssets": {
+    "blend": [],
+    "fbx": [],
+    "prefab": []
+  },
+  "placement": {
+    "approved": false,
+    "profile": null,
+    "stationIntent": "Forêt de mélèzes et d’aroles selon région, neige et substrat. Réserver la variante ventée aux situations documentées."
+  },
+  "requiredChecks": [
+    "T03",
+    "T19",
+    "T24",
+    "T36",
+    "T45"
+  ]
+}

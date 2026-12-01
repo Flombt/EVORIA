@@ -11,4 +11,4 @@ Observe une feuille au soleil, en ombre et sur silhouette à contre-jour. Établ
 3. Pour la brume, associe l’éclairage volumétrique à la position du soleil, à la visibilité des trouées et à une densité de milieu. Le sous-bois, la prairie et le pied d’une cascade peuvent avoir des profondeurs différentes. Compare ombres volumétriques si disponibles, reprojection et lisibilité en mouvement. [Brume locale HDRP 17.6](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.6/manual/local-volumetric-fog-volume-reference.html)
 4. Relève coût des ombres et des volumes seuls, puis au pic avec vent, eau et pluie. Valide trajectoire, relief et bord du soleil avec les mêmes réglages. Une hausse artificielle d’émission dans l’ombre change le contraste botanique.
 
-[Éclairage et atmosphère Evoria](../../evoria-lighting-atmosphere/SKILL.md) · [Canopée](tree-canopy.md) · [Performance](tree-performance.md)
+[Éclairage avancé EVORIA](../../evoria-advanced-lighting-engineering/SKILL.md) · [Contrat matériau de l’arbre](workflows/asset-pipeline.md) · [Canopée](tree-canopy.md) · [Performance](tree-performance.md)

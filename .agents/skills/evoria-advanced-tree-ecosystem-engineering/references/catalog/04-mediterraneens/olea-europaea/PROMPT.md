@@ -1,0 +1,8 @@
+# Mission individuelle · TREE_OLIVE_HERO_01
+
+Utilise $evoria-advanced-tree-ecosystem-engineering pour **Olivier ancien (*Olea europaea*)**. Ouvre [la fiche](README.md), [le profil](profile.json) et [Réemploi par composant](../../../workflows/reuse-modes.md). Choisis AUDIT, REPAIR, CREATE, VARIANT ou OPTIMIZE selon la demande. Pour un état des lieux ou un mode ouvert, pars de AUDIT. Identifie la version à préserver et vérifie le périmètre de toute correction.
+
+1. Résous l’ID, la source, les exports, les références et l’état réellement accessibles. Ouvre une sélection de l’[Index visuel](../../../evidence/reference-factory.md) et justifie chaque choix. Vérifier feuilles opposées, revers argenté diélectrique, stade des fleurs et olives selon cultivar et période.
+2. Inspecte le modèle au collet, aux organes et à la distance requise. Préserver la torsion, les veines et les creux du sujet ancien. Tester le contraste bois vivant/bois dégradé avec la même lumière. Consigne KEEP, ADAPT, REBUILD, MISSING ou BLOCKED avec une preuve par composant.
+3. Exécute la demande autorisée dans un dossier de travail. Varier terrain sec, pente ou individu cultivé documenté. Localiser fruits et creux par étendue utile. Applique le standard du plateau blanc, le matériau intrinsèque et les états partagés. [Contrats matériau et export](../../../workflows/asset-pipeline.md).
+4. Compare les mêmes vues, dont clay, wireframe, macro ou mouvement selon le défaut et les tests T18, T21, T22, T23, T25, T28. Livre les preuves et limites, les fichiers de la seule mission et un dossier de reprise local. [Revue et mesure](../../../workflows/review-handoff.md).

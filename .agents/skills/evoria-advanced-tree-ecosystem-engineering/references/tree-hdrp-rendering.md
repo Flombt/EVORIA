@@ -2,7 +2,7 @@
 
 ## Confirmer versions et paramètres
 
-Le projet résout Unity `6000.6.2f1`, HDRP, Shader Graph et Visual Effect Graph `17.6.0`. Relève Render Pipeline Asset effectif, qualité, Frame Settings, résolution, scène d’éclairage et API. Pour une configuration, vérifie `ProjectVersion.txt`, manifest, lock et le manuel du package. [Unity 6.6](https://unity.com/releases/editor/whats-new/6000.6.2f1) · [HDRP Lit 17.6](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.6/manual/lit-material-inspector-reference.html) · [Pipeline Evoria](../../../../docs/GRAPHICS_PIPELINE.md)
+Les preuves historiques des arbres citent Unity `6000.6.2f1` et HDRP `17.6.0`. Le dépôt principal observé déclare `6000.2.13f1` et possède un lock et cache `17.2.0`, avec un manifest demandant `17.6.0`. Relève éditeur, résolution des packages, Render Pipeline Asset, qualité, Frame Settings, volumes, caméra et API. [Compatibilité du dépôt](migration/reuse-and-compatibility.md) · [HDRP Lit 17.2](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.2/manual/lit-material-inspector-reference.html) · [Pipeline Evoria](../../../../docs/GRAPHICS_PIPELINE.md)
 
 | Surface | Point de départ et validation |
 |---|---|

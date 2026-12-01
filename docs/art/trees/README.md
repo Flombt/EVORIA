@@ -2,6 +2,8 @@
 
 Le [catalogue JSON](catalog.json) est le registre principal. Il classe les entrées par famille, genre, espèce et individu. Les chemins sont relatifs à la racine du dépôt et les dimensions sont en mètres. Les identifiants, catégories, stades, biomes et tags sont stables pour un futur navigateur Unity. Une entrée peut être créée à l’état `Planned` avant de disposer de fichiers ou de mesures.
 
+Pour lancer une mission structurée, ouvrir le [catalogue de travail arbres V2](../../../.agents/skills/evoria-advanced-tree-ecosystem-engineering/references/catalog-index.md), puis la fiche et le prompt de l’ID concerné. [Inventaire de disponibilité](../../../.agents/skills/evoria-advanced-tree-ecosystem-engineering/references/migration/inventory.md) · [Audit V2 du chêne](../../validation/trees/TREE_OAK_HERO_01_V2_READONLY.md)
+
 | Espèce | Fiche et mesures | Production |
 |---|---|---|
 | Mélèze d’Europe, *Larix decidua* | [Fiche botanique](TREE_LARCH_HERO_01.md) · [Revue Blender et HDRP](../../validation/trees/TREE_LARCH_HERO_01.md) | [Source, bake et prefab](../../validation/trees/TREE_LARCH_HERO_01.md#reproduction) |

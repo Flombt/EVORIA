@@ -6,6 +6,8 @@ description: >-
 
 # Faune et animation animale
 
+Pour livrer la géométrie, le rig et les matériaux d’un animal naturel, appliquer le [standard commun de production des assets naturels](../../../docs/art/ASSET_PRODUCTION_STANDARD.md). Pour une source .blend, préparer l’[aperçu Blender](../evoria-advanced-lighting-engineering/references/blender-asset-preview.md) et inspecter la lecture du mouvement.
+
 1. Choisis une espèce et un habitat lisibles depuis le parcours. Vérifie l’échelle, les clips et les droits d’utilisation. Pour une morphologie animale, examine le rig Generic, sa racine et la correspondance entre os et mesh. Ajoute Animation Rigging seulement si un contact ou une contrainte mesurable le justifie et que la version est compatible.
 2. Avec Animator et Blend Trees, assemble repos, observation et locomotion, puis les réactions courtes utiles à l’espèce. Associe les allures à des vitesses mesurées. Choisis qui pilote la translation et l’orientation entre root motion et code de locomotion. Vérifie les transitions sur les phases où les pattes touchent le terrain.
 3. Pour un cerf ou un lapin, compare la longueur de foulée à la vitesse et contrôle la pente, les rotations, l’appui et le mouvement de tête. Pour un oiseau ou un papillon, teste un changement de vitesse et de cap avec silhouette lisible. Pour des insectes ou poissons, limite le détail aux distances où l’espèce ou le mouvement sont perceptibles.

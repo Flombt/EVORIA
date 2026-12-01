@@ -1,0 +1,4 @@
+WAT047_FIXTURE_RANGES LAB_APPROACH · amont du raccord Center: (0.00, -0.27, -0.39), Extents: (0.84, 0.51, 0.41) | LAB_GEO143 · strates amont et lèvre détachée Center: (0.00, -0.31, 0.17), Extents: (0.56, 0.47, 0.24) | LAB_OUT · aval du raccord Center: (0.00, -0.56, 2.19), Extents: (0.77, 0.21, 0.40) | LAB_POOL · bassin et exutoire Center: (0.00, -0.53, 1.10), Extents: (0.69, 0.25, 0.72)
+WAT047_GENERATED Assets/_Project/Environment/Waterways/Waterfalls/WAT-047/WAT-047.prefab | HDRP 17.2.0
+Shader warning in 'HDRP/DefaultFogVolume': implicit truncation of vector type at /EVORIA-Work/WAT-047-20261201203231/Project/Library/PackageCache/com.unity.render-pipelines.high-definition@fd88c6024905/Editor/Material/FogVolume/ShaderGraph/VoxelizationTransforms.hlsl(35) (on d3d11)
+WAT047_BUILD Succeeded 0 errors, 1 warnings

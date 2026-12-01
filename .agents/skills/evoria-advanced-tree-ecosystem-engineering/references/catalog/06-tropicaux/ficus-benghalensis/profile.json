@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "assetId": "TREE_BANYAN_HERO_01",
+  "scientificName": "Ficus benghalensis",
+  "nameFr": "Banian indien",
+  "taxonId": "ficus-benghalensis",
+  "synonyms": [],
+  "category": "06-tropicaux",
+  "origin": "historical",
+  "factorySpeciesKey": "ficus_benghalensis",
+  "atlasId": "ficus-benghalensis",
+  "historicalSource": "EVORIA_Tree_Library/14_banian/README.md",
+  "registryStatus": null,
+  "registryVariantIds": [],
+  "sourceEvidence": [
+    {
+      "kind": "botanical",
+      "url": "https://powo.science.kew.org/taxon/852482-1"
+    }
+  ],
+  "artTarget": {
+    "heightM": 20.0,
+    "trunkDiameterM": 2.0,
+    "crownDiameterM": 32.0,
+    "status": "art-direction"
+  },
+  "availableAssets": {
+    "blend": [],
+    "fbx": [],
+    "prefab": []
+  },
+  "placement": {
+    "approved": false,
+    "profile": null,
+    "stationIntent": "Mesurer emprise des piliers et voies de traversée sous couvert. Ancrer les piliers et réserver le mouvement aux racines libres."
+  },
+  "requiredChecks": [
+    "T16",
+    "T18",
+    "T23",
+    "T25",
+    "T32",
+    "T40"
+  ]
+}

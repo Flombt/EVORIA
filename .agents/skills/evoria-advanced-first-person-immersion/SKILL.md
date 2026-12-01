@@ -6,6 +6,8 @@ description: >-
 
 # Immersion à la première personne
 
+Pour les matériaux et états observés dans le parcours, utiliser les conditions de comparaison du [standard commun de production des assets naturels](../../../docs/art/ASSET_PRODUCTION_STANDARD.md).
+
 Pour une correction ciblée d’`ExplorationCamera`, un défaut de curseur, les collisions existantes, une inspection libre ou la sauvegarde d’un point de vue, commence par [Caméra subjective et prises de vue](../evoria-cinematic-camera/SKILL.md). Utilise ce guide pour concevoir une évolution de locomotion, composer des couches de mouvement ou relier le regard et la perception à plusieurs systèmes du paysage.
 
 ## Construire et vérifier une intervention

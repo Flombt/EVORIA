@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 2,
+  "assetId": "TREE_OAK_HERO_01",
+  "scientificName": "Quercus robur",
+  "nameFr": "Chêne pédonculé",
+  "taxonId": "quercus-robur",
+  "synonyms": [],
+  "category": "01-feuillus-temperes",
+  "origin": "historical",
+  "factorySpeciesKey": "quercus_robur",
+  "atlasId": "quercus-robur",
+  "historicalSource": null,
+  "registryStatus": "Visual Review",
+  "registryVariantIds": [
+    "TREE_OAK_ADULT_01",
+    "TREE_OAK_YOUNG_01",
+    "TREE_OAK_HOLLOW_01",
+    "TREE_OAK_DEAD_01"
+  ],
+  "sourceEvidence": [
+    {
+      "kind": "botanical",
+      "url": "https://www.infoflora.ch/fr/flore/quercus-robur.html"
+    }
+  ],
+  "artTarget": {
+    "heightM": 22.0,
+    "trunkDiameterM": 2.25,
+    "crownDiameterM": [
+      24.0,
+      27.0
+    ],
+    "status": "art-direction"
+  },
+  "availableAssets": {
+    "blend": [
+      "ArtSource/Trees/TREE_OAK_HERO_01.blend"
+    ],
+    "fbx": [
+      "Assets/_Project/Environment/Trees/TREE_OAK_HERO_01.fbx"
+    ],
+    "prefab": [
+      "Assets/_Project/Environment/Trees/TREE_OAK_HERO_01.prefab"
+    ]
+  },
+  "placement": {
+    "approved": false,
+    "profile": null,
+    "stationIntent": "Comparer pied avec coupe et vues à hauteur d’œil. Sockets de fourches et creux selon support."
+  },
+  "requiredChecks": [
+    "T13",
+    "T14",
+    "T18",
+    "T21",
+    "T22",
+    "T23",
+    "T38",
+    "T46"
+  ]
+}

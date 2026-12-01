@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "geo_id": "GEO-077",
+  "units": "m",
+  "parent_ids": [
+    "GEO-051"
+  ],
+  "dimensions_m": {
+    "x": 0.038,
+    "y": 0.025,
+    "z": 0.017,
+    "basis": "artistic_target",
+    "source": "README GEO-077. Cotes nominales de la référence SubroundedFacet."
+  },
+  "structural_axes": [
+    {
+      "role": "a",
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "reference": "Blender, repère objet"
+    },
+    {
+      "role": "b",
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "reference": "Blender, repère objet"
+    },
+    {
+      "role": "c",
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "reference": "Blender, repère objet"
+    }
+  ],
+  "clasts": {
+    "convention": "Wentworth. Galets [4,64) mm. Sous-classe d’usage [16,32) mm selon b.",
+    "a_mm": 38,
+    "b_mm": 25,
+    "c_mm": 17,
+    "roundness": "Subarrondi irrégulier, jugement visuel de production.",
+    "distribution_source": "Cotes artistiques et mesure numérique. Banc siliceux de laboratoire, hypothèse enrichie en quartz de filon GEO-051. Localité et axe b du témoin physique à vérifier."
+  },
+  "material_keys": [
+    "MilkyQuartz",
+    "BankMatrix"
+  ],
+  "intrinsic_properties": [
+    {
+      "name": "density",
+      "measurement": {
+        "unit": "kg/m³",
+        "value": null,
+        "basis": "to_verify",
+        "source": null
+      }
+    },
+    {
+      "name": "porosity",
+      "measurement": {
+        "unit": "fraction",
+        "value": null,
+        "basis": "to_verify",
+        "source": null
+      }
+    }
+  ],
+  "anchors": [
+    {
+      "position_m": [
+        0,
+        0,
+        0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "role": "support"
+    }
+  ],
+  "burial_depth_m": null,
+  "rotation_limit_deg": {
+    "yaw": [
+      -180,
+      180
+    ],
+    "pitch": [],
+    "roll": []
+  },
+  "surface_tags": [
+    "gravel"
+  ],
+  "generator": {
+    "tool": "Tools/Blender/Geology/build_geo077.py",
+    "version": "1.0",
+    "seed": 770051,
+    "edit_collections": [
+      "GEO_EDITS",
+      "GEO_PATCH"
+    ]
+  },
+  "environment_states": [
+    "dry",
+    "damp",
+    "wet",
+    "immersed_laboratory"
+  ],
+  "variants": [
+    {
+      "key": "SubroundedFacet",
+      "difference": "Bombement oblique, pan inférieur, arête résiduelle courte.",
+      "seed": 244222046
+    },
+    {
+      "key": "WornStout",
+      "difference": "Trapu, émoussé, talon plus large.",
+      "seed": 203579473
+    },
+    {
+      "key": "QuartzRich",
+      "difference": "Silhouette oblongue, domaines plus laiteux et trame interne.",
+      "seed": 17431136
+    }
+  ]
+}

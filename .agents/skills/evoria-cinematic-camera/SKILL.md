@@ -6,6 +6,8 @@ description: >-
 
 # Caméra subjective et prises de vue
 
+Pour comparer les conditions lumineuses ou contrôler une présentation d’asset, utiliser les vues du [standard commun de production des assets naturels](../../../docs/art/ASSET_PRODUCTION_STANDARD.md).
+
 1. Pars de `ExplorationCamera` et `ExplorationCameraSettings`. Conserve la caméra seule à hauteur humaine, avec 1,65 m et un champ horizontal de 90° comme référence de Fondation. Vérifie que la conversion en champ vertical suit le ratio. Sépare le lacet du rig du pitch borné de la caméra. [Contrôles et réglages existants](../../../docs/ARCHITECTURE.md)
 2. Préserve l’Input System sur positions physiques ZQSD/WASD, le retour du curseur avec Échap ou perte de focus, et la capture au clic. Garde la vitesse diagonale bornée et distingue une vitesse par seconde d’un delta de souris. Ajuste le `CharacterController` avec pentes, marches, gravité et obstacles sur le trajet réel.
 3. Pour une caméra libre demandée, donne-lui une activation explicite et sépare son état de la capsule au sol. Au retour à l’exploration, rétablis une pose valide, les entrées et la capture prévues. Pour les captures, note pose, FOV et scénario, et masque les éléments d’interface concernés. [Format des vues de référence](../../../docs/GRAPHICS_PIPELINE.md#vues-et-parcours-de-référence)

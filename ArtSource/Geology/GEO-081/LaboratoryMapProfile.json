@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "name": "Banc siliceux à apport de filons · GEO-081",
+  "profile_id": "valley-granitic",
+  "state": "under_review",
+  "datum": "Y = 0 m de l’éprouvette Unity, Z = 0 m en hauteur objet Blender.",
+  "extent_m": {
+    "x": 0.62,
+    "z": 0.42,
+    "relief": 0.0182621,
+    "basis": "Banc de laboratoire existant GEO-077, profondeur du lit mesurée dans son FBX."
+  },
+  "parent_ids": [
+    "GEO-001",
+    "GEO-059"
+  ],
+  "units": [
+    {
+      "id": "vein-bearing-granitic-debris",
+      "parent": "GEO-001",
+      "process": "Abrasion d’un claste contenant un filon de quartz GEO-059. Modèle de dépôt d’essai.",
+      "structural_axes": [],
+      "source": "Fiches GEO-081/GEO-059 et profil de production de l’éprouvette."
+    }
+  ],
+  "zones": [
+    {
+      "id": "laboratory-interstices",
+      "references": [
+        "GEO-077",
+        "GEO-081"
+      ],
+      "conditions": [
+        "Autorisé pour un bassin dont l’apport quartzifère de filon est établi.",
+        "Trois galets veinés parmi 127 galets simples au LOD de proximité. L’assemblage d’essai dégage 17 petits clastes complets du banc source pour les trois sièges. Placement à partir des normales du lit et d’un contrôle d’écart aux voisins."
+      ]
+    }
+  ],
+  "data_providers": [
+    {
+      "owner": "Terrain",
+      "signal": "Lit GEO-077, altitudes et normales échantillonnées sur le maillage triangulé importé.",
+      "units": "m et normale monde",
+      "availability": "laboratory"
+    },
+    {
+      "owner": "Fluides",
+      "signal": "Eau HDRP d’essai. Séquence de niveaux +10, +30 et +10 mm.",
+      "units": "m au datum Unity",
+      "availability": "laboratory"
+    },
+    {
+      "owner": "Météo",
+      "signal": "Paramètres sec, humide et wetness résiduelle 0,55 en sortie d’eau.",
+      "units": "fraction [0,1]",
+      "availability": "laboratory"
+    },
+    {
+      "owner": "Terrain",
+      "signal": "Cartographie du socle, présence de filons, trajectoires d’apport et proportion de clastes veinés mesurée par dépôt.",
+      "units": "références d’affleurement, emprise et fraction",
+      "availability": "to_verify"
+    },
+    {
+      "owner": "Fluides",
+      "signal": "Niveau local, profondeur, zones de dépôt et débit ou vitesse près du lit.",
+      "units": "m, zones et m/s",
+      "availability": "to_verify"
+    },
+    {
+      "owner": "Météo",
+      "signal": "Wetness de peau, exposition et rétention après émersion.",
+      "units": "fraction, cadence et durée",
+      "availability": "to_verify"
+    }
+  ],
+  "decisions": [
+    "Le quartz GEO-059 est intégré à un encaissant de type GEO-001. Utiliser GEO-037 si la foliation du témoin l’atteste.",
+    "Le banc réel est soumis à un contrôle de provenance. Le lot laboratoire sert au contrôle quantitatif des appuis et de l’optique.",
+    "Les trois variantes utilisent une seule surface roulée. Le différentiel de hauteur quartz–granite reste à relever sur un témoin au réglet."
+  ]
+}

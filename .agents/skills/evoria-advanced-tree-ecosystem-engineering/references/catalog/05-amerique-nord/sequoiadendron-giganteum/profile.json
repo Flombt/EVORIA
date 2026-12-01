@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "assetId": "TREE_GIANT_SEQUOIA_HERO_01",
+  "scientificName": "Sequoiadendron giganteum",
+  "nameFr": "Séquoia géant",
+  "taxonId": "sequoiadendron-giganteum",
+  "synonyms": [],
+  "category": "05-amerique-nord",
+  "origin": "historical",
+  "factorySpeciesKey": "sequoiadendron_giganteum",
+  "atlasId": "sequoiadendron-giganteum",
+  "historicalSource": "EVORIA_Tree_Library/13_sequoia_geant/README.md",
+  "registryStatus": "Modeling",
+  "registryVariantIds": [
+    "TREE_GIANT_SEQUOIA_MATURE_01",
+    "TREE_GIANT_SEQUOIA_YOUNG_01",
+    "TREE_GIANT_SEQUOIA_FIRE_SCAR_01",
+    "TREE_GIANT_SEQUOIA_DEAD_SNAG_01"
+  ],
+  "sourceEvidence": [
+    {
+      "kind": "botanical",
+      "url": "https://www.nps.gov/seki/learn/nature/bigtrees.htm"
+    }
+  ],
+  "artTarget": {
+    "heightM": 65.0,
+    "trunkDiameterM": 5.0,
+    "crownDiameterM": 23.0,
+    "status": "art-direction"
+  },
+  "availableAssets": {
+    "blend": [],
+    "fbx": [
+      "Assets/_Project/Environment/Trees/Cupressaceae/Sequoiadendron/giganteum/TREE_GIANT_SEQUOIA_HERO_01.fbx"
+    ],
+    "prefab": []
+  },
+  "placement": {
+    "approved": false,
+    "profile": null,
+    "stationIntent": "Profil Sierra Nevada ou station dûment justifiée. Prévoir emprise racinaire étendue et obstacle de branches tombées selon le lieu."
+  },
+  "requiredChecks": [
+    "T16",
+    "T18",
+    "T21",
+    "T24",
+    "T35",
+    "T41"
+  ]
+}

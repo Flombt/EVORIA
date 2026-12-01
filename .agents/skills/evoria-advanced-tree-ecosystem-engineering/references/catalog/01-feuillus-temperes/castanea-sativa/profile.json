@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "assetId": "TREE_CHESTNUT_HERO_01",
+  "scientificName": "Castanea sativa",
+  "nameFr": "Châtaignier commun",
+  "taxonId": "castanea-sativa",
+  "synonyms": [],
+  "category": "01-feuillus-temperes",
+  "origin": "historical",
+  "factorySpeciesKey": "castanea_sativa",
+  "atlasId": "castanea-sativa",
+  "historicalSource": "EVORIA_Tree_Library/08_chataignier/README.md",
+  "registryStatus": "Unity Integration",
+  "registryVariantIds": [
+    "TREE_CHESTNUT_FOREST_01",
+    "TREE_CHESTNUT_ANCIENT_01",
+    "TREE_CHESTNUT_COPPICE_01",
+    "TREE_CHESTNUT_YOUNG_01"
+  ],
+  "sourceEvidence": [
+    {
+      "kind": "botanical",
+      "url": "https://www.infoflora.ch/fr/flore/castanea-sativa.html"
+    }
+  ],
+  "artTarget": {
+    "heightM": 25.0,
+    "trunkDiameterM": 1.25,
+    "crownDiameterM": 17.0,
+    "status": "art-direction"
+  },
+  "availableAssets": {
+    "blend": [
+      "ArtSource/Trees/Fagaceae/Castanea/sativa/TREE_CHESTNUT_HERO_01.blend"
+    ],
+    "fbx": [
+      "Assets/_Project/Environment/Trees/Fagaceae/Castanea/sativa/Models/TREE_CHESTNUT_HERO_01.fbx"
+    ],
+    "prefab": []
+  },
+  "placement": {
+    "approved": false,
+    "profile": null,
+    "stationIntent": "Comparer arbre libre et variante de forêt sur terrain drainé. Garde les bogues et organes en modules détachables."
+  },
+  "requiredChecks": [
+    "T18",
+    "T21",
+    "T23",
+    "T25",
+    "T35",
+    "T39"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "assetId": "TREE_WILD_CHERRY_HERO_01",
+  "scientificName": "Prunus avium",
+  "nameFr": "Cerisier sauvage / merisier",
+  "taxonId": "prunus-avium",
+  "synonyms": [],
+  "category": "01-feuillus-temperes",
+  "origin": "historical",
+  "factorySpeciesKey": "prunus_avium",
+  "atlasId": "prunus-avium",
+  "historicalSource": "EVORIA_Tree_Library/18_cerisier_sauvage/README.md",
+  "registryStatus": "Unity Integration",
+  "registryVariantIds": [
+    "TREE_WILD_CHERRY_FLOWER_01",
+    "TREE_WILD_CHERRY_FRUIT_01",
+    "TREE_WILD_CHERRY_YOUNG_01",
+    "TREE_WILD_CHERRY_OLD_01"
+  ],
+  "sourceEvidence": [
+    {
+      "kind": "botanical",
+      "url": "https://www.infoflora.ch/fr/flore/prunus-avium.html"
+    }
+  ],
+  "artTarget": {
+    "heightM": 20.0,
+    "trunkDiameterM": 0.65,
+    "crownDiameterM": 12.0,
+    "status": "art-direction"
+  },
+  "availableAssets": {
+    "blend": [
+      "ArtSource/Trees/Rosaceae/Prunus/avium/TREE_WILD_CHERRY_HERO_01.blend"
+    ],
+    "fbx": [
+      "Assets/_Project/Environment/Trees/Rosaceae/Prunus/avium/TREE_WILD_CHERRY_HERO_01.fbx"
+    ],
+    "prefab": []
+  },
+  "placement": {
+    "approved": false,
+    "profile": null,
+    "stationIntent": "Lisière drainée, variantes floraison et fruit selon calendrier. Drupes et pétales au sol en modules."
+  },
+  "requiredChecks": [
+    "T17",
+    "T21",
+    "T23",
+    "T25",
+    "T28",
+    "T35"
+  ]
+}

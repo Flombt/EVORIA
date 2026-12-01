@@ -1,5 +1,7 @@
 # Pipeline graphique de The First Valley
 
+Le [standard de production des assets naturels](art/ASSET_PRODUCTION_STANDARD.md) définit les entrées indépendantes des assets. Ce document porte la configuration et les preuves de rendu de la scène.
+
 ## Référence de départ
 
 Le projet utilise Unity `6000.6.2f1`, HDRP `17.6.0` et C#. Input System `1.19.0` et Test Framework `1.8.0` sont des dépendances directes. Le lock résout également Shader Graph et Visual Effect Graph `17.6.0` via HDRP, ainsi que Burst `2.0.0` et Collections `6.6.0` via les dépendances de rendu. Pour un essai après mise à jour, relire les versions du projet et les notes correspondantes. [Version Unity](../ProjectSettings/ProjectVersion.txt), [manifest](../Packages/manifest.json), [lock](../Packages/packages-lock.json)

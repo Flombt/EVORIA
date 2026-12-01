@@ -1,0 +1,431 @@
+{
+  "01_Studio_Dry": {
+    "camera": "Diffuse three quarter",
+    "position_m": [
+      0.11500000208616257,
+      -0.25,
+      0.1850000023841858
+    ],
+    "rotation_rad": [
+      1.0147846937179565,
+      4.602871683800913e-08,
+      0.4311387836933136
+    ],
+    "ortho_width_m": 0.13600000739097595,
+    "resolution": [
+      1500,
+      1000
+    ],
+    "exposure_ev": 0,
+    "transform": "Standard",
+    "notes": {}
+  },
+  "02_Profile_Top": {
+    "camera": "XY with ruler",
+    "position_m": [
+      0.0,
+      -0.009999999776482582,
+      0.41999998688697815
+    ],
+    "rotation_rad": [
+      0.0,
+      -0.0,
+      0.0
+    ],
+    "ortho_width_m": 0.11999999731779099,
+    "resolution": [
+      1500,
+      1000
+    ],
+    "exposure_ev": 0,
+    "transform": "Standard",
+    "notes": {
+      "ruler_on": true
+    }
+  },
+  "03_Profile_Front": {
+    "camera": "XZ profile",
+    "position_m": [
+      0.0,
+      -0.4000000059604645,
+      0.02199999988079071
+    ],
+    "rotation_rad": [
+      1.5657964944839478,
+      -0.0,
+      0.0
+    ],
+    "ortho_width_m": 0.11100000143051147,
+    "resolution": [
+      1500,
+      1000
+    ],
+    "exposure_ev": 0,
+    "transform": "Standard",
+    "notes": {}
+  },
+  "04_Profile_Side": {
+    "camera": "YZ profile",
+    "position_m": [
+      0.41999998688697815,
+      0.0,
+      0.02199999988079071
+    ],
+    "rotation_rad": [
+      1.5636534690856934,
+      -0.0,
+      1.570796251296997
+    ],
+    "ortho_width_m": 0.10100000351667404,
+    "resolution": [
+      1500,
+      1000
+    ],
+    "exposure_ev": 0,
+    "transform": "Standard",
+    "notes": {}
+  },
+  "05_Support": {
+    "camera": "Underside inspection",
+    "position_m": [
+      0.03999999910593033,
+      -0.10999999940395355,
+      -0.27000001072883606
+    ],
+    "rotation_rad": [
+      2.750666856765747,
+      6.184355783034334e-08,
+      0.3487710654735565
+    ],
+    "ortho_width_m": 0.11699999868869781,
+    "resolution": [
+      1500,
+      1000
+    ],
+    "exposure_ev": 0,
+    "transform": "Standard",
+    "notes": {}
+  },
+  "06_Macro_Ruler": {
+    "camera": "Metric vein closeup",
+    "position_m": [
+      0.0860000029206276,
+      -0.27000001072883606,
+      0.2540000081062317
+    ],
+    "rotation_rad": [
+      0.8498237729072571,
+      -6.844425115559716e-08,
+      0.3149169981479645
+    ],
+    "ortho_width_m": 0.11699999868869781,
+    "resolution": [
+      1500,
+      1000
+    ],
+    "exposure_ev": 0,
+    "transform": "Standard",
+    "notes": {
+      "ruler_on": true,
+      "yaw": 17
+    }
+  },
+  "07_Clay": {
+    "camera": "Diffuse three quarter",
+    "position_m": [
+      0.11500000208616257,
+      -0.25,
+      0.1850000023841858
+    ],
+    "rotation_rad": [
+      1.0147846937179565,
+      4.602871683800913e-08,
+      0.4311387836933136
+    ],
+    "ortho_width_m": 0.13600000739097595,
+    "resolution": [
+      1500,
+      1000
+    ],
+    "exposure_ev": 0,
+    "transform": "Standard",
+    "notes": {
+      "mode": "clay"
+    }
+  },
+  "08_Wireframe": {
+    "camera": "Diffuse three quarter",
+    "position_m": [
+      0.11500000208616257,
+      -0.25,
+      0.1850000023841858
+    ],
+    "rotation_rad": [
+      1.0147846937179565,
+      4.602871683800913e-08,
+      0.4311387836933136
+    ],
+    "ortho_width_m": 0.13600000739097595,
+    "resolution": [
+      1500,
+      1000
+    ],
+    "exposure_ev": 0,
+    "transform": "Standard",
+    "notes": {
+      "mode": "wire"
+    }
+  },
+  "09_Variants": {
+    "camera": "Equal magnification",
+    "position_m": [
+      0.019999999552965164,
+      -0.5199999809265137,
+      0.3799999952316284
+    ],
+    "rotation_rad": [
+      0.9578414559364319,
+      -3.131256365307422e-09,
+      0.03844258934259415
+    ],
+    "ortho_width_m": 0.3230000138282776,
+    "resolution": [
+      1500,
+      1000
+    ],
+    "exposure_ev": 0,
+    "transform": "Standard",
+    "notes": {}
+  },
+  "10_Studio_Wet": {
+    "camera": "Diffuse three quarter",
+    "position_m": [
+      0.11500000208616257,
+      -0.25,
+      0.1850000023841858
+    ],
+    "rotation_rad": [
+      1.0147846937179565,
+      4.602871683800913e-08,
+      0.4311387836933136
+    ],
+    "ortho_width_m": 0.13600000739097595,
+    "resolution": [
+      1500,
+      1000
+    ],
+    "exposure_ev": 0,
+    "transform": "Standard",
+    "notes": {
+      "mode": "wet"
+    }
+  },
+  "11_Raking_Dry": {
+    "camera": "Diffuse three quarter",
+    "position_m": [
+      0.11500000208616257,
+      -0.25,
+      0.1850000023841858
+    ],
+    "rotation_rad": [
+      1.0147846937179565,
+      4.602871683800913e-08,
+      0.4311387836933136
+    ],
+    "ortho_width_m": 0.13600000739097595,
+    "resolution": [
+      1500,
+      1000
+    ],
+    "exposure_ev": 0,
+    "transform": "Standard",
+    "notes": {
+      "grazing": true
+    }
+  },
+  "12_Raking_Wet": {
+    "camera": "Diffuse three quarter",
+    "position_m": [
+      0.11500000208616257,
+      -0.25,
+      0.1850000023841858
+    ],
+    "rotation_rad": [
+      1.0147846937179565,
+      4.602871683800913e-08,
+      0.4311387836933136
+    ],
+    "ortho_width_m": 0.13600000739097595,
+    "resolution": [
+      1500,
+      1000
+    ],
+    "exposure_ev": 0,
+    "transform": "Standard",
+    "notes": {
+      "grazing": true,
+      "mode": "wet"
+    }
+  },
+  "Orbit_045": {
+    "camera": "Diffuse three quarter",
+    "position_m": [
+      0.11500000208616257,
+      -0.25,
+      0.1850000023841858
+    ],
+    "rotation_rad": [
+      1.0147846937179565,
+      4.602871683800913e-08,
+      0.4311387836933136
+    ],
+    "ortho_width_m": 0.13600000739097595,
+    "resolution": [
+      869,
+      580
+    ],
+    "exposure_ev": 0,
+    "transform": "Standard",
+    "notes": {
+      "yaw": 45
+    }
+  },
+  "Orbit_090": {
+    "camera": "Diffuse three quarter",
+    "position_m": [
+      0.11500000208616257,
+      -0.25,
+      0.1850000023841858
+    ],
+    "rotation_rad": [
+      1.0147846937179565,
+      4.602871683800913e-08,
+      0.4311387836933136
+    ],
+    "ortho_width_m": 0.13600000739097595,
+    "resolution": [
+      869,
+      580
+    ],
+    "exposure_ev": 0,
+    "transform": "Standard",
+    "notes": {
+      "yaw": 90
+    }
+  },
+  "Orbit_135": {
+    "camera": "Diffuse three quarter",
+    "position_m": [
+      0.11500000208616257,
+      -0.25,
+      0.1850000023841858
+    ],
+    "rotation_rad": [
+      1.0147846937179565,
+      4.602871683800913e-08,
+      0.4311387836933136
+    ],
+    "ortho_width_m": 0.13600000739097595,
+    "resolution": [
+      869,
+      580
+    ],
+    "exposure_ev": 0,
+    "transform": "Standard",
+    "notes": {
+      "yaw": 135
+    }
+  },
+  "Orbit_180": {
+    "camera": "Diffuse three quarter",
+    "position_m": [
+      0.11500000208616257,
+      -0.25,
+      0.1850000023841858
+    ],
+    "rotation_rad": [
+      1.0147846937179565,
+      4.602871683800913e-08,
+      0.4311387836933136
+    ],
+    "ortho_width_m": 0.13600000739097595,
+    "resolution": [
+      869,
+      580
+    ],
+    "exposure_ev": 0,
+    "transform": "Standard",
+    "notes": {
+      "yaw": 180
+    }
+  },
+  "Orbit_225": {
+    "camera": "Diffuse three quarter",
+    "position_m": [
+      0.11500000208616257,
+      -0.25,
+      0.1850000023841858
+    ],
+    "rotation_rad": [
+      1.0147846937179565,
+      4.602871683800913e-08,
+      0.4311387836933136
+    ],
+    "ortho_width_m": 0.13600000739097595,
+    "resolution": [
+      869,
+      580
+    ],
+    "exposure_ev": 0,
+    "transform": "Standard",
+    "notes": {
+      "yaw": 225
+    }
+  },
+  "Orbit_270": {
+    "camera": "Diffuse three quarter",
+    "position_m": [
+      0.11500000208616257,
+      -0.25,
+      0.1850000023841858
+    ],
+    "rotation_rad": [
+      1.0147846937179565,
+      4.602871683800913e-08,
+      0.4311387836933136
+    ],
+    "ortho_width_m": 0.13600000739097595,
+    "resolution": [
+      869,
+      580
+    ],
+    "exposure_ev": 0,
+    "transform": "Standard",
+    "notes": {
+      "yaw": 270
+    }
+  },
+  "Orbit_315": {
+    "camera": "Diffuse three quarter",
+    "position_m": [
+      0.11500000208616257,
+      -0.25,
+      0.1850000023841858
+    ],
+    "rotation_rad": [
+      1.0147846937179565,
+      4.602871683800913e-08,
+      0.4311387836933136
+    ],
+    "ortho_width_m": 0.13600000739097595,
+    "resolution": [
+      869,
+      580
+    ],
+    "exposure_ev": 0,
+    "transform": "Standard",
+    "notes": {
+      "yaw": 315
+    }
+  }
+}

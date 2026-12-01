@@ -1,0 +1,61 @@
+{
+  "assetId": "WAT-047",
+  "prefab": "Assets/_Project/Environment/Waterways/Waterfalls/WAT-047/WAT-047.prefab",
+  "nodes": [
+    "Closed falling sheet",
+    "Basin / impact anchor",
+    "IN",
+    "Local ballistic droplets",
+    "WAT-047",
+    "Receiving surface and outlet",
+    "Impact foam and ribbons",
+    "Lip / detachment",
+    "Approach",
+    "Local fine mist",
+    "OUT"
+  ],
+  "directAssetReferences": [
+    "Rest-2.asset",
+    "ClosedSheet.mat",
+    "Rest-5.asset",
+    "Droplets.mat",
+    "Wat047Cascade.cs",
+    "WAT-047-Profile.asset",
+    "Rest-3.asset",
+    "Pool.mat",
+    "Rest-4.asset",
+    "ImpactFoam.mat",
+    "Rest-1.asset",
+    "Rest-6.asset",
+    "FineMist.mat"
+  ],
+  "positiveModel": [
+    "Approche",
+    "Lame 3D fermée",
+    "Bassin avec sortie",
+    "Écume",
+    "Gouttes",
+    "Brume",
+    "IN",
+    "OUT",
+    "Lèvre",
+    "Impact"
+  ],
+  "staging": {
+    "scene": "Validation/WAT-047-Laboratory.unity",
+    "sourceFixture": "Validation/WAT-047-fixture.fbx",
+    "contains": [
+      "Terrain",
+      "Cameras",
+      "Sol",
+      "Sources lumineuses",
+      "Sonde",
+      "Témoins de raccord et de réflexion"
+    ]
+  },
+  "fileHashes": {
+    "blendSha256": "452d7c924de4946afe5c18917bc347d3c0ba9d4b7c585a3f5245ed1dcaececbc",
+    "prefabSha256": "06b30c4ef371df83d2ff1661cbb97dc73d69222314a222d10e66a782c751482b"
+  },
+  "verification": "List from final prefab YAML and its generated .meta files. Every non-Unity GUID resolves within the WAT-047 game asset level."
+}

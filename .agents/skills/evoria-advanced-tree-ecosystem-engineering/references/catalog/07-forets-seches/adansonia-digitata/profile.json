@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 2,
+  "assetId": "TREE_BAOBAB_HERO_01",
+  "scientificName": "Adansonia digitata",
+  "nameFr": "Baobab africain",
+  "taxonId": "adansonia-digitata",
+  "synonyms": [],
+  "category": "07-forets-seches",
+  "origin": "historical",
+  "factorySpeciesKey": "adansonia_digitata",
+  "atlasId": "adansonia-digitata",
+  "historicalSource": "EVORIA_Tree_Library/17_baobab_africain/README.md",
+  "registryStatus": null,
+  "registryVariantIds": [],
+  "sourceEvidence": [
+    {
+      "kind": "botanical",
+      "url": "https://powo.science.kew.org/taxon/558628-1"
+    }
+  ],
+  "artTarget": {
+    "heightM": 18.0,
+    "trunkDiameterM": 5.0,
+    "crownDiameterM": 19.0,
+    "status": "art-direction"
+  },
+  "availableAssets": {
+    "blend": [],
+    "fbx": [
+      "Assets/_Project/Environment/Trees/Malvaceae/Adansonia/digitata/Models/TREE_BAOBAB_HERO_01.fbx"
+    ],
+    "prefab": []
+  },
+  "placement": {
+    "approved": false,
+    "profile": null,
+    "stationIntent": "Port sec saisonnier. Mesurer emprise du collet, points d’attache de fruits et redistribution en saison humide."
+  },
+  "requiredChecks": [
+    "T16",
+    "T17",
+    "T21",
+    "T23",
+    "T25",
+    "T35"
+  ]
+}

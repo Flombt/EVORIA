@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "assetId": null,
+  "revision": null,
+  "versions": {
+    "blender": null,
+    "unity": null,
+    "hdrp": null
+  },
+  "results": [
+    {
+      "testId": null,
+      "precondition": null,
+      "method": null,
+      "expected": null,
+      "observed": null,
+      "proofPaths": [],
+      "measures": [],
+      "status": "NOT RUN",
+      "blocker": null
+    }
+  ],
+  "decision": null
+}

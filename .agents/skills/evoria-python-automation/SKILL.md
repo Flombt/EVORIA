@@ -6,6 +6,8 @@ description: >-
 
 # Automatisation Python du pipeline
 
+Pour un bake, un contrôle de cartes ou un export d’assets naturels, reprendre les contraintes de données et d’inventaire du [standard commun de production des assets naturels](../../../docs/art/ASSET_PRODUCTION_STANDARD.md).
+
 1. Définis le dossier d’entrée, la sortie et les données à préserver. Commence par un rapport avec `pathlib`, `argparse` et `logging`. Le code de sortie distingue un audit qui a trouvé des anomalies d’un script incapable de lire ses entrées. Les rapports JSON et CSV déclarent unités, encodage et ordre stable.
 2. Pour un inventaire graphique, produis par fichier le chemin relatif, l’extension, les dimensions si lisibles et le statut de conformité. Hache le contenu pour signaler des doublons exacts, puis laisse la décision de regroupement à l’utilisateur ou à l’outil Unity qui connaît les références. Détecte les pointeurs Git LFS avant d’essayer de lire leur image ou modèle.
 3. Pour une conversion, rends la destination explicite et valide la sortie en staging avant de remplacer un fichier autorisé. Utilise `subprocess.run` avec une liste d’arguments et traite le code retour. Exécute `bpy` dans la version Blender visée et garde l’environnement Python de travail indépendant du Player. Les opérations sur assets Unity sérialisés passent par les outils de l’éditeur.

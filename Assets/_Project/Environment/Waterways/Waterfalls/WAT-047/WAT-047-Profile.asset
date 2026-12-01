@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 395d520b9161d1545b3f76316e1c8b5d, type: 3}
+  m_Name: WAT-047-Profile
+  m_EditorClassIdentifier: Assembly-CSharp::Evoria.Waterways.Wat047Profile
+  hydraulic:
+    gravityMps2: 9.81
+    pulsePeriodS: 1.5
+    firstReleaseS: 0.55
+    foamDelayS: 0.045
+    lipZM: 0.4
+    basinStartM: 0.61
+    outletZM: 1.8
+    crestBedM: -0.0645
+    ports:
+    - id: IN
+      direction: In
+      connectionClass: WAT047_LAB_SECTION
+      bedM: -0.085
+      zM: 0
+      outward:
+      - 0
+      - 0
+      - -1
+    - id: OUT
+      direction: Out
+      connectionClass: WAT047_LAB_SECTION
+      bedM: -0.7
+      zM: 1.8
+      outward:
+      - 0
+      - 0
+      - 1
+    states:
+    - id: nominal
+      dischargeM3S: 0.06
+      approachStageM: 0.115
+      outletStageM: -0.5
+      lipStageM: 0
+      portWidthM: 0.6
+      lipWidthM: 0.6
+      lipSpeedMps: 1.55
+      basinWidthFactor: 1
+    - id: etiage
+      dischargeM3S: 0.018
+      approachStageM: 0.06
+      outletStageM: -0.525
+      lipStageM: -0.03
+      portWidthM: 0.46
+      lipWidthM: 0.43
+      lipSpeedMps: 1.22
+      basinWidthFactor: 0.76666665
+    basinSections:
+    - zM: 0.61
+      widthM: 0.52
+    - zM: 0.77
+      widthM: 0.77
+    - zM: 1.02
+      widthM: 0.95
+    - zM: 1.37
+      widthM: 0.89
+    - zM: 1.61
+      widthM: 0.71
+    - zM: 1.8
+      widthM: 0.6
+  nominalThickness: {fileID: 2800000, guid: 2b0af7238ee92934ebc3210bd70a441b, type: 3}
+  lowThickness: {fileID: 2800000, guid: 073bf85c60f68fa4792566e24da880c6, type: 3}

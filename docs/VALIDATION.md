@@ -147,6 +147,12 @@ Pour reproduire, générer les fichiers suivant le [registre des assets](ASSET_R
 
 L’éditeur Unity `6000.6.2f1` était absent de ce Mac. L’import de la bibliothèque dans HDRP, l’intégration à une scène de jeu et les mesures sur Windows et macOS restent à effectuer. Voir la [fiche du chantier](journal-de-bord/2026-11-28-nature-first-valley-codex.md) pour le détail.
 
+## Compétence hydrologie et cours d’eau
+
+La [mise à niveau V2](validation/WATERWAYS_PHYSICS_FIRST.md) audite WAT-047 et WAT-057 et transfère les preuves de production dans la vue 3D Blender. Les rendus et tests du rapport initial relèvent de la V1.
+
+Le [rapport WAT](validation/WATERWAYS_SKILL.md) consigne les vérifications du catalogue, les exemples de ports et de profils, la découverte dans Codex et les tests isolés Blender 5.2.1 / Unity 6000.2.13f1 / HDRP 17.2.0. Les scénarios graphiques et de performance restent à qualifier sur les futures productions.
+
 ## Compétence avancée des fluides
 
 Contrôles du 28 novembre 2026 sur Windows avec Unity `6000.6.2f1`. HDRP, Shader Graph et Visual Effect Graph sont résolus en `17.6.0` dans le lock du projet. Le [guide d’intégration](../.agents/skills/evoria-advanced-fluid-engineering/references/hdrp-integration.md) indique les fonctions et limites du package.
@@ -396,3 +402,34 @@ blender --background --factory-startup --disable-autoexec \
   ArtSource/Wildlife/Grizzly/grizzly.blend --python-exit-code 1 \
   --python-expr 'import bpy; print([(a.name, len(a.bones)) for a in bpy.data.armatures])'
 ```
+
+## Compétence d’éclairage avancé
+
+Vérifications du 1er décembre 2026. La compétence, ses 36 profils, ses 64 procédures et ses outils ont été contrôlés hors moteur. Codex découvre le skill depuis le dépôt principal. Les essais Unity de la matrice sont à exécuter. Le relevé du checkout principal indique Unity `6000.2.13f1`, HDRP demandé `17.6.0` et HDRP `17.2.0` au lock et au cache. [Rapport, sources et limites](validation/ADVANCED_LIGHTING_SKILL.md)
+
+## Compétence géologie et sols forestiers
+
+Le [rapport de création et de validation documentaire](validation/GEOLOGY_GROUND_SKILL.md) détaille les 152 paires GEO, les 44 scénarios, les tests de catalogue et la découverte du skill par Codex.
+
+GEO-077 a été vérifié dans Blender et en Player Windows Direct3D 12 avec Unity 6000.2.13f1 et HDRP 17.2.0. Le rapport relie les cotes, le prefab, les quatre essais isolés et les mesures QHD. [Rapport GEO-077](art/geology/GEO-077/RAPPORT.md)
+
+GEO-081 a été vérifié dans Blender et dans un Player HDRP 17.2 sur le banc d’essai, avec un tour du filon, des coupes et trois LOD. Le benchmark QHD couvre les lots de 0, 10 et 100 galets veinés. [Rapport GEO-081](art/geology/GEO-081/RAPPORT.md)
+
+## Séparation des assets naturels et de l’éclairage
+
+Le [rapport d’audit graphique](validation/ASSET_LIGHTING_SEPARATION_AUDIT.md) présente l’adoption du standard commun, les contrôles d’export, les corrections d’import à préparer et le rejeu HDRP du hêtre.
+
+
+## Compétence arbres V2
+
+Vérifications du 1er décembre 2026. Le skill historique a reçu des parcours de réemploi et un catalogue de 21 fiches, trois candidats alpins compris. Les 17 README historiques concordent avec leur archive. Les outils de sélection et les manifests ont été éprouvés hors moteur, et le chêne a été audité en lecture seule. La divergence de résolution HDRP et les essais de Player à rejouer sont consignés dans le [rapport V2](validation/ADVANCED_TREE_SKILL_V2.md).
+
+## WAT-047 — Cascade basse sur seuil
+
+Le banc isolé qualifie deux régimes sous Blender 5.2.1 et Unity 6000.2.13f1 HDRP 17.2.0. Le rapport donne les cotes, chronologies, prises et statuts par scénario. [Rapport et preuves WAT-047](art/waterways/WAT-047/RAPPORT.md)
+
+## Publication des skills et sources naturelles
+
+Le 2 décembre 2026 sur Windows, Unity `6000.6.2f1` et HDRP `17.6.0` ont importé le projet et compilé les scripts en mode batch (code de sortie 0). Pour reproduire cette vérification depuis la racine du projet, récupérer les objets Git LFS d’`Assets/`, puis lancer `Unity.exe -batchmode -nographics -quit -projectPath . -logFile Logs/publication-unity.log`.
+
+Les 97 fichiers JSON et les 19 scripts Python ajoutés ou modifiés passent l’analyse syntaxique. Les 19 fichiers Blender ajoutés ou modifiés ont des pointeurs Git LFS valides et des objets conformes à leurs empreintes SHA-256. Les paires asset–`.meta` et les GUID des nouveaux éléments Unity ont été vérifiés.

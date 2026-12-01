@@ -68,3 +68,6 @@ docs/images/*.png binary -filter
 
 # Keep the README banner available without Git LFS.
 docs/media/EVORIA_GitHub_Banner_4x1.jpg binary -filter
+
+# Preserve PDF source bytes and treat PDF documents as binary.
+*.pdf binary

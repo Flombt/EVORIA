@@ -1,0 +1,187 @@
+{
+  "blender": "5.2.1 LTS",
+  "preset": "1 metre; -Z forward and Y up; tangents; selected meshes",
+  "source": "SM_GEO081_QuartzVeinedPebbles.fbx",
+  "meshes": [
+    {
+      "name": "GEO081_Oblique_LOD0",
+      "triangles": 1368,
+      "blender_xyz_mm": [
+        81.0,
+        50.0,
+        36.0
+      ],
+      "pivot_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "material_slots": 1,
+      "reimport_xyz_mm": [
+        81.0,
+        50.0,
+        36.0
+      ]
+    },
+    {
+      "name": "GEO081_Oblique_LOD1",
+      "triangles": 400,
+      "blender_xyz_mm": [
+        81.0,
+        50.0,
+        36.0
+      ],
+      "pivot_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "material_slots": 1,
+      "reimport_xyz_mm": [
+        81.0,
+        50.0,
+        36.0
+      ]
+    },
+    {
+      "name": "GEO081_Oblique_LOD2",
+      "triangles": 168,
+      "blender_xyz_mm": [
+        81.0,
+        50.0,
+        36.0
+      ],
+      "pivot_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "material_slots": 1,
+      "reimport_xyz_mm": [
+        81.0,
+        50.0,
+        36.0
+      ]
+    },
+    {
+      "name": "GEO081_ShortBranch_LOD0",
+      "triangles": 1368,
+      "blender_xyz_mm": [
+        77.0,
+        52.0,
+        33.0
+      ],
+      "pivot_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "material_slots": 1,
+      "reimport_xyz_mm": [
+        77.0,
+        52.0,
+        33.0
+      ]
+    },
+    {
+      "name": "GEO081_ShortBranch_LOD1",
+      "triangles": 400,
+      "blender_xyz_mm": [
+        77.0,
+        52.0,
+        33.0
+      ],
+      "pivot_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "material_slots": 1,
+      "reimport_xyz_mm": [
+        77.0,
+        52.0,
+        33.0
+      ]
+    },
+    {
+      "name": "GEO081_ShortBranch_LOD2",
+      "triangles": 168,
+      "blender_xyz_mm": [
+        77.0,
+        52.0,
+        33.0
+      ],
+      "pivot_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "material_slots": 1,
+      "reimport_xyz_mm": [
+        77.0,
+        52.0,
+        33.0
+      ]
+    },
+    {
+      "name": "GEO081_VariableWidth_LOD0",
+      "triangles": 1368,
+      "blender_xyz_mm": [
+        85.0,
+        47.0,
+        34.0
+      ],
+      "pivot_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "material_slots": 1,
+      "reimport_xyz_mm": [
+        85.0,
+        47.0,
+        34.0
+      ]
+    },
+    {
+      "name": "GEO081_VariableWidth_LOD1",
+      "triangles": 400,
+      "blender_xyz_mm": [
+        85.0,
+        47.0,
+        34.0
+      ],
+      "pivot_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "material_slots": 1,
+      "reimport_xyz_mm": [
+        85.0,
+        47.0,
+        34.0
+      ]
+    },
+    {
+      "name": "GEO081_VariableWidth_LOD2",
+      "triangles": 168,
+      "blender_xyz_mm": [
+        85.0,
+        47.0,
+        34.0
+      ],
+      "pivot_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "material_slots": 1,
+      "reimport_xyz_mm": [
+        85.0,
+        47.0,
+        34.0
+      ]
+    }
+  ]
+}

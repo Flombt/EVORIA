@@ -1,0 +1,12 @@
+# Sources historiques et catalogue de référence
+
+La bibliothèque d’origine comporte 17 README botaniques associés aux ID 02 à 18. Le dépôt les conserve dans [EVORIA_Tree_Library](../../../../EVORIA_Tree_Library/INDEX.md). Au relevé, les 17 fichiers étaient égaux octet par octet aux membres de `EVORIA_17_Arbres_README.zip`. Les empreintes SHA-256 sont conservées dans [historical-sources.json](migration/historical-sources.json). La [fiche du chêne](../../../../docs/art/trees/TREE_OAK_HERO_01.md) et les fichiers de production établissent son ID local `TREE_OAK_HERO_01`.
+
+Le catalogue joint au cahier des charges V2 identifie une liste de production historique et trois ajouts alpins proposés. Le [catalogue réconcilié](catalog-index.md) reprend les exigences par taxon et l’état réellement vérifiable. Les fichiers d’origine mémorisent les cibles de modélisation. Pour diagnostiquer une structure ou décider d’une correction, consulter les [preuves externes et la sélection locale](evidence/proof-selection.md). Pour vérifier un original, lancer `rtk proxy python scripts/tree_catalog.py verify --archive <archive.zip>`.
+
+## Sources de traits et de stations
+
+- Taxonomie et caractères en Suisse, fiches individuelles reliées depuis le catalogue. Utiliser auteurs, taxon retenu et distinction des sous-espèces. [Info Flora](https://www.infoflora.ch/fr/flore.html)
+- Communauté mélèzes–aroles, régénération, gradients et essais de limite forestière. [Info Flora TypoCH](https://www.infoflora.ch/fr/milieux/typoch/6.6.3-foret-de-melezes-et-d-aroles.html) · [WSL](https://www.wsl.ch/en/projects/mountain-forest-regeneration/) · [SLF](https://www.slf.ch/en/mountain-ecosystems/forest-lines/long-term-study-at-stillberg/)
+- Arolle, épicéa et pin à crochets. Confirmer l’individu, sa station et ses organes dans les sources de la fiche. [Arolle, WSL](https://www.wsl.ch/en/publications/swiss-stone-pine-portrait-of-a-mountain-forest-tree/) · [Épicéa](https://www.infoflora.ch/fr/flore/picea-abies.html) · [Pin à crochets](https://www.infoflora.ch/fr/flore/pinus-mugo-subsp-uncinata.html)
+- Identification des références hors Suisse et données d’aire. Les fiches relient le nom exact et les sources locales de revue. [Chêne-liège, Atlas forestier du JRC](https://forest.jrc.ec.europa.eu/media/atlas/Quercus_suber.pdf) · [Séquoia géant, NPS](https://www.nps.gov/seki/learn/nature/bigtrees.htm) · [Kew Plants of the World Online](https://powo.science.kew.org/)

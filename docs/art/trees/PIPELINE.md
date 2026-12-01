@@ -1,5 +1,9 @@
 # Pipeline du chêne de référence
 
+Pour les cartes, l’export et les preuves sous plusieurs éclairages, appliquer le [standard commun de production des assets naturels](../ASSET_PRODUCTION_STANDARD.md).
+
+Pour un nouvel arbre en .blend, configurer l’[aperçu Blender](../../../.agents/skills/evoria-advanced-lighting-engineering/references/blender-asset-preview.md) sur la source éditable.
+
 ## Sources et retouches
 
 Ouvrir `ArtSource/Trees/TREE_OAK_HERO_01.blend` dans Blender 5.2.1. Le fichier contient les textures empaquetées, les collections LOD0 à LOD3, les microhabitats, la sculpture, les modèles de feuilles et de pousses ainsi que les guides du tronc, des charpentières et des racines. Activer `Scaffolds`, `High definition wood` ou `Leaf and shoot studies` dans l’Outliner pour les inspecter. La sculpture conserve deux modificateurs éditables pour la subdivision et le déplacement photographique.
@@ -17,11 +21,10 @@ $blender = 'D:/Applications/Blender/blender.exe'
 $work = '.evoria-work/trees/reproduction'
 python Tools/Blender/Trees/fetch_scans.py "$work/scans"
 & $blender -b --factory-startup --python-exit-code 1 --python Tools/Blender/Trees/produce_oak.py -- `
-  --scans "$work/scans" --assets "$work/assets" --output "$work/TREE_OAK_HERO_01.blend" `
-  --renders "$work/renders" --views 04-three-quarter 07-roots 08-hollow 10-leaves 11-bark
+  --scans "$work/scans" --assets "$work/assets" --output "$work/TREE_OAK_HERO_01.blend"
 ```
 
-`--blockout` produit les cinq poses de contrôle avant texture. `--render-only` avec le `.blend` ouvert permet de reprendre les poses nommées. Ajouter `--neutral` pour l’éclairage diffus de référence. La pose `12-leaf-study` ouvre le rameau de contrôle isolé. Le script sélectionne OptiX s’il détecte une carte compatible, puis revient au CPU si nécessaire. `--export-only` relit les collections du `.blend` ouvert et préserve les retouches. Le script écrit les FBX et l’audit dans un nouvel emplacement pour protéger les sources éditées.
+`--blockout` produit les cinq poses de contrôle avant texture. Pour rejouer une preuve historique demandée séparément, `--render-only` avec le `.blend` ouvert reprend les poses nommées. Ajouter `--neutral` pour l’éclairage diffus de référence. La pose `12-leaf-study` ouvre le rameau de contrôle isolé. Le script sélectionne OptiX s’il détecte une carte compatible, puis revient au CPU si nécessaire. `--export-only` relit les collections du `.blend` ouvert et préserve les retouches. Le script écrit les FBX et l’audit dans un nouvel emplacement pour protéger les sources éditées.
 
 ```powershell
 & $blender -b ArtSource/Trees/TREE_OAK_HERO_01.blend --python-exit-code 1 `

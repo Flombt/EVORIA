@@ -1,0 +1,95 @@
+{
+  "version": "1.0",
+  "seed": 810059,
+  "provenance": {
+    "status": "artistic_target",
+    "map": "valley-granitic",
+    "host": "GEO-001",
+    "fill": "GEO-059",
+    "shape": "GEO-079",
+    "alternative": "GEO-037 si foliation gneissique attestée",
+    "field_specimen_dimensions_mm": null,
+    "field_vein_opening_mm": null,
+    "phase_relief_mm": null
+  },
+  "variants": [
+    {
+      "key": "Oblique",
+      "dimensions_mm": [
+        81,
+        50,
+        36
+      ],
+      "vein_base_mm": 4.2,
+      "vein_amplitude_mm": 1.04,
+      "slope_y": 0.38,
+      "slope_z": 0.49,
+      "branch": false
+    },
+    {
+      "key": "ShortBranch",
+      "dimensions_mm": [
+        77,
+        52,
+        33
+      ],
+      "vein_base_mm": 4.32,
+      "vein_amplitude_mm": 1.18,
+      "slope_y": 0.25,
+      "slope_z": -0.58,
+      "branch": true
+    },
+    {
+      "key": "VariableWidth",
+      "dimensions_mm": [
+        85,
+        47,
+        34
+      ],
+      "vein_base_mm": 4,
+      "vein_amplitude_mm": 1.64,
+      "slope_y": -0.36,
+      "slope_z": 0.63,
+      "branch": false
+    }
+  ],
+  "lod": [
+    {
+      "level": 0,
+      "segments": 36,
+      "rings": [
+        13,
+        7
+      ],
+      "screen_relative_height": 0.075
+    },
+    {
+      "level": 1,
+      "segments": 20,
+      "rings": [
+        7,
+        4
+      ],
+      "screen_relative_height": 0.028
+    },
+    {
+      "level": 2,
+      "segments": 12,
+      "rings": [
+        5,
+        3
+      ],
+      "screen_relative_height": 0.004
+    }
+  ],
+  "laboratory": {
+    "nominal_veined_fraction": 0.02,
+    "max_veined_in_sample": 3,
+    "levels_m": [
+      0.01,
+      0.03
+    ],
+    "bed_prefab": "GEO-077",
+    "allow_in_basin": "Apport en quartz de filon reconnu le long du trajet de transport"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "assetId": null,
+  "revision": null,
+  "mode": "AUDIT",
+  "selected": [
+    {
+      "id": null,
+      "structure": null,
+      "viewed": false,
+      "observation": null,
+      "confidence": null,
+      "decision": null,
+      "status": "NOT RUN"
+    }
+  ]
+}

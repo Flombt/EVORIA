@@ -1,0 +1,11 @@
+# Acquisition, scans et reconstruction de matériaux
+
+Établir le droit de photographier, traiter et redistribuer le sujet et toute source tierce. Préférer un sujet accessible et stable, lumière diffuse, surface peu spéculaire, échelle connue et plusieurs points de vue. Pour un objet, acquérir l’anneau bas, haut, le dessus et les faces cachées accessibles. Pour une surface de sol, cadrer plusieurs prises zénithales et obliques avec une marge de raccord. Demander exposition et balance des blancs cohérentes, une charte et une référence asymétrique. Confirmer l’image de chaque face dont dépend la silhouette.
+
+1. Classer originaux, calibrations, poses, photos de contexte et dérivés. Noter objectif, localisation si publiable, éclairage, système d’échelle et licence. Garder fichiers originaux séparés du Player. Photo authentique, orthophoto, texture mesurée et concept généré ont des types distincts. [Provenance](../sources.md)
+2. Reconstituer le volume, supprimer artefacts isolés et support, corriger échelle et orientation. Inspecter dessous, trous, surfaces réfléchissantes et proxies de netteté. Reconstruire la base pour un appui crédible lorsque nécessaire et déclarer la région synthétique.
+3. Retoper, aligner UV et baker le scan vers le mesh de jeu. Préserver les bords qui font la lecture et comparer la forme à la photo. Pour un patch, choisir un voisinage répétable et retirer le biais de lumière sans supprimer grains et variations intrinsèques. Séparer hauteur mesurée, approximations de roughness et scans de couleur.
+4. Comparer un cadrage neutre et un rasant. Vérifier absence de highlights incorporés et teintes comparables. Évaluer le comportement des cartes et LOD dans le moteur, avec la rugosité et l’état d’eau désolidarisés.
+5. Si un scan reste incomplet, préparer une sculpture ou un modèle procédural calé sur mesures et photos. Rapporter quelles parties sont observées et interprétées. Ne déclarer un scan que lorsque l’acquisition et sa reconstruction existent.
+
+Le [guide assets photoréalistes](../../../evoria-photorealistic-assets/SKILL.md) porte les critères généraux. Le pipeline d’[acquisition de références](../reference-factory.md) conserve les témoins et droits pour les futures productions.

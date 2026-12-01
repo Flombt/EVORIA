@@ -6,6 +6,8 @@ description: >-
 
 # Visual Effect Graph pour les paysages
 
+Pour les effets liés à une surface naturelle, utiliser les états publiés et les conditions de rendu du [standard commun de production des assets naturels](../../../docs/art/ASSET_PRODUCTION_STANDARD.md).
+
 1. Définis une cause observable, une zone et la distance où l’effet se lit. Choisis un système continu pour le pollen discret et un événement d’impact pour les gouttes ou éclaboussures. Vérifie la résolution du package Visual Effect Graph, le support GPU et les restrictions HDRP de l’effet.
 2. Décris les attributs à l’init, puis fais évoluer force, traînée, rotation et durée en espace monde ou local selon le comportement. Pilote l’opacité, la taille et la couleur par courbes et gradients. Utilise des flipbooks quand le détail animé est visible et une collision approximative compatible avec le cadrage.
 3. Fixe capacité, débit, durée de vie et marge pour les rafales. Positionne des bornes qui couvrent la trajectoire réelle, puis définis une distance et un fondu de sortie par qualité. Réduis les grandes couches transparentes qui se recouvrent. Vérifie le coût de simuler et le coût de dessiner séparément si l’effet domine le GPU.

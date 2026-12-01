@@ -6,6 +6,8 @@ description: >-
 
 # Configuration et compilation
 
+Pour un build de validation d’assets naturels, utiliser les critères d’import et de rendu du [standard commun de production des assets naturels](../../../docs/art/ASSET_PRODUCTION_STANDARD.md).
+
 1. Identifie la cible, la version d’éditeur et la configuration réellement sélectionnée. Compare `Packages/manifest.json` et `Packages/packages-lock.json` pour voir les dépendances directes et les résolutions transitives. Pour un changement de package, examine les notes de version et laisse Unity résoudre le lock avant de revoir le diff.
 2. Sélectionne les réglages de projet et profils de build via l’éditeur ou ses API. Respecte le profil et les plateformes du [guide de démarrage](../../../docs/SETUP.md). Un changement de scène de démarrage se vérifie dans le Player, avec ses références, son rendu et son API graphique effective.
 3. Donne aux scripts un point d’entrée reproductible, des chemins et arguments entre guillemets adaptés au shell, des sorties hors des sources et un code retour exploitable. Vérifie aussi le rapport Unity et l’existence de l’artefact attendu. Pour une CLI Unity, réutilise la procédure du dépôt et traite le verrou d’un projet déjà ouvert avant de relancer. [Procédure de validation](../../../docs/VALIDATION.md)

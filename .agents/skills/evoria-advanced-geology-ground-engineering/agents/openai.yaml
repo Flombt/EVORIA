@@ -1,0 +1,4 @@
+interface:
+  display_name: "EVORIA — Géologie et sols forestiers"
+  short_description: "Roches, sols et raccords de terrain pour Evoria"
+  default_prompt: "Utilise $evoria-advanced-geology-ground-engineering pour ouvrir GEO-073 et évaluer son ancrage en sous-bois."

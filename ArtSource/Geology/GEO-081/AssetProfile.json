@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "geo_id": "GEO-081",
+  "units": "m",
+  "parent_ids": [
+    "GEO-001",
+    "GEO-059"
+  ],
+  "dimensions_m": {
+    "x": 0.081,
+    "y": 0.05,
+    "z": 0.036,
+    "basis": "artistic_target",
+    "source": "Fiche GEO-081. Cible a/b/c orthogonale. Spécimen fluvial local à mesurer."
+  },
+  "structural_axes": [
+    {
+      "role": "a",
+      "direction": [
+        1,
+        0,
+        0
+      ],
+      "reference": "Blender, repère objet"
+    },
+    {
+      "role": "b",
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "reference": "Blender, repère objet"
+    },
+    {
+      "role": "c",
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "reference": "Blender, repère objet"
+    },
+    {
+      "role": "Normale de référence du filon oblique avant courbure",
+      "direction": [
+        0.8498719976698005,
+        -0.3229513591145242,
+        -0.41643727885820225
+      ],
+      "reference": "Blender, champ de nappe dans ProductionSettings.json"
+    }
+  ],
+  "clasts": {
+    "convention": "Wentworth. Galets [4,64) mm. Groupe d’usage [32,64) mm selon b.",
+    "a_mm": 81,
+    "b_mm": 50,
+    "c_mm": 36,
+    "roundness": "Ovoïde émoussé, estimation graphique d’après la fiche GEO-079.",
+    "distribution_source": "Témoin synthétique dans un banc à filons de quartz. Distribution naturelle et apport pétrographique à relever."
+  },
+  "material_keys": [
+    "MediumGrainedGranite",
+    "MilkyQuartzVein"
+  ],
+  "intrinsic_properties": [
+    {
+      "name": "vein_opening",
+      "measurement": {
+        "value": 0.0042,
+        "unit": "m, ouverture normale nominale",
+        "basis": "artistic_target",
+        "source": "Fiche GEO-081, intervalle 2 à 6 mm et champ de la variante Oblique."
+      }
+    },
+    {
+      "name": "differential_abrasion_lip",
+      "measurement": {
+        "value": null,
+        "unit": "m",
+        "basis": "to_verify",
+        "source": "Profil rasant ou relevé de hauteur quartz / granite du témoin physique."
+      }
+    }
+  ],
+  "anchors": [
+    {
+      "role": "support",
+      "position_m": [
+        0,
+        0,
+        0
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "burial_depth_m": null,
+  "rotation_limit_deg": {
+    "yaw": [
+      -180,
+      180
+    ],
+    "pitch": [],
+    "roll": []
+  },
+  "surface_tags": [
+    "gravel",
+    "siliceous"
+  ],
+  "generator": {
+    "tool": "Tools/Blender/Geology/build_geo081.py",
+    "version": "1.0",
+    "seed": 810059,
+    "edit_collections": [
+      "GEO_EDITS",
+      "GEO_VEIN_BEFORE_ABRASION",
+      "GEO_SECTIONS"
+    ]
+  },
+  "variants": [
+    {
+      "key": "Oblique",
+      "difference": "Nappe courbe oblique qui sort sur les deux flancs et se poursuit sous la pierre.",
+      "seed": 7341401
+    },
+    {
+      "key": "ShortBranch",
+      "difference": "Apophyse courte de la même nappe, ouverture décroissante vers la terminaison.",
+      "seed": 70938106
+    },
+    {
+      "key": "VariableWidth",
+      "difference": "Renflement et pincement du filon principal dans l’intervalle cible.",
+      "seed": 187600790
+    }
+  ],
+  "environment_states": [
+    "dry",
+    "wet",
+    "laboratory_immersed",
+    "laboratory_residual_wetness"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "version": "5.2.1 LTS",
+  "scenes": [
+    "01 - Plateau blanc",
+    "02 - Ravin naturel"
+  ],
+  "openingScene": "01 - Plateau blanc",
+  "openingCamera": "Studio_3Q",
+  "units": "METRIC",
+  "lengthScale": 1.0,
+  "fps": 30,
+  "visibleOwners": 1,
+  "shapeKeys": [
+    "Base SI",
+    "Pulsation A",
+    "Pulsation B"
+  ],
+  "ports": {
+    "PORT_Impact": [
+      0.0,
+      7.419290542602539,
+      0.0
+    ],
+    "PORT_In": [
+      0.0,
+      -12.0,
+      30.0
+    ],
+    "PORT_Lip": [
+      0.0,
+      0.0,
+      30.0
+    ],
+    "PORT_Out": [
+      0.0,
+      23.0,
+      0.0
+    ]
+  },
+  "meshes": {
+    "WaterSheet_L0": {
+      "vertices": 10830,
+      "polygons": 10676,
+      "dimensionsM": [
+        4.8526997566223145,
+        7.5046234130859375,
+        30.076385498046875
+      ],
+      "missingSections": 142
+    },
+    "WaterSheet_L1": {
+      "vertices": 3762,
+      "polygons": 3738,
+      "dimensionsM": [
+        4.864187240600586,
+        7.504639625549316,
+        30.07326316833496
+      ],
+      "missingSections": 45
+    },
+    "WaterSheet_L2": {
+      "vertices": 2058,
+      "polygons": 2056,
+      "dimensionsM": [
+        4.8623199462890625,
+        7.504175662994385,
+        30.075944900512695
+      ],
+      "missingSections": 0
+    }
+  },
+  "externalFiles": []
+}

@@ -6,6 +6,8 @@ description: >-
 
 # Assets photoréalistes pour HDRP
 
+Pour préparer et admettre un asset naturel, appliquer le [standard commun de production des assets naturels](../../../docs/art/ASSET_PRODUCTION_STANDARD.md) aux cartes, aux états de surface et à la livraison. Appliquer le [standard d’aperçu Blender](../evoria-advanced-lighting-engineering/references/blender-asset-preview.md) à toute source .blend livrée.
+
 1. Définis l’usage, les distances d’observation, la taille physique et le niveau de détail visible. Pour un asset tiers, vérifie la page exacte, la version, l’auteur, les obligations d’attribution et les droits sur les sources dans le dépôt. Poly Haven, ambientCG et Unity Asset Store sont des pistes dont les conditions sont à vérifier par ressource. Consigne les éléments de provenance au [registre des assets](../../../docs/ASSET_REGISTER.md).
 2. Pour un scan ou une sculpture, contrôle silhouette, points de contact et zones d’ombre avant retopologie. Nettoie le maillage, prépare des UV et bake le relief vers la géométrie de jeu. Sépare couleur intrinsèque et éclairage capturé, puis vérifie les coutures, les normales et les cartes PBR sous le même ciel HDRP que le reste de la scène.
 3. Compare la densité de texels à la distance minimale d’emploi. Choisis résolution et compression par plateforme, prévois mipmaps et LOD cohérents, puis mesure le coût mémoire des cartes importées. Relie la résolution à la lisibilité réelle. [Grille 1K–8K et contrôle d’admission](references/asset-acceptance.md)

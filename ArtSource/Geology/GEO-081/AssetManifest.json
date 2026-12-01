@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "geo_id": "GEO-081",
+  "status": "VisualReview",
+  "updated": "2026-12-01",
+  "versions": {
+    "blender": "5.2.1 LTS",
+    "unity": "6000.2.13f1",
+    "hdrp": "17.2.0",
+    "revision": "5bddc72 et modifications locales, validation isolée"
+  },
+  "paths": {
+    "blend": "ArtSource/Geology/GEO-081/GEO081_QuartzVeinedPebble.blend",
+    "exports": [
+      "Assets/_Project/Environment/Geology/RiverStones/GEO081/Models/SM_GEO081_QuartzVeinedPebbles.fbx"
+    ],
+    "materials": [
+      "Assets/_Project/Environment/Geology/RiverStones/GEO081/Materials/M_GEO081_GraniteQuartz_Dry.mat",
+      "Assets/_Project/Environment/Geology/RiverStones/GEO081/Materials/M_GEO081_GraniteQuartz_Wet.mat"
+    ],
+    "terrain_layers": [],
+    "prefabs": [
+      {
+        "path": "Assets/_Project/Environment/Geology/RiverStones/GEO081/Prefabs/P_GEO081_Oblique.prefab",
+        "guid": "4335da03d5ba9a6459bd55d05ea715fc"
+      },
+      {
+        "path": "Assets/_Project/Environment/Geology/RiverStones/GEO081/Prefabs/P_GEO081_ShortBranch.prefab",
+        "guid": "124ff119dffe3c24d9d43972d77f7712"
+      },
+      {
+        "path": "Assets/_Project/Environment/Geology/RiverStones/GEO081/Prefabs/P_GEO081_VariableWidth.prefab",
+        "guid": "1ba07170b557c5240ae71b1c5b3aabe8"
+      }
+    ]
+  },
+  "provenance": [
+    {
+      "type": "blender",
+      "title": "GEO-081 volume de filon, clastes et atlas originaux EVORIA",
+      "author": "EVORIA",
+      "source": "ArtSource/Geology/GEO-081/GEO081_QuartzVeinedPebble.blend",
+      "accessed_on": "2026-12-01",
+      "license": "Création originale pour EVORIA. Droits de redistribution à la décision du propriétaire.",
+      "reuse_status": "cleared_for_project",
+      "scale": "Référence a/b/c de 81 × 50 × 36 mm au FBX réimporté.",
+      "locality": "Banc siliceux de laboratoire",
+      "observed_trait": "Nappe de quartz continue entre les flancs et dans le volume. Grain granitique à échelle métrique.",
+      "generation": {
+        "workflow": "Tools/Blender/Geology/build_geo081.py v1.0",
+        "model": "Blender 5.2.1 LTS",
+        "seed": 810059,
+        "prompt_sha256": null
+      }
+    },
+    {
+      "type": "photo",
+      "title": "S339 16 Granite et Carbis Bay Pebble",
+      "author": "The Open University",
+      "source": "https://www.virtualmicroscope.org/content/s339-16-granite",
+      "accessed_on": "2026-12-01",
+      "license": null,
+      "reuse_status": "reference_only",
+      "scale": "S339 16 présente des vues légendées de 2 et 6 cm. Cotes fluviales locales à relever.",
+      "locality": "S339 16 Bolivie. Carbis Bay Cornwall.",
+      "observed_trait": "Association des phases du granite et analogue de rondeur. Consultation uniquement.",
+      "generation": {
+        "workflow": null,
+        "model": null,
+        "seed": null,
+        "prompt_sha256": null
+      }
+    },
+    {
+      "type": "unity",
+      "title": "GEO-081 scène d’essai sur support GEO-077",
+      "author": "EVORIA",
+      "source": "docs/art/geology/GEO-081/Player/RG24_Bed_Water.png",
+      "accessed_on": "2026-12-01",
+      "license": "Capture originale EVORIA.",
+      "reuse_status": "cleared_for_project",
+      "scale": "Lit d’essai de 0,62 × 0,42 m au datum local.",
+      "locality": "Laboratoire EVORIA",
+      "observed_trait": "Trois galets veinés implantés et niveaux d’eau HDRP injectés.",
+      "generation": {
+        "workflow": "Geo081LaboratoryRun",
+        "model": "Unity 6000.2.13f1 / HDRP 17.2.0",
+        "seed": 810059,
+        "prompt_sha256": null
+      }
+    }
+  ],
+  "studio_preview": "docs/art/geology/GEO-081/GEO081_Studio.png",
+  "context_capture": "docs/art/geology/GEO-081/Player/RG24_Bed_Water.png",
+  "prefab_contents": [
+    "LODGroup (CrossFade)",
+    "*_LOD0 MeshFilter et MeshRenderer",
+    "*_LOD1 MeshFilter et MeshRenderer",
+    "*_LOD2 MeshFilter et MeshRenderer"
+  ],
+  "lods": [
+    {
+      "level": 0,
+      "triangles": 1368,
+      "screen_relative_height": 0.075,
+      "collider": null
+    },
+    {
+      "level": 1,
+      "triangles": 400,
+      "screen_relative_height": 0.028,
+      "collider": null
+    },
+    {
+      "level": 2,
+      "triangles": 168,
+      "screen_relative_height": 0.004,
+      "collider": null
+    }
+  ],
+  "performance": [
+    {
+      "build": "Geo081Laboratory Windows Development 6000.2.13f1",
+      "scenario": "Banc de référence",
+      "profile": "Direct3D 12 Split Jobs, HDRP 17.2, Ultra, QHD, RTX 5070 Ti Laptop",
+      "cpu_ms": 4.6683,
+      "gpu_ms": null,
+      "frame_p50_ms": 4.6757,
+      "frame_p95_ms": 5.2838,
+      "texture_bytes": 0,
+      "mesh_bytes": 0,
+      "draw_calls": 39,
+      "evidence": "docs/art/geology/GEO-081/Player/FrameSamples.csv"
+    },
+    {
+      "build": "Geo081Laboratory Windows Development 6000.2.13f1",
+      "scenario": "10 galets veinés",
+      "profile": "Direct3D 12 Split Jobs, HDRP 17.2, Ultra, QHD, RTX 5070 Ti Laptop",
+      "cpu_ms": 4.6655,
+      "gpu_ms": null,
+      "frame_p50_ms": 4.6692,
+      "frame_p95_ms": 5.181,
+      "texture_bytes": 4326720,
+      "mesh_bytes": 216576,
+      "draw_calls": 88,
+      "evidence": "docs/art/geology/GEO-081/Player/FrameSamples.csv"
+    },
+    {
+      "build": "Geo081Laboratory Windows Development 6000.2.13f1",
+      "scenario": "100 galets veinés",
+      "profile": "Direct3D 12 Split Jobs, HDRP 17.2, Ultra, QHD, RTX 5070 Ti Laptop",
+      "cpu_ms": 4.7527,
+      "gpu_ms": null,
+      "frame_p50_ms": 4.7653,
+      "frame_p95_ms": 5.3535,
+      "texture_bytes": 4326720,
+      "mesh_bytes": 216576,
+      "draw_calls": 537,
+      "evidence": "docs/art/geology/GEO-081/Player/FrameSamples.csv"
+    }
+  ],
+  "validation_report": "docs/art/geology/GEO-081/RAPPORT.md",
+  "limits": [
+    "Cotes, ouverture, parent et différentiel de hauteur du spécimen fluvial restent à qualifier. Les coupes utilisent la nappe de production GEO-081.",
+    "Le comparateur GEO-059 est un témoin géométrique de principe à échelle de claste.",
+    "La fréquence réelle des clastes veinés, leur approvisionnement et les fournisseurs fluides/météo restent à qualifier avant placement.",
+    "Les compteurs GPU isolé et thread de rendu sont à zéro. Le Frame Debugger en batch a livré zéro événement.",
+    "Les contrôles ont utilisé HDRP 17.2.0 avec Water activé au laboratoire. HDRP 17.6 et l’implantation en vallée restent à vérifier."
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "assetId": "TREE_SILVER_FIR_HERO_01",
+  "scientificName": "Abies alba",
+  "nameFr": "Sapin pectiné",
+  "taxonId": "abies-alba",
+  "synonyms": [],
+  "category": "03-coniferes-montagnards",
+  "origin": "historical",
+  "factorySpeciesKey": "abies_alba",
+  "atlasId": "abies-alba",
+  "historicalSource": "EVORIA_Tree_Library/11_sapin_pectine/README.md",
+  "registryStatus": null,
+  "registryVariantIds": [],
+  "sourceEvidence": [
+    {
+      "kind": "botanical",
+      "url": "https://www.infoflora.ch/fr/flore/abies-alba.html"
+    }
+  ],
+  "artTarget": {
+    "heightM": 34.0,
+    "trunkDiameterM": 0.95,
+    "crownDiameterM": 12.0,
+    "status": "art-direction"
+  },
+  "availableAssets": {
+    "blend": [],
+    "fbx": [],
+    "prefab": []
+  },
+  "placement": {
+    "approved": false,
+    "profile": null,
+    "stationIntent": "Station montagnarde fraîche et drainée, racines sur pente compatibles. Écailles ou axes de cônes tombés à part."
+  },
+  "requiredChecks": [
+    "T19",
+    "T24",
+    "T35",
+    "T36",
+    "T39",
+    "T45"
+  ]
+}

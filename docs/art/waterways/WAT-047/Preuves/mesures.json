@@ -1,0 +1,916 @@
+{
+  "variants": [
+    {
+      "state": "nominal",
+      "dropM": 0.5,
+      "travelS": 0.3192754284070505,
+      "impactZ": 0.8948769140309283,
+      "theoryEventsS": [
+        0.15975609756097559,
+        0.55,
+        0.8692754284070505,
+        0.9142754284070506,
+        3.3748782566715354
+      ],
+      "approachSpeedMps": 0.5,
+      "outletSpeedMps": 0.5000000000000001,
+      "nominalThicknessM": [
+        0.06451612903225806,
+        0.02861526101126969
+      ],
+      "basinAreaM2": 0.95665,
+      "prismaticVolumeM3AtDatum": 0.19132999999999994,
+      "basinTransitS": 2.5056028282644847,
+      "qM3S": 0.06,
+      "portDepthM": [
+        0.2,
+        0.19999999999999996
+      ],
+      "activeLipM": 0.6,
+      "observedEventsS": [
+        0.158333,
+        0.55,
+        0.875,
+        0.916667,
+        3.375
+      ],
+      "observedDropletS": 0.916667,
+      "maxCentreErrorM": 0.002207830409368768,
+      "maxThicknessErrorM": 3.597335854893524e-08,
+      "maxChronologyErrorS": 0.005724571592949479
+    },
+    {
+      "state": "etiage",
+      "dropM": 0.495,
+      "travelS": 0.3176750402418492,
+      "impactZ": 0.7875635490950561,
+      "theoryEventsS": [
+        0.013038621772294534,
+        0.55,
+        0.8676750402418493,
+        0.9126750402418493,
+        7.127407328408544
+      ],
+      "approachSpeedMps": 0.2698650674662668,
+      "outletSpeedMps": 0.22360248447204975,
+      "nominalThicknessM": [
+        0.03431185665268776,
+        0.012508038859499462
+      ],
+      "basinAreaM2": 0.733431666696655,
+      "prismaticVolumeM3AtDatum": 0.1283505416719146,
+      "basinTransitS": 6.259732288166695,
+      "qM3S": 0.018,
+      "portDepthM": [
+        0.14500000000000002,
+        0.17499999999999993
+      ],
+      "activeLipM": 0.43,
+      "observedEventsS": [
+        0.016667,
+        0.55,
+        0.875,
+        0.916667,
+        7.125
+      ],
+      "observedDropletS": 0.908333,
+      "maxCentreErrorM": 0.002207799849744282,
+      "maxThicknessErrorM": 5.2104460437213396e-08,
+      "maxChronologyErrorS": 0.007324959758150729
+    }
+  ],
+  "t39": {
+    "greyMedianRGB": [
+      197.0,
+      197.0,
+      197.0
+    ],
+    "whiteMedianRGB": [
+      243.0,
+      243.0,
+      243.0
+    ],
+    "greyWhiteLinearRatio": 0.6229604833995865
+  },
+  "opticalTests": {
+    "jour-a": {
+      "camera": [
+        -1.8200000524520874,
+        2.880000114440918,
+        1.2100000381469727
+      ],
+      "sunDirection": [
+        -0.547578752040863,
+        0.605040431022644,
+        -0.5779995918273926
+      ],
+      "sunEnabled": true,
+      "moonEnabled": false,
+      "exposureEV": 0.3499999940395355,
+      "outletStageM": -0.5,
+      "poolCentreUv": [
+        0.32521334290504456,
+        0.21419133245944977
+      ],
+      "specularPredictionUv": [
+        0.42795994877815247,
+        0.1987166851758957
+      ],
+      "specularPredictionLocalM": [
+        -0.20000004768371582,
+        1.0900001525878906,
+        -0.5
+      ],
+      "measuredResponseUv": [
+        0.44022637465725606,
+        0.14462095083642545
+      ],
+      "responsePeak": 0.99210116070485,
+      "roiLuma95": 0.9411261779171004,
+      "roiMeanLuma": 0.27946969082845563
+    },
+    "jour-b": {
+      "camera": [
+        -1.8200000524520874,
+        2.880000114440918,
+        1.2100000381469727
+      ],
+      "sunDirection": [
+        -0.6263905167579651,
+        0.5253598093986511,
+        -0.575874924659729
+      ],
+      "sunEnabled": true,
+      "moonEnabled": false,
+      "exposureEV": 0.3499999940395355,
+      "outletStageM": -0.5,
+      "poolCentreUv": [
+        0.32521334290504456,
+        0.21419133245944977
+      ],
+      "specularPredictionUv": [
+        0.27167999744415283,
+        0.1860276758670807
+      ],
+      "specularPredictionLocalM": [
+        0.03999984264373779,
+        1.3200000524520874,
+        -0.5
+      ],
+      "measuredResponseUv": [
+        0.2583368517341121,
+        0.1476087344784135
+      ],
+      "responsePeak": 0.991513611636705,
+      "roiLuma95": 0.9740558147983638,
+      "roiMeanLuma": 0.44340533008971195
+    },
+    "jour-c": {
+      "camera": [
+        -1.649999976158142,
+        2.7799999713897705,
+        1.25
+      ],
+      "sunDirection": [
+        -0.6263905167579651,
+        0.5253598093986511,
+        -0.575874924659729
+      ],
+      "sunEnabled": true,
+      "moonEnabled": false,
+      "exposureEV": 0.3499999940395355,
+      "outletStageM": -0.5,
+      "poolCentreUv": [
+        0.3429716229438782,
+        0.23467732965946198
+      ],
+      "specularPredictionUv": [
+        0.26410070061683655,
+        0.30615824460983276
+      ],
+      "specularPredictionLocalM": [
+        0.2535088062286377,
+        1.1835086345672607,
+        -0.5
+      ],
+      "measuredResponseUv": [
+        0.24615578960251602,
+        0.2388419001515214
+      ],
+      "responsePeak": 0.9909782380050751,
+      "roiLuma95": 0.7188412856325992,
+      "roiMeanLuma": 0.10359735094766663
+    },
+    "nuit": {
+      "camera": [
+        -1.8200000524520874,
+        2.880000114440918,
+        1.2100000381469727
+      ],
+      "sunDirection": [
+        -0.547578752040863,
+        0.605040431022644,
+        -0.5779995918273926
+      ],
+      "sunEnabled": false,
+      "moonEnabled": true,
+      "exposureEV": 0.3499999940395355,
+      "outletStageM": -0.5,
+      "poolCentreUv": [
+        0.32521334290504456,
+        0.21419133245944977
+      ],
+      "specularPredictionUv": [
+        0.42795994877815247,
+        0.1987166851758957
+      ],
+      "specularPredictionLocalM": [
+        -0.20000004768371582,
+        1.0900001525878906,
+        -0.5
+      ],
+      "measuredResponseUv": null,
+      "responsePeak": 0.0,
+      "roiLuma95": 0.021459818410340434,
+      "roiMeanLuma": 0.0035725184156396015
+    }
+  },
+  "t61": [
+    {
+      "mask": 1,
+      "view": 0,
+      "frames": 80,
+      "frame_ms": [
+        8.13875,
+        9.71379
+      ],
+      "submit_ms": [
+        1.7395,
+        2.324435
+      ],
+      "complete_ms": [
+        6.3528,
+        7.679425
+      ],
+      "main_ms": [
+        8.0644,
+        9.696019999999999
+      ],
+      "render_ms": null,
+      "gpu_ms": null,
+      "camera_cpu_ms": [
+        2.1083499999999997,
+        2.72871
+      ],
+      "camera_gpu_ms": null,
+      "draws": 34.0,
+      "triangles": 12892.0,
+      "near_m": 4.0235,
+      "near_sheet_triangles": 3296.0,
+      "far_sheet_triangles": 0.0,
+      "droplets": 0.0,
+      "mist_quads": 0.0,
+      "mist_weight": 0.9993,
+      "droplet_weight": 1.0
+    },
+    {
+      "mask": 1,
+      "view": 1,
+      "frames": 80,
+      "frame_ms": [
+        8.26975,
+        9.052575000000001
+      ],
+      "submit_ms": [
+        1.835,
+        2.249465
+      ],
+      "complete_ms": [
+        6.4422,
+        7.161874999999999
+      ],
+      "main_ms": [
+        8.27895,
+        9.022574999999998
+      ],
+      "render_ms": null,
+      "gpu_ms": null,
+      "camera_cpu_ms": [
+        2.2323500000000003,
+        2.744465
+      ],
+      "camera_gpu_ms": null,
+      "draws": 34.0,
+      "triangles": 12892.0,
+      "near_m": 5.79,
+      "near_sheet_triangles": 3296.0,
+      "far_sheet_triangles": 0.0,
+      "droplets": 0.0,
+      "mist_quads": 0.0,
+      "mist_weight": 0.0,
+      "droplet_weight": 1.0
+    },
+    {
+      "mask": 1,
+      "view": 2,
+      "frames": 80,
+      "frame_ms": [
+        6.641500000000001,
+        7.405950000000001
+      ],
+      "submit_ms": [
+        1.2381,
+        1.6079999999999999
+      ],
+      "complete_ms": [
+        5.1474,
+        5.7778350000000005
+      ],
+      "main_ms": [
+        6.6292,
+        7.39328
+      ],
+      "render_ms": null,
+      "gpu_ms": null,
+      "camera_cpu_ms": [
+        1.6182500000000002,
+        2.01013
+      ],
+      "camera_gpu_ms": null,
+      "draws": 34.0,
+      "triangles": 12892.0,
+      "near_m": 10.5379,
+      "near_sheet_triangles": 3296.0,
+      "far_sheet_triangles": 0.0,
+      "droplets": 0.0,
+      "mist_quads": 0.0,
+      "mist_weight": 0.0,
+      "droplet_weight": 0.4811
+    },
+    {
+      "mask": 1,
+      "view": 3,
+      "frames": 80,
+      "frame_ms": [
+        6.8896999999999995,
+        7.564234999999999
+      ],
+      "submit_ms": [
+        1.39005,
+        1.6229449999999999
+      ],
+      "complete_ms": [
+        5.3163,
+        5.8812
+      ],
+      "main_ms": [
+        6.86985,
+        7.556565
+      ],
+      "render_ms": null,
+      "gpu_ms": null,
+      "camera_cpu_ms": [
+        1.7622499999999999,
+        2.1129249999999997
+      ],
+      "camera_gpu_ms": null,
+      "draws": 34.0,
+      "triangles": 12892.0,
+      "near_m": 14.1732,
+      "near_sheet_triangles": 3296.0,
+      "far_sheet_triangles": 0.0,
+      "droplets": 0.0,
+      "mist_quads": 0.0,
+      "mist_weight": 0.0,
+      "droplet_weight": 0.0
+    },
+    {
+      "mask": 1,
+      "view": 4,
+      "frames": 80,
+      "frame_ms": [
+        7.93685,
+        9.358614999999999
+      ],
+      "submit_ms": [
+        1.43475,
+        1.9152099999999999
+      ],
+      "complete_ms": [
+        5.328,
+        6.392099999999999
+      ],
+      "main_ms": [
+        7.8801000000000005,
+        9.07655
+      ],
+      "render_ms": null,
+      "gpu_ms": null,
+      "camera_cpu_ms": [
+        1.8069000000000002,
+        2.3213549999999996
+      ],
+      "camera_gpu_ms": null,
+      "draws": 58.0,
+      "triangles": 28580.0,
+      "near_m": 25.3184,
+      "near_sheet_triangles": 880.0,
+      "far_sheet_triangles": 2640.0,
+      "droplets": 0.0,
+      "mist_quads": 0.0,
+      "mist_weight": 0.0,
+      "droplet_weight": 0.0
+    },
+    {
+      "mask": 1,
+      "view": 5,
+      "frames": 80,
+      "frame_ms": [
+        8.76825,
+        10.124105
+      ],
+      "submit_ms": [
+        1.47075,
+        2.0299949999999995
+      ],
+      "complete_ms": [
+        5.8998,
+        6.716165
+      ],
+      "main_ms": [
+        8.844650000000001,
+        10.112045
+      ],
+      "render_ms": null,
+      "gpu_ms": null,
+      "camera_cpu_ms": [
+        1.8755,
+        2.40969
+      ],
+      "camera_gpu_ms": null,
+      "draws": 58.0,
+      "triangles": 33412.0,
+      "near_m": 3.6347,
+      "near_sheet_triangles": 3296.0,
+      "far_sheet_triangles": 2640.0,
+      "droplets": 0.0,
+      "mist_quads": 0.0,
+      "mist_weight": 1.0,
+      "droplet_weight": 1.0
+    },
+    {
+      "mask": 3,
+      "view": 0,
+      "frames": 80,
+      "frame_ms": [
+        8.30875,
+        11.604555
+      ],
+      "submit_ms": [
+        1.7271,
+        1.9455149999999997
+      ],
+      "complete_ms": [
+        6.596550000000001,
+        9.860915
+      ],
+      "main_ms": [
+        8.2934,
+        11.584205
+      ],
+      "render_ms": null,
+      "gpu_ms": null,
+      "camera_cpu_ms": [
+        2.0618499999999997,
+        2.4504650000000003
+      ],
+      "camera_gpu_ms": null,
+      "draws": 35.0,
+      "triangles": 12964.0,
+      "near_m": 4.0235,
+      "near_sheet_triangles": 3296.0,
+      "far_sheet_triangles": 0.0,
+      "droplets": 36.0,
+      "mist_quads": 0.0,
+      "mist_weight": 0.9993,
+      "droplet_weight": 1.0
+    },
+    {
+      "mask": 3,
+      "view": 1,
+      "frames": 80,
+      "frame_ms": [
+        7.181,
+        8.322424999999999
+      ],
+      "submit_ms": [
+        1.3087,
+        1.6703299999999999
+      ],
+      "complete_ms": [
+        5.66065,
+        6.753859999999998
+      ],
+      "main_ms": [
+        7.1685,
+        8.307649999999999
+      ],
+      "render_ms": null,
+      "gpu_ms": null,
+      "camera_cpu_ms": [
+        1.6882000000000001,
+        2.065275
+      ],
+      "camera_gpu_ms": null,
+      "draws": 35.0,
+      "triangles": 12964.0,
+      "near_m": 5.79,
+      "near_sheet_triangles": 3296.0,
+      "far_sheet_triangles": 0.0,
+      "droplets": 36.0,
+      "mist_quads": 0.0,
+      "mist_weight": 0.0,
+      "droplet_weight": 1.0
+    },
+    {
+      "mask": 3,
+      "view": 2,
+      "frames": 80,
+      "frame_ms": [
+        6.7597000000000005,
+        8.032605
+      ],
+      "submit_ms": [
+        1.1764999999999999,
+        1.663235
+      ],
+      "complete_ms": [
+        5.28745,
+        6.207805
+      ],
+      "main_ms": [
+        6.7468,
+        7.7448749999999995
+      ],
+      "render_ms": null,
+      "gpu_ms": null,
+      "camera_cpu_ms": [
+        1.60745,
+        1.973535
+      ],
+      "camera_gpu_ms": null,
+      "draws": 35.0,
+      "triangles": 12964.0,
+      "near_m": 10.5379,
+      "near_sheet_triangles": 3296.0,
+      "far_sheet_triangles": 0.0,
+      "droplets": 36.0,
+      "mist_quads": 0.0,
+      "mist_weight": 0.0,
+      "droplet_weight": 0.4811
+    },
+    {
+      "mask": 3,
+      "view": 3,
+      "frames": 80,
+      "frame_ms": [
+        6.84485,
+        7.998279999999999
+      ],
+      "submit_ms": [
+        1.3295,
+        1.625605
+      ],
+      "complete_ms": [
+        5.2809,
+        5.872065
+      ],
+      "main_ms": [
+        6.83545,
+        7.9899
+      ],
+      "render_ms": null,
+      "gpu_ms": null,
+      "camera_cpu_ms": [
+        1.6762000000000001,
+        2.0881149999999997
+      ],
+      "camera_gpu_ms": null,
+      "draws": 34.0,
+      "triangles": 12892.0,
+      "near_m": 14.1732,
+      "near_sheet_triangles": 3296.0,
+      "far_sheet_triangles": 0.0,
+      "droplets": 0.0,
+      "mist_quads": 0.0,
+      "mist_weight": 0.0,
+      "droplet_weight": 0.0
+    },
+    {
+      "mask": 3,
+      "view": 4,
+      "frames": 80,
+      "frame_ms": [
+        7.6701,
+        9.230004999999997
+      ],
+      "submit_ms": [
+        1.2939500000000002,
+        1.5958599999999998
+      ],
+      "complete_ms": [
+        5.165649999999999,
+        6.6306799999999955
+      ],
+      "main_ms": [
+        7.66,
+        9.222214999999995
+      ],
+      "render_ms": null,
+      "gpu_ms": null,
+      "camera_cpu_ms": [
+        1.6719499999999998,
+        2.1032049999999995
+      ],
+      "camera_gpu_ms": null,
+      "draws": 58.0,
+      "triangles": 28580.0,
+      "near_m": 25.3184,
+      "near_sheet_triangles": 880.0,
+      "far_sheet_triangles": 2640.0,
+      "droplets": 0.0,
+      "mist_quads": 0.0,
+      "mist_weight": 0.0,
+      "droplet_weight": 0.0
+    },
+    {
+      "mask": 3,
+      "view": 5,
+      "frames": 80,
+      "frame_ms": [
+        8.520299999999999,
+        10.274384999999999
+      ],
+      "submit_ms": [
+        1.30765,
+        1.64787
+      ],
+      "complete_ms": [
+        5.6328,
+        7.352454999999998
+      ],
+      "main_ms": [
+        8.5122,
+        10.194725
+      ],
+      "render_ms": null,
+      "gpu_ms": null,
+      "camera_cpu_ms": [
+        1.6905999999999999,
+        2.071195
+      ],
+      "camera_gpu_ms": null,
+      "draws": 59.0,
+      "triangles": 33484.0,
+      "near_m": 3.6347,
+      "near_sheet_triangles": 3296.0,
+      "far_sheet_triangles": 2640.0,
+      "droplets": 36.0,
+      "mist_quads": 0.0,
+      "mist_weight": 1.0,
+      "droplet_weight": 1.0
+    },
+    {
+      "mask": 7,
+      "view": 0,
+      "frames": 80,
+      "frame_ms": [
+        7.2538,
+        10.395674999999997
+      ],
+      "submit_ms": [
+        1.23555,
+        1.5819099999999997
+      ],
+      "complete_ms": [
+        5.72435,
+        8.940244999999997
+      ],
+      "main_ms": [
+        7.2272,
+        10.14434
+      ],
+      "render_ms": null,
+      "gpu_ms": null,
+      "camera_cpu_ms": [
+        1.61965,
+        1.9801499999999999
+      ],
+      "camera_gpu_ms": null,
+      "draws": 36.0,
+      "triangles": 12982.0,
+      "near_m": 4.0235,
+      "near_sheet_triangles": 3296.0,
+      "far_sheet_triangles": 0.0,
+      "droplets": 36.0,
+      "mist_quads": 9.0,
+      "mist_weight": 0.9993,
+      "droplet_weight": 1.0
+    },
+    {
+      "mask": 7,
+      "view": 1,
+      "frames": 80,
+      "frame_ms": [
+        8.039850000000001,
+        9.962954999999997
+      ],
+      "submit_ms": [
+        1.7297,
+        2.0698600000000003
+      ],
+      "complete_ms": [
+        6.25535,
+        7.992924999999999
+      ],
+      "main_ms": [
+        8.062149999999999,
+        9.948234999999999
+      ],
+      "render_ms": null,
+      "gpu_ms": null,
+      "camera_cpu_ms": [
+        1.98335,
+        2.60221
+      ],
+      "camera_gpu_ms": null,
+      "draws": 35.0,
+      "triangles": 12964.0,
+      "near_m": 5.79,
+      "near_sheet_triangles": 3296.0,
+      "far_sheet_triangles": 0.0,
+      "droplets": 36.0,
+      "mist_quads": 0.0,
+      "mist_weight": 0.0,
+      "droplet_weight": 1.0
+    },
+    {
+      "mask": 7,
+      "view": 2,
+      "frames": 80,
+      "frame_ms": [
+        6.97555,
+        9.86304
+      ],
+      "submit_ms": [
+        1.28275,
+        1.6993749999999999
+      ],
+      "complete_ms": [
+        5.4516,
+        8.219805
+      ],
+      "main_ms": [
+        6.9615,
+        9.853900000000001
+      ],
+      "render_ms": null,
+      "gpu_ms": null,
+      "camera_cpu_ms": [
+        1.7213,
+        2.100555
+      ],
+      "camera_gpu_ms": null,
+      "draws": 35.0,
+      "triangles": 12964.0,
+      "near_m": 10.5379,
+      "near_sheet_triangles": 3296.0,
+      "far_sheet_triangles": 0.0,
+      "droplets": 36.0,
+      "mist_quads": 0.0,
+      "mist_weight": 0.0,
+      "droplet_weight": 0.4811
+    },
+    {
+      "mask": 7,
+      "view": 3,
+      "frames": 80,
+      "frame_ms": [
+        6.64675,
+        8.891675
+      ],
+      "submit_ms": [
+        1.1853,
+        1.51877
+      ],
+      "complete_ms": [
+        5.19355,
+        6.930994999999999
+      ],
+      "main_ms": [
+        6.6387,
+        8.877379999999999
+      ],
+      "render_ms": null,
+      "gpu_ms": null,
+      "camera_cpu_ms": [
+        1.60595,
+        1.912715
+      ],
+      "camera_gpu_ms": null,
+      "draws": 34.0,
+      "triangles": 12892.0,
+      "near_m": 14.1732,
+      "near_sheet_triangles": 3296.0,
+      "far_sheet_triangles": 0.0,
+      "droplets": 0.0,
+      "mist_quads": 0.0,
+      "mist_weight": 0.0,
+      "droplet_weight": 0.0
+    },
+    {
+      "mask": 7,
+      "view": 4,
+      "frames": 80,
+      "frame_ms": [
+        7.8668,
+        8.750304999999999
+      ],
+      "submit_ms": [
+        1.2941,
+        1.647385
+      ],
+      "complete_ms": [
+        5.2561,
+        6.005375
+      ],
+      "main_ms": [
+        7.84565,
+        8.731285
+      ],
+      "render_ms": null,
+      "gpu_ms": null,
+      "camera_cpu_ms": [
+        1.69805,
+        2.0524549999999997
+      ],
+      "camera_gpu_ms": null,
+      "draws": 58.0,
+      "triangles": 28580.0,
+      "near_m": 25.3184,
+      "near_sheet_triangles": 880.0,
+      "far_sheet_triangles": 2640.0,
+      "droplets": 0.0,
+      "mist_quads": 0.0,
+      "mist_weight": 0.0,
+      "droplet_weight": 0.0
+    },
+    {
+      "mask": 7,
+      "view": 5,
+      "frames": 80,
+      "frame_ms": [
+        8.5617,
+        13.649284999999999
+      ],
+      "submit_ms": [
+        1.3695499999999998,
+        1.852165
+      ],
+      "complete_ms": [
+        5.6632,
+        10.55391
+      ],
+      "main_ms": [
+        8.527899999999999,
+        13.63816
+      ],
+      "render_ms": null,
+      "gpu_ms": null,
+      "camera_cpu_ms": [
+        1.7403,
+        2.2094
+      ],
+      "camera_gpu_ms": null,
+      "draws": 60.0,
+      "triangles": 33502.0,
+      "near_m": 3.6347,
+      "near_sheet_triangles": 3296.0,
+      "far_sheet_triangles": 2640.0,
+      "droplets": 36.0,
+      "mist_quads": 9.0,
+      "mist_weight": 1.0,
+      "droplet_weight": 1.0
+    }
+  ],
+  "t45": {
+    "roiRadiusUv": [
+      0.031,
+      0.051
+    ],
+    "firstMarkerOutside": 15,
+    "offscreenP95Max": 0.0,
+    "probeActiveOffscreen": true,
+    "visibleRedDeltaMax": 13.0
+  }
+}

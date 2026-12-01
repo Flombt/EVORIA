@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "geo_id": "GEO-073",
+  "status": "Planned",
+  "updated": "2026-12-01",
+  "versions": {
+    "blender": null,
+    "unity": null,
+    "hdrp": null,
+    "revision": null
+  },
+  "paths": {
+    "blend": null,
+    "exports": [],
+    "materials": [],
+    "terrain_layers": [],
+    "prefabs": []
+  },
+  "provenance": [],
+  "studio_preview": null,
+  "context_capture": null,
+  "prefab_contents": [],
+  "lods": [],
+  "performance": [],
+  "validation_report": null,
+  "limits": [
+    "Copie de départ du manifeste. Renseigner les chemins, droits, métriques et résultats avec leurs preuves."
+  ]
+}

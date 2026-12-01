@@ -6,6 +6,10 @@ description: >-
 
 # Audit de la qualité visuelle
 
+Quand l’essai porte sur une source Blender, partir du [standard d’aperçu](../evoria-advanced-lighting-engineering/references/blender-asset-preview.md) et relever le profil, la vue et les images de timeline réellement inspectées.
+
+Pour auditer un asset naturel, contrôler la Base Color isolée, la réponse aux sources et les objets d’export selon le [standard commun de production des assets naturels](../../../docs/art/ASSET_PRODUCTION_STANDARD.md).
+
 1. Définis la scène, le build ou l’éditeur, l’API graphique, le profil et le scénario. Fais des captures reproductibles au premier plan, à mi-distance et en panorama, avec pose, FOV, exposition et résolution. Garde la même configuration pour juger deux versions. [Vues et parcours de référence](../../../docs/GRAPHICS_PIPELINE.md#vues-et-parcours-de-référence)
 2. Au sol, cherche les contacts flottants, intersections, variations d’échelle, mips et répétitions. À mi-distance, inspecte groupements, ombres, brillance des surfaces, silhouettes et transitions de LOD. Au panorama, vérifie composition, étagement et cohérence des zones avec l’atmosphère.
 3. Rejoue marche, passage lisière–prairie et rotation près de l’eau. Relève scintillement, ghosting, apparitions de LOD ou d’effets, instabilité d’exposition et reflets qui disparaissent. Isole une variable dans une seconde passe ou dans le Frame Debugger, sans changer les conditions qui reproduisent le défaut.

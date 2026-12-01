@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "assetId": null,
+  "taxonId": null,
+  "scientificName": null,
+  "origin": null,
+  "station": null,
+  "apparentAge": null,
+  "revision": null,
+  "artTarget": {
+    "heightM": null,
+    "trunkDiameterM": null,
+    "crownDiameterM": null
+  },
+  "sourceEvidence": [],
+  "requiredChecks": []
+}

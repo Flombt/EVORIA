@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 2,
+  "assetId": "WAT-062",
+  "variantId": "PLUNGE_POOL_TEST_01",
+  "kind": "Reservoir",
+  "status": "Planned",
+  "units": "SI",
+  "coordinateConvention": "Unity local Y-up; +Z nominal downstream",
+  "verticalDatumId": "laboratory-local-datum",
+  "evidenceClass": "Illustrative",
+  "lengthM": 3,
+  "ports": [
+    {
+      "id": "IN",
+      "role": "inlet",
+      "connectionClass": "STREAM_S_TEST",
+      "crossSectionId": "RECT_TEST_IN",
+      "positionM": [
+        0,
+        0,
+        0
+      ],
+      "outwardNormal": [
+        0,
+        0,
+        -1
+      ],
+      "flowTangent": [
+        0,
+        0,
+        1
+      ],
+      "widthM": 0.6,
+      "bedYM": -0.2,
+      "waterYM": 0,
+      "depthM": 0.2,
+      "sectionAreaM2": 0.12,
+      "outwardDischargeM3S": -0.12,
+      "outwardMeanSpeedMps": -1,
+      "fluxRangeM3S": [
+        -0.2,
+        -0.06
+      ],
+      "tolerances": {
+        "positionM": 0.005,
+        "normalAngleDeg": 2,
+        "tangentAngleDeg": 2,
+        "stageM": 0.005,
+        "bedM": 0.01,
+        "widthM": 0.01,
+        "areaM2": 0.005,
+        "depthM": 0.01,
+        "fluxM3S": 0.002,
+        "speedMps": 0.04
+      }
+    },
+    {
+      "id": "OUT",
+      "role": "outlet",
+      "connectionClass": "STREAM_S_TEST",
+      "crossSectionId": "RECT_TEST_OUT",
+      "positionM": [
+        0,
+        0,
+        3
+      ],
+      "outwardNormal": [
+        0,
+        0,
+        1
+      ],
+      "flowTangent": [
+        0,
+        0,
+        1
+      ],
+      "widthM": 0.6,
+      "bedYM": -0.2,
+      "waterYM": 0,
+      "depthM": 0.2,
+      "sectionAreaM2": 0.12,
+      "outwardDischargeM3S": 0.12,
+      "outwardMeanSpeedMps": 1,
+      "fluxRangeM3S": [
+        0.06,
+        0.2
+      ],
+      "tolerances": {
+        "positionM": 0.005,
+        "normalAngleDeg": 2,
+        "tangentAngleDeg": 2,
+        "stageM": 0.005,
+        "bedM": 0.01,
+        "widthM": 0.01,
+        "areaM2": 0.005,
+        "depthM": 0.01,
+        "fluxM3S": 0.002,
+        "speedMps": 0.04
+      }
+    }
+  ],
+  "crossSections": [
+    {
+      "id": "RECT_TEST_IN",
+      "orderedOffsetsAndBedYM": [
+        [
+          -0.3,
+          -0.2
+        ],
+        [
+          0.3,
+          -0.2
+        ]
+      ]
+    },
+    {
+      "id": "RECT_TEST_OUT",
+      "orderedOffsetsAndBedYM": [
+        [
+          -0.3,
+          -0.2
+        ],
+        [
+          0.3,
+          -0.2
+        ]
+      ]
+    }
+  ],
+  "operatingRanges": {
+    "lengthM": [
+      3,
+      3
+    ],
+    "widthM": [
+      0.5,
+      0.8
+    ],
+    "depthM": [
+      0.15,
+      0.25
+    ],
+    "slopeRatio": [
+      0,
+      0
+    ],
+    "dischargeM3S": [
+      0.06,
+      0.2
+    ],
+    "curvaturePerM": [
+      0,
+      0
+    ]
+  },
+  "boundaryConditions": "Steady 0.12 m3/s inlet/outlet. Reservoir stores transient changes.",
+  "terrainFit": "Fixed test pool via separate bathymetry",
+  "requiresRevalidationAfterParameterChange": true,
+  "geometry": {
+    "surfaceMethod": "Pool and shared contact region, with a single rendered surface owner per point",
+    "solidAssetIds": [],
+    "collisionMethod": "Independent basin collider",
+    "footprint": "Laboratory footprint includes area upstream of IN for impact coupling",
+    "anchors": [
+      "IN",
+      "OUT",
+      "IMPACT"
+    ]
+  },
+  "physics": {
+    "densityKgM3": 998,
+    "viscosityPaS": 0.001,
+    "surfaceTensionNM": 0.073,
+    "temperatureC": 20,
+    "model": "Illustrative storage and energy dissipation domain; rectangular wet sections at the control interfaces",
+    "calibration": "Rounded freshwater values for a 20 °C demonstration, see IAPWS"
+  },
+  "optics": {
+    "profileId": "CLEAR_WATER_TEST",
+    "refractiveIndex": 1.33,
+    "absorptionRGBPerM": [
+      0.25,
+      0.07,
+      0.025
+    ],
+    "scatterRGBPerM": [
+      0.02,
+      0.02,
+      0.02
+    ],
+    "dataBasis": "Illustrative RGB values; requires optical calibration"
+  },
+  "environmentalStates": [
+    "normal"
+  ],
+  "materials": [],
+  "foamAndWetnessMasks": [],
+  "audioZones": [],
+  "dependencies": [],
+  "runtimeMethod": "Local Pool or mesh with impact and aeration. Verify in HDRP.",
+  "qualityBudgetNote": "Unmeasured laboratory fixture",
+  "validation": {
+    "status": "NotTested",
+    "scenarioIds": [
+      "T08",
+      "T21",
+      "T36",
+      "T37",
+      "T58"
+    ]
+  },
+  "impact": {
+    "linkedWaterbodyId": "WAT-047",
+    "centerM": [
+      0,
+      0,
+      -0.48
+    ],
+    "halfExtentM": [
+      0.35,
+      0.2,
+      0.4
+    ],
+    "dropM": 0.5,
+    "inflowM3S": 0.12,
+    "representation": "Same physical marker transformed into this pool reference. Impact lies upstream of the downstream logical surface coupling section."
+  },
+  "storage": {
+    "stageVolumeSamples": [
+      {
+        "stageYM": -0.8,
+        "volumeM3": 0
+      },
+      {
+        "stageYM": -0.4,
+        "volumeM3": 1.6
+      },
+      {
+        "stageYM": 0,
+        "volumeM3": 3.2
+      },
+      {
+        "stageYM": 0.35,
+        "volumeM3": 4.6
+      }
+    ],
+    "nominalStageYM": 0,
+    "outletCrestYM": -0.15,
+    "nominalOutflowM3S": 0.12,
+    "law": "Illustrative constant plan area 4 m2 and free outlet using Q = K max(stage - crest,0)^1.5, K calibrated to nominal Q"
+  },
+  "viewport": {
+    "status": "NotInspected",
+    "frameStart": 1,
+    "frameEnd": 300,
+    "fps": 30,
+    "playback": "Transient",
+    "cacheDependencies": []
+  },
+  "editPolicy": {
+    "liveParameters": [
+      "opticalProfile"
+    ],
+    "recomputeParameters": [
+      "inflowM3S",
+      "stageVolumeSamples",
+      "outletCrestYM"
+    ],
+    "rebakeParameters": [
+      "liquidDomain"
+    ],
+    "fixedParameters": [
+      "impactAnchorFrame",
+      "connectionClass"
+    ]
+  }
+}

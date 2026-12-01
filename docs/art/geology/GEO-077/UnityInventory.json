@@ -1,0 +1,257 @@
+{
+    "unity": "6000.2.13f1",
+    "hdrp": "17.2.0",
+    "prefabGuid": "88861da9beb60624bacdf526babb62f9",
+    "clasts": [
+        {
+            "name": "GEO077_QuartzRich_LOD0",
+            "size_mm": {
+                "x": 41.0,
+                "y": 17.000001907348634,
+                "z": 26.0
+            },
+            "pivot_m": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "triangles": 440,
+            "uv_vertices": 244,
+            "tangent_vertices": 244
+        },
+        {
+            "name": "GEO077_SubroundedFacet_LOD0",
+            "size_mm": {
+                "x": 38.0,
+                "y": 17.000001907348634,
+                "z": 25.0
+            },
+            "pivot_m": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "triangles": 440,
+            "uv_vertices": 244,
+            "tangent_vertices": 244
+        },
+        {
+            "name": "GEO077_WornStout_LOD0",
+            "size_mm": {
+                "x": 34.0,
+                "y": 21.000001907348634,
+                "z": 28.0
+            },
+            "pivot_m": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "triangles": 440,
+            "uv_vertices": 244,
+            "tangent_vertices": 244
+        }
+    ],
+    "patchFbx": [
+        {
+            "name": "GEO077_Patch_Bed",
+            "size_mm": {
+                "x": 620.0,
+                "y": 18.26211166381836,
+                "z": 419.9999694824219
+            },
+            "pivot_m": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "triangles": 1408,
+            "uv_vertices": 759,
+            "tangent_vertices": 759
+        },
+        {
+            "name": "GEO077_Patch_ClastsDamp",
+            "size_mm": {
+                "x": 547.6190795898438,
+                "y": 24.21516227722168,
+                "z": 133.50640869140626
+            },
+            "pivot_m": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "triangles": 9680,
+            "uv_vertices": 5368,
+            "tangent_vertices": 5368
+        },
+        {
+            "name": "GEO077_Patch_ClastsDry",
+            "size_mm": {
+                "x": 558.9628295898438,
+                "y": 28.233348846435548,
+                "z": 210.30813598632813
+            },
+            "pivot_m": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "triangles": 29920,
+            "uv_vertices": 16592,
+            "tangent_vertices": 16592
+        },
+        {
+            "name": "GEO077_Patch_ClastsWet",
+            "size_mm": {
+                "x": 521.6788330078125,
+                "y": 25.022565841674806,
+                "z": 222.7781524658203
+            },
+            "pivot_m": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "triangles": 23760,
+            "uv_vertices": 13176,
+            "tangent_vertices": 13176
+        }
+    ],
+    "prefab": [
+        {
+            "name": "BankMatrix",
+            "size_mm": {
+                "x": 620.0,
+                "y": 18.262109756469728,
+                "z": 419.9999084472656
+            },
+            "pivot_m": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "triangles": 1408,
+            "uv_vertices": 759,
+            "tangent_vertices": 759
+        },
+        {
+            "name": "ClastsDamp",
+            "size_mm": {
+                "x": 547.6190795898438,
+                "y": 24.215160369873048,
+                "z": 133.5063934326172
+            },
+            "pivot_m": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "triangles": 9680,
+            "uv_vertices": 5368,
+            "tangent_vertices": 5368
+        },
+        {
+            "name": "ClastsDry",
+            "size_mm": {
+                "x": 558.9628295898438,
+                "y": 28.23334503173828,
+                "z": 210.30810546875
+            },
+            "pivot_m": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "triangles": 29920,
+            "uv_vertices": 16592,
+            "tangent_vertices": 16592
+        },
+        {
+            "name": "ClastsWet",
+            "size_mm": {
+                "x": 521.6788330078125,
+                "y": 25.022563934326173,
+                "z": 222.7781219482422
+            },
+            "pivot_m": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "triangles": 23760,
+            "uv_vertices": 13176,
+            "tangent_vertices": 13176
+        },
+        {
+            "name": "LOD1_SurfaceRelief",
+            "size_mm": {
+                "x": 620.0,
+                "y": 18.262109756469728,
+                "z": 419.9999084472656
+            },
+            "pivot_m": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "triangles": 1408,
+            "uv_vertices": 759,
+            "tangent_vertices": 759
+        }
+    ],
+    "scaleCheck": {
+        "name": "ScaleCheck_1m",
+        "size_mm": {
+            "x": 1000.0,
+            "y": 170.00001525878907,
+            "z": 310.0
+        },
+        "pivot_m": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+        },
+        "triangles": 20,
+        "uv_vertices": 60,
+        "tangent_vertices": 60
+    },
+    "colliders": 0,
+    "nearRenderers": 4,
+    "reliefRenderers": 1,
+    "dependencies": [
+        "Assets/_Project/Environment/Geology/RiverStones/GEO077/Textures/T_GEO077_Matrix_BaseColor.png",
+        "Assets/_Project/Environment/Geology/RiverStones/GEO077/Materials/M_GEO077_QuartzDamp.mat",
+        "Assets/_Project/Environment/Geology/RiverStones/GEO077/Models/SM_GEO077_BankPatch.fbx",
+        "Assets/_Project/Environment/Geology/RiverStones/GEO077/Materials/M_GEO077_BankMatrix.mat",
+        "Packages/com.unity.render-pipelines.high-definition/Editor/AssetProcessors/AssetVersion.cs",
+        "Packages/com.unity.render-pipelines.high-definition/Runtime/Material/Lit/Lit.shader",
+        "Assets/_Project/Environment/Geology/RiverStones/GEO077/Textures/T_GEO077_Matrix_Normal.png",
+        "Assets/_Project/Environment/Geology/RiverStones/GEO077/Textures/T_GEO077_Clasts_Normal.png",
+        "Assets/_Project/Environment/Geology/RiverStones/GEO077/Textures/T_GEO077_Relief_Mask.png",
+        "Assets/_Project/Environment/Geology/RiverStones/GEO077/Materials/M_GEO077_QuartzDry.mat",
+        "Assets/_Project/Environment/Geology/RiverStones/GEO077/Geo077PatchLod.cs",
+        "Assets/_Project/Environment/Geology/RiverStones/GEO077/Materials/M_GEO077_QuartzWet.mat",
+        "Assets/_Project/Environment/Geology/RiverStones/GEO077/Textures/T_GEO077_Clasts_BaseColor.png",
+        "Assets/_Project/Environment/Geology/RiverStones/GEO077/Textures/T_GEO077_Relief_Normal.png",
+        "Assets/_Project/Environment/Geology/RiverStones/GEO077/P_GEO077_BankPatch.prefab",
+        "Packages/com.unity.render-pipelines.high-definition/Runtime/RenderPipelineResources/Material/DefaultHDMaterial.mat",
+        "Assets/_Project/Environment/Geology/RiverStones/GEO077/Textures/T_GEO077_Relief_BaseColor.png",
+        "Assets/_Project/Environment/Geology/RiverStones/GEO077/Materials/M_GEO077_BankRelief.mat",
+        "Assets/_Project/Environment/Geology/RiverStones/GEO077/Textures/T_GEO077_Clasts_Mask.png",
+        "Assets/_Project/Environment/Geology/RiverStones/GEO077/Textures/T_GEO077_Matrix_Mask.png"
+    ],
+    "importGuids": [
+        "b0eb99eba46b2e348832db6d9ff34a2e",
+        "25bf681db0a2c4742863d24b33a52d5f",
+        "2564e97374b26a6418bb0eb913dc26cf",
+        "fb82b3df971853a4bb19a61cb5f12362",
+        "9e18fdfbe6993a445bfccb5dcd0adb22",
+        "678bd735123b90c4c8112d9fcd87d43b",
+        "c48c42a409f09664181cddaaccd4858f",
+        "1a6e4e846fb81144ba4d0a55549971b7",
+        "badb7a9a361067e48ab881da958101bf",
+        "85149948877d73443a9b39cad2ff56ee",
+        "4edf138d699a8ee42823a2825e32af72"
+    ]
+}

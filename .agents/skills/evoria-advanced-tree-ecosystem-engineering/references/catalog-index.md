@@ -1,0 +1,29 @@
+# Catalogue de production arboricole V2
+
+Les 18 IDs historiques et les trois propositions alpines reflètent les modèles ou fiches découverts. Les variantes du [registre Unity](../../../../docs/art/trees/catalog.json) se résolvent vers le même taxon, avec leur ID et leur état. L’[atlas exploratoire](dendrology-species-atlas.md) sert à l’identification. Les trois candidats reprennent les taxons connus ou liés de l’atlas. Le statut de placement dépend de l’asset et de ses preuves.
+
+Depuis la racine du skill, utiliser « rtk proxy python -X utf8 scripts/tree_catalog.py find mélèze » ou « rtk proxy python -X utf8 scripts/tree_catalog.py show TREE_OAK_HERO_01 ». Pour une mission, ouvrir le prompt de l’ID résolu. [Inventaire](migration/inventory.md) · [Provenance des historiques](source-catalog.md)
+
+| N° | Taxon | ID | Fiche | Mission | Disponibilité |
+|---|---|---|---|---|---|
+| 01 | Chêne pédonculé · *Quercus robur* | TREE_OAK_HERO_01 | [README](catalog/01-feuillus-temperes/quercus-robur/README.md) | [PROMPT](catalog/01-feuillus-temperes/quercus-robur/PROMPT.md) | Source, export et prefab locaux |
+| 02 | Hêtre commun · *Fagus sylvatica* | TREE_BEECH_HERO_01 | [README](catalog/01-feuillus-temperes/fagus-sylvatica/README.md) | [PROMPT](catalog/01-feuillus-temperes/fagus-sylvatica/PROMPT.md) | Source, export et prefab locaux |
+| 03 | Bouleau verruqueux · *Betula pendula* | TREE_BIRCH_HERO_01 | [README](catalog/01-feuillus-temperes/betula-pendula/README.md) | [PROMPT](catalog/01-feuillus-temperes/betula-pendula/PROMPT.md) | Fiche ou outils locaux, source HERO à résoudre |
+| 04 | Pin sylvestre · *Pinus sylvestris* | TREE_SCOTS_PINE_HERO_01 | [README](catalog/03-coniferes-montagnards/pinus-sylvestris/README.md) | [PROMPT](catalog/03-coniferes-montagnards/pinus-sylvestris/PROMPT.md) | Fiche ou outils locaux, source HERO à résoudre |
+| 05 | Saule blanc · *Salix alba* | TREE_WHITE_WILLOW_HERO_01 | [README](catalog/02-ripisylves/salix-alba/README.md) | [PROMPT](catalog/02-ripisylves/salix-alba/PROMPT.md) | Fiche ou outils locaux, source HERO à résoudre |
+| 06 | Aulne glutineux · *Alnus glutinosa* | TREE_BLACK_ALDER_HERO_01 | [README](catalog/02-ripisylves/alnus-glutinosa/README.md) | [PROMPT](catalog/02-ripisylves/alnus-glutinosa/PROMPT.md) | Fiche ou outils locaux, source HERO à résoudre |
+| 07 | Érable sycomore · *Acer pseudoplatanus* | TREE_SYCAMORE_MAPLE_HERO_01 | [README](catalog/01-feuillus-temperes/acer-pseudoplatanus/README.md) | [PROMPT](catalog/01-feuillus-temperes/acer-pseudoplatanus/PROMPT.md) | Source locale, prefab à résoudre |
+| 08 | Châtaignier commun · *Castanea sativa* | TREE_CHESTNUT_HERO_01 | [README](catalog/01-feuillus-temperes/castanea-sativa/README.md) | [PROMPT](catalog/01-feuillus-temperes/castanea-sativa/PROMPT.md) | Source locale, prefab à résoudre |
+| 09 | Chêne-liège · *Quercus suber* | TREE_CORK_OAK_HERO_01 | [README](catalog/04-mediterraneens/quercus-suber/README.md) | [PROMPT](catalog/04-mediterraneens/quercus-suber/PROMPT.md) | Fiche ou outils locaux, source HERO à résoudre |
+| 10 | Olivier ancien · *Olea europaea* | TREE_OLIVE_HERO_01 | [README](catalog/04-mediterraneens/olea-europaea/README.md) | [PROMPT](catalog/04-mediterraneens/olea-europaea/PROMPT.md) | Source locale, prefab à résoudre |
+| 11 | Sapin pectiné · *Abies alba* | TREE_SILVER_FIR_HERO_01 | [README](catalog/03-coniferes-montagnards/abies-alba/README.md) | [PROMPT](catalog/03-coniferes-montagnards/abies-alba/PROMPT.md) | Lot de travail distinct |
+| 12 | Mélèze d'Europe · *Larix decidua* | TREE_LARCH_HERO_01 | [README](catalog/03-coniferes-montagnards/larix-decidua/README.md) | [PROMPT](catalog/03-coniferes-montagnards/larix-decidua/PROMPT.md) | Source locale, prefab à résoudre |
+| 13 | Séquoia géant · *Sequoiadendron giganteum* | TREE_GIANT_SEQUOIA_HERO_01 | [README](catalog/05-amerique-nord/sequoiadendron-giganteum/README.md) | [PROMPT](catalog/05-amerique-nord/sequoiadendron-giganteum/PROMPT.md) | FBX local, source principale à résoudre |
+| 14 | Banian indien · *Ficus benghalensis* | TREE_BANYAN_HERO_01 | [README](catalog/06-tropicaux/ficus-benghalensis/README.md) | [PROMPT](catalog/06-tropicaux/ficus-benghalensis/PROMPT.md) | Lot de travail distinct |
+| 15 | Palétuvier rouge · *Rhizophora mangle* | TREE_RED_MANGROVE_HERO_01 | [README](catalog/06-tropicaux/rhizophora-mangle/README.md) | [PROMPT](catalog/06-tropicaux/rhizophora-mangle/PROMPT.md) | Fiche ou outils locaux, source HERO à résoudre |
+| 16 | Kapokier / fromager · *Ceiba pentandra* | TREE_KAPOK_HERO_01 | [README](catalog/06-tropicaux/ceiba-pentandra/README.md) | [PROMPT](catalog/06-tropicaux/ceiba-pentandra/PROMPT.md) | Fiche ou outils locaux, source HERO à résoudre |
+| 17 | Baobab africain · *Adansonia digitata* | TREE_BAOBAB_HERO_01 | [README](catalog/07-forets-seches/adansonia-digitata/README.md) | [PROMPT](catalog/07-forets-seches/adansonia-digitata/PROMPT.md) | FBX local, source principale à résoudre |
+| 18 | Cerisier sauvage / merisier · *Prunus avium* | TREE_WILD_CHERRY_HERO_01 | [README](catalog/01-feuillus-temperes/prunus-avium/README.md) | [PROMPT](catalog/01-feuillus-temperes/prunus-avium/PROMPT.md) | Source locale, prefab à résoudre |
+| 19 | Épicéa commun · *Picea abies* | TREE_NORWAY_SPRUCE_HERO_01 | [README](catalog/03-coniferes-montagnards/picea-abies/README.md) | [PROMPT](catalog/03-coniferes-montagnards/picea-abies/PROMPT.md) | Candidat alpin à approuver |
+| 20 | Pin cembro / arolle · *Pinus cembra* | TREE_SWISS_STONE_PINE_HERO_01 | [README](catalog/03-coniferes-montagnards/pinus-cembra/README.md) | [PROMPT](catalog/03-coniferes-montagnards/pinus-cembra/PROMPT.md) | Candidat alpin à approuver |
+| 21 | Pin à crochets · *Pinus mugo subsp. uncinata* | TREE_MOUNTAIN_PINE_HERO_01 | [README](catalog/03-coniferes-montagnards/pinus-mugo-subsp-uncinata/README.md) | [PROMPT](catalog/03-coniferes-montagnards/pinus-mugo-subsp-uncinata/PROMPT.md) | Candidat alpin à approuver |

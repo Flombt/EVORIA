@@ -11,7 +11,7 @@
 | Transmission et diffusion | Épaisseur relative, nervures plus opaques, pigment filtrant et différences recto/verso. Sur pétale fin, calibrer le bord clair et la zone d’onglet | Tester le mode HDRP choisi avec lumière arrière, face et côté, exposition verrouillée. Transmission sans ajout d’émission décorative |
 | Âge et environnement | Masques de nervures, âge, déchirures, zones sèches, humide, neige, boue ou givre. Les valeurs décrivent le matériau de l’organe | Les états sont fournis par les systèmes actifs et les transitions gardent les détails du taxon |
 
-Dans HDRP 17.2, la Mask Map assemble `R` metallic, `G` AO, `B` detail mask et `A` smoothness. Choisir `sRGB (Color Texture)` désactivé et vérifier compression BC/format sur chaque plateforme. Garder les cartes d’épaisseur et masques de déformation linéaires. Vérifier l’existence et la registration du Diffusion Profile dans la version et le Volume utilisés. Le montage de référence du dépôt est expliqué dans le [pipeline graphique](../../../../docs/GRAPHICS_PIPELINE.md). [Mask Map et Detail Map HDRP 17.2](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.2/manual/Mask-Map-and-Detail-Map.html)
+Appliquer les canaux, encodages et états du [standard commun de production des assets naturels](../../../../docs/art/ASSET_PRODUCTION_STANDARD.md#préparer-les-matériaux-et-leurs-réponses). Pour les limbes, vérifier le remappage de l’épaisseur, la présence du Diffusion Profile dans le Volume réellement lu et la compression des bords de découpe sur chaque plateforme. [Pipeline graphique](../../../../docs/GRAPHICS_PIPELINE.md)
 
 ## Choix par organe
 

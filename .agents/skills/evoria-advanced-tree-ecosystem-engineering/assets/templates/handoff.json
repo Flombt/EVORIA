@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "assetId": null,
+  "baselineRevision": null,
+  "mode": "AUDIT",
+  "inputs": [],
+  "outputs": [],
+  "protectedComponents": [],
+  "authorizedCorrections": [],
+  "testIds": [],
+  "proofPaths": [],
+  "openDefects": [],
+  "rollback": null,
+  "nextAction": null
+}

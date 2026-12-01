@@ -11,6 +11,8 @@ description: >-
 
 # Flore forestière avancée d’EVORIA
 
+Appliquer le [standard commun de production des assets naturels](../../../docs/art/ASSET_PRODUCTION_STANDARD.md) au modèle, aux cartes de matière, aux états et aux exports de flore.
+
 Choisir cette compétence quand le livrable porte sur un taxon non arboré, une colonie, un microhabitat végétal ou une collection de ces assets. Pour la composition globale des strates, partir de [végétation](../evoria-vegetation-engineering/SKILL.md). Pour une feuille, une racine ou la structure d’un arbre, partir des [arbres](../evoria-advanced-tree-ecosystem-engineering/SKILL.md). Les tâches de jardinage et les projets étrangers à EVORIA sont hors périmètre.
 
 ## Présentation sur fond blanc
@@ -21,6 +23,8 @@ Choisir cette compétence quand le livrable porte sur un taxon non arboré, une 
 - **Première vue.** Enregistrer le `.blend` sur la caméra studio de trois quarts avec l’éclairage de la scène. Rendre et inspecter un PNG haute définition de cette vue, puis rouvrir le fichier pour vérifier que le sujet, le plan blanc et la caméra sélectionnée sont prêts à l’ouverture. [Montage studio réutilisable](references/blender-pipeline.md#rendu-studio-du-sujet)
 - **Ancrage.** Garder les racines, le rhizome, le collet ou les structures de fixation propres au sujet. Consigner le support et le milieu dans les données de placement. Le modèle exporté contient la géométrie du seul taxon et ses données d’animation.
 - **Contrôle.** Appliquer ce format aux contrôles d’organe et de silhouette des fiches et des prompts. Traiter les indications d’habitat de ces ressources comme des données de placement. Réserver les scènes avec décor aux demandes explicites d’une vue d’habitat ou d’un test de placement. Inspecter chaque rendu studio et corriger toute présence de décor ou de taxon voisin avant livraison. [Montage studio et référence de la fougère](references/blender-pipeline.md#rendu-studio-du-sujet)
+
+Appliquer le [standard d’aperçu Blender](../evoria-advanced-lighting-engineering/references/blender-asset-preview.md) avec `PREVIEW_VEGETATION` pour la structure et la transmission et `PREVIEW_MACRO` pour un détail isolé. Cadrer un individu ou une unité naturelle du même taxon. Garder racines, rhizome, collet ou structures de fixation visibles quand ils déterminent le stade. Consigner habitat et support dans les données de placement.
 
 ## À l’ouverture
 
@@ -45,6 +49,8 @@ Choisir cette compétence quand le livrable porte sur un taxon non arboré, une 
 | Revue d’asset ou contrôle des fiches | [Validation](references/validation.md) et scénarios du [laboratoire](references/laboratory-scenarios.md) selon le défaut |
 
 ## Frontières de responsabilité
+
+Pour ancrer et animer un taxon de flore dans un corps d’eau, ouvrir l’[interface WAT correspondante](../evoria-advanced-waterways-engineering/references/index.md#08-aquatic-flora). La fiche botanique porte le modèle, ses matériaux et son habitat.
 
 La flore fournit formes, profils, ancrages, LOD et réponse locale des organes. Le terrain fournit les surfaces et les masques. La météo et les fluides fournissent les champs et leur horloge. Les arbres fournissent la géométrie et les attaches qui bougent. La caméra et la lumière définissent les conditions d’observation. Le laboratoire peut injecter des valeurs de test identifiées lorsqu’un fournisseur manque.
 

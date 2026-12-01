@@ -1,0 +1,1364 @@
+{
+  "date": "2026-12-01",
+  "repository": "D:/EVORIA",
+  "entries": [
+    {
+      "assetId": "TREE_OAK_HERO_01",
+      "scientificName": "Quercus robur",
+      "registryStatus": "Visual Review",
+      "availability": "Source, export et prefab locaux",
+      "files": [
+        {
+          "path": "ArtSource/Trees/TREE_OAK_HERO_01.blend",
+          "bytes": 150910002,
+          "format": "blend",
+          "lfsPointer": false,
+          "guid": null
+        },
+        {
+          "path": "Assets/_Project/Environment/Trees/TREE_OAK_HERO_01.fbx",
+          "bytes": 84713916,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": "7077bf8eca8965047950238862a48bdf"
+        },
+        {
+          "path": "Assets/_Project/Environment/Trees/TREE_OAK_HERO_01.prefab",
+          "bytes": 75709,
+          "format": "prefab",
+          "lfsPointer": false,
+          "guid": "7d7a120326edaff4585c2ead7890da57"
+        }
+      ],
+      "otherWorkingCopies": [
+        {
+          "path": "D:/EVORIA-Olive-20261129/project/Assets/_Project/Environment/Trees/TREE_OAK_HERO_01.fbx",
+          "bytes": 84713916,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": "7077bf8eca8965047950238862a48bdf"
+        },
+        {
+          "path": "D:/EVORIA-Olive-20261129/project/Assets/_Project/Environment/Trees/TREE_OAK_HERO_01.prefab",
+          "bytes": 75709,
+          "format": "prefab",
+          "lfsPointer": false,
+          "guid": "7d7a120326edaff4585c2ead7890da57"
+        },
+        {
+          "path": "D:/EVORIA/EVORIA/ArtSource/Trees/TREE_OAK_HERO_01.blend",
+          "bytes": 134,
+          "format": "blend",
+          "lfsPointer": true,
+          "guid": null
+        },
+        {
+          "path": "D:/EVORIA/EVORIA/Assets/_Project/Environment/Trees/TREE_OAK_HERO_01.fbx",
+          "bytes": 133,
+          "format": "fbx",
+          "lfsPointer": true,
+          "guid": "7077bf8eca8965047950238862a48bdf"
+        },
+        {
+          "path": "D:/EVORIA/EVORIA/Assets/_Project/Environment/Trees/TREE_OAK_HERO_01.prefab",
+          "bytes": 75709,
+          "format": "prefab",
+          "lfsPointer": false,
+          "guid": "7d7a120326edaff4585c2ead7890da57"
+        },
+        {
+          "path": "D:/EvoriaBanyanReview/Assets/_Project/Environment/Trees/TREE_OAK_HERO_01.fbx",
+          "bytes": 84713916,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": "7077bf8eca8965047950238862a48bdf"
+        },
+        {
+          "path": "D:/EvoriaBanyanReview/Assets/_Project/Environment/Trees/TREE_OAK_HERO_01.prefab",
+          "bytes": 75709,
+          "format": "prefab",
+          "lfsPointer": false,
+          "guid": "7d7a120326edaff4585c2ead7890da57"
+        },
+        {
+          "path": "D:/EvoriaWork/larch-review/UnityProject/Assets/_Project/Environment/Trees/TREE_OAK_HERO_01.fbx",
+          "bytes": 84713916,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": "7077bf8eca8965047950238862a48bdf"
+        },
+        {
+          "path": "D:/EvoriaWork/larch-review/UnityProject/Assets/_Project/Environment/Trees/TREE_OAK_HERO_01.prefab",
+          "bytes": 75709,
+          "format": "prefab",
+          "lfsPointer": false,
+          "guid": "7d7a120326edaff4585c2ead7890da57"
+        },
+        {
+          "path": "D:/EvoriaWork/silver-fir/UnityProject/Assets/_Project/Environment/Trees/TREE_OAK_HERO_01.fbx",
+          "bytes": 84713916,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": "7077bf8eca8965047950238862a48bdf"
+        },
+        {
+          "path": "D:/EvoriaWork/silver-fir/UnityProject/Assets/_Project/Environment/Trees/TREE_OAK_HERO_01.prefab",
+          "bytes": 75709,
+          "format": "prefab",
+          "lfsPointer": false,
+          "guid": "7d7a120326edaff4585c2ead7890da57"
+        }
+      ],
+      "registryPathsUnresolved": [],
+      "historicalSheet": "docs/art/trees/TREE_OAK_HERO_01.md",
+      "historicalProof": "docs/validation/trees/TREE_OAK_HERO_01.md",
+      "builder": "Assets/_Project/Editor/TreeLaboratoryBuilder.cs",
+      "materialFiles": [
+        "Assets/_Project/Environment/Trees/Materials/M_Lab_Ground_Ground.mat",
+        "Assets/_Project/Environment/Trees/Materials/M_Oak_Bark_Bark.mat",
+        "Assets/_Project/Environment/Trees/Materials/M_Oak_Habitat_Bracket.mat",
+        "Assets/_Project/Environment/Trees/Materials/M_Oak_Habitat_Lichen.mat",
+        "Assets/_Project/Environment/Trees/Materials/M_Oak_Habitat_Moss.mat",
+        "Assets/_Project/Environment/Trees/Materials/M_Oak_Heartwood_Heartwood.mat",
+        "Assets/_Project/Environment/Trees/Materials/M_Oak_Leaf_LeafBlade.mat",
+        "Assets/_Project/Environment/Trees/Materials/M_Oak_Leaf_LeafSpray.mat",
+        "Assets/_Project/Environment/Trees/Materials/M_Oak_Leaf_Litter.mat"
+      ],
+      "textureFiles": [
+        "Assets/_Project/Environment/Trees/Textures/T_Oak_Bark_BaseColor.jpg",
+        "Assets/_Project/Environment/Trees/Textures/T_Oak_Bark_Mask.png",
+        "Assets/_Project/Environment/Trees/Textures/T_Oak_Bark_Normal.png",
+        "Assets/_Project/Environment/Trees/Textures/T_Oak_Habitat_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Textures/T_Oak_Habitat_Mask.png",
+        "Assets/_Project/Environment/Trees/Textures/T_Oak_Habitat_Normal.png",
+        "Assets/_Project/Environment/Trees/Textures/T_Oak_Heartwood_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Textures/T_Oak_Heartwood_Mask.png",
+        "Assets/_Project/Environment/Trees/Textures/T_Oak_Heartwood_Normal.png",
+        "Assets/_Project/Environment/Trees/Textures/T_Oak_Leaf_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Textures/T_Oak_Leaf_Mask.png",
+        "Assets/_Project/Environment/Trees/Textures/T_Oak_Leaf_Normal.png",
+        "Assets/_Project/Environment/Trees/Textures/T_Oak_Leaf_Thickness.png"
+      ],
+      "otherDeclaredPathsFound": [],
+      "registryVariants": [
+        {
+          "assetId": "TREE_OAK_ADULT_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_OAK_YOUNG_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_OAK_HOLLOW_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_OAK_DEAD_01",
+          "status": "Planned"
+        }
+      ],
+      "registryPathsFound": [
+        "ArtSource/Trees/TREE_OAK_HERO_01.blend",
+        "Assets/_Project/Environment/Trees/DP_OakLeaf.asset",
+        "Assets/_Project/Environment/Trees/Materials",
+        "Assets/_Project/Environment/Trees/TREE_OAK_HERO_01.fbx",
+        "Assets/_Project/Environment/Trees/TREE_OAK_HERO_01.prefab",
+        "docs/art/trees/thumbnails/TREE_OAK_HERO_01.jpg",
+        "docs/validation/trees/TREE_OAK_HERO_01.md"
+      ],
+      "registryMaterialsUnresolved": []
+    },
+    {
+      "assetId": "TREE_BEECH_HERO_01",
+      "scientificName": "Fagus sylvatica",
+      "registryStatus": "Visual Review",
+      "availability": "Source, export et prefab locaux",
+      "files": [
+        {
+          "path": "ArtSource/Trees/Fagaceae/Fagus/sylvatica/TREE_BEECH_HERO_01.blend",
+          "bytes": 124208200,
+          "format": "blend",
+          "lfsPointer": false,
+          "guid": null
+        },
+        {
+          "path": "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/TREE_BEECH_HERO_01.fbx",
+          "bytes": 76920764,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": "b9012ce26206c464e8293e5e0242c8aa"
+        },
+        {
+          "path": "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/TREE_BEECH_HERO_01.prefab",
+          "bytes": 272681,
+          "format": "prefab",
+          "lfsPointer": false,
+          "guid": "a446949a8c4917944bde6e540c8f0a4f"
+        }
+      ],
+      "otherWorkingCopies": [
+        {
+          "path": "D:/EVORIA/EVORIA/ArtSource/Trees/Fagaceae/Fagus/sylvatica/TREE_BEECH_HERO_01.blend",
+          "bytes": 134,
+          "format": "blend",
+          "lfsPointer": true,
+          "guid": null
+        },
+        {
+          "path": "D:/EVORIA/EVORIA/Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/TREE_BEECH_HERO_01.fbx",
+          "bytes": 133,
+          "format": "fbx",
+          "lfsPointer": true,
+          "guid": "b9012ce26206c464e8293e5e0242c8aa"
+        },
+        {
+          "path": "D:/EVORIA/EVORIA/Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/TREE_BEECH_HERO_01.prefab",
+          "bytes": 272681,
+          "format": "prefab",
+          "lfsPointer": false,
+          "guid": "a446949a8c4917944bde6e540c8f0a4f"
+        },
+        {
+          "path": "D:/EvoriaBanyanReview/Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/TREE_BEECH_HERO_01.fbx",
+          "bytes": 76920764,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": "b9012ce26206c464e8293e5e0242c8aa"
+        },
+        {
+          "path": "D:/EvoriaBanyanReview/Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/TREE_BEECH_HERO_01.prefab",
+          "bytes": 272571,
+          "format": "prefab",
+          "lfsPointer": false,
+          "guid": "a446949a8c4917944bde6e540c8f0a4f"
+        },
+        {
+          "path": "D:/EvoriaWork/silver-fir/UnityProject/Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/TREE_BEECH_HERO_01.fbx",
+          "bytes": 76920764,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": "b9012ce26206c464e8293e5e0242c8aa"
+        },
+        {
+          "path": "D:/EvoriaWork/silver-fir/UnityProject/Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/TREE_BEECH_HERO_01.prefab",
+          "bytes": 272571,
+          "format": "prefab",
+          "lfsPointer": false,
+          "guid": "a446949a8c4917944bde6e540c8f0a4f"
+        }
+      ],
+      "registryPathsUnresolved": [],
+      "historicalSheet": "docs/art/trees/TREE_BEECH_HERO_01.md",
+      "historicalProof": "docs/validation/trees/TREE_BEECH_HERO_01.md",
+      "builder": "Assets/_Project/Editor/BeechLibraryBuilder.cs",
+      "materialFiles": [
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Materials/M_Beech_Algae.mat",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Materials/M_Beech_Bark.mat",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Materials/M_Beech_Blade.mat",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Materials/M_Beech_Bud.mat",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Materials/M_Beech_Cupule.mat",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Materials/M_Beech_Flower.mat",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Materials/M_Beech_Fungus.mat",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Materials/M_Beech_Lichen.mat",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Materials/M_Beech_Litter.mat",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Materials/M_Beech_Moss.mat",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Materials/M_Beech_Shoot.mat",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Materials/M_Beech_Wood.mat"
+      ],
+      "textureFiles": [
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Algae_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Algae_Mask.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Algae_Normal.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Bark_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Bark_Coat.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Bark_Detail.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Bark_Mask.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Bark_Normal.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Bud_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Bud_Mask.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Bud_Normal.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Cupule_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Cupule_Mask.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Cupule_Normal.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Flower_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Flower_Mask.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Flower_Normal.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Fungus_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Fungus_Mask.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Fungus_Normal.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Leaf_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Leaf_Mask.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Leaf_Normal.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Leaf_Thickness.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Lichen_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Lichen_Mask.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Lichen_Normal.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Moss_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Moss_Mask.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Moss_Normal.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Wood_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Wood_Mask.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Textures/T_Beech_Wood_Normal.png"
+      ],
+      "otherDeclaredPathsFound": [],
+      "registryVariants": [
+        {
+          "assetId": "TREE_BEECH_ADULT_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_BEECH_FOREST_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_BEECH_YOUNG_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_BEECH_ANCIENT_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_BEECH_DEAD_01",
+          "status": "Planned"
+        }
+      ],
+      "registryPathsFound": [
+        "ArtSource/Trees/Fagaceae/Fagus/sylvatica/TREE_BEECH_HERO_01.blend",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/DP_BeechLeaf.asset",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/FAGUS_SYLVATICA_BOTANICAL_PARTS.fbx",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/Materials",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/TREE_BEECH_HERO_01.fbx",
+        "Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/TREE_BEECH_HERO_01.prefab",
+        "docs/art/trees/thumbnails/TREE_BEECH_HERO_01.jpg",
+        "docs/validation/trees/TREE_BEECH_HERO_01.md"
+      ],
+      "registryMaterialsUnresolved": []
+    },
+    {
+      "assetId": "TREE_BIRCH_HERO_01",
+      "scientificName": "Betula pendula",
+      "registryStatus": null,
+      "availability": "Fiche ou outils locaux, source HERO à résoudre",
+      "files": [],
+      "otherWorkingCopies": [],
+      "registryPathsUnresolved": [],
+      "historicalSheet": "docs/art/trees/TREE_BIRCH_HERO_01.md",
+      "historicalProof": null,
+      "builder": "Assets/_Project/Editor/BirchLibraryBuilder.cs",
+      "materialFiles": [],
+      "textureFiles": [],
+      "otherDeclaredPathsFound": [],
+      "registryVariants": [
+        {
+          "assetId": "TREE_BIRCH_ADULT_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_BIRCH_YOUNG_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_BIRCH_CLEARING_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_BIRCH_EDGE_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_BIRCH_GROVE_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_BIRCH_WIND_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_BIRCH_DEAD_01",
+          "status": "Planned"
+        }
+      ],
+      "registryPathsFound": []
+    },
+    {
+      "assetId": "TREE_SCOTS_PINE_HERO_01",
+      "scientificName": "Pinus sylvestris",
+      "registryStatus": null,
+      "availability": "Fiche ou outils locaux, source HERO à résoudre",
+      "files": [],
+      "otherWorkingCopies": [],
+      "registryPathsUnresolved": [],
+      "historicalSheet": "docs/art/trees/TREE_SCOTS_PINE_HERO_01.md",
+      "historicalProof": null,
+      "builder": "Assets/_Project/Editor/ScotsPineLibraryBuilder.cs",
+      "materialFiles": [],
+      "textureFiles": [],
+      "otherDeclaredPathsFound": [],
+      "registryVariants": [
+        {
+          "assetId": "TREE_PINE_ADULT_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_PINE_YOUNG_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_PINE_FOREST_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_PINE_RIDGE_01",
+          "status": "Planned"
+        }
+      ],
+      "registryPathsFound": []
+    },
+    {
+      "assetId": "TREE_WHITE_WILLOW_HERO_01",
+      "scientificName": "Salix alba",
+      "registryStatus": null,
+      "availability": "Fiche ou outils locaux, source HERO à résoudre",
+      "files": [],
+      "otherWorkingCopies": [],
+      "registryPathsUnresolved": [],
+      "historicalSheet": "docs/art/trees/TREE_WHITE_WILLOW_HERO_01.md",
+      "historicalProof": "docs/validation/trees/TREE_WHITE_WILLOW_HERO_01.md",
+      "builder": "Assets/_Project/Editor/WillowLibraryBuilder.cs",
+      "materialFiles": [],
+      "textureFiles": [],
+      "otherDeclaredPathsFound": [],
+      "registryVariants": [
+        {
+          "assetId": "TREE_WILLOW_RIVER_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_WILLOW_YOUNG_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_WILLOW_ERODED_BANK_01",
+          "status": "Planned"
+        }
+      ],
+      "registryPathsFound": []
+    },
+    {
+      "assetId": "TREE_BLACK_ALDER_HERO_01",
+      "scientificName": "Alnus glutinosa",
+      "registryStatus": null,
+      "availability": "Fiche ou outils locaux, source HERO à résoudre",
+      "files": [],
+      "otherWorkingCopies": [],
+      "registryPathsUnresolved": [],
+      "historicalSheet": "docs/art/trees/TREE_BLACK_ALDER_HERO_01.md",
+      "historicalProof": null,
+      "builder": "Assets/_Project/Editor/BlackAlderLibraryBuilder.cs",
+      "materialFiles": [],
+      "textureFiles": [],
+      "otherDeclaredPathsFound": [],
+      "registryVariants": [
+        {
+          "assetId": "TREE_ALDER_WETLAND_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_ALDER_RIVER_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_ALDER_YOUNG_01",
+          "status": "Planned"
+        }
+      ],
+      "registryPathsFound": []
+    },
+    {
+      "assetId": "TREE_SYCAMORE_MAPLE_HERO_01",
+      "scientificName": "Acer pseudoplatanus",
+      "registryStatus": null,
+      "availability": "Source locale, prefab à résoudre",
+      "files": [
+        {
+          "path": "ArtSource/Trees/Sapindaceae/Acer/pseudoplatanus/TREE_SYCAMORE_MAPLE_HERO_01.blend",
+          "bytes": 117105871,
+          "format": "blend",
+          "lfsPointer": false,
+          "guid": null
+        },
+        {
+          "path": "Assets/_Project/Environment/Trees/Sapindaceae/Acer/pseudoplatanus/Models/TREE_SYCAMORE_MAPLE_HERO_01.fbx",
+          "bytes": 101478028,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": "60c8c8031579a8f4b944928d44b4714b"
+        }
+      ],
+      "otherWorkingCopies": [
+        {
+          "path": "D:/EVORIA/EVORIA/ArtSource/Trees/Sapindaceae/Acer/pseudoplatanus/TREE_SYCAMORE_MAPLE_HERO_01.blend",
+          "bytes": 134,
+          "format": "blend",
+          "lfsPointer": true,
+          "guid": null
+        },
+        {
+          "path": "D:/EVORIA/EVORIA/Assets/_Project/Environment/Trees/Sapindaceae/Acer/pseudoplatanus/Models/TREE_SYCAMORE_MAPLE_HERO_01.fbx",
+          "bytes": 134,
+          "format": "fbx",
+          "lfsPointer": true,
+          "guid": "60c8c8031579a8f4b944928d44b4714b"
+        },
+        {
+          "path": "D:/EvoriaBanyanReview/Assets/_Project/Environment/Trees/Sapindaceae/Acer/pseudoplatanus/Models/TREE_SYCAMORE_MAPLE_HERO_01.fbx",
+          "bytes": 101478028,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": "60c8c8031579a8f4b944928d44b4714b"
+        },
+        {
+          "path": "D:/EvoriaWork/silver-fir/UnityProject/Assets/_Project/Environment/Trees/Sapindaceae/Acer/pseudoplatanus/Models/TREE_SYCAMORE_MAPLE_HERO_01.fbx",
+          "bytes": 101478028,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": "60c8c8031579a8f4b944928d44b4714b"
+        }
+      ],
+      "registryPathsUnresolved": [],
+      "historicalSheet": "docs/art/trees/TREE_SYCAMORE_MAPLE_HERO_01.md",
+      "historicalProof": null,
+      "builder": "Assets/_Project/Editor/SycamoreLibraryBuilder.cs",
+      "materialFiles": [],
+      "textureFiles": [
+        "Assets/_Project/Environment/Trees/Sapindaceae/Acer/pseudoplatanus/Textures/T_Sycamore_Bark_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Sapindaceae/Acer/pseudoplatanus/Textures/T_Sycamore_Bark_Mask.png",
+        "Assets/_Project/Environment/Trees/Sapindaceae/Acer/pseudoplatanus/Textures/T_Sycamore_Bark_Normal.png",
+        "Assets/_Project/Environment/Trees/Sapindaceae/Acer/pseudoplatanus/Textures/T_Sycamore_Leaf_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Sapindaceae/Acer/pseudoplatanus/Textures/T_Sycamore_Leaf_Mask.png",
+        "Assets/_Project/Environment/Trees/Sapindaceae/Acer/pseudoplatanus/Textures/T_Sycamore_Leaf_Normal.png",
+        "Assets/_Project/Environment/Trees/Sapindaceae/Acer/pseudoplatanus/Textures/T_Sycamore_Leaf_Thickness.png",
+        "Assets/_Project/Environment/Trees/Sapindaceae/Acer/pseudoplatanus/Textures/T_Sycamore_Young_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Sapindaceae/Acer/pseudoplatanus/Textures/T_Sycamore_Young_Mask.png",
+        "Assets/_Project/Environment/Trees/Sapindaceae/Acer/pseudoplatanus/Textures/T_Sycamore_Young_Normal.png"
+      ],
+      "otherDeclaredPathsFound": [],
+      "registryVariants": [],
+      "registryPathsFound": []
+    },
+    {
+      "assetId": "TREE_CHESTNUT_HERO_01",
+      "scientificName": "Castanea sativa",
+      "registryStatus": "Unity Integration",
+      "availability": "Source locale, prefab à résoudre",
+      "files": [
+        {
+          "path": "ArtSource/Trees/Fagaceae/Castanea/sativa/TREE_CHESTNUT_HERO_01.blend",
+          "bytes": 277115579,
+          "format": "blend",
+          "lfsPointer": false,
+          "guid": null
+        },
+        {
+          "path": "Assets/_Project/Environment/Trees/Fagaceae/Castanea/sativa/Models/TREE_CHESTNUT_HERO_01.fbx",
+          "bytes": 273501564,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": "a48fd979134d09949ab45ef69e9334d0"
+        }
+      ],
+      "otherWorkingCopies": [
+        {
+          "path": "D:/EVORIA/EVORIA/ArtSource/Trees/Fagaceae/Castanea/sativa/TREE_CHESTNUT_HERO_01.blend",
+          "bytes": 134,
+          "format": "blend",
+          "lfsPointer": true,
+          "guid": null
+        },
+        {
+          "path": "D:/EVORIA/EVORIA/Assets/_Project/Environment/Trees/Fagaceae/Castanea/sativa/Models/TREE_CHESTNUT_HERO_01.fbx",
+          "bytes": 134,
+          "format": "fbx",
+          "lfsPointer": true,
+          "guid": "a48fd979134d09949ab45ef69e9334d0"
+        },
+        {
+          "path": "D:/EvoriaBanyanReview/Assets/_Project/Environment/Trees/Fagaceae/Castanea/sativa/Models/TREE_CHESTNUT_HERO_01.fbx",
+          "bytes": 273501564,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": "a48fd979134d09949ab45ef69e9334d0"
+        },
+        {
+          "path": "D:/EvoriaWork/silver-fir/UnityProject/Assets/_Project/Environment/Trees/Fagaceae/Castanea/sativa/Models/TREE_CHESTNUT_HERO_01.fbx",
+          "bytes": 273501564,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": "a48fd979134d09949ab45ef69e9334d0"
+        }
+      ],
+      "registryPathsUnresolved": [],
+      "historicalSheet": "docs/art/trees/TREE_CHESTNUT_HERO_01.md",
+      "historicalProof": "docs/validation/trees/TREE_CHESTNUT_HERO_01.md",
+      "builder": "Assets/_Project/Editor/ChestnutLibraryBuilder.cs",
+      "materialFiles": [],
+      "textureFiles": [
+        "Assets/_Project/Environment/Trees/Fagaceae/Castanea/sativa/Textures/T_Chestnut_Bark_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Castanea/sativa/Textures/T_Chestnut_Bark_Mask.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Castanea/sativa/Textures/T_Chestnut_Bark_Normal.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Castanea/sativa/Textures/T_Chestnut_Leaf_Autumn.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Castanea/sativa/Textures/T_Chestnut_Leaf_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Castanea/sativa/Textures/T_Chestnut_Leaf_Mask.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Castanea/sativa/Textures/T_Chestnut_Leaf_Normal.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Castanea/sativa/Textures/T_Chestnut_Leaf_Thickness.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Castanea/sativa/Textures/T_Chestnut_Twig_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Castanea/sativa/Textures/T_Chestnut_Twig_Mask.png",
+        "Assets/_Project/Environment/Trees/Fagaceae/Castanea/sativa/Textures/T_Chestnut_Twig_Normal.png"
+      ],
+      "otherDeclaredPathsFound": [
+        "ArtSource/Trees/Fagaceae/Castanea/sativa"
+      ],
+      "registryVariants": [
+        {
+          "assetId": "TREE_CHESTNUT_FOREST_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_CHESTNUT_ANCIENT_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_CHESTNUT_COPPICE_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_CHESTNUT_YOUNG_01",
+          "status": "Planned"
+        }
+      ],
+      "registryPathsFound": [
+        "ArtSource/Trees/Fagaceae/Castanea/sativa/TREE_CHESTNUT_HERO_01.blend",
+        "Assets/_Project/Environment/Trees/Fagaceae/Castanea/sativa/Models/Accessories",
+        "Assets/_Project/Environment/Trees/Fagaceae/Castanea/sativa/Models/TREE_CHESTNUT_HERO_01.fbx",
+        "Assets/_Project/Environment/Trees/Fagaceae/Castanea/sativa/Textures",
+        "docs/ASSET_REGISTER.md",
+        "docs/art/trees/thumbnails/TREE_CHESTNUT_HERO_01.jpg",
+        "docs/validation/trees/TREE_CHESTNUT_HERO_01.md"
+      ]
+    },
+    {
+      "assetId": "TREE_CORK_OAK_HERO_01",
+      "scientificName": "Quercus suber",
+      "registryStatus": null,
+      "availability": "Fiche ou outils locaux, source HERO à résoudre",
+      "files": [],
+      "otherWorkingCopies": [],
+      "registryPathsUnresolved": [],
+      "historicalSheet": "docs/art/trees/TREE_CORK_OAK_HERO_01.md",
+      "historicalProof": null,
+      "builder": "Assets/_Project/Editor/CorkOakLibraryBuilder.cs",
+      "materialFiles": [],
+      "textureFiles": [],
+      "otherDeclaredPathsFound": [],
+      "registryVariants": [],
+      "registryPathsFound": []
+    },
+    {
+      "assetId": "TREE_OLIVE_HERO_01",
+      "scientificName": "Olea europaea",
+      "registryStatus": "Unity Integration",
+      "availability": "Source locale, prefab à résoudre",
+      "files": [
+        {
+          "path": "ArtSource/Trees/Oleaceae/Olea/europaea/TREE_OLIVE_HERO_01.blend",
+          "bytes": 166194833,
+          "format": "blend",
+          "lfsPointer": false,
+          "guid": null
+        },
+        {
+          "path": "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/TREE_OLIVE_HERO_01.fbx",
+          "bytes": 123291804,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": "333f13cad24b44841bb588bd9139b05a"
+        }
+      ],
+      "otherWorkingCopies": [
+        {
+          "path": "D:/EVORIA-Olive-20261129/export/TREE_OLIVE_HERO_01.fbx",
+          "bytes": 123291804,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": null
+        },
+        {
+          "path": "D:/EVORIA-Olive-20261129/project/Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/TREE_OLIVE_HERO_01.fbx",
+          "bytes": 123291804,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": "333f13cad24b44841bb588bd9139b05a"
+        },
+        {
+          "path": "D:/EVORIA/EVORIA/ArtSource/Trees/Oleaceae/Olea/europaea/TREE_OLIVE_HERO_01.blend",
+          "bytes": 134,
+          "format": "blend",
+          "lfsPointer": true,
+          "guid": null
+        },
+        {
+          "path": "D:/EVORIA/EVORIA/Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/TREE_OLIVE_HERO_01.fbx",
+          "bytes": 134,
+          "format": "fbx",
+          "lfsPointer": true,
+          "guid": "333f13cad24b44841bb588bd9139b05a"
+        }
+      ],
+      "registryPathsUnresolved": [
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/DP_OliveLeaf.asset",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Materials",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/TREE_OLIVE_HERO_01.prefab",
+        "docs/art/trees/thumbnails/TREE_OLIVE_HERO_01.jpg"
+      ],
+      "historicalSheet": "docs/art/trees/TREE_OLIVE_HERO_01.md",
+      "historicalProof": "docs/validation/trees/TREE_OLIVE_HERO_01.md",
+      "builder": "Assets/_Project/Editor/OliveLibraryBuilder.cs",
+      "materialFiles": [],
+      "textureFiles": [
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Textures/T_Olive_Bark_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Textures/T_Olive_Bark_Detail.png",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Textures/T_Olive_Bark_Mask.png",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Textures/T_Olive_Bark_Normal.png",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Textures/T_Olive_Fruit_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Textures/T_Olive_Fruit_Normal.png",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Textures/T_Olive_Heartwood_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Textures/T_Olive_Heartwood_Mask.png",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Textures/T_Olive_Heartwood_Normal.png",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Textures/T_Olive_Leaf_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Textures/T_Olive_Leaf_Mask.png",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Textures/T_Olive_Leaf_Normal.png",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Textures/T_Olive_Leaf_Thickness.png",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Textures/T_Olive_Spray_BaseColor.png"
+      ],
+      "otherDeclaredPathsFound": [],
+      "registryVariants": [
+        {
+          "assetId": "TREE_OLIVE_ADULT_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_OLIVE_WILD_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_OLIVE_MULTISTEM_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_OLIVE_DEAD_01",
+          "status": "Planned"
+        }
+      ],
+      "registryPathsFound": [
+        "ArtSource/Trees/Oleaceae/Olea/europaea/TREE_OLIVE_HERO_01.blend",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Olive_Accessories.fbx",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/TREE_OLIVE_HERO_01.fbx",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Textures",
+        "docs/ASSET_REGISTER.md",
+        "docs/validation/trees/TREE_OLIVE_HERO_01.md"
+      ],
+      "registryMaterialsUnresolved": [
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Materials/M_OliveBark.mat",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Materials/M_OliveHeartwood.mat",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Materials/M_OliveLeaf.mat",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Materials/M_OliveLeafDistant.mat",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Materials/M_OliveSpray.mat",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Materials/M_OliveYoungWood.mat",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Materials/M_OliveGreenFruit.mat",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Materials/M_OliveVeraison.mat",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Materials/M_OliveRipeFruit.mat",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Materials/M_OlivePetal.mat",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Materials/M_OlivePollen.mat",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Materials/M_OlivePit.mat",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Materials/M_OliveLichenGrey.mat",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Materials/M_OliveLichenOchre.mat",
+        "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/Materials/M_OliveMoss.mat"
+      ]
+    },
+    {
+      "assetId": "TREE_SILVER_FIR_HERO_01",
+      "scientificName": "Abies alba",
+      "registryStatus": null,
+      "availability": "Lot de travail distinct",
+      "files": [],
+      "otherWorkingCopies": [
+        {
+          "path": "D:/EvoriaWork/silver-fir/UnityProject/Assets/_Project/Environment/Trees/Pinaceae/Abies/alba/TREE_SILVER_FIR_HERO_01.fbx",
+          "bytes": 110680524,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": null
+        },
+        {
+          "path": "D:/EvoriaWork/silver-fir/production/TREE_SILVER_FIR_HERO_01.blend",
+          "bytes": 108506106,
+          "format": "blend",
+          "lfsPointer": false,
+          "guid": null
+        },
+        {
+          "path": "D:/EvoriaWork/silver-fir/production/TREE_SILVER_FIR_HERO_01.fbx",
+          "bytes": 110680524,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": null
+        }
+      ],
+      "registryPathsUnresolved": [],
+      "historicalSheet": "docs/art/trees/TREE_SILVER_FIR_HERO_01.md",
+      "historicalProof": null,
+      "builder": "Assets/_Project/Editor/SilverFirLibraryBuilder.cs",
+      "materialFiles": [],
+      "textureFiles": [],
+      "otherDeclaredPathsFound": [],
+      "registryVariants": [],
+      "registryPathsFound": []
+    },
+    {
+      "assetId": "TREE_LARCH_HERO_01",
+      "scientificName": "Larix decidua",
+      "registryStatus": "Unity Integration",
+      "availability": "Source locale, prefab à résoudre",
+      "files": [
+        {
+          "path": "ArtSource/Trees/Pinaceae/Larix/decidua/TREE_LARCH_HERO_01.blend",
+          "bytes": 132720675,
+          "format": "blend",
+          "lfsPointer": false,
+          "guid": null
+        },
+        {
+          "path": "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/TREE_LARCH_HERO_01.fbx",
+          "bytes": 97902732,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": "d5c1a1944174f48439ff531f70d2650a"
+        }
+      ],
+      "otherWorkingCopies": [
+        {
+          "path": "D:/EVORIA/EVORIA/ArtSource/Trees/Pinaceae/Larix/decidua/TREE_LARCH_HERO_01.blend",
+          "bytes": 134,
+          "format": "blend",
+          "lfsPointer": true,
+          "guid": null
+        },
+        {
+          "path": "D:/EVORIA/EVORIA/Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/TREE_LARCH_HERO_01.fbx",
+          "bytes": 133,
+          "format": "fbx",
+          "lfsPointer": true,
+          "guid": "d5c1a1944174f48439ff531f70d2650a"
+        },
+        {
+          "path": "D:/EvoriaBanyanReview/Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/TREE_LARCH_HERO_01.fbx",
+          "bytes": 97902732,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": "d5c1a1944174f48439ff531f70d2650a"
+        },
+        {
+          "path": "D:/EvoriaWork/larch-review/UnityProject/Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/TREE_LARCH_HERO_01.fbx",
+          "bytes": 97902732,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": "d5c1a1944174f48439ff531f70d2650a"
+        },
+        {
+          "path": "D:/EvoriaWork/silver-fir/UnityProject/Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/TREE_LARCH_HERO_01.fbx",
+          "bytes": 97902732,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": "d5c1a1944174f48439ff531f70d2650a"
+        }
+      ],
+      "registryPathsUnresolved": [
+        "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/DP_LarchNeedles.asset",
+        "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/TREE_LARCH_HERO_01.prefab"
+      ],
+      "historicalSheet": "docs/art/trees/TREE_LARCH_HERO_01.md",
+      "historicalProof": "docs/validation/trees/TREE_LARCH_HERO_01.md",
+      "builder": "Assets/_Project/Editor/LarchLibraryBuilder.cs",
+      "materialFiles": [],
+      "textureFiles": [
+        "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/Textures/T_Larch_Bark_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/Textures/T_Larch_Bark_Mask.png",
+        "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/Textures/T_Larch_Bark_Normal.png",
+        "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/Textures/T_Larch_Cone_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/Textures/T_Larch_Cone_Mask.png",
+        "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/Textures/T_Larch_Cone_Normal.png",
+        "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/Textures/T_Larch_Habitat_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/Textures/T_Larch_Habitat_Mask.png",
+        "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/Textures/T_Larch_Habitat_Normal.png",
+        "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/Textures/T_Larch_Needles_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/Textures/T_Larch_Needles_Mask.png",
+        "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/Textures/T_Larch_Needles_Normal.png",
+        "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/Textures/T_Larch_Needles_Thickness.png",
+        "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/Textures/T_Larch_Shoot_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/Textures/T_Larch_Shoot_Mask.png",
+        "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/Textures/T_Larch_Shoot_Normal.png",
+        "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/Textures/T_Larch_SpringCone_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/Textures/T_Larch_SpringCone_Mask.png",
+        "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/Textures/T_Larch_SpringCone_Normal.png"
+      ],
+      "otherDeclaredPathsFound": [],
+      "registryVariants": [
+        {
+          "assetId": "TREE_LARCH_YOUNG_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_LARCH_SLOPE_01",
+          "status": "Planned"
+        }
+      ],
+      "registryPathsFound": [
+        "ArtSource/Trees/Pinaceae/Larix/decidua/TREE_LARCH_HERO_01.blend",
+        "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/LarchAccessories.fbx",
+        "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/Materials",
+        "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/TREE_LARCH_HERO_01.fbx",
+        "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/Textures",
+        "docs/ASSET_REGISTER.md",
+        "docs/art/trees/thumbnails/TREE_LARCH_HERO_01.jpg",
+        "docs/validation/trees/TREE_LARCH_HERO_01.md"
+      ],
+      "registryMaterialsUnresolved": [
+        "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/Materials/M_Larch_Bark.mat",
+        "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/Materials/M_Larch_Shoot.mat",
+        "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/Materials/M_Larch_Cone.mat",
+        "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/Materials/M_Larch_SpringCone.mat",
+        "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/Materials/M_Larch_Habitat.mat",
+        "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/Materials/M_Larch_Needles.mat"
+      ]
+    },
+    {
+      "assetId": "TREE_GIANT_SEQUOIA_HERO_01",
+      "scientificName": "Sequoiadendron giganteum",
+      "registryStatus": "Modeling",
+      "availability": "FBX local, source principale à résoudre",
+      "files": [
+        {
+          "path": "Assets/_Project/Environment/Trees/Cupressaceae/Sequoiadendron/giganteum/TREE_GIANT_SEQUOIA_HERO_01.fbx",
+          "bytes": 64681628,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": "8d893af799e6ebd4aa5a5ca19badae8c"
+        }
+      ],
+      "otherWorkingCopies": [
+        {
+          "path": "D:/EVORIA/EVORIA/Assets/_Project/Environment/Trees/Cupressaceae/Sequoiadendron/giganteum/TREE_GIANT_SEQUOIA_HERO_01.fbx",
+          "bytes": 133,
+          "format": "fbx",
+          "lfsPointer": true,
+          "guid": "8d893af799e6ebd4aa5a5ca19badae8c"
+        },
+        {
+          "path": "D:/EvoriaBanyanReview/Assets/_Project/Environment/Trees/Cupressaceae/Sequoiadendron/giganteum/TREE_GIANT_SEQUOIA_HERO_01.fbx",
+          "bytes": 64681628,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": "8d893af799e6ebd4aa5a5ca19badae8c"
+        },
+        {
+          "path": "D:/EvoriaWork/silver-fir/UnityProject/Assets/_Project/Environment/Trees/Cupressaceae/Sequoiadendron/giganteum/TREE_GIANT_SEQUOIA_HERO_01.fbx",
+          "bytes": 64681628,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": "8d893af799e6ebd4aa5a5ca19badae8c"
+        }
+      ],
+      "registryPathsUnresolved": [],
+      "historicalSheet": "docs/art/trees/TREE_GIANT_SEQUOIA_HERO_01.md",
+      "historicalProof": "docs/validation/trees/TREE_GIANT_SEQUOIA_HERO_01.md",
+      "builder": "Assets/_Project/Editor/GiantSequoiaLibraryBuilder.cs",
+      "materialFiles": [],
+      "textureFiles": [
+        "Assets/_Project/Environment/Trees/Cupressaceae/Sequoiadendron/giganteum/Textures/T_Sequoia_Awl_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Cupressaceae/Sequoiadendron/giganteum/Textures/T_Sequoia_Awl_Mask.png",
+        "Assets/_Project/Environment/Trees/Cupressaceae/Sequoiadendron/giganteum/Textures/T_Sequoia_Awl_Normal.png",
+        "Assets/_Project/Environment/Trees/Cupressaceae/Sequoiadendron/giganteum/Textures/T_Sequoia_Awl_Thickness.png",
+        "Assets/_Project/Environment/Trees/Cupressaceae/Sequoiadendron/giganteum/Textures/T_Sequoia_Bark_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Cupressaceae/Sequoiadendron/giganteum/Textures/T_Sequoia_Bark_Coat.png",
+        "Assets/_Project/Environment/Trees/Cupressaceae/Sequoiadendron/giganteum/Textures/T_Sequoia_Bark_Detail.png",
+        "Assets/_Project/Environment/Trees/Cupressaceae/Sequoiadendron/giganteum/Textures/T_Sequoia_Bark_Mask.png",
+        "Assets/_Project/Environment/Trees/Cupressaceae/Sequoiadendron/giganteum/Textures/T_Sequoia_Bark_Normal.png",
+        "Assets/_Project/Environment/Trees/Cupressaceae/Sequoiadendron/giganteum/Textures/T_Sequoia_Cone_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Cupressaceae/Sequoiadendron/giganteum/Textures/T_Sequoia_Cone_Mask.png",
+        "Assets/_Project/Environment/Trees/Cupressaceae/Sequoiadendron/giganteum/Textures/T_Sequoia_Cone_Normal.png",
+        "Assets/_Project/Environment/Trees/Cupressaceae/Sequoiadendron/giganteum/Textures/T_Sequoia_Spray_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Cupressaceae/Sequoiadendron/giganteum/Textures/T_Sequoia_Spray_Mask.png",
+        "Assets/_Project/Environment/Trees/Cupressaceae/Sequoiadendron/giganteum/Textures/T_Sequoia_Spray_Normal.png",
+        "Assets/_Project/Environment/Trees/Cupressaceae/Sequoiadendron/giganteum/Textures/T_Sequoia_Spray_Thickness.png",
+        "Assets/_Project/Environment/Trees/Cupressaceae/Sequoiadendron/giganteum/Textures/T_Sequoia_Wood_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Cupressaceae/Sequoiadendron/giganteum/Textures/T_Sequoia_Wood_Mask.png",
+        "Assets/_Project/Environment/Trees/Cupressaceae/Sequoiadendron/giganteum/Textures/T_Sequoia_Wood_Normal.png"
+      ],
+      "otherDeclaredPathsFound": [],
+      "registryVariants": [
+        {
+          "assetId": "TREE_GIANT_SEQUOIA_MATURE_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_GIANT_SEQUOIA_YOUNG_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_GIANT_SEQUOIA_FIRE_SCAR_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_GIANT_SEQUOIA_DEAD_SNAG_01",
+          "status": "Planned"
+        }
+      ],
+      "registryPathsFound": [
+        "docs/validation/trees/TREE_GIANT_SEQUOIA_HERO_01.md"
+      ]
+    },
+    {
+      "assetId": "TREE_BANYAN_HERO_01",
+      "scientificName": "Ficus benghalensis",
+      "registryStatus": null,
+      "availability": "Lot de travail distinct",
+      "files": [],
+      "otherWorkingCopies": [
+        {
+          "path": "D:/EvoriaBanyanReview/Assets/_Project/Environment/Trees/Moraceae/Ficus/benghalensis/Models/TREE_BANYAN_HERO_01.fbx",
+          "bytes": 192356588,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": "0b4b65a7dd591b04199ce90cf1286467"
+        },
+        {
+          "path": "D:/EvoriaBanyanStaging/FinalSource/TREE_BANYAN_HERO_01.blend",
+          "bytes": 154483424,
+          "format": "blend",
+          "lfsPointer": false,
+          "guid": null
+        },
+        {
+          "path": "D:/EvoriaBanyanStaging/draft-TREE_BANYAN_HERO_01.blend",
+          "bytes": 199137746,
+          "format": "blend",
+          "lfsPointer": false,
+          "guid": null
+        },
+        {
+          "path": "D:/EvoriaBanyanStaging/draft-TREE_BANYAN_HERO_01.fbx",
+          "bytes": 192356588,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": null
+        }
+      ],
+      "registryPathsUnresolved": [],
+      "historicalSheet": "docs/art/trees/TREE_BANYAN_HERO_01.md",
+      "historicalProof": "docs/validation/trees/TREE_BANYAN_HERO_01.md",
+      "builder": "Assets/_Project/Editor/BanyanLibraryBuilder.cs",
+      "materialFiles": [],
+      "textureFiles": [],
+      "otherDeclaredPathsFound": [],
+      "registryVariants": [],
+      "registryPathsFound": []
+    },
+    {
+      "assetId": "TREE_RED_MANGROVE_HERO_01",
+      "scientificName": "Rhizophora mangle",
+      "registryStatus": null,
+      "availability": "Fiche ou outils locaux, source HERO à résoudre",
+      "files": [],
+      "otherWorkingCopies": [],
+      "registryPathsUnresolved": [],
+      "historicalSheet": "docs/art/trees/TREE_RED_MANGROVE_HERO_01.md",
+      "historicalProof": "docs/validation/trees/TREE_RED_MANGROVE_HERO_01.md",
+      "builder": "Assets/_Project/Editor/MangroveLibraryBuilder.cs",
+      "materialFiles": [],
+      "textureFiles": [],
+      "otherDeclaredPathsFound": [],
+      "registryVariants": [],
+      "registryPathsFound": [],
+      "workLotSupportingFiles": [
+        "D:/EVORIA-Work/mangrove-715923/pass-d/assets/SurfaceSource/T_Mangrove_Bark_Height.png",
+        "D:/EVORIA-Work/mangrove-715923/pass-d/assets/SurfaceSource/T_Mangrove_Bark_Retention.png",
+        "D:/EVORIA-Work/mangrove-715923/pass-d/assets/SurfaceSource/T_Mangrove_Rhizophore_Height.png",
+        "D:/EVORIA-Work/mangrove-715923/pass-d/assets/SurfaceSource/T_Mangrove_Rhizophore_Retention.png",
+        "D:/EVORIA-Work/mangrove-715923/pass-d/assets/Textures/T_Mangrove_Bark_BaseColor.png",
+        "D:/EVORIA-Work/mangrove-715923/pass-d/assets/Textures/T_Mangrove_Bark_Mask.png",
+        "D:/EVORIA-Work/mangrove-715923/pass-d/assets/Textures/T_Mangrove_Bark_Normal.png",
+        "D:/EVORIA-Work/mangrove-715923/pass-d/assets/Textures/T_Mangrove_Leaf_BaseColor.png",
+        "D:/EVORIA-Work/mangrove-715923/pass-d/assets/Textures/T_Mangrove_Leaf_Mask.png",
+        "D:/EVORIA-Work/mangrove-715923/pass-d/assets/Textures/T_Mangrove_Leaf_Normal.png",
+        "D:/EVORIA-Work/mangrove-715923/pass-d/assets/Textures/T_Mangrove_Leaf_Thickness.png",
+        "D:/EVORIA-Work/mangrove-715923/pass-d/assets/Textures/T_Mangrove_Organ_BaseColor.png",
+        "D:/EVORIA-Work/mangrove-715923/pass-d/assets/Textures/T_Mangrove_Organ_Mask.png",
+        "D:/EVORIA-Work/mangrove-715923/pass-d/assets/Textures/T_Mangrove_Organ_Normal.png",
+        "D:/EVORIA-Work/mangrove-715923/pass-d/assets/Textures/T_Mangrove_Rhizophore_BaseColor.png",
+        "D:/EVORIA-Work/mangrove-715923/pass-d/assets/Textures/T_Mangrove_Rhizophore_Mask.png",
+        "D:/EVORIA-Work/mangrove-715923/pass-d/assets/Textures/T_Mangrove_Rhizophore_Normal.png"
+      ]
+    },
+    {
+      "assetId": "TREE_KAPOK_HERO_01",
+      "scientificName": "Ceiba pentandra",
+      "registryStatus": null,
+      "availability": "Fiche ou outils locaux, source HERO à résoudre",
+      "files": [],
+      "otherWorkingCopies": [],
+      "registryPathsUnresolved": [],
+      "historicalSheet": "docs/art/trees/TREE_KAPOK_HERO_01.md",
+      "historicalProof": null,
+      "builder": "Assets/_Project/Editor/KapokLibraryBuilder.cs",
+      "materialFiles": [],
+      "textureFiles": [],
+      "otherDeclaredPathsFound": [],
+      "registryVariants": [],
+      "registryPathsFound": []
+    },
+    {
+      "assetId": "TREE_BAOBAB_HERO_01",
+      "scientificName": "Adansonia digitata",
+      "registryStatus": null,
+      "availability": "FBX local, source principale à résoudre",
+      "files": [
+        {
+          "path": "Assets/_Project/Environment/Trees/Malvaceae/Adansonia/digitata/Models/TREE_BAOBAB_HERO_01.fbx",
+          "bytes": 75120220,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": "1a3b92d124f271a40972296a2d48ec0d"
+        }
+      ],
+      "otherWorkingCopies": [
+        {
+          "path": "D:/EVORIA/EVORIA/Assets/_Project/Environment/Trees/Malvaceae/Adansonia/digitata/Models/TREE_BAOBAB_HERO_01.fbx",
+          "bytes": 133,
+          "format": "fbx",
+          "lfsPointer": true,
+          "guid": "1a3b92d124f271a40972296a2d48ec0d"
+        },
+        {
+          "path": "D:/EVORIA_Work/Baobab_17180519/Unity/Assets/_Project/Environment/Trees/Malvaceae/Adansonia/digitata/Models/TREE_BAOBAB_HERO_01.fbx",
+          "bytes": 75120220,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": "1a3b92d124f271a40972296a2d48ec0d"
+        },
+        {
+          "path": "D:/EvoriaBanyanReview/Assets/_Project/Environment/Trees/Malvaceae/Adansonia/digitata/Models/TREE_BAOBAB_HERO_01.fbx",
+          "bytes": 75120220,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": "1a3b92d124f271a40972296a2d48ec0d"
+        },
+        {
+          "path": "D:/EvoriaWork/silver-fir/UnityProject/Assets/_Project/Environment/Trees/Malvaceae/Adansonia/digitata/Models/TREE_BAOBAB_HERO_01.fbx",
+          "bytes": 75120220,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": "1a3b92d124f271a40972296a2d48ec0d"
+        }
+      ],
+      "registryPathsUnresolved": [],
+      "historicalSheet": "docs/art/trees/TREE_BAOBAB_HERO_01.md",
+      "historicalProof": null,
+      "builder": "Assets/_Project/Editor/BaobabLibraryBuilder.cs",
+      "materialFiles": [],
+      "textureFiles": [
+        "Assets/_Project/Environment/Trees/Malvaceae/Adansonia/digitata/Textures/T_Baobab_Bark_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Malvaceae/Adansonia/digitata/Textures/T_Baobab_Bark_Mask.png",
+        "Assets/_Project/Environment/Trees/Malvaceae/Adansonia/digitata/Textures/T_Baobab_Bark_Normal.png",
+        "Assets/_Project/Environment/Trees/Malvaceae/Adansonia/digitata/Textures/T_Baobab_Leaf_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Malvaceae/Adansonia/digitata/Textures/T_Baobab_Leaf_Mask.png",
+        "Assets/_Project/Environment/Trees/Malvaceae/Adansonia/digitata/Textures/T_Baobab_Leaf_Normal.png",
+        "Assets/_Project/Environment/Trees/Malvaceae/Adansonia/digitata/Textures/T_Baobab_Leaf_Thickness.png",
+        "Assets/_Project/Environment/Trees/Malvaceae/Adansonia/digitata/Textures/T_Baobab_Organ_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Malvaceae/Adansonia/digitata/Textures/T_Baobab_Organ_Mask.png",
+        "Assets/_Project/Environment/Trees/Malvaceae/Adansonia/digitata/Textures/T_Baobab_Organ_Normal.png"
+      ],
+      "otherDeclaredPathsFound": [],
+      "registryVariants": [],
+      "registryPathsFound": []
+    },
+    {
+      "assetId": "TREE_WILD_CHERRY_HERO_01",
+      "scientificName": "Prunus avium",
+      "registryStatus": "Unity Integration",
+      "availability": "Source locale, prefab à résoudre",
+      "files": [
+        {
+          "path": "ArtSource/Trees/Rosaceae/Prunus/avium/TREE_WILD_CHERRY_HERO_01.blend",
+          "bytes": 156414442,
+          "format": "blend",
+          "lfsPointer": false,
+          "guid": null
+        },
+        {
+          "path": "Assets/_Project/Environment/Trees/Rosaceae/Prunus/avium/TREE_WILD_CHERRY_HERO_01.fbx",
+          "bytes": 180092588,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": "8fff1e76def2f0d428a2c9e775d35033"
+        }
+      ],
+      "otherWorkingCopies": [
+        {
+          "path": "D:/EVORIA/EVORIA/ArtSource/Trees/Rosaceae/Prunus/avium/TREE_WILD_CHERRY_HERO_01.blend",
+          "bytes": 134,
+          "format": "blend",
+          "lfsPointer": true,
+          "guid": null
+        },
+        {
+          "path": "D:/EVORIA/EVORIA/Assets/_Project/Environment/Trees/Rosaceae/Prunus/avium/TREE_WILD_CHERRY_HERO_01.fbx",
+          "bytes": 134,
+          "format": "fbx",
+          "lfsPointer": true,
+          "guid": "8fff1e76def2f0d428a2c9e775d35033"
+        },
+        {
+          "path": "D:/EvoriaBanyanReview/Assets/_Project/Environment/Trees/Rosaceae/Prunus/avium/TREE_WILD_CHERRY_HERO_01.fbx",
+          "bytes": 180092588,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": "8fff1e76def2f0d428a2c9e775d35033"
+        },
+        {
+          "path": "D:/EvoriaWork/silver-fir/UnityProject/Assets/_Project/Environment/Trees/Rosaceae/Prunus/avium/TREE_WILD_CHERRY_HERO_01.fbx",
+          "bytes": 180092588,
+          "format": "fbx",
+          "lfsPointer": false,
+          "guid": "8fff1e76def2f0d428a2c9e775d35033"
+        }
+      ],
+      "registryPathsUnresolved": [
+        "Assets/_Project/Environment/Trees/Rosaceae/Prunus/avium/DP_WildCherryLeaf.asset",
+        "Assets/_Project/Environment/Trees/Rosaceae/Prunus/avium/Materials",
+        "Assets/_Project/Environment/Trees/Rosaceae/Prunus/avium/TREE_WILD_CHERRY_HERO_01.prefab"
+      ],
+      "historicalSheet": "docs/art/trees/TREE_WILD_CHERRY_HERO_01.md",
+      "historicalProof": "docs/validation/trees/TREE_WILD_CHERRY_HERO_01.md",
+      "builder": "Assets/_Project/Editor/WildCherryLibraryBuilder.cs",
+      "materialFiles": [],
+      "textureFiles": [
+        "Assets/_Project/Environment/Trees/Rosaceae/Prunus/avium/Textures/T_Cherry_Bark_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Rosaceae/Prunus/avium/Textures/T_Cherry_Bark_Mask.png",
+        "Assets/_Project/Environment/Trees/Rosaceae/Prunus/avium/Textures/T_Cherry_Bark_Normal.png",
+        "Assets/_Project/Environment/Trees/Rosaceae/Prunus/avium/Textures/T_Cherry_Leaf_Autumn_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Rosaceae/Prunus/avium/Textures/T_Cherry_Leaf_BaseColor.png",
+        "Assets/_Project/Environment/Trees/Rosaceae/Prunus/avium/Textures/T_Cherry_Leaf_Mask.png",
+        "Assets/_Project/Environment/Trees/Rosaceae/Prunus/avium/Textures/T_Cherry_Leaf_Normal.png",
+        "Assets/_Project/Environment/Trees/Rosaceae/Prunus/avium/Textures/T_Cherry_Leaf_Thickness.png"
+      ],
+      "otherDeclaredPathsFound": [],
+      "registryVariants": [
+        {
+          "assetId": "TREE_WILD_CHERRY_FLOWER_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_WILD_CHERRY_FRUIT_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_WILD_CHERRY_YOUNG_01",
+          "status": "Planned"
+        },
+        {
+          "assetId": "TREE_WILD_CHERRY_OLD_01",
+          "status": "Planned"
+        }
+      ],
+      "registryPathsFound": [
+        "ArtSource/Trees/Rosaceae/Prunus/avium/TREE_WILD_CHERRY_HERO_01.blend",
+        "Assets/_Project/Environment/Trees/Rosaceae/Prunus/avium/PRUNUS_AVIUM_GROUND_PARTS.fbx",
+        "Assets/_Project/Environment/Trees/Rosaceae/Prunus/avium/TREE_WILD_CHERRY_HERO_01.fbx",
+        "Assets/_Project/Environment/Trees/Rosaceae/Prunus/avium/Textures",
+        "docs/art/trees/thumbnails/TREE_WILD_CHERRY_HERO_01.jpg",
+        "docs/validation/trees/TREE_WILD_CHERRY_HERO_01.md"
+      ]
+    },
+    {
+      "assetId": "TREE_NORWAY_SPRUCE_HERO_01",
+      "scientificName": "Picea abies",
+      "registryStatus": null,
+      "availability": "Candidat alpin à approuver",
+      "files": [],
+      "otherWorkingCopies": [],
+      "registryPathsUnresolved": [],
+      "historicalSheet": null,
+      "historicalProof": null,
+      "builder": null,
+      "materialFiles": [],
+      "textureFiles": [],
+      "otherDeclaredPathsFound": [],
+      "registryVariants": [],
+      "registryPathsFound": []
+    },
+    {
+      "assetId": "TREE_SWISS_STONE_PINE_HERO_01",
+      "scientificName": "Pinus cembra",
+      "registryStatus": null,
+      "availability": "Candidat alpin à approuver",
+      "files": [],
+      "otherWorkingCopies": [],
+      "registryPathsUnresolved": [],
+      "historicalSheet": null,
+      "historicalProof": null,
+      "builder": null,
+      "materialFiles": [],
+      "textureFiles": [],
+      "otherDeclaredPathsFound": [],
+      "registryVariants": [],
+      "registryPathsFound": []
+    },
+    {
+      "assetId": "TREE_MOUNTAIN_PINE_HERO_01",
+      "scientificName": "Pinus mugo subsp. uncinata",
+      "registryStatus": null,
+      "availability": "Candidat alpin à approuver",
+      "files": [],
+      "otherWorkingCopies": [],
+      "registryPathsUnresolved": [],
+      "historicalSheet": null,
+      "historicalProof": null,
+      "builder": null,
+      "materialFiles": [],
+      "textureFiles": [],
+      "otherDeclaredPathsFound": [],
+      "registryVariants": [],
+      "registryPathsFound": []
+    }
+  ],
+  "scope": {
+    "primary": [
+      "D:/EVORIA/ArtSource/Trees",
+      "D:/EVORIA/Assets/_Project/Environment/Trees"
+    ],
+    "workingCopiesInspected": [
+      "D:/EVORIA/EVORIA/ArtSource/Trees",
+      "D:/EVORIA/EVORIA/Assets/_Project/Environment/Trees",
+      "D:/EVORIA-Work",
+      "D:/EvoriaWork",
+      "D:/EVORIA_Work",
+      "D:/EvoriaBanyanStaging",
+      "D:/EvoriaBanyanReview",
+      "D:/EVORIA-Olive-20261129",
+      "C:/.evoria-work/trees"
+    ],
+    "meaning": "Inventaire de disponibilité. Les copies et pointeurs ne confèrent aucune approbation."
+  }
+}

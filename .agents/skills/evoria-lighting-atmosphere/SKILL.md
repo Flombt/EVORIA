@@ -1,10 +1,14 @@
 ---
 name: evoria-lighting-atmosphere
 description: >-
-  Concevoir ou corriger la lumière naturelle et l’atmosphère d’Evoria pour le soleil, le ciel, les ombres, le rebond, la brume et les transitions forêt–prairie.
+  Régler rapidement la mise en lumière d’un plan fixe existant d’Evoria, pour une vue de référence de la Fondation ou de The First Valley.
 ---
 
-# Éclairage naturel et atmosphère
+# Mise en lumière d’un plan fixe
+
+Pour éclairer ou auditer un asset naturel, appliquer les protections de matière et de présentation du [standard commun de production des assets naturels](../../../docs/art/ASSET_PRODUCTION_STANDARD.md).
+
+Ouvre le [skill d’éclairage avancé](../evoria-advanced-lighting-engineering/SKILL.md) pour les standards, profils, capacités HDRP et diagnostics de transport lumineux. Pour un instant de référence dans une scène existante, suis la procédure courte ci-dessous.
 
 1. Fige le point de vue, une exposition de comparaison et le scénario lumineux. Fixe direction du soleil, intensité et unités physiques, température de couleur et taille apparente. Établis la balance avec le ciel physique ou un HDRI documenté. Contrôle la lumière directe et la couverture des ombres avant les rebonds ou les rayons volumétriques.
 2. Garde un matériau neutre pour comparer les zones d’ombre, les valeurs de la prairie et les hautes lumières. Vérifie la contribution du ciel, puis les sondes de réflexion et l’indirect diffus selon les besoins. Compare le rebond de la lisière et du sous-bois avec APV ou SSGI disponibles, en gardant les matériaux et l’exposition constants.

@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 2,
+  "assetId": "WAT-047",
+  "variantId": "LOW_FALL_TEST_050",
+  "kind": "Fall",
+  "status": "Planned",
+  "units": "SI",
+  "coordinateConvention": "Unity local Y-up; +Z nominal downstream",
+  "verticalDatumId": "laboratory-local-datum",
+  "evidenceClass": "Illustrative",
+  "lengthM": 1.2,
+  "ports": [
+    {
+      "id": "IN",
+      "role": "inlet",
+      "connectionClass": "STREAM_S_TEST",
+      "crossSectionId": "RECT_TEST_IN",
+      "positionM": [
+        0,
+        0,
+        0
+      ],
+      "outwardNormal": [
+        0,
+        0,
+        -1
+      ],
+      "flowTangent": [
+        0,
+        0,
+        1
+      ],
+      "widthM": 0.6,
+      "bedYM": -0.2,
+      "waterYM": 0,
+      "depthM": 0.2,
+      "sectionAreaM2": 0.12,
+      "outwardDischargeM3S": -0.12,
+      "outwardMeanSpeedMps": -1,
+      "fluxRangeM3S": [
+        -0.2,
+        -0.06
+      ],
+      "tolerances": {
+        "positionM": 0.005,
+        "normalAngleDeg": 2,
+        "tangentAngleDeg": 2,
+        "stageM": 0.005,
+        "bedM": 0.01,
+        "widthM": 0.01,
+        "areaM2": 0.005,
+        "depthM": 0.01,
+        "fluxM3S": 0.002,
+        "speedMps": 0.04
+      }
+    },
+    {
+      "id": "OUT",
+      "role": "outlet",
+      "connectionClass": "STREAM_S_TEST",
+      "crossSectionId": "RECT_TEST_OUT",
+      "positionM": [
+        0,
+        -0.5,
+        1.2
+      ],
+      "outwardNormal": [
+        0,
+        0,
+        1
+      ],
+      "flowTangent": [
+        0,
+        0,
+        1
+      ],
+      "widthM": 0.6,
+      "bedYM": -0.7,
+      "waterYM": -0.5,
+      "depthM": 0.2,
+      "sectionAreaM2": 0.12,
+      "outwardDischargeM3S": 0.12,
+      "outwardMeanSpeedMps": 1,
+      "fluxRangeM3S": [
+        0.06,
+        0.2
+      ],
+      "tolerances": {
+        "positionM": 0.005,
+        "normalAngleDeg": 2,
+        "tangentAngleDeg": 2,
+        "stageM": 0.005,
+        "bedM": 0.01,
+        "widthM": 0.01,
+        "areaM2": 0.005,
+        "depthM": 0.01,
+        "fluxM3S": 0.002,
+        "speedMps": 0.04
+      }
+    }
+  ],
+  "crossSections": [
+    {
+      "id": "RECT_TEST_IN",
+      "orderedOffsetsAndBedYM": [
+        [
+          -0.3,
+          -0.2
+        ],
+        [
+          0.3,
+          -0.2
+        ]
+      ]
+    },
+    {
+      "id": "RECT_TEST_OUT",
+      "orderedOffsetsAndBedYM": [
+        [
+          -0.3,
+          -0.7
+        ],
+        [
+          0.3,
+          -0.7
+        ]
+      ]
+    }
+  ],
+  "operatingRanges": {
+    "lengthM": [
+      1.2,
+      1.2
+    ],
+    "widthM": [
+      0.5,
+      0.8
+    ],
+    "depthM": [
+      0.15,
+      0.25
+    ],
+    "slopeRatio": [
+      0.4166666666666667,
+      0.4166666666666667
+    ],
+    "dischargeM3S": [
+      0.06,
+      0.2
+    ],
+    "curvaturePerM": [
+      0,
+      0
+    ]
+  },
+  "boundaryConditions": "Steady 0.12 m3/s passes lip, impact domain and downstream section",
+  "terrainFit": "Fixed 0.50 m drop for the laboratory fixture",
+  "requiresRevalidationAfterParameterChange": true,
+  "geometry": {
+    "surfaceMethod": "3D sheet and local tailwater transition",
+    "solidAssetIds": [
+      "GEO-143"
+    ],
+    "collisionMethod": "Separate lip and basin colliders",
+    "footprint": "1.2 m along z to tailwater coupling section",
+    "anchors": [
+      "IN",
+      "OUT",
+      "LIP",
+      "IMPACT"
+    ]
+  },
+  "physics": {
+    "densityKgM3": 998,
+    "viscosityPaS": 0.001,
+    "surfaceTensionNM": 0.073,
+    "temperatureC": 20,
+    "model": "Illustrative approach and nominal boundary sections. Free fall approximation bounds the departure-to-impact time; local loss and geometry require validation.",
+    "calibration": "At v0=1 m/s and drop 0.50 m, ideal fall time 0.319 s and travel 0.319 m"
+  },
+  "optics": {
+    "profileId": "CLEAR_WATER_TEST",
+    "refractiveIndex": 1.33,
+    "absorptionRGBPerM": [
+      0.25,
+      0.07,
+      0.025
+    ],
+    "scatterRGBPerM": [
+      0.02,
+      0.02,
+      0.02
+    ],
+    "dataBasis": "Illustrative RGB values; requires optical calibration"
+  },
+  "environmentalStates": [
+    "normal"
+  ],
+  "materials": [],
+  "foamAndWetnessMasks": [],
+  "audioZones": [],
+  "dependencies": [
+    "GEO-143"
+  ],
+  "runtimeMethod": "Animated 3D sheet with local impact VFX. Verify lip and foot phases in Player.",
+  "qualityBudgetNote": "Unmeasured laboratory fixture",
+  "validation": {
+    "status": "NotTested",
+    "scenarioIds": [
+      "T21",
+      "T36",
+      "T39",
+      "T40",
+      "T41",
+      "T61"
+    ]
+  },
+  "impact": {
+    "linkedWaterbodyId": "WAT-062",
+    "centerM": [
+      0,
+      -0.5,
+      0.72
+    ],
+    "halfExtentM": [
+      0.35,
+      0.2,
+      0.4
+    ],
+    "dropM": 0.5,
+    "inflowM3S": 0.12,
+    "representation": "Shared impact marker. Lip at local [0,0,0.40]. Bounds represent the impact coupling, with one surface owner per point."
+  },
+  "viewport": {
+    "status": "NotInspected",
+    "frameStart": 1,
+    "frameEnd": 300,
+    "fps": 30,
+    "playback": "Continuous",
+    "cacheDependencies": []
+  },
+  "editPolicy": {
+    "liveParameters": [
+      "opticalProfile"
+    ],
+    "recomputeParameters": [
+      "dischargeM3S",
+      "lipProfile",
+      "receiverStage"
+    ],
+    "rebakeParameters": [
+      "liquidDomain",
+      "collisionTopology"
+    ],
+    "fixedParameters": [
+      "dropM",
+      "connectionClass"
+    ]
+  }
+}

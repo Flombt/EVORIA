@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "assetId": "TREE_CORK_OAK_HERO_01",
+  "scientificName": "Quercus suber",
+  "nameFr": "Chêne-liège",
+  "taxonId": "quercus-suber",
+  "synonyms": [],
+  "category": "04-mediterraneens",
+  "origin": "historical",
+  "factorySpeciesKey": "quercus_suber",
+  "atlasId": "quercus-suber",
+  "historicalSource": "EVORIA_Tree_Library/09_chene_liege/README.md",
+  "registryStatus": null,
+  "registryVariantIds": [],
+  "sourceEvidence": [
+    {
+      "kind": "botanical",
+      "url": "https://forest.jrc.ec.europa.eu/media/atlas/Quercus_suber.pdf"
+    }
+  ],
+  "artTarget": {
+    "heightM": 15.0,
+    "trunkDiameterM": 0.95,
+    "crownDiameterM": 14.0,
+    "status": "art-direction"
+  },
+  "availableAssets": {
+    "blend": [],
+    "fbx": [],
+    "prefab": []
+  },
+  "placement": {
+    "approved": false,
+    "profile": null,
+    "stationIntent": "Station méditerranéenne adaptée, mousse en niche humide. Placer les attaches sur bois ou blessure selon la variante."
+  },
+  "requiredChecks": [
+    "T21",
+    "T23",
+    "T25",
+    "T28",
+    "T31",
+    "T35"
+  ]
+}

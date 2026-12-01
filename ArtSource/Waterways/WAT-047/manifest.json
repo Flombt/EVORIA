@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "assetId": "WAT-047",
+  "variantId": "LOW_BEDROCK_STEP_LAB_V1",
+  "status": "VisualReview",
+  "qualityProfile": "Ultra laboratory",
+  "versionContext": {
+    "unity": "6000.2.13f1",
+    "hdrp": "17.2.0",
+    "blender": "5.2.1",
+    "graphicsApi": "Direct3D12",
+    "revision": "5bddc72 avec modifications locales du lot"
+  },
+  "paths": {
+    "sourceBlender": "ArtSource/Waterways/WAT-047/WAT-047.blend",
+    "animatedPreview": "ArtSource/Waterways/WAT-047/Previews/WAT-047-vitesse-reelle.mp4",
+    "slowMotion": "ArtSource/Waterways/WAT-047/Previews/WAT-047-ralenti-4x.mp4",
+    "thumbnail": "ArtSource/Waterways/WAT-047/Previews/WAT-047-studio.png",
+    "runtimePrefabOrComponent": "Assets/_Project/Environment/Waterways/Waterfalls/WAT-047/WAT-047.prefab",
+    "validationScene": "Assets/_Project/Environment/Waterways/Waterfalls/WAT-047/Validation/WAT-047-Laboratory.unity",
+    "profile": "ArtSource/Waterways/WAT-047/WAT-047.hydraulics.json",
+    "exchangeProfiles": [
+      "ArtSource/Waterways/WAT-047/WAT-047.nominal.profile.json",
+      "ArtSource/Waterways/WAT-047/WAT-047.etiage.profile.json"
+    ],
+    "reports": [
+      "docs/art/waterways/WAT-047/RAPPORT.md",
+      "docs/art/waterways/WAT-047/CALAGE.md"
+    ],
+    "materials": [
+      "Assets/_Project/Environment/Waterways/Waterfalls/WAT-047/ClosedSheet.mat",
+      "Assets/_Project/Environment/Waterways/Waterfalls/WAT-047/Pool.mat",
+      "Assets/_Project/Environment/Waterways/Waterfalls/WAT-047/ImpactFoam.mat",
+      "Assets/_Project/Environment/Waterways/Waterfalls/WAT-047/Droplets.mat",
+      "Assets/_Project/Environment/Waterways/Waterfalls/WAT-047/FineMist.mat"
+    ],
+    "textures": [
+      "Assets/_Project/Environment/Waterways/Waterfalls/WAT-047/FlowNormal.png",
+      "Assets/_Project/Environment/Waterways/Waterfalls/WAT-047/Thickness.png",
+      "Assets/_Project/Environment/Waterways/Waterfalls/WAT-047/ThicknessLow.png",
+      "Assets/_Project/Environment/Waterways/Waterfalls/WAT-047/MistMask.png"
+    ],
+    "models": [
+      "Assets/_Project/Environment/Waterways/Waterfalls/WAT-047/Rest-1.asset",
+      "Assets/_Project/Environment/Waterways/Waterfalls/WAT-047/Rest-2.asset",
+      "Assets/_Project/Environment/Waterways/Waterfalls/WAT-047/Rest-3.asset",
+      "Assets/_Project/Environment/Waterways/Waterfalls/WAT-047/Rest-4.asset",
+      "Assets/_Project/Environment/Waterways/Waterfalls/WAT-047/Rest-5.asset",
+      "Assets/_Project/Environment/Waterways/Waterfalls/WAT-047/Rest-6.asset"
+    ],
+    "caches": []
+  },
+  "fields": {
+    "widthM": 0.6,
+    "depthM": 0.2,
+    "dischargeM3S": 0.06,
+    "dropM": 0.5,
+    "connectionClasses": [
+      "WAT047_LAB_SECTION"
+    ],
+    "biomes": [
+      "laboratory",
+      "forest brook study"
+    ]
+  },
+  "provenance": [
+    "ArtSource/Waterways/WAT-047/References/PROVENANCE.md"
+  ],
+  "dependencies": [
+    {
+      "id": "com.unity.render-pipelines.high-definition",
+      "version": "17.2.0",
+      "role": "HDRP Lit, transparence, Volume et sonde"
+    }
+  ],
+  "guideReferences": [
+    "GEO-143",
+    "WAT-014",
+    "WAT-062"
+  ],
+  "stateProfiles": [
+    "nominal",
+    "etiage"
+  ],
+  "ports": [
+    "IN",
+    "OUT"
+  ],
+  "seed": 470143,
+  "approvalEvidence": "Revue du banc et du prefab seuls dans les conditions du rapport. Admission Vallée et voisins Planned à vérifier.",
+  "performance": {
+    "quality": "Ultra labo",
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+    "resolution": [
+      2560,
+      1440
+    ],
+    "mixedViewFrameP95Ms": 13.649284999999999,
+    "mixedViewMainCpuP95Ms": 13.63816,
+    "trianglesNearSheet": 3296,
+    "trianglesFarSheet": 880,
+    "independentGpuTime": "Blocked"
+  },
+  "validation": [
+    {
+      "scenarioId": "T21",
+      "status": "Pass",
+      "scope": "Coupes locales des deux profils et deux témoins originaux importés au profil nominal",
+      "evidence": "docs/art/waterways/WAT-047/Preuves/HDRP/player-context.txt"
+    },
+    {
+      "scenarioId": "T34",
+      "status": "Pass",
+      "scope": "Trois traceurs Blender à caméra fixe",
+      "evidence": "docs/art/waterways/WAT-047/Preuves/courbes-impact.png"
+    },
+    {
+      "scenarioId": "T36",
+      "status": "Pass",
+      "scope": "Lame cohérente, tolérance 34 ms; fragmentation intégrale NotTested",
+      "evidence": "ArtSource/Waterways/WAT-047/Previews/WAT-047-ralenti-4x.mp4"
+    },
+    {
+      "scenarioId": "T39",
+      "status": "Pass",
+      "scope": "Carte grise et inventaire positif de jeu",
+      "evidence": "docs/art/waterways/WAT-047/Preuves/inventaire-export.json"
+    },
+    {
+      "scenarioId": "T40",
+      "status": "Pass",
+      "scope": "Deux orientations solaires et deux poses caméra dans Blender",
+      "evidence": "docs/art/waterways/WAT-047/Preuves/mesures.json"
+    },
+    {
+      "scenarioId": "T41",
+      "status": "Pass",
+      "scope": "Jour et lune à exposition fixe dans Blender",
+      "evidence": "docs/art/waterways/WAT-047/Preuves/Blender/nuit.png"
+    },
+    {
+      "scenarioId": "T45",
+      "status": "Pass",
+      "scope": "Transition SSR à sonde en HDRP 17.2.0. Coût comparatif isolé NotTested",
+      "evidence": "docs/art/waterways/WAT-047/Preuves/HDRP/t45-comparatif.mp4"
+    },
+    {
+      "scenarioId": "T61",
+      "status": "Blocked",
+      "scope": "LOD et trame globale vérifiés avec une proche et trois lointaines. Le profilage unitaire GPU et du thread de rendu retourne 0 dans le Player HDRP hors écran",
+      "evidence": "docs/art/waterways/WAT-047/Preuves/HDRP/t61-player.csv"
+    }
+  ],
+  "additionalNotTested": [
+    "FLIP/APIC",
+    "Visual Effect Graph",
+    "Intégration aux voisins de production",
+    "HDRP 17.6 et profil de vallée"
+  ],
+  "codeAndAssetsLicense": "Création originale pour EVORIA. Droits de redistribution fixés par le propriétaire. Package et références selon leur licence ou politique de crédits."
+}

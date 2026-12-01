@@ -1,0 +1,295 @@
+{
+  "schemaVersion": 2,
+  "entries": [
+    {
+      "assetId": "TREE_OAK_HERO_01",
+      "number": 1,
+      "scientificName": "Quercus robur",
+      "nameFr": "Chêne pédonculé",
+      "category": "01-feuillus-temperes",
+      "origin": "historical",
+      "aliases": [
+        "TREE_OAK_ADULT_01",
+        "TREE_OAK_YOUNG_01",
+        "TREE_OAK_HOLLOW_01",
+        "TREE_OAK_DEAD_01"
+      ],
+      "folder": "catalog/01-feuillus-temperes/quercus-robur",
+      "availability": "Source, export et prefab locaux"
+    },
+    {
+      "assetId": "TREE_BEECH_HERO_01",
+      "number": 2,
+      "scientificName": "Fagus sylvatica",
+      "nameFr": "Hêtre commun",
+      "category": "01-feuillus-temperes",
+      "origin": "historical",
+      "aliases": [
+        "TREE_BEECH_ADULT_01",
+        "TREE_BEECH_FOREST_01",
+        "TREE_BEECH_YOUNG_01",
+        "TREE_BEECH_ANCIENT_01",
+        "TREE_BEECH_DEAD_01"
+      ],
+      "folder": "catalog/01-feuillus-temperes/fagus-sylvatica",
+      "availability": "Source, export et prefab locaux"
+    },
+    {
+      "assetId": "TREE_BIRCH_HERO_01",
+      "number": 3,
+      "scientificName": "Betula pendula",
+      "nameFr": "Bouleau verruqueux",
+      "category": "01-feuillus-temperes",
+      "origin": "historical",
+      "aliases": [
+        "TREE_BIRCH_ADULT_01",
+        "TREE_BIRCH_YOUNG_01",
+        "TREE_BIRCH_CLEARING_01",
+        "TREE_BIRCH_EDGE_01",
+        "TREE_BIRCH_GROVE_01",
+        "TREE_BIRCH_WIND_01",
+        "TREE_BIRCH_DEAD_01"
+      ],
+      "folder": "catalog/01-feuillus-temperes/betula-pendula",
+      "availability": "Fiche ou outils locaux, source HERO à résoudre"
+    },
+    {
+      "assetId": "TREE_SCOTS_PINE_HERO_01",
+      "number": 4,
+      "scientificName": "Pinus sylvestris",
+      "nameFr": "Pin sylvestre",
+      "category": "03-coniferes-montagnards",
+      "origin": "historical",
+      "aliases": [
+        "TREE_PINE_ADULT_01",
+        "TREE_PINE_YOUNG_01",
+        "TREE_PINE_FOREST_01",
+        "TREE_PINE_RIDGE_01"
+      ],
+      "folder": "catalog/03-coniferes-montagnards/pinus-sylvestris",
+      "availability": "Fiche ou outils locaux, source HERO à résoudre"
+    },
+    {
+      "assetId": "TREE_WHITE_WILLOW_HERO_01",
+      "number": 5,
+      "scientificName": "Salix alba",
+      "nameFr": "Saule blanc",
+      "category": "02-ripisylves",
+      "origin": "historical",
+      "aliases": [
+        "TREE_WILLOW_RIVER_01",
+        "TREE_WILLOW_YOUNG_01",
+        "TREE_WILLOW_ERODED_BANK_01"
+      ],
+      "folder": "catalog/02-ripisylves/salix-alba",
+      "availability": "Fiche ou outils locaux, source HERO à résoudre"
+    },
+    {
+      "assetId": "TREE_BLACK_ALDER_HERO_01",
+      "number": 6,
+      "scientificName": "Alnus glutinosa",
+      "nameFr": "Aulne glutineux",
+      "category": "02-ripisylves",
+      "origin": "historical",
+      "aliases": [
+        "TREE_ALDER_WETLAND_01",
+        "TREE_ALDER_RIVER_01",
+        "TREE_ALDER_YOUNG_01"
+      ],
+      "folder": "catalog/02-ripisylves/alnus-glutinosa",
+      "availability": "Fiche ou outils locaux, source HERO à résoudre"
+    },
+    {
+      "assetId": "TREE_SYCAMORE_MAPLE_HERO_01",
+      "number": 7,
+      "scientificName": "Acer pseudoplatanus",
+      "nameFr": "Érable sycomore",
+      "category": "01-feuillus-temperes",
+      "origin": "historical",
+      "aliases": [],
+      "folder": "catalog/01-feuillus-temperes/acer-pseudoplatanus",
+      "availability": "Source locale, prefab à résoudre"
+    },
+    {
+      "assetId": "TREE_CHESTNUT_HERO_01",
+      "number": 8,
+      "scientificName": "Castanea sativa",
+      "nameFr": "Châtaignier commun",
+      "category": "01-feuillus-temperes",
+      "origin": "historical",
+      "aliases": [
+        "TREE_CHESTNUT_FOREST_01",
+        "TREE_CHESTNUT_ANCIENT_01",
+        "TREE_CHESTNUT_COPPICE_01",
+        "TREE_CHESTNUT_YOUNG_01"
+      ],
+      "folder": "catalog/01-feuillus-temperes/castanea-sativa",
+      "availability": "Source locale, prefab à résoudre"
+    },
+    {
+      "assetId": "TREE_CORK_OAK_HERO_01",
+      "number": 9,
+      "scientificName": "Quercus suber",
+      "nameFr": "Chêne-liège",
+      "category": "04-mediterraneens",
+      "origin": "historical",
+      "aliases": [],
+      "folder": "catalog/04-mediterraneens/quercus-suber",
+      "availability": "Fiche ou outils locaux, source HERO à résoudre"
+    },
+    {
+      "assetId": "TREE_OLIVE_HERO_01",
+      "number": 10,
+      "scientificName": "Olea europaea",
+      "nameFr": "Olivier ancien",
+      "category": "04-mediterraneens",
+      "origin": "historical",
+      "aliases": [
+        "TREE_OLIVE_ADULT_01",
+        "TREE_OLIVE_WILD_01",
+        "TREE_OLIVE_MULTISTEM_01",
+        "TREE_OLIVE_DEAD_01"
+      ],
+      "folder": "catalog/04-mediterraneens/olea-europaea",
+      "availability": "Source locale, prefab à résoudre"
+    },
+    {
+      "assetId": "TREE_SILVER_FIR_HERO_01",
+      "number": 11,
+      "scientificName": "Abies alba",
+      "nameFr": "Sapin pectiné",
+      "category": "03-coniferes-montagnards",
+      "origin": "historical",
+      "aliases": [],
+      "folder": "catalog/03-coniferes-montagnards/abies-alba",
+      "availability": "Lot de travail distinct"
+    },
+    {
+      "assetId": "TREE_LARCH_HERO_01",
+      "number": 12,
+      "scientificName": "Larix decidua",
+      "nameFr": "Mélèze d'Europe",
+      "category": "03-coniferes-montagnards",
+      "origin": "historical",
+      "aliases": [
+        "TREE_LARCH_YOUNG_01",
+        "TREE_LARCH_SLOPE_01"
+      ],
+      "folder": "catalog/03-coniferes-montagnards/larix-decidua",
+      "availability": "Source locale, prefab à résoudre"
+    },
+    {
+      "assetId": "TREE_GIANT_SEQUOIA_HERO_01",
+      "number": 13,
+      "scientificName": "Sequoiadendron giganteum",
+      "nameFr": "Séquoia géant",
+      "category": "05-amerique-nord",
+      "origin": "historical",
+      "aliases": [
+        "TREE_GIANT_SEQUOIA_MATURE_01",
+        "TREE_GIANT_SEQUOIA_YOUNG_01",
+        "TREE_GIANT_SEQUOIA_FIRE_SCAR_01",
+        "TREE_GIANT_SEQUOIA_DEAD_SNAG_01"
+      ],
+      "folder": "catalog/05-amerique-nord/sequoiadendron-giganteum",
+      "availability": "FBX local, source principale à résoudre"
+    },
+    {
+      "assetId": "TREE_BANYAN_HERO_01",
+      "number": 14,
+      "scientificName": "Ficus benghalensis",
+      "nameFr": "Banian indien",
+      "category": "06-tropicaux",
+      "origin": "historical",
+      "aliases": [],
+      "folder": "catalog/06-tropicaux/ficus-benghalensis",
+      "availability": "Lot de travail distinct"
+    },
+    {
+      "assetId": "TREE_RED_MANGROVE_HERO_01",
+      "number": 15,
+      "scientificName": "Rhizophora mangle",
+      "nameFr": "Palétuvier rouge",
+      "category": "06-tropicaux",
+      "origin": "historical",
+      "aliases": [],
+      "folder": "catalog/06-tropicaux/rhizophora-mangle",
+      "availability": "Fiche ou outils locaux, source HERO à résoudre"
+    },
+    {
+      "assetId": "TREE_KAPOK_HERO_01",
+      "number": 16,
+      "scientificName": "Ceiba pentandra",
+      "nameFr": "Kapokier / fromager",
+      "category": "06-tropicaux",
+      "origin": "historical",
+      "aliases": [],
+      "folder": "catalog/06-tropicaux/ceiba-pentandra",
+      "availability": "Fiche ou outils locaux, source HERO à résoudre"
+    },
+    {
+      "assetId": "TREE_BAOBAB_HERO_01",
+      "number": 17,
+      "scientificName": "Adansonia digitata",
+      "nameFr": "Baobab africain",
+      "category": "07-forets-seches",
+      "origin": "historical",
+      "aliases": [],
+      "folder": "catalog/07-forets-seches/adansonia-digitata",
+      "availability": "FBX local, source principale à résoudre"
+    },
+    {
+      "assetId": "TREE_WILD_CHERRY_HERO_01",
+      "number": 18,
+      "scientificName": "Prunus avium",
+      "nameFr": "Cerisier sauvage / merisier",
+      "category": "01-feuillus-temperes",
+      "origin": "historical",
+      "aliases": [
+        "TREE_WILD_CHERRY_FLOWER_01",
+        "TREE_WILD_CHERRY_FRUIT_01",
+        "TREE_WILD_CHERRY_YOUNG_01",
+        "TREE_WILD_CHERRY_OLD_01"
+      ],
+      "folder": "catalog/01-feuillus-temperes/prunus-avium",
+      "availability": "Source locale, prefab à résoudre"
+    },
+    {
+      "assetId": "TREE_NORWAY_SPRUCE_HERO_01",
+      "number": 19,
+      "scientificName": "Picea abies",
+      "nameFr": "Épicéa commun",
+      "category": "03-coniferes-montagnards",
+      "origin": "alpine-candidate",
+      "aliases": [],
+      "folder": "catalog/03-coniferes-montagnards/picea-abies",
+      "availability": "Candidat alpin à approuver"
+    },
+    {
+      "assetId": "TREE_SWISS_STONE_PINE_HERO_01",
+      "number": 20,
+      "scientificName": "Pinus cembra",
+      "nameFr": "Pin cembro / arolle",
+      "category": "03-coniferes-montagnards",
+      "origin": "alpine-candidate",
+      "aliases": [],
+      "folder": "catalog/03-coniferes-montagnards/pinus-cembra",
+      "availability": "Candidat alpin à approuver"
+    },
+    {
+      "assetId": "TREE_MOUNTAIN_PINE_HERO_01",
+      "number": 21,
+      "scientificName": "Pinus mugo subsp. uncinata",
+      "nameFr": "Pin à crochets",
+      "category": "03-coniferes-montagnards",
+      "origin": "alpine-candidate",
+      "aliases": [
+        "Pinus uncinata",
+        "Pin à crochets",
+        "pin de montagne dressé"
+      ],
+      "folder": "catalog/03-coniferes-montagnards/pinus-mugo-subsp-uncinata",
+      "availability": "Candidat alpin à approuver"
+    }
+  ]
+}

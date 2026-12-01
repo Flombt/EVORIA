@@ -1,0 +1,154 @@
+{
+  "phase_antialias_min_mm": 0.18,
+  "audits": [
+    {
+      "variant": "Oblique",
+      "normal_width_min_mm": 3.170215531557723,
+      "normal_width_max_mm": 5.233690880568889,
+      "normal_width_samples": 88,
+      "uv_seam_samples": 1440,
+      "seam_core_atlas_samples": 50,
+      "seam_core_difference_p95": 0.0,
+      "seam_class_agreement_fraction": 1.0
+    },
+    {
+      "variant": "ShortBranch",
+      "normal_width_min_mm": 3.1669122668521985,
+      "normal_width_max_mm": 5.49902207699906,
+      "normal_width_samples": 90,
+      "uv_seam_samples": 1440,
+      "seam_core_atlas_samples": 53,
+      "seam_core_difference_p95": 0.0,
+      "seam_class_agreement_fraction": 0.9993055555555556
+    },
+    {
+      "variant": "VariableWidth",
+      "normal_width_min_mm": 2.905433080377118,
+      "normal_width_max_mm": 5.637988938466205,
+      "normal_width_samples": 90,
+      "uv_seam_samples": 1440,
+      "seam_core_atlas_samples": 39,
+      "seam_core_difference_p95": 1.1102230246251565e-16,
+      "seam_class_agreement_fraction": 1.0
+    }
+  ],
+  "sections": [
+    {
+      "part": "Oblique",
+      "image": "Section_Oblique_Z16mm.png",
+      "axis": "z",
+      "depth_m": 0.016,
+      "bounds_m": [
+        -0.046,
+        0.046,
+        -0.033,
+        0.033
+      ],
+      "pixels": [
+        920,
+        660
+      ],
+      "quartz_foreground_fraction": 0.08013933840597127
+    },
+    {
+      "part": "Oblique",
+      "image": "Section_Oblique_Y0mm.png",
+      "axis": "y",
+      "depth_m": 0.0,
+      "bounds_m": [
+        -0.046,
+        0.046,
+        -0.006,
+        0.042
+      ],
+      "pixels": [
+        920,
+        480
+      ],
+      "quartz_foreground_fraction": 0.0793378655480775
+    },
+    {
+      "part": "Oblique",
+      "image": "Section_Oblique_Y8mm.png",
+      "axis": "y",
+      "depth_m": 0.008,
+      "bounds_m": [
+        -0.046,
+        0.046,
+        -0.006,
+        0.042
+      ],
+      "pixels": [
+        920,
+        480
+      ],
+      "quartz_foreground_fraction": 0.09093208435144327
+    },
+    {
+      "part": "ShortBranch",
+      "image": "Section_ShortBranch_Z16mm.png",
+      "axis": "z",
+      "depth_m": 0.016,
+      "bounds_m": [
+        -0.046,
+        0.046,
+        -0.033,
+        0.033
+      ],
+      "pixels": [
+        920,
+        660
+      ],
+      "quartz_foreground_fraction": 0.09457832495096802
+    },
+    {
+      "part": "ShortBranch",
+      "image": "Section_ShortBranch_Y0mm.png",
+      "axis": "y",
+      "depth_m": 0.0,
+      "bounds_m": [
+        -0.046,
+        0.046,
+        -0.006,
+        0.042
+      ],
+      "pixels": [
+        920,
+        480
+      ],
+      "quartz_foreground_fraction": 0.108235270361003
+    },
+    {
+      "part": "ShortBranch",
+      "image": "Section_ShortBranch_Y8mm.png",
+      "axis": "y",
+      "depth_m": 0.008,
+      "bounds_m": [
+        -0.046,
+        0.046,
+        -0.006,
+        0.042
+      ],
+      "pixels": [
+        920,
+        480
+      ],
+      "quartz_foreground_fraction": 0.11050578010482894
+    }
+  ],
+  "evaluated_quartz_volumes": [
+    {
+      "object": "Oblique_Quartz_Inside_Worn_Host",
+      "clipped_faces": 4142
+    },
+    {
+      "object": "ShortBranch_Quartz_Inside_Worn_Host",
+      "clipped_faces": 5332
+    },
+    {
+      "object": "VariableWidth_Quartz_Inside_Worn_Host",
+      "clipped_faces": 4019
+    }
+  ],
+  "phase_script": "shared x(y,z) sheet and same distance field for atlas and sections"
+}

@@ -1,0 +1,172 @@
+{
+  "blender": "5.2.1 LTS",
+  "preset": "meters; FBX units; -Z forward / Y up; tangents; selected mesh",
+  "sources": {
+    "SM_GEO077_Clasts.fbx": [
+      {
+        "name": "GEO077_SubroundedFacet_LOD0",
+        "triangles": 440,
+        "blender_xyz_mm": [
+          38.0,
+          25.0,
+          17.0
+        ],
+        "pivot_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material_slots": 1,
+        "reimport_xyz_mm": [
+          38.0,
+          25.0,
+          17.0
+        ]
+      },
+      {
+        "name": "GEO077_WornStout_LOD0",
+        "triangles": 440,
+        "blender_xyz_mm": [
+          34.0,
+          28.0,
+          21.0
+        ],
+        "pivot_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material_slots": 1,
+        "reimport_xyz_mm": [
+          34.0,
+          28.0,
+          21.0
+        ]
+      },
+      {
+        "name": "GEO077_QuartzRich_LOD0",
+        "triangles": 440,
+        "blender_xyz_mm": [
+          41.0,
+          26.0,
+          17.0
+        ],
+        "pivot_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material_slots": 1,
+        "reimport_xyz_mm": [
+          41.0,
+          26.0,
+          17.0
+        ]
+      }
+    ],
+    "SM_GEO077_BankPatch.fbx": [
+      {
+        "name": "GEO077_Patch_Bed",
+        "triangles": 1408,
+        "blender_xyz_mm": [
+          620.0,
+          420.0,
+          18.2621
+        ],
+        "pivot_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material_slots": 1,
+        "reimport_xyz_mm": [
+          620.0,
+          420.0,
+          18.2621
+        ]
+      },
+      {
+        "name": "GEO077_Patch_ClastsDry",
+        "triangles": 29920,
+        "blender_xyz_mm": [
+          558.9628,
+          210.3081,
+          28.2333
+        ],
+        "pivot_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material_slots": 1,
+        "reimport_xyz_mm": [
+          558.9628,
+          210.3081,
+          28.2333
+        ]
+      },
+      {
+        "name": "GEO077_Patch_ClastsDamp",
+        "triangles": 9680,
+        "blender_xyz_mm": [
+          547.6191,
+          133.5064,
+          24.2151
+        ],
+        "pivot_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material_slots": 1,
+        "reimport_xyz_mm": [
+          547.6191,
+          133.5064,
+          24.2151
+        ]
+      },
+      {
+        "name": "GEO077_Patch_ClastsWet",
+        "triangles": 23760,
+        "blender_xyz_mm": [
+          521.6788,
+          222.7782,
+          25.0225
+        ],
+        "pivot_m": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material_slots": 1,
+        "reimport_xyz_mm": [
+          521.6788,
+          222.7782,
+          25.0225
+        ]
+      }
+    ]
+  },
+  "isolated_scale_check": [
+    {
+      "name": "ScaleCheck_1m",
+      "triangles": 20,
+      "blender_xyz_mm": [
+        1000.0,
+        310.0,
+        170.0
+      ],
+      "pivot_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "material_slots": 0,
+      "reimport_xyz_mm": [
+        1000.0,
+        310.0,
+        170.0
+      ]
+    }
+  ]
+}

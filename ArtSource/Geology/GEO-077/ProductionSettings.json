@@ -1,0 +1,60 @@
+{
+  "patch": {
+    "width_m": 0.62,
+    "depth_m": 0.42,
+    "tiles": 128,
+    "desired_count": 144,
+    "scale_range": [
+      0.7,
+      1.1
+    ],
+    "wet_thresholds": [
+      0.3,
+      0.72
+    ],
+    "wet_states": [
+      0,
+      0.5,
+      1
+    ],
+    "target_transition_px": 6
+  },
+  "variants": [
+    {
+      "key": "SubroundedFacet",
+      "dimensions_mm": [
+        38,
+        25,
+        17
+      ],
+      "note": "Bombement oblique, pan inférieur, arête résiduelle courte."
+    },
+    {
+      "key": "WornStout",
+      "dimensions_mm": [
+        34,
+        28,
+        21
+      ],
+      "note": "Trapu, émoussé, talon plus large."
+    },
+    {
+      "key": "QuartzRich",
+      "dimensions_mm": [
+        41,
+        26,
+        17
+      ],
+      "note": "Silhouette oblongue, domaines plus laiteux et trame interne."
+    }
+  ],
+  "provenance_decision": {
+    "status": "artistic_target",
+    "map_profile": "valley-granitic",
+    "deposit": "Témoin de banc localement enrichi en fragments de filon, hypothèse de production.",
+    "parent_choice": "GEO-051 pour les trois variantes. GEO-001 reste l’hypothèse alternative si un relevé montre une texture polyminérale.",
+    "contrast_geo083": "Usure mécanique localisée, matière siliceuse trouble. Le diagnostic du galet calcaire repose sur le parent carbonaté et d’éventuels creux de dissolution.",
+    "physical_axes_mm": null,
+    "missing_evidence": "Réglet sur deux projections d’un galet fluvial local, diagnostic du parent, localité, palette sèche/humide, relevé de l’axe b et histogramme du banc."
+  }
+}

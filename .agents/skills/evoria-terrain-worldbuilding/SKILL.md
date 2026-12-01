@@ -6,6 +6,10 @@ description: >-
 
 # Relief et parcours naturel
 
+Pour un sol, un affleurement ou un module de terrain livré en .blend, appliquer l’[aperçu Blender commun](../evoria-advanced-lighting-engineering/references/blender-asset-preview.md) et le contrôle rasant du profil roches.
+
+Pour les couches de terrain, les modules géologiques et leurs états de surface, appliquer le [standard commun de production des assets naturels](../../../docs/art/ASSET_PRODUCTION_STANDARD.md).
+
 1. Place les grands plans avant de peupler. Prends environ 256 × 256 m comme ordre de grandeur de la future zone explorable. Esquisse les crêtes, les dépressions, la ligne de partage des eaux et le parcours clairière–ruisseau–belvédère. Contrôle les distances et les pentes avec la capsule de caméra et ses réglages réels.
 2. Sculpte le macrorelief, puis les vallons et irrégularités de taille intermédiaire. Utilise Unity Terrain pour les reliefs représentables par une hauteur unique et des maillages locaux pour surplombs ou berges qui dépassent cette représentation. Applique une érosion légère seulement après avoir vérifié le profil et les écoulements.
 3. Pour une heightmap, explicite dimensions en mètres, amplitude verticale, origine, profondeur de bits et ordre des octets à l’export/import. Vérifie les points repères, la continuité des bords et l’alignement entre rendu et collision. Mesure la résolution des tuiles et les distances de détail sur le parcours avant de densifier.

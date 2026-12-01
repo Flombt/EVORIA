@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "assetId": null,
+  "sourceVersion": null,
+  "mode": "AUDIT",
+  "components": [
+    {
+      "name": null,
+      "decision": null,
+      "referenceIds": [],
+      "observation": null,
+      "authorizedAction": null,
+      "regressionTestIds": []
+    }
+  ]
+}

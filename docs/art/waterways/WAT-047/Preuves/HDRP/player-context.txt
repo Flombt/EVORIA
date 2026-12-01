@@ -1,0 +1,15 @@
+6000.2.13f1 | WindowsPlayer | Direct3D12 | NVIDIA GeForce RTX 5070 Ti Laptop GPU
+HDRP WAT-047-HDRP | quality Ultra | development True
+SSR True | transparent SSR True | DXR False | color Linear
+PORT nominal IN PASS z=0.000000 y=0.115000 width=0.600000 depth=0.200000 Q=0.060000
+PORT nominal OUT PASS z=1.800000 y=-0.500000 width=0.600000 depth=0.200000 Q=0.060000
+PROFILE nominal; area_m2=0.956650; Q_m3_s=0.060000; lip_m=(0.00, 0.00, 0.40); impact_m=(0.00, -0.50, 0.89); transit_s=0.319275; foam_onset_s=0.914275; noMidPort=True
+PORT etiage IN PASS z=0.000000 y=0.060000 width=0.460000 depth=0.145000 Q=0.018000
+PORT etiage OUT PASS z=1.800000 y=-0.525000 width=0.460000 depth=0.175000 Q=0.018000
+PROFILE etiage; area_m2=0.733432; Q_m3_s=0.018000; lip_m=(0.00, -0.03, 0.40); impact_m=(0.00, -0.53, 0.79); transit_s=0.317675; foam_onset_s=0.912675; noMidPort=True
+NEIGHBOR Témoin amont PASS vertices=31 width=0.600000 maxStageError=0.000000
+NEIGHBOR Témoin aval PASS vertices=31 width=0.600000 maxStageError=0.000000
+T45 probe texture: ProbeRealTimeTexture_Local reflection probe; HDRP volume compared SSR on/off
+T61 GPU profiler supported: True; native camera sampler: HDRenderPipelineRenderCamera
+T61 target 2560x1440; six views × three layer masks × 80 samples; no vertical sync
+WAT047_PLAYER_DONE

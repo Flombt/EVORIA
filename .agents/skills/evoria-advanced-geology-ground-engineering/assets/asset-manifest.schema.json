@@ -1,0 +1,481 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Manifeste de livraison géologique EVORIA",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "geo_id": {
+      "type": "string",
+      "pattern": "^GEO-[0-9]{3,}$"
+    },
+    "status": {
+      "enum": [
+        "Planned",
+        "Research",
+        "Modeling",
+        "Material",
+        "Integration",
+        "VisualReview",
+        "Approved",
+        "Blocked"
+      ]
+    },
+    "updated": {
+      "type": "string",
+      "format": "date"
+    },
+    "versions": {
+      "type": "object",
+      "properties": {
+        "blender": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Version de Blender"
+        },
+        "unity": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Éditeur exact"
+        },
+        "hdrp": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Package effectif"
+        },
+        "revision": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Révision EVORIA"
+        }
+      },
+      "required": [
+        "blender",
+        "unity",
+        "hdrp",
+        "revision"
+      ],
+      "additionalProperties": false
+    },
+    "paths": {
+      "type": "object",
+      "properties": {
+        "blend": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Chemin projet de la source"
+        },
+        "exports": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "description": "Chemin de fichier"
+          },
+          "description": "FBX ou sortie de jeu"
+        },
+        "materials": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "description": "Chemin de matériau"
+          },
+          "description": "Matériaux"
+        },
+        "terrain_layers": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "description": "Terrain Layer"
+          },
+          "description": "Terrain Layers"
+        },
+        "prefabs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string",
+                "description": "Chemin Unity"
+              },
+              "guid": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^[a-fA-F0-9]{32}$"
+              }
+            },
+            "required": [
+              "path",
+              "guid"
+            ],
+            "additionalProperties": false
+          },
+          "description": "Prefabs et GUID"
+        }
+      },
+      "required": [
+        "blend",
+        "exports",
+        "materials",
+        "terrain_layers",
+        "prefabs"
+      ],
+      "additionalProperties": false
+    },
+    "provenance": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "enum": [
+              "photo",
+              "measured_texture",
+              "ai_concept",
+              "ai_edited",
+              "blender",
+              "unity"
+            ]
+          },
+          "title": {
+            "type": "string",
+            "description": "Titre et numéro du média"
+          },
+          "author": {
+            "type": "string",
+            "description": "Crédit explicite"
+          },
+          "source": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "URL de notice ou chemin local"
+          },
+          "accessed_on": {
+            "type": "string",
+            "format": "date"
+          },
+          "license": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Licence précise ou à vérifier"
+          },
+          "reuse_status": {
+            "enum": [
+              "unverified",
+              "reference_only",
+              "cleared_for_project",
+              "cleared_for_redistribution"
+            ]
+          },
+          "scale": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Règle, unité ou méthode"
+          },
+          "locality": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Site ou spécimen si publiable"
+          },
+          "observed_trait": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Trait couvert, utile à la détermination"
+          },
+          "generation": {
+            "type": "object",
+            "properties": {
+              "workflow": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "Version ou empreinte"
+              },
+              "model": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "Modèle et version"
+              },
+              "seed": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "description": "Graine"
+              },
+              "prompt_sha256": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "Empreinte du prompt d’image"
+              }
+            },
+            "required": [
+              "workflow",
+              "model",
+              "seed",
+              "prompt_sha256"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "type",
+          "title",
+          "author",
+          "source",
+          "accessed_on",
+          "license",
+          "reuse_status",
+          "scale",
+          "locality",
+          "observed_trait",
+          "generation"
+        ],
+        "additionalProperties": false
+      },
+      "description": "Un enregistrement par média retenu"
+    },
+    "studio_preview": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Planche ou miniature blanche"
+    },
+    "context_capture": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Preuve Unity au contact"
+    },
+    "prefab_contents": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "description": "Nom de composant déclaré"
+      },
+      "description": "Inventaire d’export"
+    },
+    "lods": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "level": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "triangles": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "screen_relative_height": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 1
+          },
+          "collider": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Représentation de collision"
+          }
+        },
+        "required": [
+          "level",
+          "triangles",
+          "screen_relative_height",
+          "collider"
+        ],
+        "additionalProperties": false
+      },
+      "description": "LOD observés"
+    },
+    "performance": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "build": {
+            "type": "string",
+            "description": "Build ou éditeur identifié"
+          },
+          "scenario": {
+            "type": "string",
+            "description": "Scénario"
+          },
+          "profile": {
+            "type": "string",
+            "description": "Cible, qualité, résolution et API"
+          },
+          "cpu_ms": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "Temps CPU"
+          },
+          "gpu_ms": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "Temps GPU"
+          },
+          "frame_p50_ms": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "Médiane"
+          },
+          "frame_p95_ms": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "95e percentile"
+          },
+          "texture_bytes": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "Mémoire texture"
+          },
+          "mesh_bytes": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "Mémoire mesh"
+          },
+          "draw_calls": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "Appels observés"
+          },
+          "evidence": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Chemin des sources de mesure"
+          }
+        },
+        "required": [
+          "build",
+          "scenario",
+          "profile",
+          "cpu_ms",
+          "gpu_ms",
+          "frame_p50_ms",
+          "frame_p95_ms",
+          "texture_bytes",
+          "mesh_bytes",
+          "draw_calls",
+          "evidence"
+        ],
+        "additionalProperties": false
+      },
+      "description": "Mesures réelles"
+    },
+    "validation_report": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Chemin du rapport daté"
+    },
+    "limits": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "description": "Limite ou donnée encore requise"
+      },
+      "description": "Limites connues"
+    }
+  },
+  "required": [
+    "schema_version",
+    "geo_id",
+    "status",
+    "updated",
+    "versions",
+    "paths",
+    "provenance",
+    "studio_preview",
+    "context_capture",
+    "prefab_contents",
+    "lods",
+    "performance",
+    "validation_report",
+    "limits"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "Approved"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "validation_report": {
+            "type": "string",
+            "minLength": 1
+          },
+          "studio_preview": {
+            "type": "string",
+            "minLength": 1
+          },
+          "context_capture": {
+            "type": "string",
+            "minLength": 1
+          },
+          "provenance": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ]
+}

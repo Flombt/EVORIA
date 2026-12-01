@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "assetId": null,
+  "taxonId": null,
+  "revision": null,
+  "mode": "AUDIT",
+  "sourceAssetId": null,
+  "sourceVersion": null,
+  "engineVersions": {
+    "blender": null,
+    "python": null,
+    "unity": null,
+    "hdrp": null
+  },
+  "sourceFile": null,
+  "generator": null,
+  "seed": null,
+  "exportCollections": [],
+  "files": [
+    {
+      "path": null,
+      "sha256": null,
+      "bytes": null,
+      "guid": null,
+      "license": null
+    }
+  ],
+  "dependencies": [],
+  "referenceIds": [],
+  "reviewStatus": "NOT RUN"
+}

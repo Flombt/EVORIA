@@ -6,6 +6,8 @@ description: >-
 
 # Programmation graphique HLSL
 
+Pour un shader d’asset naturel, préparer les entrées PBR et les champs d’état selon le [standard commun de production des assets naturels](../../../docs/art/ASSET_PRODUCTION_STANDARD.md).
+
 1. Reproduis le défaut ou établis la référence avec HDRP/Lit ou Shader Graph. Ajoute une fonction HLSL si une opération partagée, une déformation ou un contrôle précis de l’échantillonnage le justifie. Consulte les includes du package résolu avant d’appeler une fonction spécifique à HDRP.
 2. Note l’espace de chaque entrée et sortie. Distingue positions et directions, espace objet et monde relatif à la caméra, puis calcule les normales avec les transformations prévues pour une échelle non uniforme. Vérifie la base tangente, son signe et la renormalisation après interpolation ou fusion.
 3. Choisis l’étage vertex pour les opérations interpolables et le fragment pour les détails qui dépendent du pixel. Déplace seulement ce que le maillage échantillonne suffisamment. Pour le PBR, garde les entrées physiques du modèle Lit et vérifie séparément diffuse, Fresnel, spéculaire et transmission selon le matériau.

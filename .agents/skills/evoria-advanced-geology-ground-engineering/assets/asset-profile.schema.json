@@ -1,0 +1,416 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Profil d’un asset géologique EVORIA",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "geo_id": {
+      "type": "string",
+      "pattern": "^GEO-[0-9]{3,}$"
+    },
+    "units": {
+      "const": "m"
+    },
+    "parent_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^GEO-[0-9]{3,}$"
+      },
+      "description": "Identifiants de matières, lithologies et composants nécessaires"
+    },
+    "dimensions_m": {
+      "type": "object",
+      "properties": {
+        "x": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Mètres",
+          "exclusiveMinimum": 0
+        },
+        "y": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Mètres",
+          "exclusiveMinimum": 0
+        },
+        "z": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Mètres",
+          "exclusiveMinimum": 0
+        },
+        "basis": {
+          "enum": [
+            "measured",
+            "sourced",
+            "artistic_target",
+            "to_verify"
+          ]
+        },
+        "source": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Source de mesure ou référence"
+        }
+      },
+      "required": [
+        "x",
+        "y",
+        "z",
+        "basis",
+        "source"
+      ],
+      "additionalProperties": false
+    },
+    "structural_axes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "role": {
+            "type": "string",
+            "description": "Litage, foliation, galet, filon ou famille de joints"
+          },
+          "direction": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "reference": {
+            "type": "string",
+            "description": "Objet, repère terrain ou monde"
+          }
+        },
+        "required": [
+          "role",
+          "direction",
+          "reference"
+        ],
+        "additionalProperties": false
+      },
+      "description": "Axes et normale unitaire suivant leur rôle"
+    },
+    "clasts": {
+      "type": "object",
+      "properties": {
+        "convention": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Wentworth, USDA, FAO ou protocole déclaré"
+        },
+        "a_mm": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Axe long",
+          "exclusiveMinimum": 0
+        },
+        "b_mm": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Axe intermédiaire",
+          "exclusiveMinimum": 0
+        },
+        "c_mm": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Axe court",
+          "exclusiveMinimum": 0
+        },
+        "roundness": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Observation et convention"
+        },
+        "distribution_source": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Table ou histogramme mesuré"
+        }
+      },
+      "required": [
+        "convention",
+        "a_mm",
+        "b_mm",
+        "c_mm",
+        "roundness",
+        "distribution_source"
+      ],
+      "additionalProperties": false
+    },
+    "material_keys": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "description": "Clé de matériau parent"
+      },
+      "description": "Matières intrinsèques et masques déclarés"
+    },
+    "intrinsic_properties": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Densité, porosité ou autre observable pertinent"
+          },
+          "measurement": {
+            "type": "object",
+            "properties": {
+              "value": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "description": "Valeur si établie"
+              },
+              "unit": {
+                "type": "string",
+                "description": "Unité explicite"
+              },
+              "basis": {
+                "enum": [
+                  "measured",
+                  "sourced",
+                  "artistic_target",
+                  "to_verify",
+                  "not_applicable"
+                ]
+              },
+              "source": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "Référence ou mesure identifiée"
+              }
+            },
+            "required": [
+              "value",
+              "unit",
+              "basis",
+              "source"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "name",
+          "measurement"
+        ],
+        "additionalProperties": false
+      },
+      "description": "Propriétés établies ou à vérifier"
+    },
+    "anchors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "role": {
+            "type": "string",
+            "description": "Appui, raccord, végétal, repère d’eau"
+          },
+          "position_m": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 3,
+            "maxItems": 3
+          },
+          "normal": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 3,
+            "maxItems": 3
+          }
+        },
+        "required": [
+          "role",
+          "position_m",
+          "normal"
+        ],
+        "additionalProperties": false
+      },
+      "description": "Points dans le repère objet"
+    },
+    "burial_depth_m": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Profondeur d’enfouissement à mesurer, 0 lorsqu’explicitement posé en surface via le profil de placement",
+      "minimum": 0
+    },
+    "rotation_limit_deg": {
+      "type": "object",
+      "properties": {
+        "yaw": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "description": "Angles admissibles"
+          },
+          "description": "Limites de lacet"
+        },
+        "pitch": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "description": "Angles admissibles"
+          },
+          "description": "Limites de tangage"
+        },
+        "roll": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "description": "Angles admissibles"
+          },
+          "description": "Limites de roulis"
+        }
+      },
+      "required": [
+        "yaw",
+        "pitch",
+        "roll"
+      ],
+      "additionalProperties": false
+    },
+    "surface_tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "description": "Clé mappée au fournisseur audio"
+      },
+      "description": "Tags conceptuels de la surface"
+    },
+    "generator": {
+      "type": "object",
+      "properties": {
+        "tool": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "bpy, Geo Nodes, sculpture ou acquisition"
+        },
+        "version": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Version du générateur ou outil"
+        },
+        "seed": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Graine si pertinente"
+        },
+        "edit_collections": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "description": "Nom de collection"
+          },
+          "description": "Retouches à conserver"
+        }
+      },
+      "required": [
+        "tool",
+        "version",
+        "seed",
+        "edit_collections"
+      ],
+      "additionalProperties": false
+    },
+    "variants": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "key": {
+            "type": "string",
+            "description": "Stable et unique dans ce profil"
+          },
+          "difference": {
+            "type": "string",
+            "description": "Différence de géométrie, matière ou état"
+          },
+          "seed": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "description": "Graine reproductible"
+          }
+        },
+        "required": [
+          "key",
+          "difference",
+          "seed"
+        ],
+        "additionalProperties": false
+      },
+      "description": "Variantes déclarées"
+    },
+    "environment_states": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "description": "État fourni, jamais une propriété minérale fixe"
+      },
+      "description": "États visuels supportés"
+    }
+  },
+  "required": [
+    "schema_version",
+    "geo_id",
+    "units",
+    "parent_ids",
+    "dimensions_m",
+    "structural_axes",
+    "clasts",
+    "material_keys",
+    "intrinsic_properties",
+    "anchors",
+    "burial_depth_m",
+    "rotation_limit_deg",
+    "surface_tags",
+    "generator",
+    "variants",
+    "environment_states"
+  ],
+  "additionalProperties": false
+}

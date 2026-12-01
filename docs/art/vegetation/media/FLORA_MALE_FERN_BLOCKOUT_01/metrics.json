@@ -1,0 +1,214 @@
+{
+  "asset": "FLORA_MALE_FERN_BLOCKOUT_01",
+  "taxon": "Dryopteris filix-mas",
+  "seed": 721049,
+  "blender": "5.2.1 LTS",
+  "geometry_triangles": 938120,
+  "higher_point_m": 0.6129,
+  "extent_xy_m": [
+    1.4795,
+    1.3628
+  ],
+  "fronds": [
+    {
+      "frond": 1,
+      "length_m": 0.94,
+      "pairs": 27,
+      "stipe_fraction": 0.2281,
+      "attachment_radius_m": 0.0299,
+      "first_pinna_relative_length": 0.536,
+      "last_pinna_relative_length": 0.091,
+      "fertile_side_control": null
+    },
+    {
+      "frond": 2,
+      "length_m": 0.98,
+      "pairs": 28,
+      "stipe_fraction": 0.2189,
+      "attachment_radius_m": 0.0337,
+      "first_pinna_relative_length": 0.568,
+      "last_pinna_relative_length": 0.094,
+      "fertile_side_control": {
+        "count": 2240,
+        "largest_contact_offset_mm": 0.33,
+        "diameter_range_mm": [
+          1.08,
+          1.64
+        ]
+      }
+    },
+    {
+      "frond": 3,
+      "length_m": 0.82,
+      "pairs": 24,
+      "stipe_fraction": 0.238,
+      "attachment_radius_m": 0.0358,
+      "first_pinna_relative_length": 0.563,
+      "last_pinna_relative_length": 0.101,
+      "fertile_side_control": null
+    },
+    {
+      "frond": 4,
+      "length_m": 0.9,
+      "pairs": 27,
+      "stipe_fraction": 0.2133,
+      "attachment_radius_m": 0.0266,
+      "first_pinna_relative_length": 0.587,
+      "last_pinna_relative_length": 0.099,
+      "fertile_side_control": null
+    },
+    {
+      "frond": 5,
+      "length_m": 0.87,
+      "pairs": 25,
+      "stipe_fraction": 0.2285,
+      "attachment_radius_m": 0.0277,
+      "first_pinna_relative_length": 0.547,
+      "last_pinna_relative_length": 0.103,
+      "fertile_side_control": {
+        "count": 1488,
+        "largest_contact_offset_mm": 0.33,
+        "diameter_range_mm": [
+          1.081,
+          1.639
+        ]
+      }
+    },
+    {
+      "frond": 6,
+      "length_m": 0.96,
+      "pairs": 28,
+      "stipe_fraction": 0.2205,
+      "attachment_radius_m": 0.0344,
+      "first_pinna_relative_length": 0.493,
+      "last_pinna_relative_length": 0.091,
+      "fertile_side_control": null
+    },
+    {
+      "frond": 7,
+      "length_m": 0.82,
+      "pairs": 24,
+      "stipe_fraction": 0.2151,
+      "attachment_radius_m": 0.0343,
+      "first_pinna_relative_length": 0.524,
+      "last_pinna_relative_length": 0.106,
+      "fertile_side_control": null
+    },
+    {
+      "frond": 8,
+      "length_m": 0.89,
+      "pairs": 25,
+      "stipe_fraction": 0.2165,
+      "attachment_radius_m": 0.037,
+      "first_pinna_relative_length": 0.531,
+      "last_pinna_relative_length": 0.104,
+      "fertile_side_control": {
+        "count": 1352,
+        "largest_contact_offset_mm": 0.33,
+        "diameter_range_mm": [
+          1.08,
+          1.64
+        ]
+      }
+    },
+    {
+      "frond": 9,
+      "length_m": 0.75,
+      "pairs": 24,
+      "stipe_fraction": 0.2133,
+      "attachment_radius_m": 0.0121,
+      "first_pinna_relative_length": 0.552,
+      "last_pinna_relative_length": 0.108,
+      "fertile_side_control": null
+    },
+    {
+      "frond": 10,
+      "length_m": 0.84,
+      "pairs": 26,
+      "stipe_fraction": 0.2349,
+      "attachment_radius_m": 0.0179,
+      "first_pinna_relative_length": 0.526,
+      "last_pinna_relative_length": 0.106,
+      "fertile_side_control": {
+        "count": 1322,
+        "largest_contact_offset_mm": 0.33,
+        "diameter_range_mm": [
+          1.08,
+          1.64
+        ]
+      }
+    },
+    {
+      "frond": 11,
+      "length_m": 0.71,
+      "pairs": 23,
+      "stipe_fraction": 0.2273,
+      "attachment_radius_m": 0.0164,
+      "first_pinna_relative_length": 0.527,
+      "last_pinna_relative_length": 0.112,
+      "fertile_side_control": null
+    },
+    {
+      "frond": 12,
+      "length_m": 0.73,
+      "pairs": 25,
+      "stipe_fraction": 0.2187,
+      "attachment_radius_m": 0.0148,
+      "first_pinna_relative_length": 0.509,
+      "last_pinna_relative_length": 0.109,
+      "fertile_side_control": null
+    },
+    {
+      "frond": 13,
+      "length_m": 0.62,
+      "pairs": 22,
+      "stipe_fraction": 0.2242,
+      "attachment_radius_m": 0.0166,
+      "first_pinna_relative_length": 0.514,
+      "last_pinna_relative_length": 0.116,
+      "fertile_side_control": null
+    }
+  ],
+  "views": {
+    "01-crown": {
+      "camera": "Crown_Three_Quarter",
+      "width_m": 2.00338,
+      "size_px": [
+        1500,
+        1140
+      ]
+    },
+    "02-crown-top": {
+      "camera": "Crown_Zenith",
+      "width_m": 1.63483,
+      "size_px": [
+        1120,
+        1120
+      ]
+    },
+    "03-frond-top": {
+      "camera": "Frond_02_Adaxial",
+      "width_m": 0.93596,
+      "size_px": [
+        1020,
+        1420
+      ]
+    },
+    "04-frond-underside": {
+      "camera": "Frond_02_Abaxial",
+      "width_m": 0.93596,
+      "size_px": [
+        1020,
+        1420
+      ]
+    },
+    "05-sori-macro": {
+      "camera": "Frond_02_Sori_Macro",
+      "width_m": 0.043,
+      "size_px": [
+        1300,
+        970
+      ]
+    }
+  }
+}

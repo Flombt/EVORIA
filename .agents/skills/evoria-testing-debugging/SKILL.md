@@ -6,6 +6,8 @@ description: >-
 
 # Tests et diagnostic Unity
 
+Pour un contrôle d’asset naturel, partir des vérifications de cartes, d’import et d’états du [standard commun de production des assets naturels](../../../docs/art/ASSET_PRODUCTION_STANDARD.md).
+
 1. Établis une reproduction minimale sur l’éditeur exact et la scène ou le Player concernés. Note les réglages et la séquence d’actions. Traite la première erreur causale du journal, puis vérifie qu’elle explique les symptômes observés. Pour un package, compare manifest, lock, cache installé et journaux de résolution.
 2. En EditMode, vérifie les calculs purs, les références sérialisées, les prefabs et les réglages de démarrage. En PlayMode, vérifie le chargement, le cycle de vie, les entrées et collisions. Réutilise les suites dans `Assets/_Project/Tests/`. Ajoute un test de régression ciblé lorsque les vérifications existantes ne capturent pas la cause.
 3. Cherche les scripts et références manquants, erreurs de compilation et exceptions avant de corriger des symptômes en cascade. Pour un matériau rose, vérifie le pipeline actif, l’assignation, la passe ou variante compilée et son inclusion dans le Player. Un test sans contexte graphique ne suffit pas pour cette étape.

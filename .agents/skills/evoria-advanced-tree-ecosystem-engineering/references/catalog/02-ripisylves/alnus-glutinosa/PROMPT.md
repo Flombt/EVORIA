@@ -1,0 +1,8 @@
+# Mission individuelle · TREE_BLACK_ALDER_HERO_01
+
+Utilise $evoria-advanced-tree-ecosystem-engineering pour **Aulne glutineux (*Alnus glutinosa*)**. Ouvre [la fiche](README.md), [le profil](profile.json) et [Réemploi par composant](../../../workflows/reuse-modes.md). Choisis AUDIT, REPAIR, CREATE, VARIANT ou OPTIMIZE selon la demande. Pour un état des lieux ou un mode ouvert, pars de AUDIT. Identifie la version à préserver et vérifie le périmètre de toute correction.
+
+1. Résous l’ID, la source, les exports, les références et l’état réellement accessibles. Ouvre une sélection de l’[Index visuel](../../../evidence/reference-factory.md) et justifie chaque choix. Vérifier limbes obovales à apex souvent échancré et infrutescences ligneuses. Bois fraîchement coupé et écorce adulte se traitent séparément.
+2. Inspecte le modèle au collet, aux organes et à la distance requise. Garder la silhouette légère et les courbures locales. Sur coupe, examiner racines latérales en milieu engorgé avant tout volume supplémentaire. Consigne KEEP, ADAPT, REBUILD, MISSING ou BLOCKED avec une preuve par composant.
+3. Exécute la demande autorisée dans un dossier de travail. Tester bord de bassin et alluvion. Garder les nodules possibles sur module racinaire documenté. Applique le standard du plateau blanc, le matériau intrinsèque et les états partagés. [Contrats matériau et export](../../../workflows/asset-pipeline.md).
+4. Compare les mêmes vues, dont clay, wireframe, macro ou mouvement selon le défaut et les tests T18, T20, T21, T23, T25, T34. Livre les preuves et limites, les fichiers de la seule mission et un dossier de reprise local. [Revue et mesure](../../../workflows/review-handoff.md).

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hydrologie et cours d’eau EVORIA"
+  short_description: "Modéliser, animer et vérifier les fluides WAT dans Blender"
+  default_prompt: "Utilise $evoria-advanced-waterways-engineering pour ouvrir la fiche WAT et appliquer le standard Physics First dans Blender."

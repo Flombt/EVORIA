@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "geo_id": "GEO-001",
+  "category": "01-igneous",
+  "intent": "Préparation locale, à mapper vers un futur import validé",
+  "subject": "Éprouvette de granite à grain moyen, cristaux imbriqués dans une cassure fraîche",
+  "parent_ids": [
+    "GEO-054",
+    "GEO-055",
+    "GEO-057"
+  ],
+  "dimensions_m": {
+    "x": 0.24,
+    "y": 0.16,
+    "z": 0.12,
+    "basis": "artistic_target"
+  },
+  "evidence_keys": [
+    "bgs-igneous",
+    "ou-granite",
+    "bgs-images"
+  ],
+  "shots": [
+    {
+      "key": "whole-dry",
+      "view": "Vue trois quarts à objectif neutre, échelle claire",
+      "state": "dry",
+      "kind": "photo"
+    },
+    {
+      "key": "fresh-macro",
+      "view": "Macro cassure grenu au réglet millimétrique",
+      "state": "dry",
+      "kind": "photo"
+    },
+    {
+      "key": "altered-contact",
+      "view": "Paire proche cassure/peau selon même spécimen",
+      "state": "dry",
+      "kind": "photo"
+    },
+    {
+      "key": "composition",
+      "view": "Proposition de sujet isolé sur fond blanc pour la composition",
+      "state": "dry",
+      "kind": "ai_concept"
+    }
+  ],
+  "output": null,
+  "workflow": null,
+  "model": null,
+  "seed": null
+}

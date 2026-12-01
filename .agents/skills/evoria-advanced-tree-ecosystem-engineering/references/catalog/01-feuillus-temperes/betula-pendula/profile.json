@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "assetId": "TREE_BIRCH_HERO_01",
+  "scientificName": "Betula pendula",
+  "nameFr": "Bouleau verruqueux",
+  "taxonId": "betula-pendula",
+  "synonyms": [],
+  "category": "01-feuillus-temperes",
+  "origin": "historical",
+  "factorySpeciesKey": "betula_pendula",
+  "atlasId": "betula-pendula",
+  "historicalSource": "EVORIA_Tree_Library/03_bouleau_verruqueux/README.md",
+  "registryStatus": null,
+  "registryVariantIds": [
+    "TREE_BIRCH_ADULT_01",
+    "TREE_BIRCH_YOUNG_01",
+    "TREE_BIRCH_CLEARING_01",
+    "TREE_BIRCH_EDGE_01",
+    "TREE_BIRCH_GROVE_01",
+    "TREE_BIRCH_WIND_01",
+    "TREE_BIRCH_DEAD_01"
+  ],
+  "sourceEvidence": [
+    {
+      "kind": "botanical",
+      "url": "https://www.infoflora.ch/fr/flore/betula-pendula.html"
+    }
+  ],
+  "artTarget": {
+    "heightM": 20.0,
+    "trunkDiameterM": 0.48,
+    "crownDiameterM": 9.0,
+    "status": "art-direction"
+  },
+  "availableAssets": {
+    "blend": [],
+    "fbx": [],
+    "prefab": []
+  },
+  "placement": {
+    "approved": false,
+    "profile": null,
+    "stationIntent": "Préparer clairière drainée et variante ventée. Séparer chatons et pelures en accessoires."
+  },
+  "requiredChecks": [
+    "T16",
+    "T21",
+    "T23",
+    "T25",
+    "T32"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "assetId": "TREE_KAPOK_HERO_01",
+  "scientificName": "Ceiba pentandra",
+  "nameFr": "Kapokier / fromager",
+  "taxonId": "ceiba-pentandra",
+  "synonyms": [],
+  "category": "06-tropicaux",
+  "origin": "historical",
+  "factorySpeciesKey": "ceiba_pentandra",
+  "atlasId": "ceiba-pentandra",
+  "historicalSource": "EVORIA_Tree_Library/16_kapokier/README.md",
+  "registryStatus": null,
+  "registryVariantIds": [],
+  "sourceEvidence": [
+    {
+      "kind": "botanical",
+      "url": "https://powo.science.kew.org/taxon/1166232-2"
+    }
+  ],
+  "artTarget": {
+    "heightM": 42.0,
+    "trunkDiameterM": 1.8,
+    "crownDiameterM": 25.0,
+    "status": "art-direction"
+  },
+  "availableAssets": {
+    "blend": [],
+    "fbx": [],
+    "prefab": []
+  },
+  "placement": {
+    "approved": false,
+    "profile": null,
+    "stationIntent": "Évaluer largeur des contreforts, ruissellement et corridors. Épiphytes comme modules ou sockets autorisés."
+  },
+  "requiredChecks": [
+    "T16",
+    "T18",
+    "T23",
+    "T25",
+    "T32",
+    "T41"
+  ]
+}

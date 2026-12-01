@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "timeId": "fixture/source-a-contre-jour",
+  "revision": 1,
+  "valid": true,
+  "sourceMode": "fixture",
+  "provenance": {
+    "celestial": "fixture",
+    "illuminance": "fixture",
+    "weather": "fixture",
+    "localZone": "fixture"
+  },
+  "directionConvention": "unit-vector-toward-source",
+  "axes": "+X east, +Y up, +Z north",
+  "altitudeConvention": "geometric",
+  "sunDirectionWS": [
+    0,
+    0.6,
+    0.8
+  ],
+  "sunDirectIlluminanceLux": 30000,
+  "moonDirectionWS": [
+    -0.8,
+    -0.6,
+    0
+  ],
+  "moonPhase": 0.68,
+  "moonWaxing": true,
+  "moonIlluminanceLux": 0,
+  "solarOcclusion": 0,
+  "skyStateId": "lab-clear",
+  "atmosphericTransmittance": [
+    1,
+    1,
+    1
+  ],
+  "cloudShadowState": {
+    "mode": "none",
+    "revision": 1
+  },
+  "fogStateId": "lab-no-fog",
+  "localWeatherZone": "test-clearing",
+  "eventId": null,
+  "qualityProfile": "High"
+}

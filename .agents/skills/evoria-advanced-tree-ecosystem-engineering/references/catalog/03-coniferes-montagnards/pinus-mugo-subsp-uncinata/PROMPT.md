@@ -1,0 +1,8 @@
+# Mission individuelle · TREE_MOUNTAIN_PINE_HERO_01
+
+Utilise $evoria-advanced-tree-ecosystem-engineering pour **Pin à crochets (*Pinus mugo subsp. uncinata*)**. Ouvre [la fiche](README.md), [le profil](profile.json) et [Réemploi par composant](../../../workflows/reuse-modes.md). Choisis AUDIT, REPAIR, CREATE, VARIANT ou OPTIMIZE selon la demande. Pour un état des lieux ou un mode ouvert, pars de AUDIT. L’approbation du responsable est requise pour lancer CREATE sur ce candidat.
+
+1. Résous l’ID, la source, les exports, les références et l’état réellement accessibles. Ouvre une sélection de l’[Index visuel](../../../evidence/reference-factory.md) et justifie chaque choix. Vérifier faisceaux de deux aiguilles et cônes asymétriques à écussons saillants. Le complexe Pinus mugo inclut des formes prostrées à distinguer.
+2. Inspecte le modèle au collet, aux organes et à la distance requise. Dédupliquer par taxon et synonymes exacts. Après approbation, partir d’un individu dressé documenté et étudier séparément la pente. Consigne KEEP, ADAPT, REBUILD, MISSING ou BLOCKED avec une preuve par composant.
+3. Exécute la demande autorisée dans un dossier de travail. Comparer pinède de montagne et limite supérieure. Justifier sol, drainage, exposition et neige avec données régionales. Applique le standard du plateau blanc, le matériau intrinsèque et les états partagés. [Contrats matériau et export](../../../workflows/asset-pipeline.md).
+4. Compare les mêmes vues, dont clay, wireframe, macro ou mouvement selon le défaut et les tests T03, T19, T24, T36, T45. Livre les preuves et limites, les fichiers de la seule mission et un dossier de reprise local. [Revue et mesure](../../../workflows/review-handoff.md).

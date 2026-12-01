@@ -1,0 +1,107 @@
+{
+  "archive": "EVORIA_17_Arbres_README.zip",
+  "entries": [
+    {
+      "assetId": "TREE_BEECH_HERO_01",
+      "path": "EVORIA_Tree_Library/02_hetre_commun/README.md",
+      "sha256": "4f7666bb95a0d1ca1ca029018c95a06e78e318871258d983f6b84af93929894f",
+      "archiveMember": "EVORIA_Tree_Library/02_hetre_commun/README.md"
+    },
+    {
+      "assetId": "TREE_BIRCH_HERO_01",
+      "path": "EVORIA_Tree_Library/03_bouleau_verruqueux/README.md",
+      "sha256": "8c9fc13d5c062b3a177fca66da6959906953fd2f61d410bd6002820ca19ab71f",
+      "archiveMember": "EVORIA_Tree_Library/03_bouleau_verruqueux/README.md"
+    },
+    {
+      "assetId": "TREE_SCOTS_PINE_HERO_01",
+      "path": "EVORIA_Tree_Library/04_pin_sylvestre/README.md",
+      "sha256": "20f3daab716e40607ef494d689d3a4fef487f2c37d90b1fb9d1a6af12c4a1079",
+      "archiveMember": "EVORIA_Tree_Library/04_pin_sylvestre/README.md"
+    },
+    {
+      "assetId": "TREE_WHITE_WILLOW_HERO_01",
+      "path": "EVORIA_Tree_Library/05_saule_blanc/README.md",
+      "sha256": "7ff728044326e11484c9073a038ba9964b880378d4f17108312631afeacf8572",
+      "archiveMember": "EVORIA_Tree_Library/05_saule_blanc/README.md"
+    },
+    {
+      "assetId": "TREE_BLACK_ALDER_HERO_01",
+      "path": "EVORIA_Tree_Library/06_aulne_glutineux/README.md",
+      "sha256": "6c461a6a6187a1684b050e59b1adbab389b5ac43876afbae15873d3a20b3567e",
+      "archiveMember": "EVORIA_Tree_Library/06_aulne_glutineux/README.md"
+    },
+    {
+      "assetId": "TREE_SYCAMORE_MAPLE_HERO_01",
+      "path": "EVORIA_Tree_Library/07_erable_sycomore/README.md",
+      "sha256": "f897d7a501040396ce8faeb3ba4e0102821dfc0b30ffdcea5c69bc19e517b62d",
+      "archiveMember": "EVORIA_Tree_Library/07_erable_sycomore/README.md"
+    },
+    {
+      "assetId": "TREE_CHESTNUT_HERO_01",
+      "path": "EVORIA_Tree_Library/08_chataignier/README.md",
+      "sha256": "fa798f64d5f23d9e2ae9e6346a186a738f4d096a83f6ac797775fb99ab95af84",
+      "archiveMember": "EVORIA_Tree_Library/08_chataignier/README.md"
+    },
+    {
+      "assetId": "TREE_CORK_OAK_HERO_01",
+      "path": "EVORIA_Tree_Library/09_chene_liege/README.md",
+      "sha256": "5b49ea9b87736a133db99b489ffa6743eab25719f36e2bb1d585bb4c1cdbba1c",
+      "archiveMember": "EVORIA_Tree_Library/09_chene_liege/README.md"
+    },
+    {
+      "assetId": "TREE_OLIVE_HERO_01",
+      "path": "EVORIA_Tree_Library/10_olivier_ancien/README.md",
+      "sha256": "2a80c4496941724cab5c6ca12c4ad3f6a2bea8c10c9eed663d57a7748517262e",
+      "archiveMember": "EVORIA_Tree_Library/10_olivier_ancien/README.md"
+    },
+    {
+      "assetId": "TREE_SILVER_FIR_HERO_01",
+      "path": "EVORIA_Tree_Library/11_sapin_pectine/README.md",
+      "sha256": "12ff7e115d4e85808edd5d9ed9350c9fd53107ca4e00be2a07b8ebefac46095b",
+      "archiveMember": "EVORIA_Tree_Library/11_sapin_pectine/README.md"
+    },
+    {
+      "assetId": "TREE_LARCH_HERO_01",
+      "path": "EVORIA_Tree_Library/12_meleze_europe/README.md",
+      "sha256": "985430700cb7666323a9c2de1edb10b832744ccb64d720d2ebb89ffadd14fabd",
+      "archiveMember": "EVORIA_Tree_Library/12_meleze_europe/README.md"
+    },
+    {
+      "assetId": "TREE_GIANT_SEQUOIA_HERO_01",
+      "path": "EVORIA_Tree_Library/13_sequoia_geant/README.md",
+      "sha256": "3f0b17cafbd4008ea96cf0d5e42d87f01375e94943333bf84a4de634e427d413",
+      "archiveMember": "EVORIA_Tree_Library/13_sequoia_geant/README.md"
+    },
+    {
+      "assetId": "TREE_BANYAN_HERO_01",
+      "path": "EVORIA_Tree_Library/14_banian/README.md",
+      "sha256": "e5c8d26ec7fe598f421121c2711ee23858fa4c8025e45c43610d0d4688b0568d",
+      "archiveMember": "EVORIA_Tree_Library/14_banian/README.md"
+    },
+    {
+      "assetId": "TREE_RED_MANGROVE_HERO_01",
+      "path": "EVORIA_Tree_Library/15_paletuvier_rouge/README.md",
+      "sha256": "0f5180c0b442b9c92a0d0a7cc1b4c010e51a3456a6b4d083f0e0f508e8df2a33",
+      "archiveMember": "EVORIA_Tree_Library/15_paletuvier_rouge/README.md"
+    },
+    {
+      "assetId": "TREE_KAPOK_HERO_01",
+      "path": "EVORIA_Tree_Library/16_kapokier/README.md",
+      "sha256": "840673c184bc03c9321af1e50ea4b11746f7fa8c8560ed1d983c9d4c712265c6",
+      "archiveMember": "EVORIA_Tree_Library/16_kapokier/README.md"
+    },
+    {
+      "assetId": "TREE_BAOBAB_HERO_01",
+      "path": "EVORIA_Tree_Library/17_baobab_africain/README.md",
+      "sha256": "195ffb040234d2f1761cd5bef9bb3a27f145773ad1af6f9db7cd83929e914755",
+      "archiveMember": "EVORIA_Tree_Library/17_baobab_africain/README.md"
+    },
+    {
+      "assetId": "TREE_WILD_CHERRY_HERO_01",
+      "path": "EVORIA_Tree_Library/18_cerisier_sauvage/README.md",
+      "sha256": "359d970b1697d948afa8af108c2cb99d0d192af43bf8ba5d211b6c587c11ab0d",
+      "archiveMember": "EVORIA_Tree_Library/18_cerisier_sauvage/README.md"
+    }
+  ]
+}

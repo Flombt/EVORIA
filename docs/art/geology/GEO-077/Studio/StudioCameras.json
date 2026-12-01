@@ -1,0 +1,272 @@
+{
+  "01_Studio_Dry": {
+    "camera": "01 Three-quarter",
+    "position_m": [
+      0.07900000363588333,
+      -0.125,
+      0.0949999988079071
+    ],
+    "rotation_rad": [
+      1.0314861536026,
+      3.579002338938153e-08,
+      0.5636171698570251
+    ],
+    "ortho_width_m": 0.06800000369548798,
+    "resolution": [
+      1400,
+      950
+    ],
+    "exposure_ev": 0,
+    "view_transform": "Standard"
+  },
+  "02_Profile_Top": {
+    "camera": "02 Top a/b",
+    "position_m": [
+      0.0,
+      -0.00800000037997961,
+      0.2199999988079071
+    ],
+    "rotation_rad": [
+      0.0,
+      -0.0,
+      0.0
+    ],
+    "ortho_width_m": 0.06800000369548798,
+    "resolution": [
+      1400,
+      950
+    ],
+    "exposure_ev": 0,
+    "view_transform": "Standard",
+    "scale": true
+  },
+  "03_Profile_Front": {
+    "camera": "03 Profile a/c",
+    "position_m": [
+      0.0,
+      -0.2199999988079071,
+      0.008500000461935997
+    ],
+    "rotation_rad": [
+      1.5707964897155762,
+      -0.0,
+      0.0
+    ],
+    "ortho_width_m": 0.06199999898672104,
+    "resolution": [
+      1400,
+      950
+    ],
+    "exposure_ev": 0,
+    "view_transform": "Standard"
+  },
+  "04_Profile_Side": {
+    "camera": "04 Side b/c",
+    "position_m": [
+      0.23000000417232513,
+      0.0,
+      0.009999999776482582
+    ],
+    "rotation_rad": [
+      1.5707963705062866,
+      -0.0,
+      1.5707963705062866
+    ],
+    "ortho_width_m": 0.05000000074505806,
+    "resolution": [
+      1400,
+      950
+    ],
+    "exposure_ev": 0,
+    "view_transform": "Standard"
+  },
+  "05_Rear": {
+    "camera": "05 Rear",
+    "position_m": [
+      -0.06499999761581421,
+      0.14000000059604645,
+      0.054999999701976776
+    ],
+    "rotation_rad": [
+      1.2752200365066528,
+      8.774404136602243e-08,
+      -2.7069225311279297
+    ],
+    "ortho_width_m": 0.05999999865889549,
+    "resolution": [
+      1400,
+      950
+    ],
+    "exposure_ev": 0,
+    "view_transform": "Standard"
+  },
+  "06_Support": {
+    "camera": "06 Support from below",
+    "position_m": [
+      0.03500000014901161,
+      -0.07500000298023224,
+      -0.11299999803304672
+    ],
+    "rotation_rad": [
+      2.5338919162750244,
+      2.792988773592242e-08,
+      0.43662723898887634
+    ],
+    "ortho_width_m": 0.057999998331069946,
+    "resolution": [
+      1400,
+      950
+    ],
+    "exposure_ev": 0,
+    "view_transform": "Standard",
+    "mode": "clay"
+  },
+  "07_Macro_Ruler": {
+    "camera": "07 Macro",
+    "position_m": [
+      0.02800000086426735,
+      -0.09000000357627869,
+      0.05999999865889549
+    ],
+    "rotation_rad": [
+      1.0027390718460083,
+      4.08989180300523e-08,
+      0.3125765025615692
+    ],
+    "ortho_width_m": 0.06300000101327896,
+    "resolution": [
+      1400,
+      950
+    ],
+    "exposure_ev": 0,
+    "view_transform": "Standard",
+    "scale": true
+  },
+  "08_Variants": {
+    "camera": "08 Variants",
+    "position_m": [
+      0.03200000151991844,
+      -0.2199999988079071,
+      0.23999999463558197
+    ],
+    "rotation_rad": [
+      0.7662419080734253,
+      2.526483910969546e-09,
+      0.14444158971309662
+    ],
+    "ortho_width_m": 0.15399999916553497,
+    "resolution": [
+      1400,
+      950
+    ],
+    "exposure_ev": 0,
+    "view_transform": "Standard",
+    "variants": true
+  },
+  "09_Clay": {
+    "camera": "01 Three-quarter",
+    "position_m": [
+      0.07900000363588333,
+      -0.125,
+      0.0949999988079071
+    ],
+    "rotation_rad": [
+      1.0314861536026,
+      3.579002338938153e-08,
+      0.5636171698570251
+    ],
+    "ortho_width_m": 0.06800000369548798,
+    "resolution": [
+      1400,
+      950
+    ],
+    "exposure_ev": 0,
+    "view_transform": "Standard",
+    "mode": "clay"
+  },
+  "10_Wireframe": {
+    "camera": "01 Three-quarter",
+    "position_m": [
+      0.07900000363588333,
+      -0.125,
+      0.0949999988079071
+    ],
+    "rotation_rad": [
+      1.0314861536026,
+      3.579002338938153e-08,
+      0.5636171698570251
+    ],
+    "ortho_width_m": 0.06800000369548798,
+    "resolution": [
+      1400,
+      950
+    ],
+    "exposure_ev": 0,
+    "view_transform": "Standard",
+    "mode": "wireframe"
+  },
+  "11_Diffuse_Wet": {
+    "camera": "01 Three-quarter",
+    "position_m": [
+      0.07900000363588333,
+      -0.125,
+      0.0949999988079071
+    ],
+    "rotation_rad": [
+      1.0314861536026,
+      3.579002338938153e-08,
+      0.5636171698570251
+    ],
+    "ortho_width_m": 0.06800000369548798,
+    "resolution": [
+      1400,
+      950
+    ],
+    "exposure_ev": 0,
+    "view_transform": "Standard",
+    "state": 1
+  },
+  "12_Raking_Dry": {
+    "camera": "01 Three-quarter",
+    "position_m": [
+      0.07900000363588333,
+      -0.125,
+      0.0949999988079071
+    ],
+    "rotation_rad": [
+      1.0314861536026,
+      3.579002338938153e-08,
+      0.5636171698570251
+    ],
+    "ortho_width_m": 0.06800000369548798,
+    "resolution": [
+      1400,
+      950
+    ],
+    "exposure_ev": 0,
+    "view_transform": "Standard",
+    "rake": true
+  },
+  "13_Raking_Wet": {
+    "camera": "01 Three-quarter",
+    "position_m": [
+      0.07900000363588333,
+      -0.125,
+      0.0949999988079071
+    ],
+    "rotation_rad": [
+      1.0314861536026,
+      3.579002338938153e-08,
+      0.5636171698570251
+    ],
+    "ortho_width_m": 0.06800000369548798,
+    "resolution": [
+      1400,
+      950
+    ],
+    "exposure_ev": 0,
+    "view_transform": "Standard",
+    "rake": true,
+    "state": 1
+  }
+}

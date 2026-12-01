@@ -1,0 +1,573 @@
+{
+  "file": "D:\\EVORIA\\ArtSource\\Waterways\\WAT-047\\WAT-047.blend",
+  "version": "5.2.1 LTS",
+  "openingScene": "01 · WAT-047 — Studio",
+  "openingCamera": "Studio · trois quarts aval",
+  "externalImages": [],
+  "modes": [
+    {
+      "regime": "nominal",
+      "units": "METRIC",
+      "fps": 30,
+      "meshObjects": [
+        {
+          "name": "Approche · surface accélérée",
+          "vertices": 1305,
+          "faces": 1232,
+          "shapeKeys": 12,
+          "uvSlots": 1
+        },
+        {
+          "name": "Lame 3D · dessus, dessous et tranches",
+          "vertices": 6890,
+          "faces": 6888,
+          "shapeKeys": 12,
+          "uvSlots": 1
+        },
+        {
+          "name": "Bassin · réception et sortie",
+          "vertices": 2925,
+          "faces": 2816,
+          "shapeKeys": 12,
+          "uvSlots": 1
+        }
+      ],
+      "ports": [
+        {
+          "id": "IN",
+          "localBlenderM": [
+            0.0,
+            0.0,
+            0.11500000208616257
+          ],
+          "widthM": 0.6,
+          "bedM": -0.085,
+          "meshWidthM": 0.6000000238418579,
+          "meshStageErrorM": 0.0,
+          "bedSectionVertices": 9,
+          "bedErrorM": 8.940696655246327e-10
+        },
+        {
+          "id": "OUT",
+          "localBlenderM": [
+            0.0,
+            1.7999999523162842,
+            -0.5
+          ],
+          "widthM": 0.6,
+          "bedM": -0.7,
+          "meshWidthM": 0.6000000238418579,
+          "meshStageErrorM": 0.0,
+          "bedSectionVertices": 9,
+          "bedErrorM": 1.1920928910669204e-08
+        }
+      ],
+      "impact": [
+        0.0,
+        0.8948768973350525,
+        -0.5
+      ],
+      "sheetBoundaryEdges": 0,
+      "measurements": [
+        {
+          "frame": 1,
+          "row": 0,
+          "topDepthM": 0.4000000059604645,
+          "topStageM": 0.0,
+          "normalThicknessM": 0.0645161270231549
+        },
+        {
+          "frame": 1,
+          "row": 13,
+          "topDepthM": 0.5241988897323608,
+          "topStageM": -0.030300550162792206,
+          "normalThicknessM": 0.05758526491554626
+        },
+        {
+          "frame": 1,
+          "row": 26,
+          "topDepthM": 0.64730304479599,
+          "topStageM": -0.12513403594493866,
+          "normalThicknessM": 0.045384286874602685
+        },
+        {
+          "frame": 1,
+          "row": 39,
+          "topDepthM": 0.7700998783111572,
+          "topStageM": -0.2819479703903198,
+          "normalThicknessM": 0.035532032850234686
+        },
+        {
+          "frame": 1,
+          "row": 52,
+          "topDepthM": 0.8948768973350525,
+          "topStageM": -0.5,
+          "normalThicknessM": 0.02861522503791114
+        },
+        {
+          "frame": 13,
+          "row": 0,
+          "topDepthM": 0.4000000059604645,
+          "topStageM": 0.0,
+          "normalThicknessM": 0.0645161270231549
+        },
+        {
+          "frame": 13,
+          "row": 13,
+          "topDepthM": 0.5234870910644531,
+          "topStageM": -0.03170951455831528,
+          "normalThicknessM": 0.05758526491554626
+        },
+        {
+          "frame": 13,
+          "row": 26,
+          "topDepthM": 0.6483959555625916,
+          "topStageM": -0.12405233830213547,
+          "normalThicknessM": 0.04538428174439854
+        },
+        {
+          "frame": 13,
+          "row": 39,
+          "topDepthM": 0.7717146873474121,
+          "topStageM": -0.28088247776031494,
+          "normalThicknessM": 0.0355320819954279
+        },
+        {
+          "frame": 13,
+          "row": 52,
+          "topDepthM": 0.8948768973350525,
+          "topStageM": -0.5,
+          "normalThicknessM": 0.02861522503791114
+        },
+        {
+          "frame": 28,
+          "row": 0,
+          "topDepthM": 0.4000000059604645,
+          "topStageM": 0.0,
+          "normalThicknessM": 0.0645161270231549
+        },
+        {
+          "frame": 28,
+          "row": 13,
+          "topDepthM": 0.5238544940948486,
+          "topStageM": -0.030982274562120438,
+          "normalThicknessM": 0.057585280583072024
+        },
+        {
+          "frame": 28,
+          "row": 26,
+          "topDepthM": 0.6470714211463928,
+          "topStageM": -0.1253632754087448,
+          "normalThicknessM": 0.045384286874602685
+        },
+        {
+          "frame": 28,
+          "row": 39,
+          "topDepthM": 0.7706731557846069,
+          "topStageM": -0.2815696895122528,
+          "normalThicknessM": 0.035532032850234686
+        },
+        {
+          "frame": 28,
+          "row": 52,
+          "topDepthM": 0.8948768973350525,
+          "topStageM": -0.5,
+          "normalThicknessM": 0.02861522503791114
+        },
+        {
+          "frame": 44,
+          "row": 0,
+          "topDepthM": 0.4000000059604645,
+          "topStageM": 0.0,
+          "normalThicknessM": 0.0645161270231549
+        },
+        {
+          "frame": 44,
+          "row": 13,
+          "topDepthM": 0.5238916873931885,
+          "topStageM": -0.03090866096317768,
+          "normalThicknessM": 0.05758526491554626
+        },
+        {
+          "frame": 44,
+          "row": 26,
+          "topDepthM": 0.6490076780319214,
+          "topStageM": -0.12344691902399063,
+          "normalThicknessM": 0.04538428174439854
+        },
+        {
+          "frame": 44,
+          "row": 39,
+          "topDepthM": 0.7696118354797363,
+          "topStageM": -0.28227001428604126,
+          "normalThicknessM": 0.035532032850234686
+        },
+        {
+          "frame": 44,
+          "row": 52,
+          "topDepthM": 0.8948768973350525,
+          "topStageM": -0.5,
+          "normalThicknessM": 0.02861522503791114
+        },
+        {
+          "frame": 117,
+          "row": 0,
+          "topDepthM": 0.4000000059604645,
+          "topStageM": 0.0,
+          "normalThicknessM": 0.0645161270231549
+        },
+        {
+          "frame": 117,
+          "row": 13,
+          "topDepthM": 0.5239530205726624,
+          "topStageM": -0.03078722581267357,
+          "normalThicknessM": 0.05758526693716273
+        },
+        {
+          "frame": 117,
+          "row": 26,
+          "topDepthM": 0.6488415002822876,
+          "topStageM": -0.12361131608486176,
+          "normalThicknessM": 0.04538427661419381
+        },
+        {
+          "frame": 117,
+          "row": 39,
+          "topDepthM": 0.769432008266449,
+          "topStageM": -0.2823886573314667,
+          "normalThicknessM": 0.03553204923197331
+        },
+        {
+          "frame": 117,
+          "row": 52,
+          "topDepthM": 0.8948768973350525,
+          "topStageM": -0.5,
+          "normalThicknessM": 0.02861522503791114
+        },
+        {
+          "frame": 270,
+          "row": 0,
+          "topDepthM": 0.4000000059604645,
+          "topStageM": 0.0,
+          "normalThicknessM": 0.0645161270231549
+        },
+        {
+          "frame": 270,
+          "row": 13,
+          "topDepthM": 0.5234848260879517,
+          "topStageM": -0.03171398490667343,
+          "normalThicknessM": 0.0575852517750375
+        },
+        {
+          "frame": 270,
+          "row": 26,
+          "topDepthM": 0.6474318504333496,
+          "topStageM": -0.1250065267086029,
+          "normalThicknessM": 0.045384286874602685
+        },
+        {
+          "frame": 270,
+          "row": 39,
+          "topDepthM": 0.7708967924118042,
+          "topStageM": -0.28142210841178894,
+          "normalThicknessM": 0.03553204923197331
+        },
+        {
+          "frame": 270,
+          "row": 52,
+          "topDepthM": 0.8948768973350525,
+          "topStageM": -0.5,
+          "normalThicknessM": 0.02861522503791114
+        }
+      ],
+      "moduleWaterSet": [
+        "Lame 3D · dessus, dessous et tranches",
+        "Approche · surface accélérée",
+        "Bassin · réception et sortie"
+      ],
+      "sceneObjects": 80
+    },
+    {
+      "regime": "etiage",
+      "units": "METRIC",
+      "fps": 30,
+      "meshObjects": [
+        {
+          "name": "Approche · surface accélérée.001",
+          "vertices": 1305,
+          "faces": 1232,
+          "shapeKeys": 12,
+          "uvSlots": 1
+        },
+        {
+          "name": "Lame 3D · dessus, dessous et tranches.001",
+          "vertices": 6890,
+          "faces": 6888,
+          "shapeKeys": 12,
+          "uvSlots": 1
+        },
+        {
+          "name": "Bassin · réception et sortie.001",
+          "vertices": 2925,
+          "faces": 2816,
+          "shapeKeys": 12,
+          "uvSlots": 1
+        }
+      ],
+      "ports": [
+        {
+          "id": "IN",
+          "localBlenderM": [
+            0.0,
+            0.0,
+            0.05999999865889549
+          ],
+          "widthM": 0.46,
+          "bedM": -0.085,
+          "meshWidthM": 0.46000000834465027,
+          "meshStageErrorM": 0.0,
+          "bedSectionVertices": 9,
+          "bedErrorM": 8.940696655246327e-10
+        },
+        {
+          "id": "OUT",
+          "localBlenderM": [
+            0.0,
+            1.7999999523162842,
+            -0.5249999761581421
+          ],
+          "widthM": 0.46,
+          "bedM": -0.7,
+          "meshWidthM": 0.46000000834465027,
+          "meshStageErrorM": 0.0,
+          "bedSectionVertices": 9,
+          "bedErrorM": 1.1920928910669204e-08
+        }
+      ],
+      "impact": [
+        0.0,
+        0.7875635623931885,
+        -0.5249999761581421
+      ],
+      "sheetBoundaryEdges": 0,
+      "measurements": [
+        {
+          "frame": 1,
+          "row": 0,
+          "topDepthM": 0.4000000059604645,
+          "topStageM": -0.029999999329447746,
+          "normalThicknessM": 0.03431185305681223
+        },
+        {
+          "frame": 1,
+          "row": 13,
+          "topDepthM": 0.4974634051322937,
+          "topStageM": -0.06004098802804947,
+          "normalThicknessM": 0.028918194447569573
+        },
+        {
+          "frame": 1,
+          "row": 26,
+          "topDepthM": 0.5936317443847656,
+          "topStageM": -0.1538674682378769,
+          "normalThicknessM": 0.021152524887904995
+        },
+        {
+          "frame": 1,
+          "row": 39,
+          "topDepthM": 0.6895492076873779,
+          "topStageM": -0.309023916721344,
+          "normalThicknessM": 0.015877074770772895
+        },
+        {
+          "frame": 1,
+          "row": 52,
+          "topDepthM": 0.7875635623931885,
+          "topStageM": -0.5249999761581421,
+          "normalThicknessM": 0.012508054733373948
+        },
+        {
+          "frame": 13,
+          "row": 0,
+          "topDepthM": 0.4000000059604645,
+          "topStageM": -0.029999999329447746,
+          "normalThicknessM": 0.03431185305681223
+        },
+        {
+          "frame": 13,
+          "row": 13,
+          "topDepthM": 0.4966138005256653,
+          "topStageM": -0.061371393501758575,
+          "normalThicknessM": 0.028918194447569573
+        },
+        {
+          "frame": 13,
+          "row": 26,
+          "topDepthM": 0.5948424935340881,
+          "topStageM": -0.15291951596736908,
+          "normalThicknessM": 0.02115251560055515
+        },
+        {
+          "frame": 13,
+          "row": 39,
+          "topDepthM": 0.6912642121315002,
+          "topStageM": -0.3081287145614624,
+          "normalThicknessM": 0.015877022069848677
+        },
+        {
+          "frame": 13,
+          "row": 52,
+          "topDepthM": 0.7875635623931885,
+          "topStageM": -0.5249999761581421,
+          "normalThicknessM": 0.012508054733373948
+        },
+        {
+          "frame": 28,
+          "row": 0,
+          "topDepthM": 0.4000000059604645,
+          "topStageM": -0.029999999329447746,
+          "normalThicknessM": 0.03431185305681223
+        },
+        {
+          "frame": 28,
+          "row": 13,
+          "topDepthM": 0.49705231189727783,
+          "topStageM": -0.060684703290462494,
+          "normalThicknessM": 0.02891818840905284
+        },
+        {
+          "frame": 28,
+          "row": 26,
+          "topDepthM": 0.5933752059936523,
+          "topStageM": -0.15406838059425354,
+          "normalThicknessM": 0.021152562381238832
+        },
+        {
+          "frame": 28,
+          "row": 39,
+          "topDepthM": 0.6901580095291138,
+          "topStageM": -0.3087061047554016,
+          "normalThicknessM": 0.015877022069848677
+        },
+        {
+          "frame": 28,
+          "row": 52,
+          "topDepthM": 0.7875635623931885,
+          "topStageM": -0.5249999761581421,
+          "normalThicknessM": 0.012508054733373948
+        },
+        {
+          "frame": 44,
+          "row": 0,
+          "topDepthM": 0.4000000059604645,
+          "topStageM": -0.029999999329447746,
+          "normalThicknessM": 0.03431185305681223
+        },
+        {
+          "frame": 44,
+          "row": 13,
+          "topDepthM": 0.4970967173576355,
+          "topStageM": -0.060615189373493195,
+          "normalThicknessM": 0.028918194447569573
+        },
+        {
+          "frame": 44,
+          "row": 26,
+          "topDepthM": 0.5955201387405396,
+          "topStageM": -0.15238894522190094,
+          "normalThicknessM": 0.021152478107138398
+        },
+        {
+          "frame": 44,
+          "row": 39,
+          "topDepthM": 0.6890308260917664,
+          "topStageM": -0.3092944920063019,
+          "normalThicknessM": 0.015877022069848677
+        },
+        {
+          "frame": 44,
+          "row": 52,
+          "topDepthM": 0.7875635623931885,
+          "topStageM": -0.5249999761581421,
+          "normalThicknessM": 0.012508054733373948
+        },
+        {
+          "frame": 117,
+          "row": 0,
+          "topDepthM": 0.4000000059604645,
+          "topStageM": -0.029999999329447746,
+          "normalThicknessM": 0.03431185305681223
+        },
+        {
+          "frame": 117,
+          "row": 13,
+          "topDepthM": 0.49716994166374207,
+          "topStageM": -0.060500528663396835,
+          "normalThicknessM": 0.028918191428311365
+        },
+        {
+          "frame": 117,
+          "row": 26,
+          "topDepthM": 0.5953361392021179,
+          "topStageM": -0.15253300964832306,
+          "normalThicknessM": 0.021152524887904995
+        },
+        {
+          "frame": 117,
+          "row": 39,
+          "topDepthM": 0.6888397932052612,
+          "topStageM": -0.3093941807746887,
+          "normalThicknessM": 0.015877022069848677
+        },
+        {
+          "frame": 117,
+          "row": 52,
+          "topDepthM": 0.7875635623931885,
+          "topStageM": -0.5249999761581421,
+          "normalThicknessM": 0.012508054733373948
+        },
+        {
+          "frame": 270,
+          "row": 0,
+          "topDepthM": 0.4000000059604645,
+          "topStageM": -0.029999999329447746,
+          "normalThicknessM": 0.03431185305681223
+        },
+        {
+          "frame": 270,
+          "row": 13,
+          "topDepthM": 0.4966111183166504,
+          "topStageM": -0.06137561798095703,
+          "normalThicknessM": 0.028918197466827465
+        },
+        {
+          "frame": 270,
+          "row": 26,
+          "topDepthM": 0.5937744379043579,
+          "topStageM": -0.15375572443008423,
+          "normalThicknessM": 0.021152478107138398
+        },
+        {
+          "frame": 270,
+          "row": 39,
+          "topDepthM": 0.6903955936431885,
+          "topStageM": -0.3085821270942688,
+          "normalThicknessM": 0.015877074770772895
+        },
+        {
+          "frame": 270,
+          "row": 52,
+          "topDepthM": 0.7875635623931885,
+          "topStageM": -0.5249999761581421,
+          "normalThicknessM": 0.012508054733373948
+        }
+      ],
+      "moduleWaterSet": [
+        "Lame 3D · dessus, dessous et tranches.001",
+        "Approche · surface accélérée.001",
+        "Bassin · réception et sortie.001"
+      ],
+      "sceneObjects": 58
+    }
+  ]
+}

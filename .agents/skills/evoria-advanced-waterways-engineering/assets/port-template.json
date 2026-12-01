@@ -1,0 +1,44 @@
+{
+  "id": "IN",
+  "role": "inlet",
+  "connectionClass": "STREAM_S_TEST",
+  "crossSectionId": "RECT_TEST_IN",
+  "positionM": [
+    0,
+    0,
+    0
+  ],
+  "outwardNormal": [
+    0,
+    0,
+    -1
+  ],
+  "flowTangent": [
+    0,
+    0,
+    1
+  ],
+  "widthM": 0.6,
+  "bedYM": -0.2,
+  "waterYM": 0,
+  "depthM": 0.2,
+  "sectionAreaM2": 0.12,
+  "outwardDischargeM3S": -0.12,
+  "outwardMeanSpeedMps": -1,
+  "fluxRangeM3S": [
+    -0.2,
+    -0.06
+  ],
+  "tolerances": {
+    "positionM": 0.005,
+    "normalAngleDeg": 2,
+    "tangentAngleDeg": 2,
+    "stageM": 0.005,
+    "bedM": 0.01,
+    "widthM": 0.01,
+    "areaM2": 0.005,
+    "depthM": 0.01,
+    "fluxM3S": 0.002,
+    "speedMps": 0.04
+  }
+}

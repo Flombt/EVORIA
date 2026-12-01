@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "assetId": "WAT-057",
+  "variantId": "TALL_VERTICAL_30M_LAB_01",
+  "kind": "Fall",
+  "status": "Prototype",
+  "units": "SI",
+  "coordinateConvention": "Unity local Y-up; +Z nominal downstream",
+  "verticalDatumId": "WAT057-pool-normal-zero",
+  "evidenceClass": "Illustrative",
+  "lengthM": 35,
+  "ports": [
+    {
+      "id": "IN",
+      "role": "inlet",
+      "connectionClass": "WAT057_LAB_CREST",
+      "crossSectionId": "WAT057_IN_RECT_01",
+      "positionM": [
+        0,
+        30,
+        -12
+      ],
+      "outwardNormal": [
+        0,
+        0,
+        -1
+      ],
+      "flowTangent": [
+        0,
+        0,
+        1
+      ],
+      "widthM": 3.8,
+      "bedYM": 29.333333333333332,
+      "waterYM": 30,
+      "depthM": 0.6666666666666667,
+      "sectionAreaM2": 2.5333333333333337,
+      "outwardDischargeM3S": -7.6,
+      "outwardMeanSpeedMps": -2.9999999999999996,
+      "fluxRangeM3S": [
+        -8.664,
+        -7.6
+      ],
+      "tolerances": {
+        "positionM": 0.02,
+        "normalAngleDeg": 2,
+        "tangentAngleDeg": 2,
+        "stageM": 0.015,
+        "bedM": 0.015,
+        "widthM": 0.03,
+        "areaM2": 0.04,
+        "depthM": 0.015,
+        "fluxM3S": 0.03,
+        "speedMps": 0.05
+      }
+    },
+    {
+      "id": "OUT",
+      "role": "outlet",
+      "connectionClass": "WAT057_LAB_TAIL",
+      "crossSectionId": "WAT057_OUT_RECT_01",
+      "positionM": [
+        0,
+        0.0,
+        23
+      ],
+      "outwardNormal": [
+        0,
+        0,
+        1
+      ],
+      "flowTangent": [
+        0,
+        0,
+        1
+      ],
+      "widthM": 6.5,
+      "bedYM": -0.7948359972726663,
+      "waterYM": 0.0,
+      "depthM": 0.7948359972726663,
+      "sectionAreaM2": 5.166433982272331,
+      "outwardDischargeM3S": 7.6,
+      "outwardMeanSpeedMps": 1.4710339909651422,
+      "fluxRangeM3S": [
+        7.6,
+        8.664
+      ],
+      "tolerances": {
+        "positionM": 0.02,
+        "normalAngleDeg": 2,
+        "tangentAngleDeg": 2,
+        "stageM": 0.015,
+        "bedM": 0.015,
+        "widthM": 0.03,
+        "areaM2": 0.04,
+        "depthM": 0.015,
+        "fluxM3S": 0.03,
+        "speedMps": 0.05
+      }
+    }
+  ],
+  "crossSections": [
+    {
+      "id": "WAT057_IN_RECT_01",
+      "orderedOffsetsAndBedYM": [
+        [
+          -1.9,
+          29.333333333333332
+        ],
+        [
+          0,
+          29.333333333333332
+        ],
+        [
+          1.9,
+          29.333333333333332
+        ]
+      ]
+    },
+    {
+      "id": "WAT057_OUT_RECT_01",
+      "orderedOffsetsAndBedYM": [
+        [
+          -3.25,
+          -0.7948359972726663
+        ],
+        [
+          0,
+          -0.7948359972726663
+        ],
+        [
+          3.25,
+          -0.7948359972726663
+        ]
+      ]
+    }
+  ],
+  "operatingRanges": {
+    "lengthM": [
+      35,
+      35
+    ],
+    "widthM": [
+      3.8,
+      3.8
+    ],
+    "depthM": [
+      0.6666666666666667,
+      0.6666666666666667
+    ],
+    "slopeRatio": [
+      0.8571428571428571,
+      0.8571428571428571
+    ],
+    "dischargeM3S": [
+      7.6,
+      8.664
+    ],
+    "curvaturePerM": [
+      0,
+      0
+    ]
+  },
+  "boundaryConditions": "Prototype à 30 m. Approche imposée et exutoire ouvert à cote nominale. Impulsion de test +14 % à la lèvre.",
+  "terrainFit": "Paroi et bassin originaux de laboratoire, rôles GEO-141 et WAT-062. Hauteur de pose 30 m ± 0,05 m.",
+  "requiresRevalidationAfterParameterChange": true,
+  "geometry": {
+    "surfaceMethod": "Une lame loftée d’épaisseur SI, transitions locales",
+    "solidAssetIds": [],
+    "collisionMethod": "Sections solides du seuil et de la cuvette hors fluide",
+    "footprint": "X ± 11,8 m autour du bassin, Z -12 à +23 m",
+    "anchors": [
+      "IN",
+      "LIP",
+      "IMPACT",
+      "OUT"
+    ]
+  },
+  "physics": {
+    "densityKgM3": 998.2,
+    "viscosityPaS": 0.001,
+    "surfaceTensionNM": 0.073,
+    "temperatureC": 20,
+    "model": "Saint-Venant local à la lèvre, chute balistique, gouttes à traînée, stockage du bassin et loi de seuil.",
+    "calibration": "Chute idéale 2.473097 s, portée 7.419291 m et épaisseur initiale 0.666667 m."
+  },
+  "optics": {
+    "profileId": "CLEAR_WATER_TEST",
+    "refractiveIndex": 1.33,
+    "absorptionRGBPerM": [
+      0.25,
+      0.07,
+      0.025
+    ],
+    "scatterRGBPerM": [
+      0.02,
+      0.02,
+      0.02
+    ],
+    "dataBasis": "Illustrative RGB values; requires optical calibration"
+  },
+  "environmentalStates": [
+    "normal"
+  ],
+  "materials": [],
+  "foamAndWetnessMasks": [],
+  "audioZones": [],
+  "dependencies": [],
+  "runtimeMethod": "Maillages mutuellement exclusifs par LOD. Horloge partagée, écume, projections et cartes bornées.",
+  "qualityBudgetNote": "Profil de laboratoire Windows, budgets à juger sur trames et rapport.",
+  "preview": {
+    "status": "Produced",
+    "durationS": 8,
+    "fps": 30,
+    "loop": "Transient",
+    "evidence": "ArtSource/Waterways/WAT-057/Previews/Ravin.mp4"
+  },
+  "validation": {
+    "status": "Pass",
+    "scenarioIds": [
+      "T21",
+      "T36",
+      "T56",
+      "T61",
+      "T62"
+    ],
+    "evidence": "docs/art/waterways/WAT-057/Evidence/Statuts.json"
+  },
+  "impact": {
+    "linkedWaterbodyId": "WAT-062",
+    "centerM": [
+      0,
+      0,
+      7.419290502442469
+    ],
+    "halfExtentM": [
+      2.45,
+      0.28,
+      1.3
+    ],
+    "dropM": 30,
+    "inflowM3S": 7.6,
+    "representation": "Bassin version de laboratoire. L’impact relie lame et bassin, l’export n’a qu’une surface de réception."
+  }
+}

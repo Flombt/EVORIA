@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "assetId": "TREE_BLACK_ALDER_HERO_01",
+  "scientificName": "Alnus glutinosa",
+  "nameFr": "Aulne glutineux",
+  "taxonId": "alnus-glutinosa",
+  "synonyms": [],
+  "category": "02-ripisylves",
+  "origin": "historical",
+  "factorySpeciesKey": "alnus_glutinosa",
+  "atlasId": "alnus-glutinosa",
+  "historicalSource": "EVORIA_Tree_Library/06_aulne_glutineux/README.md",
+  "registryStatus": null,
+  "registryVariantIds": [
+    "TREE_ALDER_WETLAND_01",
+    "TREE_ALDER_RIVER_01",
+    "TREE_ALDER_YOUNG_01"
+  ],
+  "sourceEvidence": [
+    {
+      "kind": "botanical",
+      "url": "https://www.infoflora.ch/fr/flore/alnus-glutinosa.html"
+    }
+  ],
+  "artTarget": {
+    "heightM": 19.0,
+    "trunkDiameterM": 0.65,
+    "crownDiameterM": 10.0,
+    "status": "art-direction"
+  },
+  "availableAssets": {
+    "blend": [],
+    "fbx": [],
+    "prefab": []
+  },
+  "placement": {
+    "approved": false,
+    "profile": null,
+    "stationIntent": "Tester bord de bassin et alluvion. Garder les nodules possibles sur module racinaire documenté."
+  },
+  "requiredChecks": [
+    "T18",
+    "T20",
+    "T21",
+    "T23",
+    "T25",
+    "T34"
+  ]
+}

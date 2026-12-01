@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "assetId": "TREE_NORWAY_SPRUCE_HERO_01",
+  "scientificName": "Picea abies",
+  "nameFr": "Épicéa commun",
+  "taxonId": "picea-abies",
+  "synonyms": [],
+  "category": "03-coniferes-montagnards",
+  "origin": "alpine-candidate",
+  "factorySpeciesKey": null,
+  "atlasId": "picea-abies",
+  "historicalSource": null,
+  "registryStatus": null,
+  "registryVariantIds": [],
+  "sourceEvidence": [
+    {
+      "kind": "botanical",
+      "url": "https://www.infoflora.ch/fr/flore/picea-abies.html"
+    }
+  ],
+  "artTarget": {
+    "heightM": 28.0,
+    "trunkDiameterM": null,
+    "crownDiameterM": null,
+    "status": "art-direction"
+  },
+  "availableAssets": {
+    "blend": [],
+    "fbx": [],
+    "prefab": []
+  },
+  "placement": {
+    "approved": false,
+    "profile": null,
+    "stationIntent": "Pessière ou station montagnarde mixte qualifiée. Prévoir neige, pente et ancrage documenté."
+  },
+  "requiredChecks": [
+    "T03",
+    "T19",
+    "T24",
+    "T36",
+    "T45"
+  ]
+}

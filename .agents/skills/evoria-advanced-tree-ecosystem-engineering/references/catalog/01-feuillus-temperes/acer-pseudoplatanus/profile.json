@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "assetId": "TREE_SYCAMORE_MAPLE_HERO_01",
+  "scientificName": "Acer pseudoplatanus",
+  "nameFr": "Érable sycomore",
+  "taxonId": "acer-pseudoplatanus",
+  "synonyms": [],
+  "category": "01-feuillus-temperes",
+  "origin": "historical",
+  "factorySpeciesKey": "acer_pseudoplatanus",
+  "atlasId": "acer-pseudoplatanus",
+  "historicalSource": "EVORIA_Tree_Library/07_erable_sycomore/README.md",
+  "registryStatus": null,
+  "registryVariantIds": [],
+  "sourceEvidence": [
+    {
+      "kind": "botanical",
+      "url": "https://www.infoflora.ch/fr/flore/acer-pseudoplatanus.html"
+    }
+  ],
+  "artTarget": {
+    "heightM": 26.0,
+    "trunkDiameterM": 0.95,
+    "crownDiameterM": 16.0,
+    "status": "art-direction"
+  },
+  "availableAssets": {
+    "blend": [
+      "ArtSource/Trees/Sapindaceae/Acer/pseudoplatanus/TREE_SYCAMORE_MAPLE_HERO_01.blend"
+    ],
+    "fbx": [
+      "Assets/_Project/Environment/Trees/Sapindaceae/Acer/pseudoplatanus/Models/TREE_SYCAMORE_MAPLE_HERO_01.fbx"
+    ],
+    "prefab": []
+  },
+  "placement": {
+    "approved": false,
+    "profile": null,
+    "stationIntent": "Comparer ravin frais et lisière. Répartir les samares sur des attaches opposées et contrôler les racines près des rochers."
+  },
+  "requiredChecks": [
+    "T17",
+    "T19",
+    "T21",
+    "T23",
+    "T25",
+    "T39"
+  ]
+}

@@ -1,0 +1,8 @@
+# Mission individuelle · TREE_BANYAN_HERO_01
+
+Utilise $evoria-advanced-tree-ecosystem-engineering pour **Banian indien (*Ficus benghalensis*)**. Ouvre [la fiche](README.md), [le profil](profile.json) et [Réemploi par composant](../../../workflows/reuse-modes.md). Choisis AUDIT, REPAIR, CREATE, VARIANT ou OPTIMIZE selon la demande. Pour un état des lieux ou un mode ouvert, pars de AUDIT. Identifie la version à préserver et vérifie le périmètre de toute correction.
+
+1. Résous l’ID, la source, les exports, les références et l’état réellement accessibles. Ouvre une sélection de l’[Index visuel](../../../evidence/reference-factory.md) et justifie chaque choix. Distinguer racine libre fine, racine ancrée épaissie et pilier adulte. Valider feuilles simples et figues axillaires au stade retenu.
+2. Inspecte le modèle au collet, aux organes et à la distance requise. Réutiliser couronne et piliers réussis. Vérifier la continuité des racines pendantes, leur fusion et le contact au sol avant correction locale. Consigne KEEP, ADAPT, REBUILD, MISSING ou BLOCKED avec une preuve par composant.
+3. Exécute la demande autorisée dans un dossier de travail. Mesurer emprise des piliers et voies de traversée sous couvert. Ancrer les piliers et réserver le mouvement aux racines libres. Applique le standard du plateau blanc, le matériau intrinsèque et les états partagés. [Contrats matériau et export](../../../workflows/asset-pipeline.md).
+4. Compare les mêmes vues, dont clay, wireframe, macro ou mouvement selon le défaut et les tests T16, T18, T23, T25, T32, T40. Livre les preuves et limites, les fichiers de la seule mission et un dossier de reprise local. [Revue et mesure](../../../workflows/review-handoff.md).

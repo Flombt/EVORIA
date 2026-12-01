@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "id": "WAT-057",
+  "variant": "TALL_VERTICAL_30M_LAB_01",
+  "status": "Prototype",
+  "seed": 570301,
+  "datum": "Lame de réception à Y = 0 m, pivot sur l’aplomb de la lèvre",
+  "coordinateConvention": "Unity X transversal, Y vertical, +Z aval. Blender X transversal, Z vertical, +Y aval.",
+  "gravityMps2": 9.81,
+  "densityKgM3": 998.2,
+  "heightM": 30,
+  "approachM": 12,
+  "widthM": 3.8,
+  "nominalQ": 7.6,
+  "lipSpeedMps": 3,
+  "fragmentationM": [
+    8,
+    20
+  ],
+  "impactWidthM": 4.85,
+  "lipDomainM": [
+    6.2,
+    3.8,
+    2.4
+  ],
+  "lipDomainCenterUnityM": [
+    0,
+    29.8,
+    -1.7
+  ],
+  "impactDomainM": [
+    14,
+    6.6,
+    11
+  ],
+  "impactDomainCenterUnityM": [
+    0,
+    0.2,
+    8.35
+  ],
+  "basinDepthM": 3.2,
+  "basinCenterZ": 10.35,
+  "basinSurfaceRadiiM": [
+    11.8,
+    10.45
+  ],
+  "basinBottomRadiiM": [
+    7.2,
+    5.8
+  ],
+  "outZ": 23,
+  "outletWidthM": 6.5,
+  "outletCoefficient": 1.65,
+  "mistCenterM": [
+    0,
+    2.15,
+    9.25
+  ],
+  "mistHalfExtentM": [
+    6.6,
+    2.65,
+    4.35
+  ],
+  "mistLifetimeS": 2.4,
+  "windMps": [
+    0.8,
+    0,
+    0.25
+  ],
+  "windStressMps": [
+    2.3,
+    0,
+    0.58
+  ],
+  "pulseStartS": 0.8,
+  "pulseDurationS": 0.65,
+  "pulseAmplitude": 0.14,
+  "previewFps": 30,
+  "previewSeconds": 8,
+  "heightPlacementToleranceM": 0.05,
+  "heightSensitivityM": [
+    24,
+    30,
+    36
+  ],
+  "lods": [
+    {
+      "name": "L0",
+      "startM": 0,
+      "transitionStartM": 34,
+      "transitionEndM": 44,
+      "widthSegments": 56,
+      "heightSegments": 94,
+      "spray": 240,
+      "mist": 12
+    },
+    {
+      "name": "L1",
+      "startM": 44,
+      "transitionStartM": 86,
+      "transitionEndM": 100,
+      "widthSegments": 32,
+      "heightSegments": 56,
+      "spray": 80,
+      "mist": 6
+    },
+    {
+      "name": "L2",
+      "startM": 100,
+      "transitionStartM": 160,
+      "transitionEndM": 180,
+      "widthSegments": 20,
+      "heightSegments": 48,
+      "spray": 0,
+      "mist": 2
+    }
+  ],
+  "tolerances": {
+    "portPositionM": 0.02,
+    "portStageM": 0.015,
+    "portWidthM": 0.03,
+    "fluxM3s": 0.03,
+    "flowClosureM3": 0.004,
+    "impactTimeS": 0.035,
+    "lodSilhouetteM": 0.24,
+    "wetBankClearanceM": 0.6
+  },
+  "performanceTargets": {
+    "nearAdditionalP95GpuMs": 1.6,
+    "threeFarAdditionalP95GpuMs": 1.1,
+    "resolution": [
+      1920,
+      1080
+    ]
+  },
+  "supportIds": [
+    "GEO-141",
+    "WAT-062"
+  ],
+  "comparisonIds": [
+    "WAT-048",
+    "WAT-122"
+  ],
+  "impactS": 2.4730968341474897,
+  "impactZ": 7.419290502442469,
+  "outletHeadM": 0.7948359972726663,
+  "ports": [
+    {
+      "id": "IN",
+      "role": "inlet",
+      "connectionClass": "WAT057_LAB_CREST",
+      "crossSectionId": "WAT057_IN_RECT_01",
+      "positionM": [
+        0,
+        30,
+        -12
+      ],
+      "outwardNormal": [
+        0,
+        0,
+        -1
+      ],
+      "flowTangent": [
+        0,
+        0,
+        1
+      ],
+      "widthM": 3.8,
+      "bedYM": 29.333333333333332,
+      "waterYM": 30,
+      "depthM": 0.6666666666666667,
+      "sectionAreaM2": 2.5333333333333337,
+      "outwardDischargeM3S": -7.6,
+      "outwardMeanSpeedMps": -2.9999999999999996,
+      "fluxRangeM3S": [
+        -8.664,
+        -7.6
+      ],
+      "tolerances": {
+        "positionM": 0.02,
+        "normalAngleDeg": 2,
+        "tangentAngleDeg": 2,
+        "stageM": 0.015,
+        "bedM": 0.015,
+        "widthM": 0.03,
+        "areaM2": 0.04,
+        "depthM": 0.015,
+        "fluxM3S": 0.03,
+        "speedMps": 0.05
+      }
+    },
+    {
+      "id": "OUT",
+      "role": "outlet",
+      "connectionClass": "WAT057_LAB_TAIL",
+      "crossSectionId": "WAT057_OUT_RECT_01",
+      "positionM": [
+        0,
+        0.0,
+        23
+      ],
+      "outwardNormal": [
+        0,
+        0,
+        1
+      ],
+      "flowTangent": [
+        0,
+        0,
+        1
+      ],
+      "widthM": 6.5,
+      "bedYM": -0.7948359972726663,
+      "waterYM": 0.0,
+      "depthM": 0.7948359972726663,
+      "sectionAreaM2": 5.166433982272331,
+      "outwardDischargeM3S": 7.6,
+      "outwardMeanSpeedMps": 1.4710339909651422,
+      "fluxRangeM3S": [
+        7.6,
+        8.664
+      ],
+      "tolerances": {
+        "positionM": 0.02,
+        "normalAngleDeg": 2,
+        "tangentAngleDeg": 2,
+        "stageM": 0.015,
+        "bedM": 0.015,
+        "widthM": 0.03,
+        "areaM2": 0.04,
+        "depthM": 0.015,
+        "fluxM3S": 0.03,
+        "speedMps": 0.05
+      }
+    }
+  ]
+}

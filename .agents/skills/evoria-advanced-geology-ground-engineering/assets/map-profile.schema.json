@@ -1,0 +1,228 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Profil géologique de carte EVORIA",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "name": {
+      "type": "string",
+      "description": "Nom du profil"
+    },
+    "profile_id": {
+      "enum": [
+        "valley-granitic",
+        "valley-gneissic",
+        "valley-sandstone",
+        "carbonate-karst",
+        "volcanic-suite",
+        "mafic-intrusion",
+        "metamorphic-complex",
+        "peat-wetland"
+      ]
+    },
+    "state": {
+      "enum": [
+        "proposed",
+        "under_review",
+        "accepted"
+      ]
+    },
+    "datum": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Origine, vertical et convention du terrain"
+    },
+    "extent_m": {
+      "type": "object",
+      "properties": {
+        "x": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Largeur de terrain",
+          "exclusiveMinimum": 0
+        },
+        "z": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Longueur de terrain",
+          "exclusiveMinimum": 0
+        },
+        "relief": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Dénivelé",
+          "exclusiveMinimum": 0
+        },
+        "basis": {
+          "type": "string",
+          "description": "Documentation, mesure ou cible"
+        }
+      },
+      "required": [
+        "x",
+        "z",
+        "relief",
+        "basis"
+      ],
+      "additionalProperties": false
+    },
+    "parent_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^GEO-[0-9]{3,}$"
+      },
+      "description": "Références des sources pour la matière en place ou transportée"
+    },
+    "units": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Identifiant de l’unité"
+          },
+          "parent": {
+            "type": "string",
+            "pattern": "^GEO-[0-9]{3,}$"
+          },
+          "process": {
+            "type": "string",
+            "description": "En place, altération ou transfert"
+          },
+          "structural_axes": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 3,
+              "maxItems": 3
+            },
+            "description": "Orientations de l’unité"
+          },
+          "source": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Témoin ou choix d’art"
+          }
+        },
+        "required": [
+          "id",
+          "parent",
+          "process",
+          "structural_axes",
+          "source"
+        ],
+        "additionalProperties": false
+      },
+      "description": "Unités géologiques locales"
+    },
+    "zones": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Identifiant de zone"
+          },
+          "references": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^GEO-[0-9]{3,}$"
+            },
+            "description": "Références candidates"
+          },
+          "conditions": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "description": "Exclusion/placement"
+            },
+            "description": "Conditions à vérifier"
+          }
+        },
+        "required": [
+          "id",
+          "references",
+          "conditions"
+        ],
+        "additionalProperties": false
+      },
+      "description": "Compositions"
+    },
+    "data_providers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "owner": {
+            "type": "string",
+            "description": "Système responsable"
+          },
+          "signal": {
+            "type": "string",
+            "description": "Champ lecteur"
+          },
+          "units": {
+            "type": "string",
+            "description": "Convention"
+          },
+          "availability": {
+            "enum": [
+              "confirmed",
+              "to_verify",
+              "laboratory"
+            ]
+          }
+        },
+        "required": [
+          "owner",
+          "signal",
+          "units",
+          "availability"
+        ],
+        "additionalProperties": false
+      },
+      "description": "Données lues"
+    },
+    "decisions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "description": "Décision, responsable ou inconnu"
+      },
+      "description": "Contraintes à confirmer"
+    }
+  },
+  "required": [
+    "schema_version",
+    "name",
+    "profile_id",
+    "state",
+    "datum",
+    "extent_m",
+    "parent_ids",
+    "units",
+    "zones",
+    "data_providers",
+    "decisions"
+  ],
+  "additionalProperties": false
+}

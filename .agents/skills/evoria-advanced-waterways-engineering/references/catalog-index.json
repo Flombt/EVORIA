@@ -1,0 +1,5580 @@
+{
+  "formatVersion": 1,
+  "categories": [
+    {
+      "number": "01",
+      "title": "Sources et émergences",
+      "count": 12,
+      "folder": "01-sources",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "brgm",
+        "usgs"
+      ]
+    },
+    {
+      "number": "02",
+      "title": "Ruisseaux et petits chenaux",
+      "count": 18,
+      "folder": "02-streams",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ]
+    },
+    {
+      "number": "03",
+      "title": "Rivières, jonctions et transitions",
+      "count": 16,
+      "folder": "03-rivers-junctions",
+      "guide": "modeling/rivers-and-junctions.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ]
+    },
+    {
+      "number": "04",
+      "title": "Cascades, chutes et torrents",
+      "count": 16,
+      "folder": "04-waterfalls",
+      "guide": "modeling/waterfalls.md",
+      "sources": [
+        "apic",
+        "blender"
+      ]
+    },
+    {
+      "number": "05",
+      "title": "Mares, étangs, bassins et lacs",
+      "count": 16,
+      "folder": "05-standing-water",
+      "guide": "modeling/standing-water-and-wetlands.md",
+      "sources": [
+        "weir",
+        "iapws",
+        "waves"
+      ]
+    },
+    {
+      "number": "06",
+      "title": "Zones humides et eaux diffuses",
+      "count": 12,
+      "folder": "06-wetlands",
+      "guide": "modeling/standing-water-and-wetlands.md",
+      "sources": [
+        "brgm",
+        "hec"
+      ]
+    },
+    {
+      "number": "07",
+      "title": "Berges, fonds et raccords",
+      "count": 12,
+      "folder": "07-banks-beds",
+      "guide": "ecology/aquatic-interfaces.md",
+      "sources": [
+        "internal",
+        "usgs"
+      ]
+    },
+    {
+      "number": "08",
+      "title": "Interfaces avec la flore aquatique",
+      "count": 10,
+      "folder": "08-aquatic-flora",
+      "guide": "ecology/aquatic-interfaces.md",
+      "sources": [
+        "internal"
+      ]
+    },
+    {
+      "number": "09",
+      "title": "Écoulement de surface, mousse et optique",
+      "count": 12,
+      "folder": "09-water-effects",
+      "guide": "modeling/surface-effects.md",
+      "sources": [
+        "iapws",
+        "pope",
+        "unity"
+      ]
+    },
+    {
+      "number": "10",
+      "title": "États et événements hydrologiques",
+      "count": 10,
+      "folder": "10-hydrologic-states",
+      "guide": "hydrology/network-and-states.md",
+      "sources": [
+        "brgm",
+        "hec",
+        "cfl"
+      ]
+    },
+    {
+      "number": "11",
+      "title": "Marées et littoraux",
+      "count": 10,
+      "folder": "11-tides-estuaries",
+      "guide": "modeling/coasts-and-marine.md",
+      "sources": [
+        "noaa",
+        "shom"
+      ]
+    },
+    {
+      "number": "12",
+      "title": "Mers, océans et vagues",
+      "count": 8,
+      "folder": "12-marine",
+      "guide": "modeling/coasts-and-marine.md",
+      "sources": [
+        "waves",
+        "unity"
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "id": "WAT-001",
+      "category": "01-sources",
+      "name": "Source ponctuelle de fissure",
+      "alias": "Fissure spring",
+      "sourceType": "source",
+      "kind": "Source",
+      "priority": "V1",
+      "description": "Jet discret depuis une fracture réelle; raccord à un chenal de tête et débit réglable, sans eau apparaissant dans le vide.",
+      "status": "Planned",
+      "readme": "catalog/01-sources/WAT-001-fissure-spring/README.md",
+      "prompt": "catalog/01-sources/WAT-001-fissure-spring/PROMPT.md",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "brgm",
+        "usgs"
+      ],
+      "scenarioIds": [
+        "T03",
+        "T17",
+        "T26",
+        "T34"
+      ],
+      "related": [
+        "GEO-144",
+        "GEO-139",
+        "WAT-013"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-002",
+      "category": "01-sources",
+      "name": "Résurgence sous bloc",
+      "alias": "Boulder seep spring",
+      "sourceType": "source",
+      "kind": "Source",
+      "priority": "V1",
+      "description": "Eau émergeant sous un rocher réutilisé; filet convergent, zone humide et petite sortie unique.",
+      "status": "Planned",
+      "readme": "catalog/01-sources/WAT-002-boulder-seep-spring/README.md",
+      "prompt": "catalog/01-sources/WAT-002-boulder-seep-spring/PROMPT.md",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "brgm",
+        "usgs"
+      ],
+      "scenarioIds": [
+        "T03",
+        "T25",
+        "T26",
+        "T34"
+      ],
+      "related": [
+        "GEO-086",
+        "GEO-090",
+        "WAT-014"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-003",
+      "category": "01-sources",
+      "name": "Source de versant diffuse",
+      "alias": "Diffuse hillslope spring",
+      "sourceType": "source",
+      "kind": "Source",
+      "priority": "V1",
+      "description": "Plusieurs suintements convergent dans une rigole; animation de films d'eau et collecte sans multiplication artificielle du débit.",
+      "status": "Planned",
+      "readme": "catalog/01-sources/WAT-003-diffuse-hillslope-spring/README.md",
+      "prompt": "catalog/01-sources/WAT-003-diffuse-hillslope-spring/PROMPT.md",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "brgm",
+        "usgs"
+      ],
+      "scenarioIds": [
+        "T03",
+        "T10",
+        "T34",
+        "T50"
+      ],
+      "related": [
+        "GEO-135",
+        "WAT-030"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-004",
+      "category": "01-sources",
+      "name": "Source en pied de falaise",
+      "alias": "Cliff toe spring",
+      "sourceType": "source",
+      "kind": "Source",
+      "priority": "V2",
+      "description": "Émergence au contact de deux formations plausibles; chute courte puis chenal, masques d'humidité verticaux.",
+      "status": "Planned",
+      "readme": "catalog/01-sources/WAT-004-cliff-toe-spring/README.md",
+      "prompt": "catalog/01-sources/WAT-004-cliff-toe-spring/PROMPT.md",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "brgm",
+        "usgs"
+      ],
+      "scenarioIds": [
+        "T03",
+        "T21",
+        "T25",
+        "T36"
+      ],
+      "related": [
+        "GEO-139",
+        "GEO-145",
+        "WAT-047"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-005",
+      "category": "01-sources",
+      "name": "Source de cuvette rocheuse",
+      "alias": "Bedrock bowl spring",
+      "sourceType": "source",
+      "kind": "Source",
+      "priority": "V1",
+      "description": "Remplissage lent d'une dépression avec seuil de trop-plein; ondulations locales et niveau stable à l'équilibre.",
+      "status": "Planned",
+      "readme": "catalog/01-sources/WAT-005-bedrock-bowl-spring/README.md",
+      "prompt": "catalog/01-sources/WAT-005-bedrock-bowl-spring/PROMPT.md",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "brgm",
+        "usgs"
+      ],
+      "scenarioIds": [
+        "T08",
+        "T09",
+        "T35",
+        "T58"
+      ],
+      "related": [
+        "GEO-139",
+        "WAT-066",
+        "WAT-078"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-006",
+      "category": "01-sources",
+      "name": "Source bouillonnante non thermale",
+      "alias": "Nonthermal upwelling spring",
+      "sourceType": "source",
+      "kind": "Source",
+      "priority": "V2",
+      "description": "Remontée d'eau et agitation de surface au point d'émission; bulles seulement si présence de gaz ou entraînement d'air justifié.",
+      "status": "Planned",
+      "readme": "catalog/01-sources/WAT-006-nonthermal-upwelling-spring/README.md",
+      "prompt": "catalog/01-sources/WAT-006-nonthermal-upwelling-spring/PROMPT.md",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "brgm",
+        "usgs"
+      ],
+      "scenarioIds": [
+        "T03",
+        "T35",
+        "T44"
+      ],
+      "related": [
+        "WAT-066",
+        "WAT-120"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-007",
+      "category": "01-sources",
+      "name": "Résurgence karstique",
+      "alias": "Karst resurgence",
+      "sourceType": "source",
+      "kind": "Source",
+      "priority": "Futur",
+      "description": "Sortie d'un réseau souterrain dans un contexte calcaire compatible; débit variable, grotte et conduit réutilisés.",
+      "status": "Planned",
+      "readme": "catalog/01-sources/WAT-007-karst-resurgence/README.md",
+      "prompt": "catalog/01-sources/WAT-007-karst-resurgence/PROMPT.md",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "brgm",
+        "usgs"
+      ],
+      "scenarioIds": [
+        "T03",
+        "T10",
+        "T26",
+        "T44"
+      ],
+      "related": [
+        "GEO-144",
+        "WAT-031",
+        "WAT-127"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-008",
+      "category": "01-sources",
+      "name": "Source intermittente",
+      "alias": "Intermittent spring",
+      "sourceType": "état/source",
+      "kind": "StateProfile",
+      "priority": "V2",
+      "description": "Émission activée selon disponibilité hydrologique, avec vidange progressive du chenal; état sec rendu sans disparition brutale.",
+      "status": "Planned",
+      "readme": "catalog/01-sources/WAT-008-intermittent-spring/README.md",
+      "prompt": "catalog/01-sources/WAT-008-intermittent-spring/PROMPT.md",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "brgm",
+        "usgs"
+      ],
+      "scenarioIds": [
+        "T03",
+        "T11",
+        "T12",
+        "T50",
+        "T58"
+      ],
+      "related": [
+        "WAT-001",
+        "WAT-028",
+        "WAT-134"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-009",
+      "category": "01-sources",
+      "name": "Suintement de paroi",
+      "alias": "Rock face seepage",
+      "sourceType": "source",
+      "kind": "Source",
+      "priority": "V1",
+      "description": "Filets minces et gouttes progressant le long du relief; pas de grande surface HDRP horizontale pour le film vertical.",
+      "status": "Planned",
+      "readme": "catalog/01-sources/WAT-009-rock-face-seepage/README.md",
+      "prompt": "catalog/01-sources/WAT-009-rock-face-seepage/PROMPT.md",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "brgm",
+        "usgs"
+      ],
+      "scenarioIds": [
+        "T03",
+        "T26",
+        "T34",
+        "T40"
+      ],
+      "related": [
+        "GEO-139",
+        "WAT-030",
+        "WAT-087"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-010",
+      "category": "01-sources",
+      "name": "Source sous racines",
+      "alias": "Root gap spring",
+      "sourceType": "source",
+      "kind": "Source",
+      "priority": "V1",
+      "description": "Écoulement par un interstice du substrat près de racines existantes; aucune émission depuis le tissu végétal sans justification.",
+      "status": "Planned",
+      "readme": "catalog/01-sources/WAT-010-root-gap-spring/README.md",
+      "prompt": "catalog/01-sources/WAT-010-root-gap-spring/PROMPT.md",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "brgm",
+        "usgs"
+      ],
+      "scenarioIds": [
+        "T03",
+        "T26",
+        "T27",
+        "T50"
+      ],
+      "related": [
+        "GEO-145",
+        "WAT-022"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-011",
+      "category": "01-sources",
+      "name": "Source de talus sableux",
+      "alias": "Sandy bank seep",
+      "sourceType": "source",
+      "kind": "Source",
+      "priority": "V2",
+      "description": "Front de suintement diffus, dépôt et chenal de drainage; stabilité du talus dépendant du profil géologique.",
+      "status": "Planned",
+      "readme": "catalog/01-sources/WAT-011-sandy-bank-seep/README.md",
+      "prompt": "catalog/01-sources/WAT-011-sandy-bank-seep/PROMPT.md",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "brgm",
+        "usgs"
+      ],
+      "scenarioIds": [
+        "T03",
+        "T10",
+        "T25",
+        "T44"
+      ],
+      "related": [
+        "GEO-129",
+        "GEO-130",
+        "WAT-019"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-012",
+      "category": "01-sources",
+      "name": "Source thermale",
+      "alias": "Thermal spring",
+      "sourceType": "source",
+      "kind": "Source",
+      "priority": "Futur",
+      "description": "Eau chaude, vapeur visible uniquement si condensation favorable, profil thermique et minéral spécifique.",
+      "status": "Planned",
+      "readme": "catalog/01-sources/WAT-012-thermal-spring/README.md",
+      "prompt": "catalog/01-sources/WAT-012-thermal-spring/PROMPT.md",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "brgm",
+        "usgs"
+      ],
+      "scenarioIds": [
+        "T03",
+        "T08",
+        "T42",
+        "T61"
+      ],
+      "related": [
+        "GEO-151",
+        "WAT-066"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-performance-engineering"
+      ]
+    },
+    {
+      "id": "WAT-013",
+      "category": "02-streams",
+      "name": "Ruisseau droit peu profond",
+      "alias": "Shallow straight brook",
+      "sourceType": "segment",
+      "kind": "Reach",
+      "priority": "V1",
+      "description": "Lit irrégulier, eau claire sur galets, courant stable; ports amont/aval de même classe et profondeur variable.",
+      "status": "Planned",
+      "readme": "catalog/02-streams/WAT-013-shallow-straight-brook/README.md",
+      "prompt": "catalog/02-streams/WAT-013-shallow-straight-brook/PROMPT.md",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T02",
+        "T17",
+        "T34",
+        "T43"
+      ],
+      "related": [
+        "GEO-077",
+        "GEO-090",
+        "WAT-014"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-014",
+      "category": "02-streams",
+      "name": "Ruisseau droit en pente douce",
+      "alias": "Gentle gradient brook",
+      "sourceType": "segment",
+      "kind": "Reach",
+      "priority": "V1",
+      "description": "Profil longitudinal descendant continu, rides advectées et accélération plausible; largeur et pente bornées.",
+      "status": "Planned",
+      "readme": "catalog/02-streams/WAT-014-gentle-gradient-brook/README.md",
+      "prompt": "catalog/02-streams/WAT-014-gentle-gradient-brook/PROMPT.md",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T04",
+        "T14",
+        "T20",
+        "T24"
+      ],
+      "related": [
+        "GEO-090",
+        "WAT-013",
+        "WAT-037"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-015",
+      "category": "02-streams",
+      "name": "Ruisseau forestier sinueux",
+      "alias": "Winding forest brook",
+      "sourceType": "segment",
+      "kind": "Reach",
+      "priority": "V1",
+      "description": "Courbe de faible rayon adaptée au gabarit, vitesse distribuée et berge extérieure plus sollicitée.",
+      "status": "Planned",
+      "readme": "catalog/02-streams/WAT-015-winding-forest-brook/README.md",
+      "prompt": "catalog/02-streams/WAT-015-winding-forest-brook/PROMPT.md",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T18",
+        "T23",
+        "T25",
+        "T32"
+      ],
+      "related": [
+        "GEO-152",
+        "WAT-016",
+        "WAT-017"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-016",
+      "category": "02-streams",
+      "name": "Virage gauche de ruisseau",
+      "alias": "Left brook bend",
+      "sourceType": "segment",
+      "kind": "Reach",
+      "priority": "V1",
+      "description": "Courbe modulaire avec tangentes aux extrémités, débit inchangé sans apport; géométrie miroir seulement si le matériau le permet.",
+      "status": "Planned",
+      "readme": "catalog/02-streams/WAT-016-left-brook-bend/README.md",
+      "prompt": "catalog/02-streams/WAT-016-left-brook-bend/PROMPT.md",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T05",
+        "T18",
+        "T23",
+        "T32"
+      ],
+      "related": [
+        "GEO-090",
+        "WAT-013"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-017",
+      "category": "02-streams",
+      "name": "Virage droit de ruisseau",
+      "alias": "Right brook bend",
+      "sourceType": "segment",
+      "kind": "Reach",
+      "priority": "V1",
+      "description": "Variante asymétrique avec racines et galets issus du catalogue; continuité des coordonnées d'écoulement.",
+      "status": "Planned",
+      "readme": "catalog/02-streams/WAT-017-right-brook-bend/README.md",
+      "prompt": "catalog/02-streams/WAT-017-right-brook-bend/PROMPT.md",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T18",
+        "T26",
+        "T27",
+        "T32"
+      ],
+      "related": [
+        "GEO-077",
+        "WAT-013",
+        "WAT-022"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-018",
+      "category": "02-streams",
+      "name": "Ruisseau en S",
+      "alias": "S bend brook",
+      "sourceType": "segment",
+      "kind": "Reach",
+      "priority": "V1",
+      "description": "Deux courbures inverses, variation de vitesse latérale et transition continue de surface.",
+      "status": "Planned",
+      "readme": "catalog/02-streams/WAT-018-s-bend-brook/README.md",
+      "prompt": "catalog/02-streams/WAT-018-s-bend-brook/PROMPT.md",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T18",
+        "T19",
+        "T23",
+        "T32"
+      ],
+      "related": [
+        "GEO-090",
+        "WAT-016",
+        "WAT-017"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-019",
+      "category": "02-streams",
+      "name": "Ruisseau à lit sableux",
+      "alias": "Sand bed brook",
+      "sourceType": "segment",
+      "kind": "Reach",
+      "priority": "V2",
+      "description": "Sable humide et rides submergées visibles; courant lent, turbidité distincte du matériau du fond.",
+      "status": "Planned",
+      "readme": "catalog/02-streams/WAT-019-sand-bed-brook/README.md",
+      "prompt": "catalog/02-streams/WAT-019-sand-bed-brook/PROMPT.md",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T04",
+        "T34",
+        "T43",
+        "T44"
+      ],
+      "related": [
+        "GEO-129",
+        "GEO-130",
+        "WAT-099"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-020",
+      "category": "02-streams",
+      "name": "Ruisseau à lit de gravier",
+      "alias": "Gravel bed brook",
+      "sourceType": "segment",
+      "kind": "Reach",
+      "priority": "V1",
+      "description": "Granulats partiellement noyés et petites variations de hauteur; reflets mobiles et caustiques contrôlées.",
+      "status": "Planned",
+      "readme": "catalog/02-streams/WAT-020-gravel-bed-brook/README.md",
+      "prompt": "catalog/02-streams/WAT-020-gravel-bed-brook/PROMPT.md",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T25",
+        "T40",
+        "T43",
+        "T50"
+      ],
+      "related": [
+        "GEO-077",
+        "GEO-134",
+        "WAT-093"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-021",
+      "category": "02-streams",
+      "name": "Ruisseau à lit rocheux",
+      "alias": "Bedrock brook",
+      "sourceType": "segment",
+      "kind": "Reach",
+      "priority": "V1",
+      "description": "Eau épousant irrégularités du socle, chenaux secondaires courts et remous aux obstacles.",
+      "status": "Planned",
+      "readme": "catalog/02-streams/WAT-021-bedrock-brook/README.md",
+      "prompt": "catalog/02-streams/WAT-021-bedrock-brook/PROMPT.md",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T04",
+        "T26",
+        "T34",
+        "T43"
+      ],
+      "related": [
+        "GEO-139",
+        "WAT-098",
+        "WAT-116"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-022",
+      "category": "02-streams",
+      "name": "Ruisseau sous racines",
+      "alias": "Brook under exposed roots",
+      "sourceType": "segment",
+      "kind": "Reach",
+      "priority": "V1",
+      "description": "Obstacles racinaires approuvés créant des déviations locales; vérifier volume libre et écoulement sous les arches.",
+      "status": "Planned",
+      "readme": "catalog/02-streams/WAT-022-brook-under-exposed-roots/README.md",
+      "prompt": "catalog/02-streams/WAT-022-brook-under-exposed-roots/PROMPT.md",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T25",
+        "T26",
+        "T27",
+        "T50"
+      ],
+      "related": [
+        "GEO-145",
+        "WAT-010",
+        "WAT-116"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-023",
+      "category": "02-streams",
+      "name": "Ruisseau sous tronc tombé",
+      "alias": "Brook beneath fallen timber",
+      "sourceType": "segment",
+      "kind": "Reach",
+      "priority": "V2",
+      "description": "Bois mort réutilisé, contournement du support, remous et éventuelle retenue selon obstruction.",
+      "status": "Planned",
+      "readme": "catalog/02-streams/WAT-023-brook-beneath-fallen-timber/README.md",
+      "prompt": "catalog/02-streams/WAT-023-brook-beneath-fallen-timber/PROMPT.md",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T08",
+        "T26",
+        "T27",
+        "T32"
+      ],
+      "related": [
+        "WAT-021",
+        "WAT-089",
+        "WAT-116"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-024",
+      "category": "02-streams",
+      "name": "Ruisseau encaissé étroit",
+      "alias": "Narrow incised brook",
+      "sourceType": "segment",
+      "kind": "Reach",
+      "priority": "V1",
+      "description": "Berges abruptes, faible largeur, ombrage prononcé; animation lisible même avec lumière indirecte.",
+      "status": "Planned",
+      "readme": "catalog/02-streams/WAT-024-narrow-incised-brook/README.md",
+      "prompt": "catalog/02-streams/WAT-024-narrow-incised-brook/PROMPT.md",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T04",
+        "T25",
+        "T42"
+      ],
+      "related": [
+        "GEO-141",
+        "WAT-092"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-025",
+      "category": "02-streams",
+      "name": "Ruisseau de clairière",
+      "alias": "Clearing brook",
+      "sourceType": "segment",
+      "kind": "Reach",
+      "priority": "V1",
+      "description": "Berges basses et herbe, variation de reflets selon ciel ouvert; pas de couleur solaire précalculée.",
+      "status": "Planned",
+      "readme": "catalog/02-streams/WAT-025-clearing-brook/README.md",
+      "prompt": "catalog/02-streams/WAT-025-clearing-brook/PROMPT.md",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T17",
+        "T40",
+        "T42",
+        "T47"
+      ],
+      "related": [
+        "GEO-152",
+        "WAT-096",
+        "WAT-114"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-026",
+      "category": "02-streams",
+      "name": "Ruisseau entre blocs",
+      "alias": "Brook between boulders",
+      "sourceType": "segment",
+      "kind": "Reach",
+      "priority": "V1",
+      "description": "Courant se séparant autour des blocs et se rejoignant; champ vectoriel sans intersection solide.",
+      "status": "Planned",
+      "readme": "catalog/02-streams/WAT-026-brook-between-boulders/README.md",
+      "prompt": "catalog/02-streams/WAT-026-brook-between-boulders/PROMPT.md",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T05",
+        "T07",
+        "T26",
+        "T37"
+      ],
+      "related": [
+        "GEO-086",
+        "WAT-116",
+        "WAT-118"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-027",
+      "category": "02-streams",
+      "name": "Ruisseau à seuil de galets",
+      "alias": "Pebble sill brook",
+      "sourceType": "segment",
+      "kind": "Reach",
+      "priority": "V1",
+      "description": "Accélération locale sur un seuil, vague de surface en aval; continuité du niveau et de la pente aux ports.",
+      "status": "Planned",
+      "readme": "catalog/02-streams/WAT-027-pebble-sill-brook/README.md",
+      "prompt": "catalog/02-streams/WAT-027-pebble-sill-brook/PROMPT.md",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T04",
+        "T20",
+        "T36"
+      ],
+      "related": [
+        "GEO-089",
+        "WAT-117"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-028",
+      "category": "02-streams",
+      "name": "Ruisseau temporaire",
+      "alias": "Ephemeral brook",
+      "sourceType": "segment/état",
+      "kind": "Reach",
+      "priority": "V2",
+      "description": "Lit identifiable à sec, mise en eau graduelle lors des apports; états humides conservant le support.",
+      "status": "Planned",
+      "readme": "catalog/02-streams/WAT-028-ephemeral-brook/README.md",
+      "prompt": "catalog/02-streams/WAT-028-ephemeral-brook/PROMPT.md",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T10",
+        "T12",
+        "T50",
+        "T58"
+      ],
+      "related": [
+        "WAT-008",
+        "WAT-030",
+        "WAT-134"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-029",
+      "category": "02-streams",
+      "name": "Ruisseau ramifié peu profond",
+      "alias": "Shallow split brook",
+      "sourceType": "segment",
+      "kind": "Junction",
+      "priority": "V2",
+      "description": "Deux bras parallèles autour d'un îlot, répartition de débit et recombinaison contrôlées.",
+      "status": "Planned",
+      "readme": "catalog/02-streams/WAT-029-shallow-split-brook/README.md",
+      "prompt": "catalog/02-streams/WAT-029-shallow-split-brook/PROMPT.md",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T06",
+        "T07",
+        "T26",
+        "T28"
+      ],
+      "related": [
+        "GEO-134",
+        "WAT-041",
+        "WAT-042"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-030",
+      "category": "02-streams",
+      "name": "Rigole de ruissellement",
+      "alias": "Runoff rill",
+      "sourceType": "segment",
+      "kind": "Reach",
+      "priority": "V1",
+      "description": "Faible largeur, film d'eau et petits filets suivant microrelief; activation par état de pluie partagé.",
+      "status": "Planned",
+      "readme": "catalog/02-streams/WAT-030-runoff-rill/README.md",
+      "prompt": "catalog/02-streams/WAT-030-runoff-rill/PROMPT.md",
+      "guide": "modeling/sources-and-streams.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T10",
+        "T12",
+        "T34",
+        "T47"
+      ],
+      "related": [
+        "WAT-085",
+        "WAT-087",
+        "WAT-130"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-031",
+      "category": "03-rivers-junctions",
+      "name": "Rivière droite à courant modéré",
+      "alias": "Moderate straight river",
+      "sourceType": "segment",
+      "kind": "Reach",
+      "priority": "V1",
+      "description": "Section plus large, courant longitudinal, lit et rives séparés; interpolation de profondeur entre ports.",
+      "status": "Planned",
+      "readme": "catalog/03-rivers-junctions/WAT-031-moderate-straight-river/README.md",
+      "prompt": "catalog/03-rivers-junctions/WAT-031-moderate-straight-river/PROMPT.md",
+      "guide": "modeling/rivers-and-junctions.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T02",
+        "T17",
+        "T20",
+        "T34"
+      ],
+      "related": [
+        "GEO-090",
+        "WAT-032",
+        "WAT-035"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-geology-ground-engineering"
+      ]
+    },
+    {
+      "id": "WAT-032",
+      "category": "03-rivers-junctions",
+      "name": "Rivière lente profonde",
+      "alias": "Deep slow river",
+      "sourceType": "segment",
+      "kind": "Reach",
+      "priority": "V1",
+      "description": "Surface peu agitée et absorption selon profondeur; vitesse non nulle, pas de texture bleue opaque.",
+      "status": "Planned",
+      "readme": "catalog/03-rivers-junctions/WAT-032-deep-slow-river/README.md",
+      "prompt": "catalog/03-rivers-junctions/WAT-032-deep-slow-river/PROMPT.md",
+      "guide": "modeling/rivers-and-junctions.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T34",
+        "T43",
+        "T44",
+        "T46"
+      ],
+      "related": [
+        "WAT-031",
+        "WAT-045",
+        "WAT-074"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-033",
+      "category": "03-rivers-junctions",
+      "name": "Rivière forestière large",
+      "alias": "Broad forest river",
+      "sourceType": "segment",
+      "kind": "Reach",
+      "priority": "V1",
+      "description": "Courant central et marges plus calmes, reflets de canopée et variations de bathymétrie.",
+      "status": "Planned",
+      "readme": "catalog/03-rivers-junctions/WAT-033-broad-forest-river/README.md",
+      "prompt": "catalog/03-rivers-junctions/WAT-033-broad-forest-river/PROMPT.md",
+      "guide": "modeling/rivers-and-junctions.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T02",
+        "T32",
+        "T42",
+        "T45"
+      ],
+      "related": [
+        "GEO-152",
+        "WAT-035",
+        "WAT-094"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-034",
+      "category": "03-rivers-junctions",
+      "name": "Méandre de rivière",
+      "alias": "River meander",
+      "sourceType": "segment",
+      "kind": "Reach",
+      "priority": "V2",
+      "description": "Courbure large, banc intérieur et rive extérieure plausible; champ de courant orienté le long du chenal.",
+      "status": "Planned",
+      "readme": "catalog/03-rivers-junctions/WAT-034-river-meander/README.md",
+      "prompt": "catalog/03-rivers-junctions/WAT-034-river-meander/PROMPT.md",
+      "guide": "modeling/rivers-and-junctions.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T18",
+        "T23",
+        "T25",
+        "T43"
+      ],
+      "related": [
+        "GEO-134",
+        "GEO-145",
+        "WAT-043"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-035",
+      "category": "03-rivers-junctions",
+      "name": "Transition étroit vers large",
+      "alias": "Narrow to wide transition",
+      "sourceType": "transition",
+      "kind": "Transition",
+      "priority": "V1",
+      "description": "Diffusion du courant et baisse de vitesse à débit et profondeur compatibles; port de largeur différente.",
+      "status": "Planned",
+      "readme": "catalog/03-rivers-junctions/WAT-035-narrow-to-wide-transition/README.md",
+      "prompt": "catalog/03-rivers-junctions/WAT-035-narrow-to-wide-transition/PROMPT.md",
+      "guide": "modeling/rivers-and-junctions.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T05",
+        "T19",
+        "T24",
+        "T32"
+      ],
+      "related": [
+        "WAT-014",
+        "WAT-031"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-036",
+      "category": "03-rivers-junctions",
+      "name": "Transition large vers étroit",
+      "alias": "Wide to narrow transition",
+      "sourceType": "transition",
+      "kind": "Transition",
+      "priority": "V1",
+      "description": "Concentration du courant, contrôles de section et niveau amont; ne pas accélérer sans bilan.",
+      "status": "Planned",
+      "readme": "catalog/03-rivers-junctions/WAT-036-wide-to-narrow-transition/README.md",
+      "prompt": "catalog/03-rivers-junctions/WAT-036-wide-to-narrow-transition/PROMPT.md",
+      "guide": "modeling/rivers-and-junctions.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T05",
+        "T19",
+        "T22"
+      ],
+      "related": [
+        "WAT-031",
+        "WAT-039"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-037",
+      "category": "03-rivers-junctions",
+      "name": "Transition faible vers forte pente",
+      "alias": "Mild to steep grade transition",
+      "sourceType": "transition",
+      "kind": "Transition",
+      "priority": "V1",
+      "description": "Raccord progressif du fond et de la surface; pas de marche sauf seuil choisi.",
+      "status": "Planned",
+      "readme": "catalog/03-rivers-junctions/WAT-037-mild-to-steep-grade-transition/README.md",
+      "prompt": "catalog/03-rivers-junctions/WAT-037-mild-to-steep-grade-transition/PROMPT.md",
+      "guide": "modeling/rivers-and-junctions.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T04",
+        "T20",
+        "T24",
+        "T32"
+      ],
+      "related": [
+        "WAT-014",
+        "WAT-038",
+        "WAT-047"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-038",
+      "category": "03-rivers-junctions",
+      "name": "Transition pente vers plat",
+      "alias": "Steep to flat grade transition",
+      "sourceType": "transition",
+      "kind": "Transition",
+      "priority": "V1",
+      "description": "Décélération ou changement de régime selon profondeur; préparer l'arrivée dans bassin ou tronçon lent.",
+      "status": "Planned",
+      "readme": "catalog/03-rivers-junctions/WAT-038-steep-to-flat-grade-transition/README.md",
+      "prompt": "catalog/03-rivers-junctions/WAT-038-steep-to-flat-grade-transition/PROMPT.md",
+      "guide": "modeling/rivers-and-junctions.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T20",
+        "T36",
+        "T37",
+        "T58"
+      ],
+      "related": [
+        "WAT-037",
+        "WAT-062",
+        "WAT-117"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-039",
+      "category": "03-rivers-junctions",
+      "name": "Confluence en Y",
+      "alias": "Y confluence",
+      "sourceType": "jonction",
+      "kind": "Junction",
+      "priority": "V1",
+      "description": "Deux entrées vers une sortie, tangentes compatibles et mélange de flux, débit sortant calculé.",
+      "status": "Planned",
+      "readme": "catalog/03-rivers-junctions/WAT-039-y-confluence/README.md",
+      "prompt": "catalog/03-rivers-junctions/WAT-039-y-confluence/PROMPT.md",
+      "guide": "modeling/rivers-and-junctions.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T06",
+        "T17",
+        "T19",
+        "T28"
+      ],
+      "related": [
+        "WAT-031",
+        "WAT-036",
+        "WAT-124"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-040",
+      "category": "03-rivers-junctions",
+      "name": "Confluence latérale en T",
+      "alias": "Lateral T confluence",
+      "sourceType": "jonction",
+      "kind": "Junction",
+      "priority": "V2",
+      "description": "Affluent arrivant sur le côté, zone de mélange sans choc de deux animations opposées.",
+      "status": "Planned",
+      "readme": "catalog/03-rivers-junctions/WAT-040-lateral-t-confluence/README.md",
+      "prompt": "catalog/03-rivers-junctions/WAT-040-lateral-t-confluence/PROMPT.md",
+      "guide": "modeling/rivers-and-junctions.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T06",
+        "T26",
+        "T28",
+        "T37"
+      ],
+      "related": [
+        "WAT-031",
+        "WAT-039",
+        "WAT-124"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-041",
+      "category": "03-rivers-junctions",
+      "name": "Bifurcation autour d'îlot",
+      "alias": "Island bifurcation",
+      "sourceType": "jonction",
+      "kind": "Junction",
+      "priority": "V2",
+      "description": "Une entrée et deux sorties, bilan des débits et possibilité de réunion en aval.",
+      "status": "Planned",
+      "readme": "catalog/03-rivers-junctions/WAT-041-island-bifurcation/README.md",
+      "prompt": "catalog/03-rivers-junctions/WAT-041-island-bifurcation/PROMPT.md",
+      "guide": "modeling/rivers-and-junctions.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T07",
+        "T26",
+        "T28",
+        "T30"
+      ],
+      "related": [
+        "GEO-134",
+        "WAT-029",
+        "WAT-042"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-geology-ground-engineering"
+      ]
+    },
+    {
+      "id": "WAT-042",
+      "category": "03-rivers-junctions",
+      "name": "Réunion de deux bras",
+      "alias": "Branch rejoin",
+      "sourceType": "jonction",
+      "kind": "Junction",
+      "priority": "V2",
+      "description": "Deux bras de même réseau, éviter compter deux fois le débit source; continuité des niveaux.",
+      "status": "Planned",
+      "readme": "catalog/03-rivers-junctions/WAT-042-branch-rejoin/README.md",
+      "prompt": "catalog/03-rivers-junctions/WAT-042-branch-rejoin/PROMPT.md",
+      "guide": "modeling/rivers-and-junctions.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T06",
+        "T07",
+        "T16",
+        "T28"
+      ],
+      "related": [
+        "WAT-029",
+        "WAT-041"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-043",
+      "category": "03-rivers-junctions",
+      "name": "Rivière à banc de gravier",
+      "alias": "Gravel bar river",
+      "sourceType": "segment",
+      "kind": "Reach",
+      "priority": "V1",
+      "description": "Banc émergé variable avec niveau; circulation concentrée dans le chenal restant.",
+      "status": "Planned",
+      "readme": "catalog/03-rivers-junctions/WAT-043-gravel-bar-river/README.md",
+      "prompt": "catalog/03-rivers-junctions/WAT-043-gravel-bar-river/PROMPT.md",
+      "guide": "modeling/rivers-and-junctions.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T05",
+        "T25",
+        "T43",
+        "T50"
+      ],
+      "related": [
+        "GEO-089",
+        "GEO-134",
+        "WAT-125"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-044",
+      "category": "03-rivers-junctions",
+      "name": "Rapides sur blocs",
+      "alias": "Boulder rapids",
+      "sourceType": "segment",
+      "kind": "Reach",
+      "priority": "V1",
+      "description": "Ondes stationnaires, mousse advectée en aval et déviation autour des pierres; pas de blanc uniforme.",
+      "status": "Planned",
+      "readme": "catalog/03-rivers-junctions/WAT-044-boulder-rapids/README.md",
+      "prompt": "catalog/03-rivers-junctions/WAT-044-boulder-rapids/PROMPT.md",
+      "guide": "modeling/rivers-and-junctions.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T26",
+        "T36",
+        "T37",
+        "T42"
+      ],
+      "related": [
+        "GEO-086",
+        "GEO-089",
+        "WAT-117",
+        "WAT-118"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-045",
+      "category": "03-rivers-junctions",
+      "name": "Radier et mouille alternés",
+      "alias": "Riffle pool sequence",
+      "sourceType": "segment",
+      "kind": "Reach",
+      "priority": "V2",
+      "description": "Alternance peu profond turbulent puis plus profond lent; transitions de lit sans rupture visuelle.",
+      "status": "Planned",
+      "readme": "catalog/03-rivers-junctions/WAT-045-riffle-pool-sequence/README.md",
+      "prompt": "catalog/03-rivers-junctions/WAT-045-riffle-pool-sequence/PROMPT.md",
+      "guide": "modeling/rivers-and-junctions.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T05",
+        "T20",
+        "T34",
+        "T44"
+      ],
+      "related": [
+        "GEO-090",
+        "WAT-027",
+        "WAT-032"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-046",
+      "category": "03-rivers-junctions",
+      "name": "Gorge fluviale",
+      "alias": "Fluvial gorge",
+      "sourceType": "segment",
+      "kind": "Reach",
+      "priority": "V2",
+      "description": "Lit étroit entre parois modulaires, débit et niveau compatibles; brume seulement si mécanisme justifié.",
+      "status": "Planned",
+      "readme": "catalog/03-rivers-junctions/WAT-046-fluvial-gorge/README.md",
+      "prompt": "catalog/03-rivers-junctions/WAT-046-fluvial-gorge/PROMPT.md",
+      "guide": "modeling/rivers-and-junctions.md",
+      "sources": [
+        "usgs",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T25",
+        "T26",
+        "T42",
+        "T46"
+      ],
+      "related": [
+        "GEO-141",
+        "WAT-024",
+        "WAT-057"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-047",
+      "category": "04-waterfalls",
+      "name": "Cascade basse sur seuil",
+      "alias": "Low bedrock waterfall",
+      "sourceType": "chute",
+      "kind": "Fall",
+      "priority": "V1",
+      "description": "Lèvre, lame mince, chute courte, impact et écume transitoire; deux ports à altitudes différentes.",
+      "status": "VisualReview",
+      "readme": "catalog/04-waterfalls/WAT-047-low-bedrock-waterfall/README.md",
+      "prompt": "catalog/04-waterfalls/WAT-047-low-bedrock-waterfall/PROMPT.md",
+      "guide": "modeling/waterfalls.md",
+      "sources": [
+        "apic",
+        "blender"
+      ],
+      "scenarioIds": [
+        "T21",
+        "T34",
+        "T36",
+        "T39",
+        "T40",
+        "T41",
+        "T45",
+        "T61"
+      ],
+      "related": [
+        "GEO-143",
+        "WAT-014",
+        "WAT-062"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-vfx-graph",
+        "evoria-hdrp-rendering",
+        "evoria-performance-engineering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-048",
+      "category": "04-waterfalls",
+      "name": "Cascade de 2 à 4 m",
+      "alias": "Two to four metre waterfall",
+      "sourceType": "chute",
+      "kind": "Fall",
+      "priority": "V1",
+      "description": "Rideau discontinu, gravité et accélération, bassin récepteur dimensionné; simulation locale de référence.",
+      "status": "Planned",
+      "readme": "catalog/04-waterfalls/WAT-048-two-to-four-metre-waterfall/README.md",
+      "prompt": "catalog/04-waterfalls/WAT-048-two-to-four-metre-waterfall/PROMPT.md",
+      "guide": "modeling/waterfalls.md",
+      "sources": [
+        "apic",
+        "blender"
+      ],
+      "scenarioIds": [
+        "T21",
+        "T24",
+        "T36",
+        "T56",
+        "T61"
+      ],
+      "related": [
+        "GEO-143",
+        "WAT-062",
+        "WAT-122"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-vfx-graph",
+        "evoria-hdrp-rendering",
+        "evoria-performance-engineering"
+      ]
+    },
+    {
+      "id": "WAT-049",
+      "category": "04-waterfalls",
+      "name": "Cascade en marches",
+      "alias": "Stepped waterfall",
+      "sourceType": "chute",
+      "kind": "Fall",
+      "priority": "V1",
+      "description": "Plusieurs ressauts et bassins intermédiaires, bilan du débit et dissipation à chaque impact.",
+      "status": "Planned",
+      "readme": "catalog/04-waterfalls/WAT-049-stepped-waterfall/README.md",
+      "prompt": "catalog/04-waterfalls/WAT-049-stepped-waterfall/PROMPT.md",
+      "guide": "modeling/waterfalls.md",
+      "sources": [
+        "apic",
+        "blender"
+      ],
+      "scenarioIds": [
+        "T08",
+        "T21",
+        "T36",
+        "T61"
+      ],
+      "related": [
+        "GEO-143",
+        "WAT-047",
+        "WAT-062"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-vfx-graph",
+        "evoria-hdrp-rendering",
+        "evoria-performance-engineering"
+      ]
+    },
+    {
+      "id": "WAT-050",
+      "category": "04-waterfalls",
+      "name": "Cascade en éventail",
+      "alias": "Fan waterfall",
+      "sourceType": "chute",
+      "kind": "Fall",
+      "priority": "V2",
+      "description": "Étalement progressif sur roche inclinée, films et filets latéraux; masque d'adhérence à la paroi.",
+      "status": "Planned",
+      "readme": "catalog/04-waterfalls/WAT-050-fan-waterfall/README.md",
+      "prompt": "catalog/04-waterfalls/WAT-050-fan-waterfall/PROMPT.md",
+      "guide": "modeling/waterfalls.md",
+      "sources": [
+        "apic",
+        "blender"
+      ],
+      "scenarioIds": [
+        "T21",
+        "T26",
+        "T36",
+        "T40"
+      ],
+      "related": [
+        "GEO-143",
+        "WAT-056",
+        "WAT-087"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-vfx-graph",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-051",
+      "category": "04-waterfalls",
+      "name": "Cascade en voile",
+      "alias": "Thin veil waterfall",
+      "sourceType": "chute",
+      "kind": "Fall",
+      "priority": "V2",
+      "description": "Lame fine semi-transparente se fragmentant en gouttes; contre-jour et absorption adaptés à l'épaisseur.",
+      "status": "Planned",
+      "readme": "catalog/04-waterfalls/WAT-051-thin-veil-waterfall/README.md",
+      "prompt": "catalog/04-waterfalls/WAT-051-thin-veil-waterfall/PROMPT.md",
+      "guide": "modeling/waterfalls.md",
+      "sources": [
+        "apic",
+        "blender"
+      ],
+      "scenarioIds": [
+        "T21",
+        "T36",
+        "T40",
+        "T44"
+      ],
+      "related": [
+        "GEO-143",
+        "WAT-048",
+        "WAT-121"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-vfx-graph",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-052",
+      "category": "04-waterfalls",
+      "name": "Cascade en rideau large",
+      "alias": "Wide curtain waterfall",
+      "sourceType": "chute",
+      "kind": "Fall",
+      "priority": "V2",
+      "description": "Lèvre horizontale ou irrégulière, variation latérale du débit et volume d'air entraîné.",
+      "status": "Planned",
+      "readme": "catalog/04-waterfalls/WAT-052-wide-curtain-waterfall/README.md",
+      "prompt": "catalog/04-waterfalls/WAT-052-wide-curtain-waterfall/PROMPT.md",
+      "guide": "modeling/waterfalls.md",
+      "sources": [
+        "apic",
+        "blender"
+      ],
+      "scenarioIds": [
+        "T21",
+        "T36",
+        "T40",
+        "T61"
+      ],
+      "related": [
+        "GEO-143",
+        "WAT-062",
+        "WAT-119"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-vfx-graph",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-performance-engineering"
+      ]
+    },
+    {
+      "id": "WAT-053",
+      "category": "04-waterfalls",
+      "name": "Cascade à plusieurs filets",
+      "alias": "Multi strand waterfall",
+      "sourceType": "chute",
+      "kind": "Fall",
+      "priority": "V1",
+      "description": "Séparation par reliefs puis réunion dans le bassin; pas de duplication du débit de la source.",
+      "status": "Planned",
+      "readme": "catalog/04-waterfalls/WAT-053-multi-strand-waterfall/README.md",
+      "prompt": "catalog/04-waterfalls/WAT-053-multi-strand-waterfall/PROMPT.md",
+      "guide": "modeling/waterfalls.md",
+      "sources": [
+        "apic",
+        "blender"
+      ],
+      "scenarioIds": [
+        "T07",
+        "T21",
+        "T36",
+        "T37"
+      ],
+      "related": [
+        "GEO-143",
+        "WAT-047",
+        "WAT-062"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-vfx-graph",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-054",
+      "category": "04-waterfalls",
+      "name": "Cascade en goulotte",
+      "alias": "Chute through rock groove",
+      "sourceType": "chute",
+      "kind": "Fall",
+      "priority": "V1",
+      "description": "Courant contraint sur roche inclinée, vitesse variable et éclaboussures aux rebords.",
+      "status": "Planned",
+      "readme": "catalog/04-waterfalls/WAT-054-chute-through-rock-groove/README.md",
+      "prompt": "catalog/04-waterfalls/WAT-054-chute-through-rock-groove/PROMPT.md",
+      "guide": "modeling/waterfalls.md",
+      "sources": [
+        "apic",
+        "blender"
+      ],
+      "scenarioIds": [
+        "T21",
+        "T24",
+        "T26",
+        "T36"
+      ],
+      "related": [
+        "GEO-139",
+        "GEO-143",
+        "WAT-058"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-vfx-graph",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-055",
+      "category": "04-waterfalls",
+      "name": "Cascade libre en surplomb",
+      "alias": "Free overhang waterfall",
+      "sourceType": "chute",
+      "kind": "Fall",
+      "priority": "V2",
+      "description": "Détachement de la lame et trajectoire balistique, arrière du rideau visible sans plan opaque.",
+      "status": "Planned",
+      "readme": "catalog/04-waterfalls/WAT-055-free-overhang-waterfall/README.md",
+      "prompt": "catalog/04-waterfalls/WAT-055-free-overhang-waterfall/PROMPT.md",
+      "guide": "modeling/waterfalls.md",
+      "sources": [
+        "apic",
+        "blender"
+      ],
+      "scenarioIds": [
+        "T21",
+        "T26",
+        "T36",
+        "T46"
+      ],
+      "related": [
+        "GEO-143",
+        "WAT-048",
+        "WAT-121"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-vfx-graph",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-056",
+      "category": "04-waterfalls",
+      "name": "Cascade adossée à falaise",
+      "alias": "Cliff attached waterfall",
+      "sourceType": "chute",
+      "kind": "Fall",
+      "priority": "V2",
+      "description": "Eau partiellement collée au substrat, écoulement de film et contacts de roche; pas de pénétration.",
+      "status": "Planned",
+      "readme": "catalog/04-waterfalls/WAT-056-cliff-attached-waterfall/README.md",
+      "prompt": "catalog/04-waterfalls/WAT-056-cliff-attached-waterfall/PROMPT.md",
+      "guide": "modeling/waterfalls.md",
+      "sources": [
+        "apic",
+        "blender"
+      ],
+      "scenarioIds": [
+        "T21",
+        "T26",
+        "T36",
+        "T50"
+      ],
+      "related": [
+        "GEO-141",
+        "GEO-143",
+        "WAT-009"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-vfx-graph",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-057",
+      "category": "04-waterfalls",
+      "name": "Grande chute verticale",
+      "alias": "Tall vertical waterfall",
+      "sourceType": "chute",
+      "kind": "Fall",
+      "priority": "Futur",
+      "description": "Échelle hors V1, fragmentation multi-échelle, brume d'impact et budget de rendu à distance.",
+      "status": "Prototype",
+      "readme": "catalog/04-waterfalls/WAT-057-tall-vertical-waterfall/README.md",
+      "prompt": "catalog/04-waterfalls/WAT-057-tall-vertical-waterfall/PROMPT.md",
+      "guide": "modeling/waterfalls.md",
+      "sources": [
+        "apic",
+        "blender"
+      ],
+      "scenarioIds": [
+        "T21",
+        "T36",
+        "T56",
+        "T61",
+        "T62"
+      ],
+      "related": [
+        "GEO-141",
+        "WAT-048",
+        "WAT-122"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-vfx-graph",
+        "evoria-hdrp-rendering",
+        "evoria-performance-engineering"
+      ]
+    },
+    {
+      "id": "WAT-058",
+      "category": "04-waterfalls",
+      "name": "Torrent à forte pente",
+      "alias": "Steep mountain torrent",
+      "sourceType": "segment/chute",
+      "kind": "Reach",
+      "priority": "V2",
+      "description": "Séquence de rapides et seuils, courant rapide contrôlé par pente et débit; pas de simulation intégrale particulaire.",
+      "status": "Planned",
+      "readme": "catalog/04-waterfalls/WAT-058-steep-mountain-torrent/README.md",
+      "prompt": "catalog/04-waterfalls/WAT-058-steep-mountain-torrent/PROMPT.md",
+      "guide": "modeling/waterfalls.md",
+      "sources": [
+        "apic",
+        "blender"
+      ],
+      "scenarioIds": [
+        "T04",
+        "T20",
+        "T36",
+        "T61"
+      ],
+      "related": [
+        "GEO-136",
+        "WAT-044",
+        "WAT-054"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-vfx-graph",
+        "evoria-hdrp-rendering",
+        "evoria-performance-engineering"
+      ]
+    },
+    {
+      "id": "WAT-059",
+      "category": "04-waterfalls",
+      "name": "Cascade entre deux blocs",
+      "alias": "Waterfall between boulders",
+      "sourceType": "chute",
+      "kind": "Fall",
+      "priority": "V1",
+      "description": "Passage étroit, impacts asymétriques sur les faces, sortie vers bassin commun.",
+      "status": "Planned",
+      "readme": "catalog/04-waterfalls/WAT-059-waterfall-between-boulders/README.md",
+      "prompt": "catalog/04-waterfalls/WAT-059-waterfall-between-boulders/PROMPT.md",
+      "guide": "modeling/waterfalls.md",
+      "sources": [
+        "apic",
+        "blender"
+      ],
+      "scenarioIds": [
+        "T21",
+        "T26",
+        "T36",
+        "T50"
+      ],
+      "related": [
+        "GEO-086",
+        "WAT-062",
+        "WAT-119"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-vfx-graph",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-060",
+      "category": "04-waterfalls",
+      "name": "Cascade sous racines",
+      "alias": "Waterfall beneath roots",
+      "sourceType": "chute",
+      "kind": "Fall",
+      "priority": "V2",
+      "description": "Petite chute au contact de racines exposées, ruissellement et éclaboussures locales.",
+      "status": "Planned",
+      "readme": "catalog/04-waterfalls/WAT-060-waterfall-beneath-roots/README.md",
+      "prompt": "catalog/04-waterfalls/WAT-060-waterfall-beneath-roots/PROMPT.md",
+      "guide": "modeling/waterfalls.md",
+      "sources": [
+        "apic",
+        "blender"
+      ],
+      "scenarioIds": [
+        "T21",
+        "T26",
+        "T27",
+        "T36"
+      ],
+      "related": [
+        "GEO-145",
+        "WAT-022",
+        "WAT-047"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-vfx-graph",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-061",
+      "category": "04-waterfalls",
+      "name": "Cascade à débit variable",
+      "alias": "Variable discharge waterfall",
+      "sourceType": "état/chute",
+      "kind": "StateProfile",
+      "priority": "V2",
+      "description": "Profil étiage/normal/crue modifiant épaisseur, couverture et énergie d'impact sans étirer la vidéo.",
+      "status": "Planned",
+      "readme": "catalog/04-waterfalls/WAT-061-variable-discharge-waterfall/README.md",
+      "prompt": "catalog/04-waterfalls/WAT-061-variable-discharge-waterfall/PROMPT.md",
+      "guide": "modeling/waterfalls.md",
+      "sources": [
+        "apic",
+        "blender"
+      ],
+      "scenarioIds": [
+        "T11",
+        "T24",
+        "T36",
+        "T59"
+      ],
+      "related": [
+        "WAT-047",
+        "WAT-048",
+        "WAT-126"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-vfx-graph",
+        "evoria-hdrp-rendering",
+        "evoria-performance-engineering"
+      ]
+    },
+    {
+      "id": "WAT-062",
+      "category": "04-waterfalls",
+      "name": "Bassin de réception de cascade",
+      "alias": "Waterfall plunge pool",
+      "sourceType": "transition/bassin",
+      "kind": "Reservoir",
+      "priority": "V1",
+      "description": "Jet plongeant, zone d'aération, remous puis sortie calme; mousse évacuée, pas de croissance illimitée.",
+      "status": "Planned",
+      "readme": "catalog/04-waterfalls/WAT-062-waterfall-plunge-pool/README.md",
+      "prompt": "catalog/04-waterfalls/WAT-062-waterfall-plunge-pool/PROMPT.md",
+      "guide": "modeling/waterfalls.md",
+      "sources": [
+        "apic",
+        "blender"
+      ],
+      "scenarioIds": [
+        "T08",
+        "T21",
+        "T36",
+        "T37",
+        "T58"
+      ],
+      "related": [
+        "WAT-047",
+        "WAT-119",
+        "WAT-120",
+        "WAT-078"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-blender-pipeline",
+        "evoria-vfx-graph",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-063",
+      "category": "05-standing-water",
+      "name": "Mare forestière peu profonde",
+      "alias": "Shallow forest pond",
+      "sourceType": "plan d'eau",
+      "kind": "Reservoir",
+      "priority": "V1",
+      "description": "Eau calme, rides de vent et fond visible par endroits; niveau global, contours irréguliers.",
+      "status": "Planned",
+      "readme": "catalog/05-standing-water/WAT-063-shallow-forest-pond/README.md",
+      "prompt": "catalog/05-standing-water/WAT-063-shallow-forest-pond/PROMPT.md",
+      "guide": "modeling/standing-water-and-wetlands.md",
+      "sources": [
+        "weir",
+        "iapws",
+        "waves"
+      ],
+      "scenarioIds": [
+        "T08",
+        "T35",
+        "T43",
+        "T47"
+      ],
+      "related": [
+        "WAT-091",
+        "WAT-114",
+        "WAT-115"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-064",
+      "category": "05-standing-water",
+      "name": "Mare temporaire",
+      "alias": "Temporary pond",
+      "sourceType": "état/plan d'eau",
+      "kind": "Reservoir",
+      "priority": "V2",
+      "description": "Remplissage et évaporation graduels, bord humide persistant, végétation appropriée.",
+      "status": "Planned",
+      "readme": "catalog/05-standing-water/WAT-064-temporary-pond/README.md",
+      "prompt": "catalog/05-standing-water/WAT-064-temporary-pond/PROMPT.md",
+      "guide": "modeling/standing-water-and-wetlands.md",
+      "sources": [
+        "weir",
+        "iapws",
+        "waves"
+      ],
+      "scenarioIds": [
+        "T08",
+        "T12",
+        "T50",
+        "T58"
+      ],
+      "related": [
+        "GEO-132",
+        "WAT-063",
+        "WAT-134"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-geology-ground-engineering"
+      ]
+    },
+    {
+      "id": "WAT-065",
+      "category": "05-standing-water",
+      "name": "Mare à litière immergée",
+      "alias": "Leaf litter pond",
+      "sourceType": "plan d'eau",
+      "kind": "Reservoir",
+      "priority": "V1",
+      "description": "Eau teintée par matière organique, feuilles du catalogue au fond; reflets et absorption distincts.",
+      "status": "Planned",
+      "readme": "catalog/05-standing-water/WAT-065-leaf-litter-pond/README.md",
+      "prompt": "catalog/05-standing-water/WAT-065-leaf-litter-pond/PROMPT.md",
+      "guide": "modeling/standing-water-and-wetlands.md",
+      "sources": [
+        "weir",
+        "iapws",
+        "waves"
+      ],
+      "scenarioIds": [
+        "T35",
+        "T41",
+        "T44",
+        "T46"
+      ],
+      "related": [
+        "WAT-063",
+        "WAT-074",
+        "WAT-096"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-066",
+      "category": "05-standing-water",
+      "name": "Bassin de source clair",
+      "alias": "Clear spring pool",
+      "sourceType": "plan d'eau",
+      "kind": "Reservoir",
+      "priority": "V1",
+      "description": "Alimentation et sortie définies, rides concentriques au point d'arrivée; équilibre de niveau.",
+      "status": "Planned",
+      "readme": "catalog/05-standing-water/WAT-066-clear-spring-pool/README.md",
+      "prompt": "catalog/05-standing-water/WAT-066-clear-spring-pool/PROMPT.md",
+      "guide": "modeling/standing-water-and-wetlands.md",
+      "sources": [
+        "weir",
+        "iapws",
+        "waves"
+      ],
+      "scenarioIds": [
+        "T03",
+        "T08",
+        "T09",
+        "T35",
+        "T43"
+      ],
+      "related": [
+        "WAT-005",
+        "WAT-078",
+        "WAT-113"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-067",
+      "category": "05-standing-water",
+      "name": "Bassin miroir forestier",
+      "alias": "Forest mirror pool",
+      "sourceType": "plan d'eau",
+      "kind": "Reservoir",
+      "priority": "V1",
+      "description": "Surface calme avec micro-ondes, réflexion des arbres et de la lune; ouvertures libres de plantes.",
+      "status": "Planned",
+      "readme": "catalog/05-standing-water/WAT-067-forest-mirror-pool/README.md",
+      "prompt": "catalog/05-standing-water/WAT-067-forest-mirror-pool/PROMPT.md",
+      "guide": "modeling/standing-water-and-wetlands.md",
+      "sources": [
+        "weir",
+        "iapws",
+        "waves"
+      ],
+      "scenarioIds": [
+        "T35",
+        "T40",
+        "T41",
+        "T45"
+      ],
+      "related": [
+        "WAT-063",
+        "WAT-103",
+        "WAT-114"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-068",
+      "category": "05-standing-water",
+      "name": "Bassin rocheux naturel",
+      "alias": "Natural rock basin",
+      "sourceType": "plan d'eau",
+      "kind": "Reservoir",
+      "priority": "V1",
+      "description": "Cuvette en roche, limites de niveau, profondeur variable, contacts mouillés sur les bords.",
+      "status": "Planned",
+      "readme": "catalog/05-standing-water/WAT-068-natural-rock-basin/README.md",
+      "prompt": "catalog/05-standing-water/WAT-068-natural-rock-basin/PROMPT.md",
+      "guide": "modeling/standing-water-and-wetlands.md",
+      "sources": [
+        "weir",
+        "iapws",
+        "waves"
+      ],
+      "scenarioIds": [
+        "T08",
+        "T25",
+        "T43",
+        "T50"
+      ],
+      "related": [
+        "GEO-139",
+        "WAT-066",
+        "WAT-078"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-geology-ground-engineering"
+      ]
+    },
+    {
+      "id": "WAT-069",
+      "category": "05-standing-water",
+      "name": "Bassin de rivière latéral",
+      "alias": "River side pool",
+      "sourceType": "plan d'eau",
+      "kind": "Reservoir",
+      "priority": "V2",
+      "description": "Connexion au chenal par une entrée étroite, échanges et remous localisés; niveau commun si connecté.",
+      "status": "Planned",
+      "readme": "catalog/05-standing-water/WAT-069-river-side-pool/README.md",
+      "prompt": "catalog/05-standing-water/WAT-069-river-side-pool/PROMPT.md",
+      "guide": "modeling/standing-water-and-wetlands.md",
+      "sources": [
+        "weir",
+        "iapws",
+        "waves"
+      ],
+      "scenarioIds": [
+        "T08",
+        "T19",
+        "T37",
+        "T58"
+      ],
+      "related": [
+        "WAT-031",
+        "WAT-089",
+        "WAT-116"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-070",
+      "category": "05-standing-water",
+      "name": "Étang forestier",
+      "alias": "Forest pond",
+      "sourceType": "plan d'eau",
+      "kind": "Reservoir",
+      "priority": "V1",
+      "description": "Surface plus étendue, zones de faible vent et berges végétalisées, variations lentes du niveau.",
+      "status": "Planned",
+      "readme": "catalog/05-standing-water/WAT-070-forest-pond/README.md",
+      "prompt": "catalog/05-standing-water/WAT-070-forest-pond/PROMPT.md",
+      "guide": "modeling/standing-water-and-wetlands.md",
+      "sources": [
+        "weir",
+        "iapws",
+        "waves"
+      ],
+      "scenarioIds": [
+        "T35",
+        "T42",
+        "T47",
+        "T62"
+      ],
+      "related": [
+        "WAT-083",
+        "WAT-096",
+        "WAT-114"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-performance-engineering"
+      ]
+    },
+    {
+      "id": "WAT-071",
+      "category": "05-standing-water",
+      "name": "Petit lac forestier",
+      "alias": "Small forest lake",
+      "sourceType": "plan d'eau",
+      "kind": "Reservoir",
+      "priority": "V1",
+      "description": "Contours et bathymétrie paramétrables, rides et vagues légères selon fetch; pas de mesh géant importé.",
+      "status": "Planned",
+      "readme": "catalog/05-standing-water/WAT-071-small-forest-lake/README.md",
+      "prompt": "catalog/05-standing-water/WAT-071-small-forest-lake/PROMPT.md",
+      "guide": "modeling/standing-water-and-wetlands.md",
+      "sources": [
+        "weir",
+        "iapws",
+        "waves"
+      ],
+      "scenarioIds": [
+        "T08",
+        "T35",
+        "T47",
+        "T59"
+      ],
+      "related": [
+        "WAT-070",
+        "WAT-101",
+        "WAT-114"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-performance-engineering"
+      ]
+    },
+    {
+      "id": "WAT-072",
+      "category": "05-standing-water",
+      "name": "Lac moyen",
+      "alias": "Medium lake",
+      "sourceType": "plan d'eau",
+      "kind": "Reservoir",
+      "priority": "V2",
+      "description": "Représentation à tuiles ou surface native, vent par secteur, transition de profondeur et rives.",
+      "status": "Planned",
+      "readme": "catalog/05-standing-water/WAT-072-medium-lake/README.md",
+      "prompt": "catalog/05-standing-water/WAT-072-medium-lake/PROMPT.md",
+      "guide": "modeling/standing-water-and-wetlands.md",
+      "sources": [
+        "weir",
+        "iapws",
+        "waves"
+      ],
+      "scenarioIds": [
+        "T32",
+        "T45",
+        "T47",
+        "T59"
+      ],
+      "related": [
+        "WAT-071",
+        "WAT-101",
+        "WAT-147"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-performance-engineering"
+      ]
+    },
+    {
+      "id": "WAT-073",
+      "category": "05-standing-water",
+      "name": "Grand lac",
+      "alias": "Large lake",
+      "sourceType": "plan d'eau",
+      "kind": "Reservoir",
+      "priority": "Futur",
+      "description": "Surface lointaine à LOD, vagues liées au fetch et zones abritées; échelle hors première vallée.",
+      "status": "Planned",
+      "readme": "catalog/05-standing-water/WAT-073-large-lake/README.md",
+      "prompt": "catalog/05-standing-water/WAT-073-large-lake/PROMPT.md",
+      "guide": "modeling/standing-water-and-wetlands.md",
+      "sources": [
+        "weir",
+        "iapws",
+        "waves"
+      ],
+      "scenarioIds": [
+        "T32",
+        "T47",
+        "T60",
+        "T62"
+      ],
+      "related": [
+        "WAT-072",
+        "WAT-114",
+        "WAT-146"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-performance-engineering"
+      ]
+    },
+    {
+      "id": "WAT-074",
+      "category": "05-standing-water",
+      "name": "Lac profond oligotrophe de référence",
+      "alias": "Deep oligotrophic lake optics",
+      "sourceType": "profil/plan d'eau",
+      "kind": "OpticalProfile",
+      "priority": "Futur",
+      "description": "Eau claire, forte profondeur optique, fond invisible au-delà des conditions plausibles; valider données réelles.",
+      "status": "Planned",
+      "readme": "catalog/05-standing-water/WAT-074-deep-oligotrophic-lake-optics/README.md",
+      "prompt": "catalog/05-standing-water/WAT-074-deep-oligotrophic-lake-optics/PROMPT.md",
+      "guide": "modeling/standing-water-and-wetlands.md",
+      "sources": [
+        "weir",
+        "iapws",
+        "waves"
+      ],
+      "scenarioIds": [
+        "T40",
+        "T43",
+        "T44",
+        "T46"
+      ],
+      "related": [
+        "WAT-067",
+        "WAT-072",
+        "WAT-075"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-075",
+      "category": "05-standing-water",
+      "name": "Lac trouble riche en particules",
+      "alias": "Turbid lake optics",
+      "sourceType": "profil/plan d'eau",
+      "kind": "OpticalProfile",
+      "priority": "V2",
+      "description": "Diffusion accrue et visibilité réduite, sans couleur uniforme; profondeur et concentration indépendantes.",
+      "status": "Planned",
+      "readme": "catalog/05-standing-water/WAT-075-turbid-lake-optics/README.md",
+      "prompt": "catalog/05-standing-water/WAT-075-turbid-lake-optics/PROMPT.md",
+      "guide": "modeling/standing-water-and-wetlands.md",
+      "sources": [
+        "weir",
+        "iapws",
+        "waves"
+      ],
+      "scenarioIds": [
+        "T43",
+        "T44",
+        "T46",
+        "T58"
+      ],
+      "related": [
+        "WAT-063",
+        "WAT-074",
+        "WAT-124"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-076",
+      "category": "05-standing-water",
+      "name": "Lac de montagne",
+      "alias": "Mountain lake",
+      "sourceType": "plan d'eau",
+      "kind": "Reservoir",
+      "priority": "Futur",
+      "description": "Berges rocheuses et profil thermique adapté, surface exposée au vent, éventuel gel saisonnier.",
+      "status": "Planned",
+      "readme": "catalog/05-standing-water/WAT-076-mountain-lake/README.md",
+      "prompt": "catalog/05-standing-water/WAT-076-mountain-lake/PROMPT.md",
+      "guide": "modeling/standing-water-and-wetlands.md",
+      "sources": [
+        "weir",
+        "iapws",
+        "waves"
+      ],
+      "scenarioIds": [
+        "T35",
+        "T47",
+        "T51",
+        "T59"
+      ],
+      "related": [
+        "GEO-139",
+        "WAT-072",
+        "WAT-132"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-performance-engineering"
+      ]
+    },
+    {
+      "id": "WAT-077",
+      "category": "05-standing-water",
+      "name": "Bras mort de rivière",
+      "alias": "River oxbow",
+      "sourceType": "plan d'eau",
+      "kind": "Reservoir",
+      "priority": "V2",
+      "description": "Ancien méandre isolé ou connecté lors de crue, faible courant et végétation de bord.",
+      "status": "Planned",
+      "readme": "catalog/05-standing-water/WAT-077-river-oxbow/README.md",
+      "prompt": "catalog/05-standing-water/WAT-077-river-oxbow/PROMPT.md",
+      "guide": "modeling/standing-water-and-wetlands.md",
+      "sources": [
+        "weir",
+        "iapws",
+        "waves"
+      ],
+      "scenarioIds": [
+        "T08",
+        "T09",
+        "T50",
+        "T58"
+      ],
+      "related": [
+        "WAT-034",
+        "WAT-069",
+        "WAT-127"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-078",
+      "category": "05-standing-water",
+      "name": "Déversoir naturel de lac",
+      "alias": "Natural lake spillway",
+      "sourceType": "transition",
+      "kind": "Outlet",
+      "priority": "V1",
+      "description": "Niveau réglé par seuil de sortie, décharge dépendant de hauteur; raccord vers segment aval.",
+      "status": "Planned",
+      "readme": "catalog/05-standing-water/WAT-078-natural-lake-spillway/README.md",
+      "prompt": "catalog/05-standing-water/WAT-078-natural-lake-spillway/PROMPT.md",
+      "guide": "modeling/standing-water-and-wetlands.md",
+      "sources": [
+        "weir",
+        "iapws",
+        "waves"
+      ],
+      "scenarioIds": [
+        "T08",
+        "T09",
+        "T20",
+        "T28"
+      ],
+      "related": [
+        "GEO-143",
+        "WAT-005",
+        "WAT-062"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-geology-ground-engineering"
+      ]
+    },
+    {
+      "id": "WAT-079",
+      "category": "06-wetlands",
+      "name": "Marais d'eau douce",
+      "alias": "Freshwater marsh",
+      "sourceType": "zone",
+      "kind": "WetlandZone",
+      "priority": "V2",
+      "description": "Mosaïque d'eau peu profonde, sol saturé et végétation émergente; micro-ondes dans les trouées.",
+      "status": "Planned",
+      "readme": "catalog/06-wetlands/WAT-079-freshwater-marsh/README.md",
+      "prompt": "catalog/06-wetlands/WAT-079-freshwater-marsh/PROMPT.md",
+      "guide": "modeling/standing-water-and-wetlands.md",
+      "sources": [
+        "brgm",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T08",
+        "T25",
+        "T47",
+        "T58"
+      ],
+      "related": [
+        "GEO-132",
+        "WAT-083",
+        "WAT-084"
+      ],
+      "skills": [
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-geology-ground-engineering"
+      ]
+    },
+    {
+      "id": "WAT-080",
+      "category": "06-wetlands",
+      "name": "Marécage boisé",
+      "alias": "Wooded swamp",
+      "sourceType": "zone",
+      "kind": "WetlandZone",
+      "priority": "V2",
+      "description": "Eau entre troncs et racines, niveaux et occlusion cohérents; interactions sans fusionner les assets d'arbres.",
+      "status": "Planned",
+      "readme": "catalog/06-wetlands/WAT-080-wooded-swamp/README.md",
+      "prompt": "catalog/06-wetlands/WAT-080-wooded-swamp/PROMPT.md",
+      "guide": "modeling/standing-water-and-wetlands.md",
+      "sources": [
+        "brgm",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T26",
+        "T42",
+        "T50",
+        "T58"
+      ],
+      "related": [
+        "GEO-145",
+        "WAT-079",
+        "WAT-089"
+      ],
+      "skills": [
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-081",
+      "category": "06-wetlands",
+      "name": "Prairie humide inondable",
+      "alias": "Floodable wet meadow",
+      "sourceType": "zone/état",
+      "kind": "WetlandZone",
+      "priority": "V2",
+      "description": "Inondation par faible lame d'eau selon altitude; herbes émergentes et drainage progressif.",
+      "status": "Planned",
+      "readme": "catalog/06-wetlands/WAT-081-floodable-wet-meadow/README.md",
+      "prompt": "catalog/06-wetlands/WAT-081-floodable-wet-meadow/PROMPT.md",
+      "guide": "modeling/standing-water-and-wetlands.md",
+      "sources": [
+        "brgm",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T08",
+        "T10",
+        "T25",
+        "T50"
+      ],
+      "related": [
+        "WAT-096",
+        "WAT-127",
+        "WAT-129"
+      ],
+      "skills": [
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-082",
+      "category": "06-wetlands",
+      "name": "Tourbière et gouilles",
+      "alias": "Peatland pools and hollows",
+      "sourceType": "zone",
+      "kind": "WetlandZone",
+      "priority": "Futur",
+      "description": "Petites cuvettes, eau organique et sphaignes compatibles; couleurs et propriétés validées par biome.",
+      "status": "Planned",
+      "readme": "catalog/06-wetlands/WAT-082-peatland-pools-and-hollows/README.md",
+      "prompt": "catalog/06-wetlands/WAT-082-peatland-pools-and-hollows/PROMPT.md",
+      "guide": "modeling/standing-water-and-wetlands.md",
+      "sources": [
+        "brgm",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T35",
+        "T44",
+        "T50",
+        "T58"
+      ],
+      "related": [
+        "GEO-138",
+        "WAT-065",
+        "WAT-079"
+      ],
+      "skills": [
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-083",
+      "category": "06-wetlands",
+      "name": "Roselière inondée",
+      "alias": "Flooded reedbed",
+      "sourceType": "zone",
+      "kind": "WetlandZone",
+      "priority": "V1",
+      "description": "Tiges émergentes, rides amorties, courant faible; variation de densité sans collisions par tige.",
+      "status": "Planned",
+      "readme": "catalog/06-wetlands/WAT-083-flooded-reedbed/README.md",
+      "prompt": "catalog/06-wetlands/WAT-083-flooded-reedbed/PROMPT.md",
+      "guide": "modeling/standing-water-and-wetlands.md",
+      "sources": [
+        "brgm",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T35",
+        "T47",
+        "T48",
+        "T59"
+      ],
+      "related": [
+        "flora-phragmites-australis",
+        "WAT-079",
+        "WAT-084"
+      ],
+      "skills": [
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-forest-flora-engineering",
+        "evoria-performance-engineering"
+      ]
+    },
+    {
+      "id": "WAT-084",
+      "category": "06-wetlands",
+      "name": "Marge à joncs",
+      "alias": "Rush fringe",
+      "sourceType": "zone",
+      "kind": "WetlandZone",
+      "priority": "V1",
+      "description": "Peuplement discontinu près du niveau d'eau, zones abritées et reflet des tiges.",
+      "status": "Planned",
+      "readme": "catalog/06-wetlands/WAT-084-rush-fringe/README.md",
+      "prompt": "catalog/06-wetlands/WAT-084-rush-fringe/PROMPT.md",
+      "guide": "modeling/standing-water-and-wetlands.md",
+      "sources": [
+        "brgm",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T42",
+        "T47",
+        "T48",
+        "T50"
+      ],
+      "related": [
+        "flora-juncus-effusus",
+        "WAT-079",
+        "WAT-096"
+      ],
+      "skills": [
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-forest-flora-engineering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-085",
+      "category": "06-wetlands",
+      "name": "Petite flaque forestière",
+      "alias": "Small forest puddle",
+      "sourceType": "zone",
+      "kind": "WetlandZone",
+      "priority": "V1",
+      "description": "Dépression réelle, film d'eau et impacts de gouttes; s'assèche progressivement.",
+      "status": "Planned",
+      "readme": "catalog/06-wetlands/WAT-085-small-forest-puddle/README.md",
+      "prompt": "catalog/06-wetlands/WAT-085-small-forest-puddle/PROMPT.md",
+      "guide": "modeling/standing-water-and-wetlands.md",
+      "sources": [
+        "brgm",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T12",
+        "T40",
+        "T47",
+        "T50"
+      ],
+      "related": [
+        "WAT-088",
+        "WAT-115",
+        "WAT-134"
+      ],
+      "skills": [
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-086",
+      "category": "06-wetlands",
+      "name": "Flaque de sentier",
+      "alias": "Trail puddle",
+      "sourceType": "zone",
+      "kind": "WetlandZone",
+      "priority": "V1",
+      "description": "Contours adaptés aux rigoles et au tassement, profondeur faible et ruissellement possible.",
+      "status": "Planned",
+      "readme": "catalog/06-wetlands/WAT-086-trail-puddle/README.md",
+      "prompt": "catalog/06-wetlands/WAT-086-trail-puddle/PROMPT.md",
+      "guide": "modeling/standing-water-and-wetlands.md",
+      "sources": [
+        "brgm",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T09",
+        "T25",
+        "T47",
+        "T50"
+      ],
+      "related": [
+        "WAT-030",
+        "WAT-085",
+        "WAT-129"
+      ],
+      "skills": [
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-087",
+      "category": "06-wetlands",
+      "name": "Nappe d'eau sur dalle rocheuse",
+      "alias": "Rock sheet runoff",
+      "sourceType": "zone",
+      "kind": "WetlandZone",
+      "priority": "V1",
+      "description": "Film mince suivant pente et microrelief; shader local plutôt que grande surface de lac.",
+      "status": "Planned",
+      "readme": "catalog/06-wetlands/WAT-087-rock-sheet-runoff/README.md",
+      "prompt": "catalog/06-wetlands/WAT-087-rock-sheet-runoff/PROMPT.md",
+      "guide": "modeling/standing-water-and-wetlands.md",
+      "sources": [
+        "brgm",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T26",
+        "T34",
+        "T40",
+        "T58"
+      ],
+      "related": [
+        "GEO-139",
+        "WAT-009",
+        "WAT-030"
+      ],
+      "skills": [
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-088",
+      "category": "06-wetlands",
+      "name": "Lit humide sans eau libre",
+      "alias": "Wet bed with no free water",
+      "sourceType": "état",
+      "kind": "StateProfile",
+      "priority": "V1",
+      "description": "Support saturé, réflexion modifiée et petits films selon masque; pas de volume d'eau fictif.",
+      "status": "Planned",
+      "readme": "catalog/06-wetlands/WAT-088-wet-bed-with-no-free-water/README.md",
+      "prompt": "catalog/06-wetlands/WAT-088-wet-bed-with-no-free-water/PROMPT.md",
+      "guide": "modeling/standing-water-and-wetlands.md",
+      "sources": [
+        "brgm",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T12",
+        "T40",
+        "T50",
+        "T58"
+      ],
+      "related": [
+        "WAT-028",
+        "WAT-087",
+        "WAT-134"
+      ],
+      "skills": [
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-089",
+      "category": "06-wetlands",
+      "name": "Poche de stagnation derrière obstacle",
+      "alias": "Obstacle slackwater pocket",
+      "sourceType": "zone",
+      "kind": "WetlandZone",
+      "priority": "V1",
+      "description": "Faible vitesse derrière un bloc, échanges avec courant principal et dépôt éventuel.",
+      "status": "Planned",
+      "readme": "catalog/06-wetlands/WAT-089-obstacle-slackwater-pocket/README.md",
+      "prompt": "catalog/06-wetlands/WAT-089-obstacle-slackwater-pocket/PROMPT.md",
+      "guide": "modeling/standing-water-and-wetlands.md",
+      "sources": [
+        "brgm",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T26",
+        "T37",
+        "T44",
+        "T58"
+      ],
+      "related": [
+        "GEO-086",
+        "GEO-132",
+        "WAT-116"
+      ],
+      "skills": [
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-090",
+      "category": "06-wetlands",
+      "name": "Zone de drainage de sous-bois",
+      "alias": "Forest floor drainage area",
+      "sourceType": "zone",
+      "kind": "WetlandZone",
+      "priority": "V2",
+      "description": "Microchenaux et infiltration simplifiée, activation lors d'apports; bilan avec hydrologie de bassin.",
+      "status": "Planned",
+      "readme": "catalog/06-wetlands/WAT-090-forest-floor-drainage-area/README.md",
+      "prompt": "catalog/06-wetlands/WAT-090-forest-floor-drainage-area/PROMPT.md",
+      "guide": "modeling/standing-water-and-wetlands.md",
+      "sources": [
+        "brgm",
+        "hec"
+      ],
+      "scenarioIds": [
+        "T10",
+        "T12",
+        "T34",
+        "T47"
+      ],
+      "related": [
+        "WAT-030",
+        "WAT-085",
+        "WAT-130"
+      ],
+      "skills": [
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-091",
+      "category": "07-banks-beds",
+      "name": "Berge terreuse douce",
+      "alias": "Gentle earth bank",
+      "sourceType": "interface",
+      "kind": "Bank",
+      "priority": "V1",
+      "description": "Profil de pente et bande humide selon niveau; raccord sans flottement du support ni couture d'eau.",
+      "status": "Planned",
+      "readme": "catalog/07-banks-beds/WAT-091-gentle-earth-bank/README.md",
+      "prompt": "catalog/07-banks-beds/WAT-091-gentle-earth-bank/PROMPT.md",
+      "guide": "ecology/aquatic-interfaces.md",
+      "sources": [
+        "internal",
+        "usgs"
+      ],
+      "scenarioIds": [
+        "T25",
+        "T32",
+        "T43",
+        "T50"
+      ],
+      "related": [
+        "GEO-152",
+        "WAT-063"
+      ],
+      "skills": [
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-092",
+      "category": "07-banks-beds",
+      "name": "Berge rocheuse",
+      "alias": "Rocky bank interface",
+      "sourceType": "interface",
+      "kind": "Bank",
+      "priority": "V1",
+      "description": "Roches approuvées, surface mouillée sur la ligne d'eau et zone d'impact du courant.",
+      "status": "Planned",
+      "readme": "catalog/07-banks-beds/WAT-092-rocky-bank-interface/README.md",
+      "prompt": "catalog/07-banks-beds/WAT-092-rocky-bank-interface/PROMPT.md",
+      "guide": "ecology/aquatic-interfaces.md",
+      "sources": [
+        "internal",
+        "usgs"
+      ],
+      "scenarioIds": [
+        "T25",
+        "T26",
+        "T40",
+        "T50"
+      ],
+      "related": [
+        "GEO-139",
+        "GEO-152",
+        "WAT-068"
+      ],
+      "skills": [
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-093",
+      "category": "07-banks-beds",
+      "name": "Berge de galets",
+      "alias": "Pebble bank interface",
+      "sourceType": "interface",
+      "kind": "Bank",
+      "priority": "V1",
+      "description": "Granulats répartis par zones de courant, submersion partielle et variation de niveau.",
+      "status": "Planned",
+      "readme": "catalog/07-banks-beds/WAT-093-pebble-bank-interface/README.md",
+      "prompt": "catalog/07-banks-beds/WAT-093-pebble-bank-interface/PROMPT.md",
+      "guide": "ecology/aquatic-interfaces.md",
+      "sources": [
+        "internal",
+        "usgs"
+      ],
+      "scenarioIds": [
+        "T25",
+        "T43",
+        "T50",
+        "T55"
+      ],
+      "related": [
+        "GEO-077",
+        "GEO-089",
+        "GEO-134",
+        "WAT-020"
+      ],
+      "skills": [
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-094",
+      "category": "07-banks-beds",
+      "name": "Berge sableuse",
+      "alias": "Sandy bank interface",
+      "sourceType": "interface",
+      "kind": "Bank",
+      "priority": "V2",
+      "description": "Pente faible, limite d'humidité graduée et traces de petites vagues; pas de bord parfaitement droit.",
+      "status": "Planned",
+      "readme": "catalog/07-banks-beds/WAT-094-sandy-bank-interface/README.md",
+      "prompt": "catalog/07-banks-beds/WAT-094-sandy-bank-interface/PROMPT.md",
+      "guide": "ecology/aquatic-interfaces.md",
+      "sources": [
+        "internal",
+        "usgs"
+      ],
+      "scenarioIds": [
+        "T25",
+        "T35",
+        "T40",
+        "T50"
+      ],
+      "related": [
+        "GEO-129",
+        "GEO-130",
+        "WAT-099"
+      ],
+      "skills": [
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-095",
+      "category": "07-banks-beds",
+      "name": "Berge érodée à racines",
+      "alias": "Rooted cutbank interface",
+      "sourceType": "interface",
+      "kind": "Bank",
+      "priority": "V1",
+      "description": "Sous-cavage plausible, racines du catalogue et zone profonde; support solide distinct de l'eau.",
+      "status": "Planned",
+      "readme": "catalog/07-banks-beds/WAT-095-rooted-cutbank-interface/README.md",
+      "prompt": "catalog/07-banks-beds/WAT-095-rooted-cutbank-interface/PROMPT.md",
+      "guide": "ecology/aquatic-interfaces.md",
+      "sources": [
+        "internal",
+        "usgs"
+      ],
+      "scenarioIds": [
+        "T25",
+        "T26",
+        "T27",
+        "T50"
+      ],
+      "related": [
+        "GEO-145",
+        "WAT-022"
+      ],
+      "skills": [
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-096",
+      "category": "07-banks-beds",
+      "name": "Berge végétalisée basse",
+      "alias": "Low vegetated bank",
+      "sourceType": "interface",
+      "kind": "Bank",
+      "priority": "V1",
+      "description": "Gradients d'humidité, placement de plantes validées et zones d'eau libre.",
+      "status": "Planned",
+      "readme": "catalog/07-banks-beds/WAT-096-low-vegetated-bank/README.md",
+      "prompt": "catalog/07-banks-beds/WAT-096-low-vegetated-bank/PROMPT.md",
+      "guide": "ecology/aquatic-interfaces.md",
+      "sources": [
+        "internal",
+        "usgs"
+      ],
+      "scenarioIds": [
+        "T25",
+        "T42",
+        "T48",
+        "T50"
+      ],
+      "related": [
+        "GEO-152",
+        "WAT-083",
+        "WAT-084"
+      ],
+      "skills": [
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-097",
+      "category": "07-banks-beds",
+      "name": "Fond de rivière de galets",
+      "alias": "Pebble riverbed interface",
+      "sourceType": "interface",
+      "kind": "Bed",
+      "priority": "V1",
+      "description": "Bathymétrie visible, tailles cohérentes et occlusion par l'eau; animation des caustiques, pas du fond entier.",
+      "status": "Planned",
+      "readme": "catalog/07-banks-beds/WAT-097-pebble-riverbed-interface/README.md",
+      "prompt": "catalog/07-banks-beds/WAT-097-pebble-riverbed-interface/PROMPT.md",
+      "guide": "ecology/aquatic-interfaces.md",
+      "sources": [
+        "internal",
+        "usgs"
+      ],
+      "scenarioIds": [
+        "T25",
+        "T43",
+        "T44",
+        "T55"
+      ],
+      "related": [
+        "GEO-077",
+        "GEO-081",
+        "GEO-090",
+        "WAT-123"
+      ],
+      "skills": [
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-098",
+      "category": "07-banks-beds",
+      "name": "Fond rocheux fissuré",
+      "alias": "Fractured bedrock bed",
+      "sourceType": "interface",
+      "kind": "Bed",
+      "priority": "V1",
+      "description": "Socle géologique cohérent, petites poches d'eau, caustiques suivant la lumière.",
+      "status": "Planned",
+      "readme": "catalog/07-banks-beds/WAT-098-fractured-bedrock-bed/README.md",
+      "prompt": "catalog/07-banks-beds/WAT-098-fractured-bedrock-bed/PROMPT.md",
+      "guide": "ecology/aquatic-interfaces.md",
+      "sources": [
+        "internal",
+        "usgs"
+      ],
+      "scenarioIds": [
+        "T12",
+        "T25",
+        "T43",
+        "T58"
+      ],
+      "related": [
+        "GEO-139",
+        "WAT-021",
+        "WAT-123"
+      ],
+      "skills": [
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-099",
+      "category": "07-banks-beds",
+      "name": "Fond sableux à rides",
+      "alias": "Rippled sandy bed",
+      "sourceType": "interface",
+      "kind": "Bed",
+      "priority": "V2",
+      "description": "Rides du substrat orientées selon le régime, mouvement de sédiments optionnel et lent.",
+      "status": "Planned",
+      "readme": "catalog/07-banks-beds/WAT-099-rippled-sandy-bed/README.md",
+      "prompt": "catalog/07-banks-beds/WAT-099-rippled-sandy-bed/PROMPT.md",
+      "guide": "ecology/aquatic-interfaces.md",
+      "sources": [
+        "internal",
+        "usgs"
+      ],
+      "scenarioIds": [
+        "T34",
+        "T43",
+        "T44",
+        "T55"
+      ],
+      "related": [
+        "GEO-130",
+        "WAT-019",
+        "WAT-123"
+      ],
+      "skills": [
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-100",
+      "category": "07-banks-beds",
+      "name": "Fond vaseux",
+      "alias": "Muddy sediment bed",
+      "sourceType": "interface",
+      "kind": "Bed",
+      "priority": "V2",
+      "description": "Sédiments fins, turbidité lors de perturbations et contact progressif avec végétation.",
+      "status": "Planned",
+      "readme": "catalog/07-banks-beds/WAT-100-muddy-sediment-bed/README.md",
+      "prompt": "catalog/07-banks-beds/WAT-100-muddy-sediment-bed/PROMPT.md",
+      "guide": "ecology/aquatic-interfaces.md",
+      "sources": [
+        "internal",
+        "usgs"
+      ],
+      "scenarioIds": [
+        "T37",
+        "T43",
+        "T44",
+        "T50"
+      ],
+      "related": [
+        "GEO-132",
+        "WAT-075",
+        "WAT-124"
+      ],
+      "skills": [
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-101",
+      "category": "07-banks-beds",
+      "name": "Plage lacustre",
+      "alias": "Lakeshore beach interface",
+      "sourceType": "interface",
+      "kind": "Bank",
+      "priority": "V2",
+      "description": "Transition eau peu profonde vers sol sec, animation de petites vagues et bande mouillée.",
+      "status": "Planned",
+      "readme": "catalog/07-banks-beds/WAT-101-lakeshore-beach-interface/README.md",
+      "prompt": "catalog/07-banks-beds/WAT-101-lakeshore-beach-interface/PROMPT.md",
+      "guide": "ecology/aquatic-interfaces.md",
+      "sources": [
+        "internal",
+        "usgs"
+      ],
+      "scenarioIds": [
+        "T25",
+        "T35",
+        "T50",
+        "T59"
+      ],
+      "related": [
+        "GEO-130",
+        "WAT-071",
+        "WAT-094"
+      ],
+      "skills": [
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-performance-engineering"
+      ]
+    },
+    {
+      "id": "WAT-102",
+      "category": "07-banks-beds",
+      "name": "Gué naturel",
+      "alias": "Natural ford",
+      "sourceType": "interface",
+      "kind": "Bed",
+      "priority": "V1",
+      "description": "Traversée peu profonde, grosses pierres stables et courant entre obstacles; collision du fond et requête de profondeur.",
+      "status": "Planned",
+      "readme": "catalog/07-banks-beds/WAT-102-natural-ford/README.md",
+      "prompt": "catalog/07-banks-beds/WAT-102-natural-ford/PROMPT.md",
+      "guide": "ecology/aquatic-interfaces.md",
+      "sources": [
+        "internal",
+        "usgs"
+      ],
+      "scenarioIds": [
+        "T25",
+        "T26",
+        "T46",
+        "T58"
+      ],
+      "related": [
+        "GEO-087",
+        "GEO-090",
+        "WAT-044"
+      ],
+      "skills": [
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-terrain-worldbuilding",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-103",
+      "category": "08-aquatic-flora",
+      "name": "Nénuphar blanc — Nymphaea alba",
+      "alias": "White water lily interface",
+      "sourceType": "interface flore",
+      "kind": "FloraInterface",
+      "priority": "V1",
+      "description": "Réutiliser le prefab de flore, ancrer le rhizome au fond, feuilles suivent surface et petites oscillations; eau calme.",
+      "status": "Planned",
+      "readme": "catalog/08-aquatic-flora/WAT-103-white-water-lily-interface/README.md",
+      "prompt": "catalog/08-aquatic-flora/WAT-103-white-water-lily-interface/PROMPT.md",
+      "guide": "ecology/aquatic-interfaces.md",
+      "sources": [
+        "internal"
+      ],
+      "scenarioIds": [
+        "T35",
+        "T42",
+        "T48",
+        "T58"
+      ],
+      "related": [
+        "flora-nymphaea-alba",
+        "WAT-067"
+      ],
+      "skills": [
+        "evoria-advanced-forest-flora-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-104",
+      "category": "08-aquatic-flora",
+      "name": "Nénuphar jaune — Nuphar lutea",
+      "alias": "Yellow water lily interface",
+      "sourceType": "interface flore",
+      "kind": "FloraInterface",
+      "priority": "V1",
+      "description": "Réutiliser la fiche botanique, fleurs émergentes et feuilles flottantes selon état; pas de dérive libre de plante enracinée.",
+      "status": "Planned",
+      "readme": "catalog/08-aquatic-flora/WAT-104-yellow-water-lily-interface/README.md",
+      "prompt": "catalog/08-aquatic-flora/WAT-104-yellow-water-lily-interface/PROMPT.md",
+      "guide": "ecology/aquatic-interfaces.md",
+      "sources": [
+        "internal"
+      ],
+      "scenarioIds": [
+        "T35",
+        "T48",
+        "T50",
+        "T58"
+      ],
+      "related": [
+        "flora-nuphar-lutea",
+        "WAT-070"
+      ],
+      "skills": [
+        "evoria-advanced-forest-flora-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-105",
+      "category": "08-aquatic-flora",
+      "name": "Petite lentille d'eau — Lemna minor",
+      "alias": "Common duckweed interface",
+      "sourceType": "interface flore",
+      "kind": "FloraInterface",
+      "priority": "V2",
+      "description": "Petites frondes libres, agrégation dans zones calmes, advection et dispersion par lots GPU.",
+      "status": "Planned",
+      "readme": "catalog/08-aquatic-flora/WAT-105-common-duckweed-interface/README.md",
+      "prompt": "catalog/08-aquatic-flora/WAT-105-common-duckweed-interface/PROMPT.md",
+      "guide": "ecology/aquatic-interfaces.md",
+      "sources": [
+        "internal"
+      ],
+      "scenarioIds": [
+        "T37",
+        "T47",
+        "T49",
+        "T59"
+      ],
+      "related": [
+        "flora-lemna-minor",
+        "WAT-089"
+      ],
+      "skills": [
+        "evoria-advanced-forest-flora-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-performance-engineering"
+      ]
+    },
+    {
+      "id": "WAT-106",
+      "category": "08-aquatic-flora",
+      "name": "Potamot nageant — Potamogeton natans",
+      "alias": "Broad leaved pondweed interface",
+      "sourceType": "interface flore",
+      "kind": "FloraInterface",
+      "priority": "V2",
+      "description": "Feuilles flottantes attachées, tiges submergées flexibles et limite de profondeur issue du profil.",
+      "status": "Planned",
+      "readme": "catalog/08-aquatic-flora/WAT-106-broad-leaved-pondweed-interface/README.md",
+      "prompt": "catalog/08-aquatic-flora/WAT-106-broad-leaved-pondweed-interface/PROMPT.md",
+      "guide": "ecology/aquatic-interfaces.md",
+      "sources": [
+        "internal"
+      ],
+      "scenarioIds": [
+        "T47",
+        "T48",
+        "T50",
+        "T58"
+      ],
+      "related": [
+        "flora-potamogeton-natans",
+        "WAT-070"
+      ],
+      "skills": [
+        "evoria-advanced-forest-flora-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-107",
+      "category": "08-aquatic-flora",
+      "name": "Potamot crépu — Potamogeton crispus",
+      "alias": "Curly leaved pondweed interface",
+      "sourceType": "interface flore",
+      "kind": "FloraInterface",
+      "priority": "V2",
+      "description": "Feuillage submergé ondulant au courant; ancrage et caustiques, pas d'animation aérienne recyclée.",
+      "status": "Planned",
+      "readme": "catalog/08-aquatic-flora/WAT-107-curly-leaved-pondweed-interface/README.md",
+      "prompt": "catalog/08-aquatic-flora/WAT-107-curly-leaved-pondweed-interface/PROMPT.md",
+      "guide": "ecology/aquatic-interfaces.md",
+      "sources": [
+        "internal"
+      ],
+      "scenarioIds": [
+        "T43",
+        "T46",
+        "T48",
+        "T59"
+      ],
+      "related": [
+        "flora-potamogeton-crispus",
+        "WAT-097"
+      ],
+      "skills": [
+        "evoria-advanced-forest-flora-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-performance-engineering"
+      ]
+    },
+    {
+      "id": "WAT-108",
+      "category": "08-aquatic-flora",
+      "name": "Myriophylle en épi — Myriophyllum spicatum",
+      "alias": "Spiked water milfoil interface",
+      "sourceType": "interface flore",
+      "kind": "FloraInterface",
+      "priority": "V2",
+      "description": "Feuillage fin immergé, amortissement et déformation hiérarchique; limiter overdraw sous l'eau.",
+      "status": "Planned",
+      "readme": "catalog/08-aquatic-flora/WAT-108-spiked-water-milfoil-interface/README.md",
+      "prompt": "catalog/08-aquatic-flora/WAT-108-spiked-water-milfoil-interface/PROMPT.md",
+      "guide": "ecology/aquatic-interfaces.md",
+      "sources": [
+        "internal"
+      ],
+      "scenarioIds": [
+        "T43",
+        "T46",
+        "T48",
+        "T59"
+      ],
+      "related": [
+        "flora-myriophyllum-spicatum",
+        "WAT-075"
+      ],
+      "skills": [
+        "evoria-advanced-forest-flora-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-performance-engineering"
+      ]
+    },
+    {
+      "id": "WAT-109",
+      "category": "08-aquatic-flora",
+      "name": "Cornifle immergé — Ceratophyllum demersum",
+      "alias": "Hornwort interface",
+      "sourceType": "interface flore",
+      "kind": "FloraInterface",
+      "priority": "V2",
+      "description": "Plante sans vraies racines, possibilité de dérive ou de rétention selon référence; ne pas imposer pivot enterré universel.",
+      "status": "Planned",
+      "readme": "catalog/08-aquatic-flora/WAT-109-hornwort-interface/README.md",
+      "prompt": "catalog/08-aquatic-flora/WAT-109-hornwort-interface/PROMPT.md",
+      "guide": "ecology/aquatic-interfaces.md",
+      "sources": [
+        "internal"
+      ],
+      "scenarioIds": [
+        "T26",
+        "T46",
+        "T48",
+        "T58"
+      ],
+      "related": [
+        "flora-ceratophyllum-demersum",
+        "WAT-089"
+      ],
+      "skills": [
+        "evoria-advanced-forest-flora-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-110",
+      "category": "08-aquatic-flora",
+      "name": "Callitriche des étangs — Callitriche stagnalis",
+      "alias": "Pond water starwort interface",
+      "sourceType": "interface flore",
+      "kind": "FloraInterface",
+      "priority": "V2",
+      "description": "Petites rosettes flottantes en eau peu profonde, réponse à la surface et tiges flexibles.",
+      "status": "Planned",
+      "readme": "catalog/08-aquatic-flora/WAT-110-pond-water-starwort-interface/README.md",
+      "prompt": "catalog/08-aquatic-flora/WAT-110-pond-water-starwort-interface/PROMPT.md",
+      "guide": "ecology/aquatic-interfaces.md",
+      "sources": [
+        "internal"
+      ],
+      "scenarioIds": [
+        "T35",
+        "T48",
+        "T50",
+        "T58"
+      ],
+      "related": [
+        "flora-callitriche-stagnalis",
+        "WAT-063"
+      ],
+      "skills": [
+        "evoria-advanced-forest-flora-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-111",
+      "category": "08-aquatic-flora",
+      "name": "Renoncule flottante — Ranunculus fluitans",
+      "alias": "River water crowfoot interface",
+      "sourceType": "interface flore",
+      "kind": "FloraInterface",
+      "priority": "V1",
+      "description": "Feuilles immergées alignées au courant et fleurs de surface selon saison; éviter eau stagnante imposée.",
+      "status": "Planned",
+      "readme": "catalog/08-aquatic-flora/WAT-111-river-water-crowfoot-interface/README.md",
+      "prompt": "catalog/08-aquatic-flora/WAT-111-river-water-crowfoot-interface/PROMPT.md",
+      "guide": "ecology/aquatic-interfaces.md",
+      "sources": [
+        "internal"
+      ],
+      "scenarioIds": [
+        "T34",
+        "T43",
+        "T48",
+        "T58"
+      ],
+      "related": [
+        "flora-ranunculus-fluitans",
+        "WAT-031"
+      ],
+      "skills": [
+        "evoria-advanced-forest-flora-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-112",
+      "category": "08-aquatic-flora",
+      "name": "Sagittaire à feuilles en flèche — Sagittaria sagittifolia",
+      "alias": "Arrowhead interface",
+      "sourceType": "interface flore",
+      "kind": "FloraInterface",
+      "priority": "V2",
+      "description": "Feuilles émergentes, tiges et ancrage du fond; niveau variable et limites d'immersion.",
+      "status": "Planned",
+      "readme": "catalog/08-aquatic-flora/WAT-112-arrowhead-interface/README.md",
+      "prompt": "catalog/08-aquatic-flora/WAT-112-arrowhead-interface/PROMPT.md",
+      "guide": "ecology/aquatic-interfaces.md",
+      "sources": [
+        "internal"
+      ],
+      "scenarioIds": [
+        "T47",
+        "T48",
+        "T50",
+        "T58"
+      ],
+      "related": [
+        "flora-sagittaria-sagittifolia",
+        "WAT-096"
+      ],
+      "skills": [
+        "evoria-advanced-forest-flora-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-113",
+      "category": "09-water-effects",
+      "name": "Rides capillaires de surface",
+      "alias": "Capillary surface ripples",
+      "sourceType": "effet",
+      "kind": "Effect",
+      "priority": "V1",
+      "description": "Micro-ondes continues, fréquence et amplitude bornées, normales et reflets dynamiques.",
+      "status": "Planned",
+      "readme": "catalog/09-water-effects/WAT-113-capillary-surface-ripples/README.md",
+      "prompt": "catalog/09-water-effects/WAT-113-capillary-surface-ripples/PROMPT.md",
+      "guide": "modeling/surface-effects.md",
+      "sources": [
+        "iapws",
+        "pope",
+        "unity"
+      ],
+      "scenarioIds": [
+        "T35",
+        "T38",
+        "T40",
+        "T59"
+      ],
+      "related": [
+        "WAT-067",
+        "WAT-114"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-performance-engineering"
+      ]
+    },
+    {
+      "id": "WAT-114",
+      "category": "09-water-effects",
+      "name": "Ondes de vent de petit plan d'eau",
+      "alias": "Small waterbody wind waves",
+      "sourceType": "effet",
+      "kind": "Effect",
+      "priority": "V1",
+      "description": "Direction issue du vent, amplitude liée au fetch; ne pas confondre avec advection fluviale.",
+      "status": "Planned",
+      "readme": "catalog/09-water-effects/WAT-114-small-waterbody-wind-waves/README.md",
+      "prompt": "catalog/09-water-effects/WAT-114-small-waterbody-wind-waves/PROMPT.md",
+      "guide": "modeling/surface-effects.md",
+      "sources": [
+        "iapws",
+        "pope",
+        "unity"
+      ],
+      "scenarioIds": [
+        "T35",
+        "T38",
+        "T47",
+        "T59"
+      ],
+      "related": [
+        "WAT-063",
+        "WAT-070",
+        "WAT-113"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-performance-engineering"
+      ]
+    },
+    {
+      "id": "WAT-115",
+      "category": "09-water-effects",
+      "name": "Ondulations concentriques de pluie",
+      "alias": "Concentric rain ripples",
+      "sourceType": "effet",
+      "kind": "Effect",
+      "priority": "V1",
+      "description": "Impacts temporels et amortissement, densité dépendant de l'intensité de pluie et de l'abri.",
+      "status": "Planned",
+      "readme": "catalog/09-water-effects/WAT-115-concentric-rain-ripples/README.md",
+      "prompt": "catalog/09-water-effects/WAT-115-concentric-rain-ripples/PROMPT.md",
+      "guide": "modeling/surface-effects.md",
+      "sources": [
+        "iapws",
+        "pope",
+        "unity"
+      ],
+      "scenarioIds": [
+        "T10",
+        "T35",
+        "T38",
+        "T47"
+      ],
+      "related": [
+        "WAT-085",
+        "WAT-113",
+        "WAT-130"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-116",
+      "category": "09-water-effects",
+      "name": "Remous derrière obstacle",
+      "alias": "Obstacle eddy",
+      "sourceType": "effet",
+      "kind": "Effect",
+      "priority": "V1",
+      "description": "Zone de recirculation locale, trajectoires de mousse cohérentes; pas de rotation de toute la rivière.",
+      "status": "Planned",
+      "readme": "catalog/09-water-effects/WAT-116-obstacle-eddy/README.md",
+      "prompt": "catalog/09-water-effects/WAT-116-obstacle-eddy/PROMPT.md",
+      "guide": "modeling/surface-effects.md",
+      "sources": [
+        "iapws",
+        "pope",
+        "unity"
+      ],
+      "scenarioIds": [
+        "T26",
+        "T34",
+        "T37",
+        "T58"
+      ],
+      "related": [
+        "GEO-086",
+        "WAT-026",
+        "WAT-089"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-geology-ground-engineering"
+      ]
+    },
+    {
+      "id": "WAT-117",
+      "category": "09-water-effects",
+      "name": "Vague stationnaire de rapide",
+      "alias": "Stationary rapid wave",
+      "sourceType": "effet",
+      "kind": "Effect",
+      "priority": "V1",
+      "description": "Onde fixée au relief avec eau qui la traverse; motif et particules animés séparément.",
+      "status": "Planned",
+      "readme": "catalog/09-water-effects/WAT-117-stationary-rapid-wave/README.md",
+      "prompt": "catalog/09-water-effects/WAT-117-stationary-rapid-wave/PROMPT.md",
+      "guide": "modeling/surface-effects.md",
+      "sources": [
+        "iapws",
+        "pope",
+        "unity"
+      ],
+      "scenarioIds": [
+        "T20",
+        "T34",
+        "T36",
+        "T37"
+      ],
+      "related": [
+        "WAT-027",
+        "WAT-044",
+        "WAT-118"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-118",
+      "category": "09-water-effects",
+      "name": "Mousse de surface advectée",
+      "alias": "Advected surface foam",
+      "sourceType": "effet",
+      "kind": "Effect",
+      "priority": "V1",
+      "description": "Formation par agitation et transport par champ de vitesse, dissipation et amas fragmentés.",
+      "status": "Planned",
+      "readme": "catalog/09-water-effects/WAT-118-advected-surface-foam/README.md",
+      "prompt": "catalog/09-water-effects/WAT-118-advected-surface-foam/PROMPT.md",
+      "guide": "modeling/surface-effects.md",
+      "sources": [
+        "iapws",
+        "pope",
+        "unity"
+      ],
+      "scenarioIds": [
+        "T32",
+        "T37",
+        "T38",
+        "T59"
+      ],
+      "related": [
+        "WAT-044",
+        "WAT-116",
+        "WAT-119"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-performance-engineering",
+        "evoria-vfx-graph"
+      ]
+    },
+    {
+      "id": "WAT-119",
+      "category": "09-water-effects",
+      "name": "Écume d'impact de chute",
+      "alias": "Waterfall impact foam",
+      "sourceType": "effet",
+      "kind": "Effect",
+      "priority": "V1",
+      "description": "Émission au contact de l'eau réceptrice, durée et étendue liées à l'énergie du jet.",
+      "status": "Planned",
+      "readme": "catalog/09-water-effects/WAT-119-waterfall-impact-foam/README.md",
+      "prompt": "catalog/09-water-effects/WAT-119-waterfall-impact-foam/PROMPT.md",
+      "guide": "modeling/surface-effects.md",
+      "sources": [
+        "iapws",
+        "pope",
+        "unity"
+      ],
+      "scenarioIds": [
+        "T21",
+        "T36",
+        "T37",
+        "T61"
+      ],
+      "related": [
+        "WAT-047",
+        "WAT-062",
+        "WAT-118"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-performance-engineering",
+        "evoria-vfx-graph"
+      ]
+    },
+    {
+      "id": "WAT-120",
+      "category": "09-water-effects",
+      "name": "Bulles submergées",
+      "alias": "Submerged bubbles",
+      "sourceType": "effet",
+      "kind": "Effect",
+      "priority": "V2",
+      "description": "Trajectoires ascendantes sous impact, tailles et dissolution simplifiées; réfraction et profondeur.",
+      "status": "Planned",
+      "readme": "catalog/09-water-effects/WAT-120-submerged-bubbles/README.md",
+      "prompt": "catalog/09-water-effects/WAT-120-submerged-bubbles/PROMPT.md",
+      "guide": "modeling/surface-effects.md",
+      "sources": [
+        "iapws",
+        "pope",
+        "unity"
+      ],
+      "scenarioIds": [
+        "T36",
+        "T37",
+        "T46",
+        "T61"
+      ],
+      "related": [
+        "WAT-006",
+        "WAT-062",
+        "WAT-119"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-performance-engineering",
+        "evoria-vfx-graph"
+      ]
+    },
+    {
+      "id": "WAT-121",
+      "category": "09-water-effects",
+      "name": "Embruns et éclaboussures",
+      "alias": "Gravity spray and splashes",
+      "sourceType": "effet",
+      "kind": "Effect",
+      "priority": "V1",
+      "description": "Gouttes balistiques puis retour/évaporation, densité localisée et ombre/contre-jour cohérents.",
+      "status": "Planned",
+      "readme": "catalog/09-water-effects/WAT-121-gravity-spray-and-splashes/README.md",
+      "prompt": "catalog/09-water-effects/WAT-121-gravity-spray-and-splashes/PROMPT.md",
+      "guide": "modeling/surface-effects.md",
+      "sources": [
+        "iapws",
+        "pope",
+        "unity"
+      ],
+      "scenarioIds": [
+        "T26",
+        "T36",
+        "T40",
+        "T61"
+      ],
+      "related": [
+        "WAT-048",
+        "WAT-119",
+        "WAT-122"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-performance-engineering",
+        "evoria-vfx-graph"
+      ]
+    },
+    {
+      "id": "WAT-122",
+      "category": "09-water-effects",
+      "name": "Brume de cascade",
+      "alias": "Waterfall mist",
+      "sourceType": "effet",
+      "kind": "Effect",
+      "priority": "V1",
+      "description": "Gouttelettes fines dispersées par vent partagé, volume limité et lumière volumétrique.",
+      "status": "Planned",
+      "readme": "catalog/09-water-effects/WAT-122-waterfall-mist/README.md",
+      "prompt": "catalog/09-water-effects/WAT-122-waterfall-mist/PROMPT.md",
+      "guide": "modeling/surface-effects.md",
+      "sources": [
+        "iapws",
+        "pope",
+        "unity"
+      ],
+      "scenarioIds": [
+        "T36",
+        "T42",
+        "T47",
+        "T61"
+      ],
+      "related": [
+        "WAT-048",
+        "WAT-057",
+        "WAT-121"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-performance-engineering",
+        "evoria-vfx-graph"
+      ]
+    },
+    {
+      "id": "WAT-123",
+      "category": "09-water-effects",
+      "name": "Caustiques sous-marines",
+      "alias": "Dynamic underwater caustics",
+      "sourceType": "effet",
+      "kind": "Effect",
+      "priority": "V1",
+      "description": "Motifs lumineux mobiles issus des normales, source et profondeur; pas de motif emissif nocturne.",
+      "status": "Planned",
+      "readme": "catalog/09-water-effects/WAT-123-dynamic-underwater-caustics/README.md",
+      "prompt": "catalog/09-water-effects/WAT-123-dynamic-underwater-caustics/PROMPT.md",
+      "guide": "modeling/surface-effects.md",
+      "sources": [
+        "iapws",
+        "pope",
+        "unity"
+      ],
+      "scenarioIds": [
+        "T40",
+        "T41",
+        "T42",
+        "T43",
+        "T44"
+      ],
+      "related": [
+        "GEO-077",
+        "WAT-097",
+        "WAT-099",
+        "WAT-107"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-124",
+      "category": "09-water-effects",
+      "name": "Front de mélange de turbidité",
+      "alias": "Turbidity mixing front",
+      "sourceType": "effet",
+      "kind": "Effect",
+      "priority": "V2",
+      "description": "Transition advectée entre deux eaux, dispersion et absorption; mélange conservatif approché.",
+      "status": "Planned",
+      "readme": "catalog/09-water-effects/WAT-124-turbidity-mixing-front/README.md",
+      "prompt": "catalog/09-water-effects/WAT-124-turbidity-mixing-front/PROMPT.md",
+      "guide": "modeling/surface-effects.md",
+      "sources": [
+        "iapws",
+        "pope",
+        "unity"
+      ],
+      "scenarioIds": [
+        "T06",
+        "T37",
+        "T44",
+        "T58"
+      ],
+      "related": [
+        "WAT-039",
+        "WAT-040",
+        "WAT-075"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-125",
+      "category": "10-hydrologic-states",
+      "name": "Étiage",
+      "alias": "Seasonal low flow",
+      "sourceType": "état",
+      "kind": "StateProfile",
+      "priority": "V2",
+      "description": "Baisse progressive de débit et niveau, bancs exposés, végétation et bande humide cohérentes.",
+      "status": "Planned",
+      "readme": "catalog/10-hydrologic-states/WAT-125-seasonal-low-flow/README.md",
+      "prompt": "catalog/10-hydrologic-states/WAT-125-seasonal-low-flow/PROMPT.md",
+      "guide": "hydrology/network-and-states.md",
+      "sources": [
+        "brgm",
+        "hec",
+        "cfl"
+      ],
+      "scenarioIds": [
+        "T11",
+        "T12",
+        "T50",
+        "T58"
+      ],
+      "related": [
+        "WAT-043",
+        "WAT-126",
+        "WAT-134"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-blender-pipeline"
+      ]
+    },
+    {
+      "id": "WAT-126",
+      "category": "10-hydrologic-states",
+      "name": "Débit normal de référence",
+      "alias": "Baseline discharge",
+      "sourceType": "état",
+      "kind": "StateProfile",
+      "priority": "V1",
+      "description": "Profil calibré par section, niveau et vitesse stables; animation de base reproductible.",
+      "status": "Planned",
+      "readme": "catalog/10-hydrologic-states/WAT-126-baseline-discharge/README.md",
+      "prompt": "catalog/10-hydrologic-states/WAT-126-baseline-discharge/PROMPT.md",
+      "guide": "hydrology/network-and-states.md",
+      "sources": [
+        "brgm",
+        "hec",
+        "cfl"
+      ],
+      "scenarioIds": [
+        "T02",
+        "T03",
+        "T14",
+        "T16"
+      ],
+      "related": [
+        "WAT-014",
+        "WAT-031",
+        "WAT-125"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-blender-pipeline"
+      ]
+    },
+    {
+      "id": "WAT-127",
+      "category": "10-hydrologic-states",
+      "name": "Crue de rivière",
+      "alias": "River flood",
+      "sourceType": "état",
+      "kind": "StateProfile",
+      "priority": "V2",
+      "description": "Débit accru, montée du niveau et éventuel débordement suivant terrain; turbidité et mousse ajustées.",
+      "status": "Planned",
+      "readme": "catalog/10-hydrologic-states/WAT-127-river-flood/README.md",
+      "prompt": "catalog/10-hydrologic-states/WAT-127-river-flood/PROMPT.md",
+      "guide": "hydrology/network-and-states.md",
+      "sources": [
+        "brgm",
+        "hec",
+        "cfl"
+      ],
+      "scenarioIds": [
+        "T10",
+        "T13",
+        "T50",
+        "T58"
+      ],
+      "related": [
+        "GEO-137",
+        "WAT-081",
+        "WAT-129"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-blender-pipeline",
+        "evoria-advanced-geology-ground-engineering"
+      ]
+    },
+    {
+      "id": "WAT-128",
+      "category": "10-hydrologic-states",
+      "name": "Crue soudaine",
+      "alias": "Flash flood wave",
+      "sourceType": "état",
+      "kind": "StateProfile",
+      "priority": "Futur",
+      "description": "Onde de montée transitoire propagée dans le réseau, temps de réponse et bilan explicites.",
+      "status": "Planned",
+      "readme": "catalog/10-hydrologic-states/WAT-128-flash-flood-wave/README.md",
+      "prompt": "catalog/10-hydrologic-states/WAT-128-flash-flood-wave/PROMPT.md",
+      "guide": "hydrology/network-and-states.md",
+      "sources": [
+        "brgm",
+        "hec",
+        "cfl"
+      ],
+      "scenarioIds": [
+        "T10",
+        "T13",
+        "T14",
+        "T58"
+      ],
+      "related": [
+        "WAT-127",
+        "WAT-130"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-blender-pipeline"
+      ]
+    },
+    {
+      "id": "WAT-129",
+      "category": "10-hydrologic-states",
+      "name": "Débordement de bassin",
+      "alias": "Reservoir overflow state",
+      "sourceType": "état",
+      "kind": "StateProfile",
+      "priority": "V2",
+      "description": "Franchissement d'un seuil de trop-plein, chemins aval et conservation du volume.",
+      "status": "Planned",
+      "readme": "catalog/10-hydrologic-states/WAT-129-reservoir-overflow-state/README.md",
+      "prompt": "catalog/10-hydrologic-states/WAT-129-reservoir-overflow-state/PROMPT.md",
+      "guide": "hydrology/network-and-states.md",
+      "sources": [
+        "brgm",
+        "hec",
+        "cfl"
+      ],
+      "scenarioIds": [
+        "T08",
+        "T09",
+        "T20",
+        "T50"
+      ],
+      "related": [
+        "WAT-078",
+        "WAT-081"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-blender-pipeline"
+      ]
+    },
+    {
+      "id": "WAT-130",
+      "category": "10-hydrologic-states",
+      "name": "Ruissellement après pluie",
+      "alias": "Delayed rainfall runoff",
+      "sourceType": "état",
+      "kind": "StateProfile",
+      "priority": "V2",
+      "description": "Apports de pluie efficaces selon surface et infiltration, retard et évacuation vers chenaux.",
+      "status": "Planned",
+      "readme": "catalog/10-hydrologic-states/WAT-130-delayed-rainfall-runoff/README.md",
+      "prompt": "catalog/10-hydrologic-states/WAT-130-delayed-rainfall-runoff/PROMPT.md",
+      "guide": "hydrology/network-and-states.md",
+      "sources": [
+        "brgm",
+        "hec",
+        "cfl"
+      ],
+      "scenarioIds": [
+        "T10",
+        "T12",
+        "T47",
+        "T58"
+      ],
+      "related": [
+        "WAT-030",
+        "WAT-090",
+        "WAT-115"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-blender-pipeline"
+      ]
+    },
+    {
+      "id": "WAT-131",
+      "category": "10-hydrologic-states",
+      "name": "Fonte de neige alimentant rivière",
+      "alias": "Snowmelt river input",
+      "sourceType": "état",
+      "kind": "StateProfile",
+      "priority": "V2",
+      "description": "Apport fourni par météo/fluide thermique, délai et variation de débit; pas de double comptage.",
+      "status": "Planned",
+      "readme": "catalog/10-hydrologic-states/WAT-131-snowmelt-river-input/README.md",
+      "prompt": "catalog/10-hydrologic-states/WAT-131-snowmelt-river-input/PROMPT.md",
+      "guide": "hydrology/network-and-states.md",
+      "sources": [
+        "brgm",
+        "hec",
+        "cfl"
+      ],
+      "scenarioIds": [
+        "T10",
+        "T11",
+        "T15",
+        "T51"
+      ],
+      "related": [
+        "WAT-125",
+        "WAT-127"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-blender-pipeline"
+      ]
+    },
+    {
+      "id": "WAT-132",
+      "category": "10-hydrologic-states",
+      "name": "Gel de bordure de lac",
+      "alias": "Lake shore ice formation",
+      "sourceType": "état",
+      "kind": "StateProfile",
+      "priority": "V2",
+      "description": "Glace progressive sur zones favorables, phase solide et surface liquide séparées; pas de gel instantané universel.",
+      "status": "Planned",
+      "readme": "catalog/10-hydrologic-states/WAT-132-lake-shore-ice-formation/README.md",
+      "prompt": "catalog/10-hydrologic-states/WAT-132-lake-shore-ice-formation/PROMPT.md",
+      "guide": "hydrology/network-and-states.md",
+      "sources": [
+        "brgm",
+        "hec",
+        "cfl"
+      ],
+      "scenarioIds": [
+        "T35",
+        "T46",
+        "T51",
+        "T58"
+      ],
+      "related": [
+        "WAT-067",
+        "WAT-076",
+        "WAT-133"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-blender-pipeline",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-133",
+      "category": "10-hydrologic-states",
+      "name": "Dégel et plaques flottantes",
+      "alias": "Ice breakup and drifting floes",
+      "sourceType": "état",
+      "kind": "StateProfile",
+      "priority": "Futur",
+      "description": "Fragmentation optionnelle, dérive et fonte cohérentes; conserver le volume équivalent en eau si simulé.",
+      "status": "Planned",
+      "readme": "catalog/10-hydrologic-states/WAT-133-ice-breakup-and-drifting-floes/README.md",
+      "prompt": "catalog/10-hydrologic-states/WAT-133-ice-breakup-and-drifting-floes/PROMPT.md",
+      "guide": "hydrology/network-and-states.md",
+      "sources": [
+        "brgm",
+        "hec",
+        "cfl"
+      ],
+      "scenarioIds": [
+        "T13",
+        "T46",
+        "T51",
+        "T58"
+      ],
+      "related": [
+        "WAT-132",
+        "WAT-134"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-blender-pipeline",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-134",
+      "category": "10-hydrologic-states",
+      "name": "Assèchement progressif",
+      "alias": "Progressive dry down",
+      "sourceType": "état",
+      "kind": "StateProfile",
+      "priority": "V2",
+      "description": "Diminution de volume et zones humides résiduelles; le fond reste visible, pas de disparition instantanée.",
+      "status": "Planned",
+      "readme": "catalog/10-hydrologic-states/WAT-134-progressive-dry-down/README.md",
+      "prompt": "catalog/10-hydrologic-states/WAT-134-progressive-dry-down/PROMPT.md",
+      "guide": "hydrology/network-and-states.md",
+      "sources": [
+        "brgm",
+        "hec",
+        "cfl"
+      ],
+      "scenarioIds": [
+        "T11",
+        "T12",
+        "T50",
+        "T58"
+      ],
+      "related": [
+        "WAT-064",
+        "WAT-088",
+        "WAT-125"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-blender-pipeline"
+      ]
+    },
+    {
+      "id": "WAT-135",
+      "category": "11-tides-estuaries",
+      "name": "Estran sableux à marée basse",
+      "alias": "Sandy tidal flat at low tide",
+      "sourceType": "zone/état",
+      "kind": "WetlandZone",
+      "priority": "Futur",
+      "description": "Zone découverte selon niveau astronomique et topographie, sable humide et petits chenaux.",
+      "status": "Planned",
+      "readme": "catalog/11-tides-estuaries/WAT-135-sandy-tidal-flat-at-low-tide/README.md",
+      "prompt": "catalog/11-tides-estuaries/WAT-135-sandy-tidal-flat-at-low-tide/PROMPT.md",
+      "guide": "modeling/coasts-and-marine.md",
+      "sources": [
+        "noaa",
+        "shom"
+      ],
+      "scenarioIds": [
+        "T50",
+        "T52",
+        "T54",
+        "T58"
+      ],
+      "related": [
+        "GEO-130",
+        "WAT-136",
+        "WAT-138"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-hdrp-rendering",
+        "evoria-blender-pipeline",
+        "evoria-advanced-geology-ground-engineering"
+      ]
+    },
+    {
+      "id": "WAT-136",
+      "category": "11-tides-estuaries",
+      "name": "Estran sableux à marée haute",
+      "alias": "Sandy tidal flat at high tide",
+      "sourceType": "zone/état",
+      "kind": "WetlandZone",
+      "priority": "Futur",
+      "description": "Même géométrie, montée et recouvrement continus; connexion au niveau marin commun.",
+      "status": "Planned",
+      "readme": "catalog/11-tides-estuaries/WAT-136-sandy-tidal-flat-at-high-tide/README.md",
+      "prompt": "catalog/11-tides-estuaries/WAT-136-sandy-tidal-flat-at-high-tide/PROMPT.md",
+      "guide": "modeling/coasts-and-marine.md",
+      "sources": [
+        "noaa",
+        "shom"
+      ],
+      "scenarioIds": [
+        "T25",
+        "T52",
+        "T54",
+        "T58"
+      ],
+      "related": [
+        "WAT-135",
+        "WAT-144",
+        "WAT-145"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-hdrp-rendering",
+        "evoria-blender-pipeline"
+      ]
+    },
+    {
+      "id": "WAT-137",
+      "category": "11-tides-estuaries",
+      "name": "Estran rocheux",
+      "alias": "Rocky intertidal shore",
+      "sourceType": "zone",
+      "kind": "WetlandZone",
+      "priority": "Futur",
+      "description": "Roches, cuvettes et ligne d'eau mobile; embruns et algues uniquement si disponibles.",
+      "status": "Planned",
+      "readme": "catalog/11-tides-estuaries/WAT-137-rocky-intertidal-shore/README.md",
+      "prompt": "catalog/11-tides-estuaries/WAT-137-rocky-intertidal-shore/PROMPT.md",
+      "guide": "modeling/coasts-and-marine.md",
+      "sources": [
+        "noaa",
+        "shom"
+      ],
+      "scenarioIds": [
+        "T25",
+        "T50",
+        "T52",
+        "T54"
+      ],
+      "related": [
+        "GEO-139",
+        "WAT-138",
+        "WAT-149"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-hdrp-rendering",
+        "evoria-blender-pipeline",
+        "evoria-advanced-geology-ground-engineering"
+      ]
+    },
+    {
+      "id": "WAT-138",
+      "category": "11-tides-estuaries",
+      "name": "Mare de marée isolée",
+      "alias": "Isolated tide pool",
+      "sourceType": "plan d'eau",
+      "kind": "Reservoir",
+      "priority": "Futur",
+      "description": "Cuvette résiduelle coupée de la mer à basse mer, échange lors du recouvrement; niveau indépendant temporaire.",
+      "status": "Planned",
+      "readme": "catalog/11-tides-estuaries/WAT-138-isolated-tide-pool/README.md",
+      "prompt": "catalog/11-tides-estuaries/WAT-138-isolated-tide-pool/PROMPT.md",
+      "guide": "modeling/coasts-and-marine.md",
+      "sources": [
+        "noaa",
+        "shom"
+      ],
+      "scenarioIds": [
+        "T08",
+        "T09",
+        "T52",
+        "T58"
+      ],
+      "related": [
+        "WAT-137",
+        "WAT-139"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-hdrp-rendering",
+        "evoria-blender-pipeline"
+      ]
+    },
+    {
+      "id": "WAT-139",
+      "category": "11-tides-estuaries",
+      "name": "Chenaux de marée",
+      "alias": "Reversing tidal channel",
+      "sourceType": "segment",
+      "kind": "Reach",
+      "priority": "Futur",
+      "description": "Courant réversible lié au gradient de niveau, transition par courant faible et vérification des ports bidirectionnels.",
+      "status": "Planned",
+      "readme": "catalog/11-tides-estuaries/WAT-139-reversing-tidal-channel/README.md",
+      "prompt": "catalog/11-tides-estuaries/WAT-139-reversing-tidal-channel/PROMPT.md",
+      "guide": "modeling/coasts-and-marine.md",
+      "sources": [
+        "noaa",
+        "shom"
+      ],
+      "scenarioIds": [
+        "T16",
+        "T52",
+        "T53",
+        "T58"
+      ],
+      "related": [
+        "WAT-140",
+        "WAT-143",
+        "WAT-152"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-hdrp-rendering",
+        "evoria-blender-pipeline"
+      ]
+    },
+    {
+      "id": "WAT-140",
+      "category": "11-tides-estuaries",
+      "name": "Estuaire à mélange eau douce/salée",
+      "alias": "Freshwater saltwater estuary",
+      "sourceType": "jonction",
+      "kind": "Junction",
+      "priority": "Futur",
+      "description": "Apport fluvial et niveau marin, mélange simplifié, turbidité et salinité documentées.",
+      "status": "Planned",
+      "readme": "catalog/11-tides-estuaries/WAT-140-freshwater-saltwater-estuary/README.md",
+      "prompt": "catalog/11-tides-estuaries/WAT-140-freshwater-saltwater-estuary/PROMPT.md",
+      "guide": "modeling/coasts-and-marine.md",
+      "sources": [
+        "noaa",
+        "shom"
+      ],
+      "scenarioIds": [
+        "T06",
+        "T44",
+        "T53",
+        "T54"
+      ],
+      "related": [
+        "WAT-124",
+        "WAT-139",
+        "WAT-145"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-hdrp-rendering",
+        "evoria-blender-pipeline",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-141",
+      "category": "11-tides-estuaries",
+      "name": "Lagune littorale",
+      "alias": "Coastal lagoon",
+      "sourceType": "plan d'eau",
+      "kind": "Reservoir",
+      "priority": "Futur",
+      "description": "Échange par passe, vent et renouvellement dépendant du profil; eau distincte du large.",
+      "status": "Planned",
+      "readme": "catalog/11-tides-estuaries/WAT-141-coastal-lagoon/README.md",
+      "prompt": "catalog/11-tides-estuaries/WAT-141-coastal-lagoon/PROMPT.md",
+      "guide": "modeling/coasts-and-marine.md",
+      "sources": [
+        "noaa",
+        "shom"
+      ],
+      "scenarioIds": [
+        "T08",
+        "T35",
+        "T44",
+        "T53"
+      ],
+      "related": [
+        "WAT-139",
+        "WAT-145",
+        "WAT-151"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-hdrp-rendering",
+        "evoria-blender-pipeline",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-142",
+      "category": "11-tides-estuaries",
+      "name": "Vasière intertidale",
+      "alias": "Intertidal mudflat",
+      "sourceType": "zone",
+      "kind": "WetlandZone",
+      "priority": "Futur",
+      "description": "Sédiment fin découvert à marée basse, drainage par microchenaux et ligne humide persistante.",
+      "status": "Planned",
+      "readme": "catalog/11-tides-estuaries/WAT-142-intertidal-mudflat/README.md",
+      "prompt": "catalog/11-tides-estuaries/WAT-142-intertidal-mudflat/PROMPT.md",
+      "guide": "modeling/coasts-and-marine.md",
+      "sources": [
+        "noaa",
+        "shom"
+      ],
+      "scenarioIds": [
+        "T44",
+        "T50",
+        "T52",
+        "T58"
+      ],
+      "related": [
+        "GEO-131",
+        "GEO-132",
+        "WAT-135",
+        "WAT-139"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-hdrp-rendering",
+        "evoria-blender-pipeline",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-advanced-lighting-engineering"
+      ]
+    },
+    {
+      "id": "WAT-143",
+      "category": "11-tides-estuaries",
+      "name": "Cycle vives-eaux/mortes-eaux",
+      "alias": "Spring neap tide cycle",
+      "sourceType": "profil",
+      "kind": "TidalProfile",
+      "priority": "Futur",
+      "description": "Variation d'amplitude à partir des composantes astronomiques locales, pas un effet quotidien identique.",
+      "status": "Planned",
+      "readme": "catalog/11-tides-estuaries/WAT-143-spring-neap-tide-cycle/README.md",
+      "prompt": "catalog/11-tides-estuaries/WAT-143-spring-neap-tide-cycle/PROMPT.md",
+      "guide": "modeling/coasts-and-marine.md",
+      "sources": [
+        "noaa",
+        "shom"
+      ],
+      "scenarioIds": [
+        "T15",
+        "T16",
+        "T52",
+        "T54"
+      ],
+      "related": [
+        "WAT-135",
+        "WAT-136",
+        "WAT-139"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-hdrp-rendering",
+        "evoria-blender-pipeline"
+      ]
+    },
+    {
+      "id": "WAT-144",
+      "category": "11-tides-estuaries",
+      "name": "Surcote météorologique",
+      "alias": "Meteorological storm surge",
+      "sourceType": "état",
+      "kind": "StateProfile",
+      "priority": "Futur",
+      "description": "Contribution de vent et pression séparée de la marée; niveau régional et inondation si terrain compatible.",
+      "status": "Planned",
+      "readme": "catalog/11-tides-estuaries/WAT-144-meteorological-storm-surge/README.md",
+      "prompt": "catalog/11-tides-estuaries/WAT-144-meteorological-storm-surge/PROMPT.md",
+      "guide": "modeling/coasts-and-marine.md",
+      "sources": [
+        "noaa",
+        "shom"
+      ],
+      "scenarioIds": [
+        "T15",
+        "T52",
+        "T54",
+        "T58"
+      ],
+      "related": [
+        "WAT-136",
+        "WAT-143",
+        "WAT-150"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-atmosphere-weather-engineering",
+        "evoria-hdrp-rendering",
+        "evoria-blender-pipeline"
+      ]
+    },
+    {
+      "id": "WAT-145",
+      "category": "12-marine",
+      "name": "Mer côtière calme",
+      "alias": "Calm coastal sea",
+      "sourceType": "plan d'eau",
+      "kind": "MarineSurface",
+      "priority": "Futur",
+      "description": "Petites vagues, reflets du ciel, profondeur et transition vers plage; profil marin partagé.",
+      "status": "Planned",
+      "readme": "catalog/12-marine/WAT-145-calm-coastal-sea/README.md",
+      "prompt": "catalog/12-marine/WAT-145-calm-coastal-sea/PROMPT.md",
+      "guide": "modeling/coasts-and-marine.md",
+      "sources": [
+        "waves",
+        "unity"
+      ],
+      "scenarioIds": [
+        "T32",
+        "T40",
+        "T45",
+        "T52"
+      ],
+      "related": [
+        "WAT-136",
+        "WAT-148",
+        "WAT-151"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-146",
+      "category": "12-marine",
+      "name": "Océan au large",
+      "alias": "Offshore ocean",
+      "sourceType": "plan d'eau",
+      "kind": "MarineSurface",
+      "priority": "Futur",
+      "description": "Houle multi-échelle, surface étendue à LOD; modèle spectral ou HDRP natif selon coût.",
+      "status": "Planned",
+      "readme": "catalog/12-marine/WAT-146-offshore-ocean/README.md",
+      "prompt": "catalog/12-marine/WAT-146-offshore-ocean/PROMPT.md",
+      "guide": "modeling/coasts-and-marine.md",
+      "sources": [
+        "waves",
+        "unity"
+      ],
+      "scenarioIds": [
+        "T32",
+        "T38",
+        "T59",
+        "T60"
+      ],
+      "related": [
+        "WAT-145",
+        "WAT-147",
+        "WAT-150"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-performance-engineering"
+      ]
+    },
+    {
+      "id": "WAT-147",
+      "category": "12-marine",
+      "name": "Houle de longue période",
+      "alias": "Long period swell",
+      "sourceType": "effet",
+      "kind": "Effect",
+      "priority": "Futur",
+      "description": "Ondes régulières mais non parfaitement répétitives; vitesse de phase et direction distinctes du courant.",
+      "status": "Planned",
+      "readme": "catalog/12-marine/WAT-147-long-period-swell/README.md",
+      "prompt": "catalog/12-marine/WAT-147-long-period-swell/PROMPT.md",
+      "guide": "modeling/coasts-and-marine.md",
+      "sources": [
+        "waves",
+        "unity"
+      ],
+      "scenarioIds": [
+        "T14",
+        "T32",
+        "T38",
+        "T59"
+      ],
+      "related": [
+        "WAT-072",
+        "WAT-146",
+        "WAT-148"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-performance-engineering"
+      ]
+    },
+    {
+      "id": "WAT-148",
+      "category": "12-marine",
+      "name": "Vagues de plage déferlantes",
+      "alias": "Breaking beach waves",
+      "sourceType": "interface/effet",
+      "kind": "Effect",
+      "priority": "Futur",
+      "description": "Shoaling et rupture en faible profondeur, écume et reflux; animation localisée selon pente.",
+      "status": "Planned",
+      "readme": "catalog/12-marine/WAT-148-breaking-beach-waves/README.md",
+      "prompt": "catalog/12-marine/WAT-148-breaking-beach-waves/PROMPT.md",
+      "guide": "modeling/coasts-and-marine.md",
+      "sources": [
+        "waves",
+        "unity"
+      ],
+      "scenarioIds": [
+        "T19",
+        "T36",
+        "T37",
+        "T50",
+        "T59"
+      ],
+      "related": [
+        "GEO-130",
+        "WAT-145",
+        "WAT-147"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-performance-engineering",
+        "evoria-vfx-graph"
+      ]
+    },
+    {
+      "id": "WAT-149",
+      "category": "12-marine",
+      "name": "Vagues sur côte rocheuse",
+      "alias": "Rocky coast wave impact",
+      "sourceType": "interface/effet",
+      "kind": "Effect",
+      "priority": "Futur",
+      "description": "Impact et projections, retrait et films humides sur roche; pas de déferlement uniforme sur toutes les faces.",
+      "status": "Planned",
+      "readme": "catalog/12-marine/WAT-149-rocky-coast-wave-impact/README.md",
+      "prompt": "catalog/12-marine/WAT-149-rocky-coast-wave-impact/PROMPT.md",
+      "guide": "modeling/coasts-and-marine.md",
+      "sources": [
+        "waves",
+        "unity"
+      ],
+      "scenarioIds": [
+        "T26",
+        "T36",
+        "T40",
+        "T50",
+        "T61"
+      ],
+      "related": [
+        "GEO-139",
+        "WAT-137",
+        "WAT-121"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-advanced-geology-ground-engineering",
+        "evoria-performance-engineering",
+        "evoria-vfx-graph"
+      ]
+    },
+    {
+      "id": "WAT-150",
+      "category": "12-marine",
+      "name": "Mer agitée par tempête",
+      "alias": "Stormy sea state",
+      "sourceType": "état",
+      "kind": "StateProfile",
+      "priority": "Futur",
+      "description": "Vent fort, houle et embruns selon météo, transition progressive et horizon cohérent.",
+      "status": "Planned",
+      "readme": "catalog/12-marine/WAT-150-stormy-sea-state/README.md",
+      "prompt": "catalog/12-marine/WAT-150-stormy-sea-state/PROMPT.md",
+      "guide": "modeling/coasts-and-marine.md",
+      "sources": [
+        "waves",
+        "unity"
+      ],
+      "scenarioIds": [
+        "T47",
+        "T54",
+        "T59",
+        "T60",
+        "T62"
+      ],
+      "related": [
+        "WAT-144",
+        "WAT-146",
+        "WAT-147"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering",
+        "evoria-performance-engineering"
+      ]
+    },
+    {
+      "id": "WAT-151",
+      "category": "12-marine",
+      "name": "Crique abritée",
+      "alias": "Sheltered cove",
+      "sourceType": "plan d'eau",
+      "kind": "MarineSurface",
+      "priority": "Futur",
+      "description": "Réduction des vagues par exposition et relief, échanges avec mer, eau calme près du bord.",
+      "status": "Planned",
+      "readme": "catalog/12-marine/WAT-151-sheltered-cove/README.md",
+      "prompt": "catalog/12-marine/WAT-151-sheltered-cove/PROMPT.md",
+      "guide": "modeling/coasts-and-marine.md",
+      "sources": [
+        "waves",
+        "unity"
+      ],
+      "scenarioIds": [
+        "T32",
+        "T45",
+        "T47",
+        "T58"
+      ],
+      "related": [
+        "WAT-141",
+        "WAT-145",
+        "WAT-147"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    },
+    {
+      "id": "WAT-152",
+      "category": "12-marine",
+      "name": "Courant marin de surface",
+      "alias": "Marine surface current",
+      "sourceType": "profil/effet",
+      "kind": "Effect",
+      "priority": "Futur",
+      "description": "Champ régional indépendant de la phase de houle, advection de mousse et objets flottants compatibles.",
+      "status": "Planned",
+      "readme": "catalog/12-marine/WAT-152-marine-surface-current/README.md",
+      "prompt": "catalog/12-marine/WAT-152-marine-surface-current/PROMPT.md",
+      "guide": "modeling/coasts-and-marine.md",
+      "sources": [
+        "waves",
+        "unity"
+      ],
+      "scenarioIds": [
+        "T02",
+        "T14",
+        "T53",
+        "T58"
+      ],
+      "related": [
+        "WAT-139",
+        "WAT-146",
+        "WAT-147"
+      ],
+      "skills": [
+        "evoria-advanced-fluid-engineering",
+        "evoria-advanced-lighting-engineering",
+        "evoria-blender-pipeline",
+        "evoria-hdrp-rendering"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "assetId": "TREE_RED_MANGROVE_HERO_01",
+  "scientificName": "Rhizophora mangle",
+  "nameFr": "Palétuvier rouge",
+  "taxonId": "rhizophora-mangle",
+  "synonyms": [],
+  "category": "06-tropicaux",
+  "origin": "historical",
+  "factorySpeciesKey": "rhizophora_mangle",
+  "atlasId": "rhizophora-mangle",
+  "historicalSource": "EVORIA_Tree_Library/15_paletuvier_rouge/README.md",
+  "registryStatus": null,
+  "registryVariantIds": [],
+  "sourceEvidence": [
+    {
+      "kind": "botanical",
+      "url": "https://powo.science.kew.org/taxon/30061148-2"
+    }
+  ],
+  "artTarget": {
+    "heightM": 12.0,
+    "trunkDiameterM": 0.38,
+    "crownDiameterM": 8.0,
+    "status": "art-direction"
+  },
+  "availableAssets": {
+    "blend": [],
+    "fbx": [],
+    "prefab": []
+  },
+  "placement": {
+    "approved": false,
+    "profile": null,
+    "stationIntent": "Trois niveaux d’eau en station saumâtre ou saline, avec biofilm local et test des collisions à la berge."
+  },
+  "requiredChecks": [
+    "T18",
+    "T20",
+    "T23",
+    "T25",
+    "T34",
+    "T40"
+  ]
+}

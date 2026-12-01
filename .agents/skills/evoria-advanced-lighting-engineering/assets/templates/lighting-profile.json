@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "profileId": "LGT-035",
+  "qualityProfile": "High",
+  "context": {
+    "scene": null,
+    "stateSource": null,
+    "timeId": null,
+    "locationId": null,
+    "worldRevision": null,
+    "seed": null,
+    "cameraTrajectory": null
+  },
+  "versions": {
+    "unity": null,
+    "hdrp": null,
+    "blender": null,
+    "graphicsApi": null
+  },
+  "lighting": {
+    "sunDirectIlluminanceLux": null,
+    "moonIlluminanceLux": null,
+    "parameterProvenance": null,
+    "skyStateId": null,
+    "shadowOwner": null,
+    "reflectionMethod": null,
+    "fogStateId": null,
+    "indirectMethod": null
+  },
+  "exposure": {
+    "auditEv100": null,
+    "auditTonemapping": null,
+    "playMode": null
+  },
+  "acceptance": {
+    "expected": null,
+    "metrics": [],
+    "scenarioIds": [
+      "T01",
+      "T02",
+      "T03",
+      "T05",
+      "T06",
+      "T63",
+      "T64"
+    ]
+  },
+  "fallback": {
+    "trigger": null,
+    "method": null,
+    "proofScenarioIds": []
+  }
+}

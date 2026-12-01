@@ -1,0 +1,33 @@
+{
+  "triangleCounts": [
+    {
+      "name": "WaterSheet_L0",
+      "triangles": 21352
+    },
+    {
+      "name": "WaterSheet_L1",
+      "triangles": 7476
+    },
+    {
+      "name": "WaterSheet_L2",
+      "triangles": 4112
+    }
+  ],
+  "maxSideDeviationM_L1_L2": [
+    0.14781751096464202,
+    0.12211270554103137
+  ],
+  "sampleCount": 121,
+  "heightM": 30,
+  "lipHeadM": 0.6666666666666667,
+  "outletHeadM": 0.7948359972726663,
+  "inletWidthM": 3.799999952316284,
+  "crestWidthM": 3.799999952316284,
+  "approachEndWidthM": 3.799999952316284,
+  "basinExitWidthM": 6.5,
+  "tailraceWidthM": 6.5,
+  "approachEndGapM": 0.0,
+  "downstreamMarkerM": 1.0,
+  "ventSamples": 18,
+  "minVentClearanceM": 0.5147075653076172
+}

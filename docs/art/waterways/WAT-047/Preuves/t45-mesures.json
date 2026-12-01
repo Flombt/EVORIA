@@ -1,0 +1,259 @@
+{
+  "roiRadiusUv": [
+    0.031,
+    0.051
+  ],
+  "rows": [
+    {
+      "frame": 0,
+      "markerOutside": false,
+      "mirrorPositionUv": [
+        0.8006,
+        0.22516
+      ],
+      "probeActive": true,
+      "p95AbsLumaDifference": 0.013724412471586511,
+      "p99RedChannelDelta": 9.0,
+      "meanLumaWithSSR": 0.5562661947654555,
+      "meanLumaProbeOnly": 0.5516386843708193
+    },
+    {
+      "frame": 1,
+      "markerOutside": false,
+      "mirrorPositionUv": [
+        0.79722,
+        0.26203
+      ],
+      "probeActive": true,
+      "p95AbsLumaDifference": 0.014889115839435973,
+      "p99RedChannelDelta": 9.0,
+      "meanLumaWithSSR": 0.5564110952681296,
+      "meanLumaProbeOnly": 0.5512274158456085
+    },
+    {
+      "frame": 2,
+      "markerOutside": false,
+      "mirrorPositionUv": [
+        0.79398,
+        0.2979
+      ],
+      "probeActive": true,
+      "p95AbsLumaDifference": 0.014959874890472458,
+      "p99RedChannelDelta": 10.0,
+      "meanLumaWithSSR": 0.556579334860766,
+      "meanLumaProbeOnly": 0.5507172327828228
+    },
+    {
+      "frame": 3,
+      "markerOutside": false,
+      "mirrorPositionUv": [
+        0.79088,
+        0.33283
+      ],
+      "probeActive": true,
+      "p95AbsLumaDifference": 0.014959874890472458,
+      "p99RedChannelDelta": 10.0,
+      "meanLumaWithSSR": 0.5564973651611456,
+      "meanLumaProbeOnly": 0.5506743480647239
+    },
+    {
+      "frame": 4,
+      "markerOutside": false,
+      "mirrorPositionUv": [
+        0.78791,
+        0.36684
+      ],
+      "probeActive": true,
+      "p95AbsLumaDifference": 0.015666633435218125,
+      "p99RedChannelDelta": 11.0,
+      "meanLumaWithSSR": 0.5565465472095901,
+      "meanLumaProbeOnly": 0.5505818912646764
+    },
+    {
+      "frame": 5,
+      "markerOutside": false,
+      "mirrorPositionUv": [
+        0.78506,
+        0.39998
+      ],
+      "probeActive": true,
+      "p95AbsLumaDifference": 0.016296478364622002,
+      "p99RedChannelDelta": 13.0,
+      "meanLumaWithSSR": 0.5565494823563848,
+      "meanLumaProbeOnly": 0.5505206284702145
+    },
+    {
+      "frame": 6,
+      "markerOutside": false,
+      "mirrorPositionUv": [
+        0.78232,
+        0.43229
+      ],
+      "probeActive": true,
+      "p95AbsLumaDifference": 0.016296478364622002,
+      "p99RedChannelDelta": 13.0,
+      "meanLumaWithSSR": 0.5564830874622064,
+      "meanLumaProbeOnly": 0.5504976095128185
+    },
+    {
+      "frame": 7,
+      "markerOutside": false,
+      "mirrorPositionUv": [
+        0.77968,
+        0.46379
+      ],
+      "probeActive": true,
+      "p95AbsLumaDifference": 0.016914788856947416,
+      "p99RedChannelDelta": 13.0,
+      "meanLumaWithSSR": 0.556796438918708,
+      "meanLumaProbeOnly": 0.5504577381892943
+    },
+    {
+      "frame": 8,
+      "markerOutside": false,
+      "mirrorPositionUv": [
+        0.77713,
+        0.49454
+      ],
+      "probeActive": true,
+      "p95AbsLumaDifference": 0.017553400436913225,
+      "p99RedChannelDelta": 12.0,
+      "meanLumaWithSSR": 0.5571938170909507,
+      "meanLumaProbeOnly": 0.5503716035238191
+    },
+    {
+      "frame": 9,
+      "markerOutside": false,
+      "mirrorPositionUv": [
+        0.77466,
+        0.52454
+      ],
+      "probeActive": true,
+      "p95AbsLumaDifference": 0.01746495238449297,
+      "p99RedChannelDelta": 12.0,
+      "meanLumaWithSSR": 0.55630119239526,
+      "meanLumaProbeOnly": 0.550326922095865
+    },
+    {
+      "frame": 10,
+      "markerOutside": false,
+      "mirrorPositionUv": [
+        0.77228,
+        0.55385
+      ],
+      "probeActive": true,
+      "p95AbsLumaDifference": 0.016914788856947416,
+      "p99RedChannelDelta": 12.0,
+      "meanLumaWithSSR": 0.5550704750588887,
+      "meanLumaProbeOnly": 0.5503850932386704
+    },
+    {
+      "frame": 11,
+      "markerOutside": false,
+      "mirrorPositionUv": [
+        0.76996,
+        0.58248
+      ],
+      "probeActive": true,
+      "p95AbsLumaDifference": 0.014889115839435973,
+      "p99RedChannelDelta": 12.0,
+      "meanLumaWithSSR": 0.5534398504917878,
+      "meanLumaProbeOnly": 0.550410999180523
+    },
+    {
+      "frame": 12,
+      "markerOutside": false,
+      "mirrorPositionUv": [
+        0.76772,
+        0.61046
+      ],
+      "probeActive": true,
+      "p95AbsLumaDifference": 0.010231686236712889,
+      "p99RedChannelDelta": 9.0,
+      "meanLumaWithSSR": 0.552019678257208,
+      "meanLumaProbeOnly": 0.550456737375498
+    },
+    {
+      "frame": 13,
+      "markerOutside": false,
+      "mirrorPositionUv": [
+        0.76553,
+        0.63781
+      ],
+      "probeActive": true,
+      "p95AbsLumaDifference": 0.0012745078360348883,
+      "p99RedChannelDelta": 5.0,
+      "meanLumaWithSSR": 0.5507861459682266,
+      "meanLumaProbeOnly": 0.5503937657324662
+    },
+    {
+      "frame": 14,
+      "markerOutside": false,
+      "mirrorPositionUv": [
+        0.76341,
+        0.66457
+      ],
+      "probeActive": true,
+      "p95AbsLumaDifference": 0.0,
+      "p99RedChannelDelta": 1.0,
+      "meanLumaWithSSR": 0.5505054944398635,
+      "meanLumaProbeOnly": 0.5504711515422289
+    },
+    {
+      "frame": 15,
+      "markerOutside": true,
+      "mirrorPositionUv": [
+        0.76133,
+        0.69074
+      ],
+      "probeActive": true,
+      "p95AbsLumaDifference": 0.0,
+      "p99RedChannelDelta": 0.0,
+      "meanLumaWithSSR": 0.5504705749501475,
+      "meanLumaProbeOnly": 0.5504705749501475
+    },
+    {
+      "frame": 16,
+      "markerOutside": true,
+      "mirrorPositionUv": [
+        0.7593,
+        0.71636
+      ],
+      "probeActive": true,
+      "p95AbsLumaDifference": 0.0,
+      "p99RedChannelDelta": 0.0,
+      "meanLumaWithSSR": 0.5504690164352332,
+      "meanLumaProbeOnly": 0.5504690164352332
+    },
+    {
+      "frame": 17,
+      "markerOutside": true,
+      "mirrorPositionUv": [
+        0.75732,
+        0.74145
+      ],
+      "probeActive": true,
+      "p95AbsLumaDifference": 0.0,
+      "p99RedChannelDelta": 0.0,
+      "meanLumaWithSSR": 0.5504184368861443,
+      "meanLumaProbeOnly": 0.5504184368861443
+    },
+    {
+      "frame": 18,
+      "markerOutside": true,
+      "mirrorPositionUv": [
+        0.75538,
+        0.76602
+      ],
+      "probeActive": true,
+      "p95AbsLumaDifference": 0.0,
+      "p99RedChannelDelta": 0.0,
+      "meanLumaWithSSR": 0.5503751809543664,
+      "meanLumaProbeOnly": 0.5503751809543664
+    }
+  ],
+  "firstMarkerOutside": 15,
+  "offscreenP95Max": 0.0,
+  "probeActiveOffscreen": true,
+  "visibleRedDeltaMax": 13.0
+}

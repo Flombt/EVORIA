@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 2,
+  "assetId": "WAT-014",
+  "variantId": "STREAM_GENTLE_TEST_01",
+  "kind": "Reach",
+  "status": "Planned",
+  "units": "SI",
+  "coordinateConvention": "Unity local Y-up; +Z nominal downstream",
+  "verticalDatumId": "laboratory-local-datum",
+  "evidenceClass": "Illustrative",
+  "lengthM": 6,
+  "ports": [
+    {
+      "id": "IN",
+      "role": "inlet",
+      "connectionClass": "STREAM_S_TEST",
+      "crossSectionId": "RECT_TEST_IN",
+      "positionM": [
+        0,
+        0,
+        0
+      ],
+      "outwardNormal": [
+        0,
+        0,
+        -1
+      ],
+      "flowTangent": [
+        0,
+        0,
+        1
+      ],
+      "widthM": 0.6,
+      "bedYM": -0.2,
+      "waterYM": 0,
+      "depthM": 0.2,
+      "sectionAreaM2": 0.12,
+      "outwardDischargeM3S": -0.12,
+      "outwardMeanSpeedMps": -1,
+      "fluxRangeM3S": [
+        -0.2,
+        -0.06
+      ],
+      "tolerances": {
+        "positionM": 0.005,
+        "normalAngleDeg": 2,
+        "tangentAngleDeg": 2,
+        "stageM": 0.005,
+        "bedM": 0.01,
+        "widthM": 0.01,
+        "areaM2": 0.005,
+        "depthM": 0.01,
+        "fluxM3S": 0.002,
+        "speedMps": 0.04
+      }
+    },
+    {
+      "id": "OUT",
+      "role": "outlet",
+      "connectionClass": "STREAM_S_TEST",
+      "crossSectionId": "RECT_TEST_OUT",
+      "positionM": [
+        0,
+        -0.12,
+        6
+      ],
+      "outwardNormal": [
+        0,
+        0,
+        1
+      ],
+      "flowTangent": [
+        0,
+        0,
+        1
+      ],
+      "widthM": 0.6,
+      "bedYM": -0.32,
+      "waterYM": -0.12,
+      "depthM": 0.2,
+      "sectionAreaM2": 0.12,
+      "outwardDischargeM3S": 0.12,
+      "outwardMeanSpeedMps": 1,
+      "fluxRangeM3S": [
+        0.06,
+        0.2
+      ],
+      "tolerances": {
+        "positionM": 0.005,
+        "normalAngleDeg": 2,
+        "tangentAngleDeg": 2,
+        "stageM": 0.005,
+        "bedM": 0.01,
+        "widthM": 0.01,
+        "areaM2": 0.005,
+        "depthM": 0.01,
+        "fluxM3S": 0.002,
+        "speedMps": 0.04
+      }
+    }
+  ],
+  "crossSections": [
+    {
+      "id": "RECT_TEST_IN",
+      "orderedOffsetsAndBedYM": [
+        [
+          -0.3,
+          -0.2
+        ],
+        [
+          0.3,
+          -0.2
+        ]
+      ]
+    },
+    {
+      "id": "RECT_TEST_OUT",
+      "orderedOffsetsAndBedYM": [
+        [
+          -0.3,
+          -0.32
+        ],
+        [
+          0.3,
+          -0.32
+        ]
+      ]
+    }
+  ],
+  "operatingRanges": {
+    "lengthM": [
+      4,
+      8
+    ],
+    "widthM": [
+      0.5,
+      0.8
+    ],
+    "depthM": [
+      0.15,
+      0.25
+    ],
+    "slopeRatio": [
+      0.01,
+      0.04
+    ],
+    "dischargeM3S": [
+      0.06,
+      0.2
+    ],
+    "curvaturePerM": [
+      0,
+      0
+    ]
+  },
+  "boundaryConditions": "Steady laboratory inflow/outflow; no intermediate storage or loss",
+  "terrainFit": "Constrained metric fit with revalidation",
+  "requiresRevalidationAfterParameterChange": true,
+  "geometry": {
+    "surfaceMethod": "Compare native Custom geometry and continuous spline mesh",
+    "solidAssetIds": [],
+    "collisionMethod": "Separate bed collider if needed",
+    "footprint": "Rectangular 6 m example",
+    "anchors": [
+      "IN",
+      "OUT"
+    ]
+  },
+  "physics": {
+    "densityKgM3": 998,
+    "viscosityPaS": 0.001,
+    "surfaceTensionNM": 0.073,
+    "temperatureC": 20,
+    "model": "Illustrative rectangular section; velocity = Q/A",
+    "calibration": "Rounded freshwater values for a 20 °C demonstration, see IAPWS"
+  },
+  "optics": {
+    "profileId": "CLEAR_WATER_TEST",
+    "refractiveIndex": 1.33,
+    "absorptionRGBPerM": [
+      0.25,
+      0.07,
+      0.025
+    ],
+    "scatterRGBPerM": [
+      0.02,
+      0.02,
+      0.02
+    ],
+    "dataBasis": "Illustrative RGB values; requires optical calibration"
+  },
+  "environmentalStates": [
+    "normal"
+  ],
+  "materials": [],
+  "foamAndWetnessMasks": [],
+  "audioZones": [],
+  "dependencies": [],
+  "runtimeMethod": "To select after HDRP surface and query test",
+  "qualityBudgetNote": "Unmeasured laboratory fixture",
+  "validation": {
+    "status": "NotTested",
+    "scenarioIds": [
+      "T02",
+      "T04",
+      "T17",
+      "T20",
+      "T34"
+    ]
+  },
+  "viewport": {
+    "status": "NotInspected",
+    "frameStart": 1,
+    "frameEnd": 300,
+    "fps": 30,
+    "playback": "Continuous",
+    "cacheDependencies": []
+  },
+  "editPolicy": {
+    "liveParameters": [
+      "opticalProfile"
+    ],
+    "recomputeParameters": [
+      "lengthM",
+      "widthM",
+      "depthM",
+      "slopeRatio",
+      "dischargeM3S"
+    ],
+    "rebakeParameters": [],
+    "fixedParameters": [
+      "connectionClass"
+    ]
+  }
+}

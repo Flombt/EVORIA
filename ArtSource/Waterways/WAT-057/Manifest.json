@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "assetId": "WAT-057",
+  "variantId": "TALL_VERTICAL_30M_LAB_01",
+  "status": "Prototype",
+  "qualityProfile": "High",
+  "releaseScope": "Laboratoire futur hors V1",
+  "versionContext": {
+    "unity": "6000.2.13f1",
+    "hdrp": "17.2.0",
+    "blender": "5.2.1 LTS",
+    "graphicsApi": "Direct3D12",
+    "revision": "5bddc72"
+  },
+  "paths": {
+    "sourceBlender": "ArtSource/Waterways/WAT-057/WAT-057-Grande-chute-verticale.blend",
+    "animatedPreview": "ArtSource/Waterways/WAT-057/Previews/Ravin.mp4",
+    "whiteStagePreview": "ArtSource/Waterways/WAT-057/Previews/Plateau.mp4",
+    "thumbnail": "ArtSource/Waterways/WAT-057/Previews/Ravin.png",
+    "runtimePrefabOrComponent": "Assets/_Project/Environment/Waterways/Falls/WAT-057/WAT057-Grande-chute.prefab",
+    "validationScene": "Assets/_Project/Environment/Waterways/Falls/WAT-057/Validation/WAT057-Ravin-laboratoire.unity",
+    "profile": "ArtSource/Waterways/WAT-057/ModuleProfile.json",
+    "reports": [
+      "docs/art/waterways/WAT-057/RAPPORT.md",
+      "docs/art/waterways/WAT-057/PERFORMANCE.md"
+    ],
+    "materials": [
+      "Assets/_Project/Environment/Waterways/Falls/WAT-057/Generated/BasinWater.mat",
+      "Assets/_Project/Environment/Waterways/Falls/WAT-057/Generated/CrestWater.mat",
+      "Assets/_Project/Environment/Waterways/Falls/WAT-057/Generated/Ground.mat",
+      "Assets/_Project/Environment/Waterways/Falls/WAT-057/Generated/ImpactMist_cards.mat",
+      "Assets/_Project/Environment/Waterways/Falls/WAT-057/Generated/NeedlesDark.mat",
+      "Assets/_Project/Environment/Waterways/Falls/WAT-057/Generated/NeedlesLight.mat",
+      "Assets/_Project/Environment/Waterways/Falls/WAT-057/Generated/NeedlesWarm.mat",
+      "Assets/_Project/Environment/Waterways/Falls/WAT-057/Generated/Ridge.mat",
+      "Assets/_Project/Environment/Waterways/Falls/WAT-057/Generated/Spray_cards.mat",
+      "Assets/_Project/Environment/Waterways/Falls/WAT-057/Generated/StoneBand.mat",
+      "Assets/_Project/Environment/Waterways/Falls/WAT-057/Generated/StoneGrey.mat",
+      "Assets/_Project/Environment/Waterways/Falls/WAT-057/Generated/StoneLichen.mat",
+      "Assets/_Project/Environment/Waterways/Falls/WAT-057/Generated/StoneWet.mat",
+      "Assets/_Project/Environment/Waterways/Falls/WAT-057/Generated/TailraceWater.mat",
+      "Assets/_Project/Environment/Waterways/Falls/WAT-057/Generated/Trunk.mat",
+      "Assets/_Project/Environment/Waterways/Falls/WAT-057/Generated/WaterSheet_alpha.mat",
+      "Assets/_Project/Environment/Waterways/Falls/WAT-057/Generated/WaterSheet_opaque.mat",
+      "Assets/_Project/Environment/Waterways/Falls/WAT-057/Generated/Weather_cards_lab.mat"
+    ],
+    "textures": [],
+    "models": [
+      "Assets/_Project/Environment/Waterways/Falls/WAT-057/WaterfallMeshes.fbx",
+      "Assets/_Project/Environment/Waterways/Falls/WAT-057/RavineFixture.fbx"
+    ],
+    "caches": []
+  },
+  "fields": {
+    "widthM": 3.8,
+    "heightM": 30,
+    "depthM": 3.2,
+    "dischargeM3S": 7.6,
+    "layoutSlope": "lame en chute libre",
+    "connectionClasses": [
+      "WAT057_LAB_CREST",
+      "WAT057_LAB_TAIL"
+    ],
+    "biomes": [
+      "ravin forestier de laboratoire"
+    ]
+  },
+  "provenance": [
+    "ArtSource/Waterways/WAT-057/References/README.md"
+  ],
+  "dependencies": [
+    {
+      "id": "Unity HDRP",
+      "version": "17.2.0",
+      "scope": "Player de validation"
+    },
+    {
+      "id": "GEO-141",
+      "status": "Planned",
+      "scope": "Référence de rôle pour la paroi originale"
+    },
+    {
+      "id": "WAT-062",
+      "status": "Planned",
+      "scope": "Référence de rôle pour la cuvette originale"
+    },
+    {
+      "id": "WAT-048",
+      "status": "Planned",
+      "scope": "Référence de comparaison documentaire"
+    },
+    {
+      "id": "WAT-122",
+      "status": "Planned",
+      "scope": "Référence documentaire du rôle de la brume"
+    }
+  ],
+  "stateProfiles": [
+    "normal",
+    "impulsion de laboratoire",
+    "vent de stress"
+  ],
+  "ports": [
+    "IN",
+    "OUT"
+  ],
+  "seed": 570301,
+  "approvalEvidence": null,
+  "performance": "docs/art/waterways/WAT-057/Evidence/Mesures.json",
+  "validation": [
+    {
+      "scenarioId": "T21",
+      "status": "Pass",
+      "evidence": [
+        "docs/art/waterways/WAT-057/Evidence/Import_Unity.txt",
+        "docs/art/waterways/WAT-057/Evidence/Geometrie_Blender.json",
+        "docs/art/waterways/WAT-057/Evidence/Bassin_120Hz.csv",
+        "docs/art/waterways/WAT-057/Evidence/Profil_Impact.mp4"
+      ]
+    },
+    {
+      "scenarioId": "T36",
+      "status": "Pass",
+      "evidence": [
+        "docs/art/waterways/WAT-057/Evidence/Synchronisation.csv",
+        "docs/art/waterways/WAT-057/Evidence/Profil_Impact.mp4",
+        "docs/art/waterways/WAT-057/Evidence/Profil_Phases.png",
+        "docs/art/waterways/WAT-057/Evidence/Delais_impact.png"
+      ]
+    },
+    {
+      "scenarioId": "T56",
+      "status": "NotTested",
+      "evidence": [],
+      "reason": "Non applicable. Aucun cache Alembic ou VAT."
+    },
+    {
+      "scenarioId": "T61",
+      "status": "Pass",
+      "evidence": [
+        "docs/art/waterways/WAT-057/Evidence/Trames.csv",
+        "docs/art/waterways/WAT-057/Evidence/Coupes_LOD.csv",
+        "docs/art/waterways/WAT-057/Evidence/Confinement_brume.csv",
+        "docs/art/waterways/WAT-057/Evidence/Unity_couches.png",
+        "docs/art/waterways/WAT-057/Evidence/Trames_rejeu.csv"
+      ]
+    },
+    {
+      "scenarioId": "T62",
+      "status": "Pass",
+      "evidence": [
+        "docs/art/waterways/WAT-057/Evidence/Trames.csv",
+        "docs/art/waterways/WAT-057/Evidence/Unity_ravin.png",
+        "docs/art/waterways/WAT-057/Evidence/Cout_couches.png",
+        "docs/art/waterways/WAT-057/Evidence/Trames_rejeu.csv"
+      ]
+    }
+  ],
+  "codeAndAssetsLicense": "Création originale pour EVORIA. Droits de publication et redistribution régis par le propriétaire du projet. Les dépendances Unity gardent leurs propres licences."
+}

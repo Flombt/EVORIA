@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "assetId": "TREE_SCOTS_PINE_HERO_01",
+  "scientificName": "Pinus sylvestris",
+  "nameFr": "Pin sylvestre",
+  "taxonId": "pinus-sylvestris",
+  "synonyms": [],
+  "category": "03-coniferes-montagnards",
+  "origin": "historical",
+  "factorySpeciesKey": "pinus_sylvestris",
+  "atlasId": "pinus-sylvestris",
+  "historicalSource": "EVORIA_Tree_Library/04_pin_sylvestre/README.md",
+  "registryStatus": null,
+  "registryVariantIds": [
+    "TREE_PINE_ADULT_01",
+    "TREE_PINE_YOUNG_01",
+    "TREE_PINE_FOREST_01",
+    "TREE_PINE_RIDGE_01"
+  ],
+  "sourceEvidence": [
+    {
+      "kind": "botanical",
+      "url": "https://www.infoflora.ch/fr/flore/pinus-sylvestris.html"
+    }
+  ],
+  "artTarget": {
+    "heightM": 24.0,
+    "trunkDiameterM": 0.75,
+    "crownDiameterM": 11.0,
+    "status": "art-direction"
+  },
+  "availableAssets": {
+    "blend": [],
+    "fbx": [],
+    "prefab": []
+  },
+  "placement": {
+    "approved": false,
+    "profile": null,
+    "stationIntent": "Comparer rocher drainé et peuplement fermé. Limiter les sockets de résine aux blessures documentées."
+  },
+  "requiredChecks": [
+    "T16",
+    "T21",
+    "T24",
+    "T35",
+    "T39",
+    "T45"
+  ]
+}

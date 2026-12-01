@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 2,
+  "scope": "BlenderSource",
+  "assetId": "WAT-014",
+  "variantId": "STREAM_GENTLE_TEST_01",
+  "status": "Planned",
+  "sourceBlend": null,
+  "profileObject": "WAT_ROOT",
+  "profileProperty": "evoria_wat_profile_json",
+  "inspectionText": "EVORIA_WAT_INSPECTION",
+  "requiredRelativeCaches": [],
+  "blenderVersion": "5.2.1 LTS",
+  "provenance": [],
+  "dependencies": []
+}

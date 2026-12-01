@@ -1,0 +1,64 @@
+{
+  "profileValidation": "Pass",
+  "tests": {
+    "T21": {
+      "status": "Pass",
+      "scope": "Raccords internes et sections de la démo, plans d’eau à +30 et 0 m.",
+      "evidence": [
+        "Import_Unity.txt",
+        "Geometrie_Blender.json",
+        "Bassin_120Hz.csv",
+        "Profil_Impact.mp4"
+      ]
+    },
+    "T36": {
+      "status": "Pass",
+      "delayMeasuredS": 2.466667,
+      "delayErrorS": 0.00643,
+      "evidence": [
+        "Synchronisation.csv",
+        "Profil_Impact.mp4",
+        "Profil_Phases.png",
+        "Delais_impact.png"
+      ]
+    },
+    "T56": {
+      "status": "NotTested",
+      "reason": "Non applicable. Aucun cache Alembic ou VAT."
+    },
+    "T61": {
+      "status": "Pass",
+      "nearDeltaP95GpuMs": 0.5183979999999999,
+      "farDeltaP95GpuMs": 0.5783065000000001,
+      "nearSeriesP95DifferencesMs": [
+        -0.9240354999999996,
+        0.5018930000000004,
+        0.5183979999999999,
+        0.4142789999999996
+      ],
+      "farSeriesP95DifferencesMs": [
+        0.17675350000000112,
+        0.2769670000000004,
+        0.5783065000000001,
+        0.41254150000000056
+      ],
+      "evidence": [
+        "Trames.csv",
+        "Coupes_LOD.csv",
+        "Confinement_brume.csv",
+        "Unity_couches.png",
+        "Trames_rejeu.csv"
+      ]
+    },
+    "T62": {
+      "status": "Pass",
+      "scope": "Ravin original de laboratoire et voiles locaux.",
+      "evidence": [
+        "Trames.csv",
+        "Unity_ravin.png",
+        "Cout_couches.png",
+        "Trames_rejeu.csv"
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+# Mission individuelle · TREE_SCOTS_PINE_HERO_01
+
+Utilise $evoria-advanced-tree-ecosystem-engineering pour **Pin sylvestre (*Pinus sylvestris*)**. Ouvre [la fiche](README.md), [le profil](profile.json) et [Réemploi par composant](../../../workflows/reuse-modes.md). Choisis AUDIT, REPAIR, CREATE, VARIANT ou OPTIMIZE selon la demande. Pour un état des lieux ou un mode ouvert, pars de AUDIT. Identifie la version à préserver et vérifie le périmètre de toute correction.
+
+1. Résous l’ID, la source, les exports, les références et l’état réellement accessibles. Ouvre une sélection de l’[Index visuel](../../../evidence/reference-factory.md) et justifie chaque choix. Ouvrir une photo d’une pousse et de cônes. Contrôler deux aiguilles par faisceau à la base et la silhouette ouverte d’un arbre âgé.
+2. Inspecte le modèle au collet, aux organes et à la distance requise. Réutiliser axes et tissus du pin. Revoir pousses si attaches incohérentes et délimiter le passage à l’orange en haut du fût. Consigne KEEP, ADAPT, REBUILD, MISSING ou BLOCKED avec une preuve par composant.
+3. Exécute la demande autorisée dans un dossier de travail. Comparer rocher drainé et peuplement fermé. Limiter les sockets de résine aux blessures documentées. Applique le standard du plateau blanc, le matériau intrinsèque et les états partagés. [Contrats matériau et export](../../../workflows/asset-pipeline.md).
+4. Compare les mêmes vues, dont clay, wireframe, macro ou mouvement selon le défaut et les tests T16, T21, T24, T35, T39, T45. Livre les preuves et limites, les fichiers de la seule mission et un dossier de reprise local. [Revue et mesure](../../../workflows/review-handoff.md).

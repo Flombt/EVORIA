@@ -6,6 +6,8 @@ description: >-
 
 # Calcul parallèle sur le GPU
 
+Pour les buffers qui alimentent un asset naturel, reprendre les unités et les frontières entre données de modèle, d’état et de rendu du [standard commun de production des assets naturels](../../../docs/art/ASSET_PRODUCTION_STANDARD.md).
+
 1. Mesure l’implémentation de référence et note le volume de travail, la fréquence et où le résultat est consommé. Vérifie `SystemInfo.supportsComputeShaders` et les besoins du kernel. Transfère le calcul si le gain de bout en bout justifie le dispatch et les copies. Une sortie consommée directement par un shader ou un rendu procédural favorise le maintien des données sur le GPU.
 2. Définis l’agencement C# et HLSL, les types, le stride, la capacité maximale et qui possède chaque `GraphicsBuffer` ou `ComputeBuffer`. Lie toutes les ressources utilisées par le kernel et initialise celles lues avant la première écriture. Réutilise les allocations et redimensionne quand la capacité l’exige.
 3. Interroge `GetKernelThreadGroupSizes`, arrondis le nombre de groupes à l’entier supérieur et borne les lectures et écritures au nombre d’éléments valide. Ignore un dispatch de taille nulle. Si le kernel utilise une barrière de groupe, fais converger tous les threads vers la barrière et protège les accès hors limites.

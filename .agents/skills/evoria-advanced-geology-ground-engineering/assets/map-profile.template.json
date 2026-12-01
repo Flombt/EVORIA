@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "name": "La Vallée de la Source, pilote granitique",
+  "profile_id": "valley-granitic",
+  "state": "proposed",
+  "datum": null,
+  "extent_m": {
+    "x": 512,
+    "z": 512,
+    "relief": 100,
+    "basis": "Emprise indicative du cahier des charges. À rapprocher des 256 × 256 m explorables dans les documents du dépôt."
+  },
+  "parent_ids": [
+    "GEO-001",
+    "GEO-002",
+    "GEO-059",
+    "GEO-102"
+  ],
+  "units": [],
+  "zones": [
+    {
+      "id": "entry",
+      "references": [
+        "GEO-117",
+        "GEO-098",
+        "GEO-126"
+      ],
+      "conditions": [
+        "Suivre le relief et les bords réels du parcours."
+      ]
+    },
+    {
+      "id": "understory",
+      "references": [
+        "GEO-073",
+        "GEO-103",
+        "GEO-106",
+        "GEO-147"
+      ],
+      "conditions": [
+        "Confirmer substrat, couvert et exposition."
+      ]
+    },
+    {
+      "id": "river",
+      "references": [
+        "GEO-077",
+        "GEO-089",
+        "GEO-090",
+        "GEO-152"
+      ],
+      "conditions": [
+        "Déclarer le parent de bassin, le courant et le niveau validés."
+      ]
+    },
+    {
+      "id": "great-oak",
+      "references": [
+        "GEO-074",
+        "GEO-121",
+        "GEO-150"
+      ],
+      "conditions": [
+        "Relier aux ancrages de l’arbre."
+      ]
+    },
+    {
+      "id": "ravine",
+      "references": [
+        "GEO-141",
+        "GEO-143",
+        "GEO-136"
+      ],
+      "conditions": [
+        "Continuer joints, pente et chemin de l’eau."
+      ]
+    },
+    {
+      "id": "lower-basin",
+      "references": [
+        "GEO-130",
+        "GEO-131",
+        "GEO-145"
+      ],
+      "conditions": [
+        "Vérifier zones calmes et profil de berge."
+      ]
+    },
+    {
+      "id": "high-trail",
+      "references": [
+        "GEO-102",
+        "GEO-122",
+        "GEO-123"
+      ],
+      "conditions": [
+        "Valider arène, sol mince et pente."
+      ]
+    },
+    {
+      "id": "spring-summit",
+      "references": [
+        "GEO-139",
+        "GEO-144",
+        "GEO-076",
+        "GEO-149"
+      ],
+      "conditions": [
+        "Confirmer le socle, le point de source et sa sortie aval."
+      ]
+    }
+  ],
+  "data_providers": [
+    {
+      "owner": "terrain",
+      "signal": "surface and slope",
+      "units": "m / normale monde",
+      "availability": "to_verify"
+    },
+    {
+      "owner": "fluides",
+      "signal": "water level and current",
+      "units": "m / m/s",
+      "availability": "to_verify"
+    },
+    {
+      "owner": "météo",
+      "signal": "wetness and precipitation",
+      "units": "convention des fournisseurs",
+      "availability": "to_verify"
+    }
+  ],
+  "decisions": [
+    "Géologie exacte et relief à valider avant implantation.",
+    "Hydrochimie à vérifier avant toute précipitation carbonatée."
+  ]
+}

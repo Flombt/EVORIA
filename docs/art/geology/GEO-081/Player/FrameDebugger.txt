@@ -1,0 +1,4 @@
+6000.2.13f1 | Direct3D12 | laboratory close camera
+SRP Batcher enabled True
+Profiler connected local identifier -1
+Frame Debugger render event count 0

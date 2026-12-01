@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 1,
+  "assetId": "WAT-047",
+  "variantId": "LOW_BEDROCK_STEP_LAB_ETIAGE_V1",
+  "kind": "Fall",
+  "status": "VisualReview",
+  "units": "SI",
+  "coordinateConvention": "Unity local Y-up; +Z nominal downstream",
+  "verticalDatumId": "WAT-047-LAB-IN-Z0",
+  "evidenceClass": "Laboratory",
+  "lengthM": 1.8,
+  "ports": [
+    {
+      "id": "IN",
+      "role": "inlet",
+      "connectionClass": "WAT047_LAB_SECTION",
+      "crossSectionId": "RECT_TEST_IN",
+      "positionM": [
+        0,
+        0.06,
+        0
+      ],
+      "outwardNormal": [
+        0,
+        0,
+        -1
+      ],
+      "flowTangent": [
+        0,
+        0,
+        1
+      ],
+      "widthM": 0.46,
+      "bedYM": -0.085,
+      "waterYM": 0.06,
+      "depthM": 0.14500000000000002,
+      "sectionAreaM2": 0.06670000000000001,
+      "outwardDischargeM3S": -0.018,
+      "outwardMeanSpeedMps": -0.2698650674662668,
+      "fluxRangeM3S": [
+        -0.018,
+        -0.018
+      ],
+      "tolerances": {
+        "positionM": 0.005,
+        "normalAngleDeg": 2,
+        "tangentAngleDeg": 2,
+        "stageM": 0.005,
+        "bedM": 0.01,
+        "widthM": 0.01,
+        "areaM2": 0.005,
+        "depthM": 0.01,
+        "fluxM3S": 0.002,
+        "speedMps": 0.04
+      }
+    },
+    {
+      "id": "OUT",
+      "role": "outlet",
+      "connectionClass": "WAT047_LAB_SECTION",
+      "crossSectionId": "RECT_TEST_OUT",
+      "positionM": [
+        0,
+        -0.525,
+        1.8
+      ],
+      "outwardNormal": [
+        0,
+        0,
+        1
+      ],
+      "flowTangent": [
+        0,
+        0,
+        1
+      ],
+      "widthM": 0.46,
+      "bedYM": -0.7,
+      "waterYM": -0.525,
+      "depthM": 0.17499999999999993,
+      "sectionAreaM2": 0.08049999999999997,
+      "outwardDischargeM3S": 0.018,
+      "outwardMeanSpeedMps": 0.22360248447204975,
+      "fluxRangeM3S": [
+        0.018,
+        0.018
+      ],
+      "tolerances": {
+        "positionM": 0.005,
+        "normalAngleDeg": 2,
+        "tangentAngleDeg": 2,
+        "stageM": 0.005,
+        "bedM": 0.01,
+        "widthM": 0.01,
+        "areaM2": 0.005,
+        "depthM": 0.01,
+        "fluxM3S": 0.002,
+        "speedMps": 0.04
+      }
+    }
+  ],
+  "crossSections": [
+    {
+      "id": "RECT_TEST_IN",
+      "orderedOffsetsAndBedYM": [
+        [
+          -0.23,
+          -0.085
+        ],
+        [
+          0.23,
+          -0.085
+        ]
+      ]
+    },
+    {
+      "id": "RECT_TEST_OUT",
+      "orderedOffsetsAndBedYM": [
+        [
+          -0.23,
+          -0.7
+        ],
+        [
+          0.23,
+          -0.7
+        ]
+      ]
+    }
+  ],
+  "operatingRanges": {
+    "lengthM": [
+      1.8,
+      1.8
+    ],
+    "widthM": [
+      0.43,
+      0.46
+    ],
+    "depthM": [
+      0.03431185665268776,
+      0.17499999999999993
+    ],
+    "slopeRatio": [
+      0.27499999999999997,
+      0.27499999999999997
+    ],
+    "dischargeM3S": [
+      0.018,
+      0.018
+    ],
+    "curvaturePerM": [
+      0,
+      0
+    ]
+  },
+  "boundaryConditions": "Débit permanent imposé. L’exutoire OUT reçoit le même débit que IN dans le banc.",
+  "terrainFit": "Supports originaux du banc. Lèvre à Z = 0,40 m, exutoire à Z = 1,80 m. La section de saut est non connectable.",
+  "requiresRevalidationAfterParameterChange": true,
+  "geometry": {
+    "surfaceMethod": "Lame fermée à topologie fixe, surfaces d’approche et de réception morphées, écume locale",
+    "solidAssetIds": [],
+    "collisionMethod": "Volumes d’éprouvettes dans le laboratoire Blender",
+    "footprint": "Banc avec 1,80 m entre sections et largeur de réception calculée par trapèzes",
+    "anchors": [
+      "IN",
+      "OUT",
+      "LIP",
+      "IMPACT"
+    ]
+  },
+  "physics": {
+    "densityKgM3": 998,
+    "viscosityPaS": 0.001,
+    "surfaceTensionNM": 0.073,
+    "temperatureC": 20,
+    "model": "Vol balistique et épaisseur normale Q/(largeur × vitesse). Advection du bassin en écoulement permanent.",
+    "calibration": "La chute de 0.495 m et la vitesse à la lèvre de 1.22 m/s donnent 0.317675 s jusqu’au bassin."
+  },
+  "optics": {
+    "profileId": "WAT047_CLEAR_RASTER",
+    "refractiveIndex": 1.333,
+    "absorptionRGBPerM": [
+      0.7416586169461241,
+      0.18136669129084862,
+      0.2567911396625435
+    ],
+    "scatterRGBPerM": [
+      0,
+      0,
+      0
+    ],
+    "dataBasis": "Absorption déduite des couleurs de transmittance du shader HDRP à 0,52 m. Réglage optique du banc."
+  },
+  "environmentalStates": [
+    "etiage"
+  ],
+  "materials": [
+    "ClosedSheet.mat",
+    "Pool.mat",
+    "ImpactFoam.mat",
+    "Droplets.mat",
+    "FineMist.mat"
+  ],
+  "foamAndWetnessMasks": [],
+  "audioZones": [],
+  "dependencies": [],
+  "runtimeMethod": "Reconstruction du volume et des effets par Wat047Cascade, profil Wat047Profile, HDRP/Lit.",
+  "qualityBudgetNote": "Banc Windows D3D12 isolé. Brume, embruns, puis tessellation de la lame diminuent avec la distance.",
+  "preview": {
+    "status": "Produced",
+    "durationS": 18,
+    "fps": 30,
+    "loop": "Transient",
+    "evidence": "Previews/WAT-047-vitesse-reelle.mp4"
+  },
+  "validation": {
+    "status": "Pass",
+    "scenarioIds": [
+      "T21",
+      "T34",
+      "T36",
+      "T39"
+    ],
+    "evidence": "docs/art/waterways/WAT-047/RAPPORT.md"
+  },
+  "impact": {
+    "centerM": [
+      0,
+      -0.525,
+      0.7875635490950561
+    ],
+    "halfExtentM": [
+      0.215,
+      0.095,
+      0.15
+    ],
+    "dropM": 0.495,
+    "inflowM3S": 0.018,
+    "representation": "Le composant WAT-047 possède la surface réceptrice du banc et l’ancre d’impact. L’exutoire fournit la section aval de transfert.",
+    "linkedWaterbodyId": "WAT-047"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "assetId": null,
+  "sourceVersion": null,
+  "build": null,
+  "engine": null,
+  "engineVersion": null,
+  "graphicsApi": null,
+  "lightProfile": null,
+  "viewTransform": null,
+  "exposureEv100": null,
+  "pairs": [
+    {
+      "cameraPose": null,
+      "fovDegrees": null,
+      "distanceM": null,
+      "before": null,
+      "after": null,
+      "observation": null
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+# Littoraux, estuaires et mers futures
+
+Caler relèvement côtier, datum et bathymétrie avec un milieu authentique, puis publier marée astronomique, surcote et courant signé dans des champs distincts. La houle et les vagues restent des états de surface avec leurs propres fréquences et directions. Documenter vent, durée, fetch, profondeur de rupture et distance d’observation. Examiner l’approche et le reflux dans la vue 3D sur un support côtier simple. Les profils côtiers n’influencent un chenal intérieur que lorsque le chemin de connexion existe et que les limites le permettent. [Marées et profils](../hydrology/network-and-states.md#marée-estran-et-estuaire)
+
+- Estran, vasière et plage. Même support pour basse et haute mer. L’altimétrie et les connexions définissent exposition, films et petits drains. Les mares isolées gardent un bilan et un niveau temporaires jusqu’au prochain recouvrement.
+- Estuaire et lagune. Utiliser des ports bidirectionnels en frontières marines, un débit fluvial en amont et une loi de mélange documentée selon salinité, débit et densité. Calibrer temps de renouvellement, gradient et variations en phases.
+- Large. Caler plusieurs bandes de houle selon données parties de mesure, directions et enveloppes. Les vagues de Gerstner sont un choix paramétrique pour un ensemble simple. Une représentation spectrale ou native HDRP peut convenir au large si le budget et la cohérence de phase sont démontrés.
+- Rive. Adapter la houle à la bathymétrie et au relief. La vitesse de phase et l’amplitude évoluent en zone de shoaling. Déferlement, écume, projections et reflux sont locaux à la plage ou aux faces rocheuses exposées. Préférer une représentation hydrodynamique commune si les mesures exigent la physique de propagation, sinon décrire la mise en scène locale et ses limites.
+- Tempête et crique. Consommer données météo et masques d’exposition. Vérifier que le changement visuel n’ajoute pas de débit au réseau. Mesurer seuil, visibilité, grande houle et stabilité des replis.
+
+[NOAA, constituants](../sources.md#noaa) · [SHOM, surcote et décote](../sources.md#shom) · [USACE, déferlement](../sources.md#waves) · [Fluides avancés, océan](../../../evoria-advanced-fluid-engineering/references/ocean-rendering.md)

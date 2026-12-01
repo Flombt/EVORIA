@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "name": "Banc siliceux GEO-077 · éprouvette de laboratoire",
+  "profile_id": "valley-granitic",
+  "state": "under_review",
+  "datum": "Plan local à y = 0 m dans Unity. Blender X/Y sur le lit, Z vertical.",
+  "extent_m": {
+    "x": 0.62,
+    "z": 0.42,
+    "relief": 0.0182621,
+    "basis": "Emprise d’essai et relief du FBX de matrice vérifiés à l’import."
+  },
+  "parent_ids": [
+    "GEO-051"
+  ],
+  "units": [
+    {
+      "id": "quartz-vein-debris",
+      "parent": "GEO-051",
+      "process": "Clastes d’abrasion, transfert et dépôt de banc simulés par une distribution artistique.",
+      "structural_axes": [],
+      "source": "GEO-051, GEO-077 et configuration locale d’essai."
+    }
+  ],
+  "zones": [
+    {
+      "id": "laboratory-depositional-bank",
+      "references": [
+        "GEO-077"
+      ],
+      "conditions": [
+        "Centre de dépôt en plages séparées et lisière humide.",
+        "Ce profil reste un témoin. Confirmer l’apport siliceux et la proportion de quartz de filon avant implantation dans le bassin."
+      ]
+    }
+  ],
+  "data_providers": [
+    {
+      "owner": "Terrain",
+      "signal": "Altitude et normale du lit. Géométrie triangulée locale, collisions du support au laboratoire.",
+      "units": "m et vecteur unitaire",
+      "availability": "laboratory"
+    },
+    {
+      "owner": "Fluides",
+      "signal": "LaboratoryFields.png R intensité de courant, G dépôt, A accessibilité. Niveaux HDRP injectés +11 et +29 mm.",
+      "units": "indices [0,1] et altitude m",
+      "availability": "laboratory"
+    },
+    {
+      "owner": "Météo",
+      "signal": "LaboratoryFields.png B humidité de bord. Passage sec, humide et mouillé aux seuils 0,30 et 0,72.",
+      "units": "[0,1]",
+      "availability": "laboratory"
+    },
+    {
+      "owner": "Terrain",
+      "signal": "Epaisseur de sédiments, normale et pente de scène, exclusions, raccord et tags de surface du banc cible.",
+      "units": "m, normale monde, degrés et tags",
+      "availability": "to_verify"
+    },
+    {
+      "owner": "Fluides",
+      "signal": "Niveau local, profondeur, vecteur courant et dépôt au datum du bassin. Horodatage et validité.",
+      "units": "m, m/s, indice calibré, s",
+      "availability": "to_verify"
+    },
+    {
+      "owner": "Météo",
+      "signal": "Wetness et rétention mesurées ou fournies, pluie et cadence de séchage.",
+      "units": "[0,1], mm/h et s",
+      "availability": "to_verify"
+    }
+  ],
+  "decisions": [
+    "R donne une intensité d’essai, pas une vitesse. L’acceptation d’un candidat vaut A × G^1,32 × (1 − 0,73 × R). B pilote les trois états de matière.",
+    "Les axes longs suivent plutôt la tangente de banc dans les plages denses avec une composante aléatoire. Le pan suit le support triangulé.",
+    "Cotes, implantation et réponse d’humidité définies pour un témoin synthétique. Le champ dépôt, la lithologie et le niveau du bassin restent à vérifier.",
+    "Le patch sert de surface locale de lit. Le collider éventuel appartient au support courant ou au terrain."
+  ]
+}

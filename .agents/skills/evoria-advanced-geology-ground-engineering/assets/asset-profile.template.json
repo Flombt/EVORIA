@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "geo_id": "GEO-073",
+  "units": "m",
+  "parent_ids": [
+    "GEO-001",
+    "GEO-110"
+  ],
+  "dimensions_m": {
+    "x": 0.95,
+    "y": 0.7,
+    "z": 0.54,
+    "basis": "artistic_target",
+    "source": "README GEO-073, ébauche"
+  },
+  "structural_axes": [],
+  "clasts": {
+    "convention": null,
+    "a_mm": null,
+    "b_mm": null,
+    "c_mm": null,
+    "roundness": null,
+    "distribution_source": null
+  },
+  "material_keys": [],
+  "intrinsic_properties": [],
+  "anchors": [],
+  "burial_depth_m": null,
+  "rotation_limit_deg": {
+    "yaw": [],
+    "pitch": [],
+    "roll": []
+  },
+  "surface_tags": [],
+  "generator": {
+    "tool": null,
+    "version": null,
+    "seed": null,
+    "edit_collections": []
+  },
+  "variants": [],
+  "environment_states": []
+}

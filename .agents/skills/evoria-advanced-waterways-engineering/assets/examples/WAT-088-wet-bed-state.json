@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 2,
+  "assetId": "WAT-088",
+  "variantId": "WET_BED_DRYING_TEST_01",
+  "kind": "StateProfile",
+  "status": "Planned",
+  "units": "SI",
+  "coordinateConvention": "Unity local Y-up; +Z nominal downstream",
+  "verticalDatumId": "laboratory-local-datum",
+  "evidenceClass": "Illustrative",
+  "lengthM": 0,
+  "ports": [],
+  "crossSections": [],
+  "operatingRanges": {
+    "lengthM": [
+      1,
+      3
+    ],
+    "widthM": [
+      0.5,
+      1.2
+    ],
+    "depthM": [
+      0,
+      0
+    ],
+    "slopeRatio": [
+      0,
+      0.03
+    ],
+    "dischargeM3S": [
+      0,
+      0
+    ],
+    "curvaturePerM": [
+      0,
+      0
+    ]
+  },
+  "boundaryConditions": "Recession completed at elapsed time zero; retained wetness drains without free water.",
+  "terrainFit": "Uses the host bed and moisture mask",
+  "requiresRevalidationAfterParameterChange": true,
+  "environmentalStates": [
+    "wet-bed"
+  ],
+  "materials": [],
+  "foamAndWetnessMasks": [],
+  "audioZones": [],
+  "dependencies": [
+    "WAT-028"
+  ],
+  "runtimeMethod": "Read elapsed seconds since departure, interpolate wetness and expose Dry",
+  "qualityBudgetNote": "Unmeasured laboratory fixture",
+  "validation": {
+    "status": "NotTested",
+    "scenarioIds": [
+      "T12",
+      "T40",
+      "T50",
+      "T58"
+    ]
+  },
+  "domain": {
+    "hostAssetId": "WAT-028",
+    "localFootprint": "2 m bed coupon, no free water in the rated interval",
+    "anchors": [
+      "HOST_BED"
+    ],
+    "boundarySource": "Laboratory snapshot for the moment after surface withdrawal"
+  },
+  "state": {
+    "driver": "Water has moved below the free-surface threshold for the host profile",
+    "timeDomain": "PhysicalSeconds",
+    "numericParameters": {
+      "dryingDuration": {
+        "value": 120,
+        "unit": "s",
+        "basis": "Illustrative, calibrate to substrate and weather"
+      },
+      "initialSaturation": {
+        "value": 0.85,
+        "unit": "ratio",
+        "basis": "Illustrative normalized moisture response"
+      },
+      "residualSaturation": {
+        "value": 0.1,
+        "unit": "ratio",
+        "basis": "Illustrative dry reference threshold"
+      }
+    },
+    "wetnessCurve": [
+      {
+        "elapsedS": 0,
+        "wetnessRatio": 0.85
+      },
+      {
+        "elapsedS": 40,
+        "wetnessRatio": 0.35
+      },
+      {
+        "elapsedS": 120,
+        "wetnessRatio": 0.1
+      }
+    ],
+    "queryState": "Dry",
+    "hasFreeWater": false
+  },
+  "viewport": {
+    "status": "NotInspected",
+    "frameStart": 1,
+    "frameEnd": 3601,
+    "fps": 30,
+    "playback": "Transient",
+    "cacheDependencies": []
+  },
+  "editPolicy": {
+    "liveParameters": [
+      "elapsedS"
+    ],
+    "recomputeParameters": [
+      "dryingDuration",
+      "initialSaturation",
+      "residualSaturation"
+    ],
+    "rebakeParameters": [],
+    "fixedParameters": [
+      "hostAssetId"
+    ]
+  }
+}

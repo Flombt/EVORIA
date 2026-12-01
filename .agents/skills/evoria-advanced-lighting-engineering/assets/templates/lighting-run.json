@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "scenarioId": "T35",
+  "lightingProfileId": "LGT-031",
+  "status": "NOT RUN",
+  "configuration": {
+    "scene": null,
+    "revisionOrBuild": null,
+    "unityVersion": null,
+    "hdrpVersion": null,
+    "blenderVersion": null,
+    "graphicsApi": null,
+    "qualityProfile": "High",
+    "seed": null,
+    "camera": null,
+    "stateSource": null,
+    "parameters": {}
+  },
+  "expected": "La traînée dépend du mouvement de l’eau, de la caméra et de la source, avec une orientation cohérente.",
+  "observed": null,
+  "measures": [],
+  "evidence": [],
+  "defects": [],
+  "decision": null,
+  "blocker": null
+}

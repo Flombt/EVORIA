@@ -6,6 +6,8 @@ description: >-
 
 # Ingénierie C# Unity
 
+Pour les composants d’assets naturels, respecter les propriétaires de données et la composition des états du [standard commun de production des assets naturels](../../../docs/art/ASSET_PRODUCTION_STANDARD.md).
+
 ## Concevoir le changement
 
 1. Repère le composant, son assembly et les scènes ou prefabs qui le configurent. Décris la responsabilité, les invariants et le propriétaire des données. La caméra existante illustre la séparation entre logique et données réglables. [Architecture de la Fondation](../../../docs/ARCHITECTURE.md)

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "assetId": "TREE_OAK_HERO_01",
+  "taxonId": "quercus-robur",
+  "revision": "lecture locale 2026-12-01",
+  "mode": "AUDIT",
+  "engineVersions": {
+    "blender": "5.2.1 LTS",
+    "unity": null,
+    "hdrp": null
+  },
+  "sourceFile": "ArtSource/Trees/TREE_OAK_HERO_01.blend",
+  "files": [
+    {
+      "path": "ArtSource/Trees/TREE_OAK_HERO_01.blend",
+      "bytes": 150910002,
+      "sha256": "839d0520becbb5a104db30e39cbbfdc5f03fe9201694ef60d66c04d4d386b242",
+      "guid": null
+    },
+    {
+      "path": "Assets/_Project/Environment/Trees/TREE_OAK_HERO_01.prefab",
+      "bytes": 75709,
+      "sha256": "5c1bb69e4fe4215a7c60ca18dc7946a80182b9193954870b24f484bce28afe22",
+      "guid": "7d7a120326edaff4585c2ead7890da57"
+    },
+    {
+      "path": "Assets/_Project/Environment/Trees/TREE_OAK_HERO_01.fbx",
+      "bytes": 84713916,
+      "sha256": "aa0eeb39f1c67bac5d06cd9a546d40ec7884d7bf3f3ce45e55d3f3f9a4e6aeb1",
+      "guid": "7077bf8eca8965047950238862a48bdf"
+    },
+    {
+      "path": "Assets/_Project/Environment/Trees/TREE_OAK_HERO_01.prefab.meta",
+      "bytes": 154,
+      "sha256": "241182f59a97d3b5d59bc6596f5baf7cec9bcb838b1de2d890851c4ef3353082",
+      "guid": null
+    },
+    {
+      "path": "Assets/_Project/Environment/Trees/TREE_OAK_HERO_01.fbx.meta",
+      "bytes": 3107,
+      "sha256": "5b80c5f07c4fd22eb6b3b4b8f51a991e580c41c06b5312e412b07c5e018ce144",
+      "guid": null
+    }
+  ],
+  "dependencies": {
+    "packedImages": 17,
+    "externalLibraries": []
+  },
+  "referenceIds": [
+    "OAK-BLENDER-ROOTS",
+    "OAK-BLENDER-CROWN",
+    "OAK-UNITY-ROOTS"
+  ],
+  "reviewStatus": "lecture seule"
+}

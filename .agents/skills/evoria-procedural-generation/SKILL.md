@@ -6,6 +6,10 @@ description: >-
 
 # Génération procédurale d’environnements
 
+Pour un réseau d’eau, appliquer la sélection et les contraintes de gabarit et de pose du [catalogue approuvé WAT](../evoria-advanced-waterways-engineering/references/modular/assembly.md).
+
+Pour un générateur de modèles ou de surfaces naturelles, appliquer le [standard commun de production des assets naturels](../../../docs/art/ASSET_PRODUCTION_STANDARD.md) aux sorties et à leurs données d’état.
+
 1. Sépare les entrées mesurables (hauteur, pente, humidité, ombre, proximité de l’eau) des interventions peintes (exclusions, densité locale, points imposés). Échantillonne dans un espace commun en mètres et versionne les règles avec la seed si des scènes dépendent de la sortie.
 2. Utilise le bruit Perlin ou Simplex pour les gradients et l’agrégation, le Voronoi lorsque des zones distinctes conviennent, et un échantillonnage Poisson Disk lorsque la distance minimale entre individus compte. Pèse ensuite les espèces par affinité locale et réserve de la variabilité à la taille, l’orientation et l’assemblage.
 3. Détermine le résultat dans un ordre stable. Donne des identifiants durables aux sorties et réserve l’écrasement aux instances détenues par le générateur. Teste la cohérence des marges lorsqu’une tuile peut être générée indépendamment.

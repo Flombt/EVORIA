@@ -1,0 +1,7 @@
+# Provenance et compatibilité Reference Factory
+
+Le [Reference Factory du dépôt](../../../../EVORIA_Reference_Factory/README.md) sépare aujourd’hui des campagnes de génération par taxon et des [références réelles](../../../../EVORIA_Reference_Factory/Real_References/README.md). Utiliser ces conventions d’attribution et d’identification pour les travaux WAT. Les catégories par taxon restent autonomes.
+
+Pour une extension future de l’outil, utiliser WAT et les tags `overhead`, `bank`, `cross-section`, `current`, `crest`, `fall`, `impact`, `foam`, `spray`, `reflection`, `underwater`, `bed`, `flora`, `water-level`, `state`. Chaque entrée enregistre ID et variante, type (photo naturelle, vidéo naturelle, Blender, concept généré ou édité par IA), auteur, date de consultation, licence, source permanente, localisation si autorisée, échelle, objectif et description des conditions. Un concept généré déjà disponible sert uniquement de référence de composition. La production WAT utilise les observations et ressources locales existantes. Pour une mesure cinématique, rechercher une vidéo authentique avec fps connus et étalon, perspective ou caméra documentée. Relever l’état météo et le niveau lorsque disponibles.
+
+Renseigner les sources consultées dans le `.blend` avec leur provenance. Le [gabarit de manifeste](../assets/manifest-template.json) précise les champs utiles. Pour les outils et bibliothèques d’art, suivre [la livraison](unity/delivery.md). [Sources](sources.md)

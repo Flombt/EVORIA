@@ -1,0 +1,14 @@
+# GEO-111 — Prompt de production
+
+Utilise $evoria-advanced-geology-ground-engineering pour produire **Horizon E éluvial** dans EVORIA. Ouvre le [README de GEO-111](README.md), puis les méthodes nécessaires. [Sols et dépôts](../../../geology/soils-and-deposits.md) · [Sols, coupes et sentiers](../../../modeling/soil-and-path-tiles.md) · [Raccords de terrain](../../../materials/terrain-blends.md)
+
+**Échelle et matériau parent** Coupe 0,65 × 0,45 m, épaisseur et ondulation de limite prises au témoin. Entre A ou O et sous-sol d’un profil compatible, comparer GEO-112. Si l’échelle réelle ou la provenance diffère, reporte la mesure et le choix dans le profil avant de poursuivre.
+
+1. **Construis la référence.** Relier zone éluviée à profil 3D de la coupe et modeler les langues seulement sur témoin. Dessiner limite irrégulière, grains minéraux et peu d’aplats.
+2. **Prépare ses variantes et sa matière.** E net et variante à limite progressive documentée en plan et en tranche. Masques contigus A/E/B, normal discrète conforme au grain, humide et éclairage de la coupe séparés de la couleur diagnostique.
+3. **Intègre la représentation utile dans la copie de travail EVORIA.** Patch/coupe seulement si visible, texture en bande et faible vrai relief. Un collider de coupe au besoin. Coupe de profil compatible attesté. Possibilité d’absence d’E dans la forêt et dans les coupes d’érosion. Sélectionner via profil.
+4. **Vérifie le résultat spécifique.** Refuser une bande blanche obligatoire dans toutes les berges ou une couche de sable collée sans contexte.
+
+Présente sur [fond blanc et plateau blanc mat](../../../validation/white-stage.md), avec gros plan à l’échelle, argile grise et wireframe. Livre le .blend éditable, les cartes et exports nécessaires, et le prefab, matériau, Terrain Layer ou kit requis par le type. Contrôle les objets réellement exportés. Joue les scénarios [RG-07](../../../validation/scenarios.md#rg-07), [RG-20](../../../validation/scenarios.md#rg-20), [RG-21](../../../validation/scenarios.md#rg-21) applicables et le [benchmark](../../../unity/performance.md) à l’échelle de cet usage. Consigne les observations dans le [rapport](../../../../assets/validation-report.template.md) et renseigne le manifeste et le catalogue d’après les preuves.
+
+En cas de fournisseur ou source insuffisante, consigne le champ précis à vérifier et produis le témoin ou le test isolé que les données autorisent. Limite la production à cette référence et aux composants explicitement nécessaires.

@@ -6,6 +6,8 @@ description: >-
 
 # Outils de l’éditeur Unity
 
+Pour les outils qui importent ou assemblent des assets naturels, reprendre les contrôles d’export et de prefab du [standard commun de production des assets naturels](../../../docs/art/ASSET_PRODUCTION_STANDARD.md).
+
 1. Garde `UnityEditor` dans une assembly limitée à Editor. Choisis un `PropertyDrawer` pour une propriété réutilisée, un `CustomEditor` pour un composant et une `EditorWindow` pour une opération sur un périmètre de scène ou de projet.
 2. Expose les paramètres et la portée avant exécution. Sépare la collecte et la prévisualisation de l’application. Pour un générateur, montre la seed, les entrées, les ajouts, les mises à jour et les objets à retirer. Identifie explicitement les sorties que l’outil détient et conserve les modifications artistiques hors de ce périmètre.
 3. Utilise `SerializedObject` et `SerializedProperty` pour les modifications d’inspecteur. Enregistre les changements de scène avec les méthodes `Undo` adaptées à la création, au changement de parent ou à la modification. Vérifie les overrides des instances de prefabs et emploie `PrefabUtility` pour les opérations dédiées. Pour les créations ou réécritures sur disque, vérifie ce que l’annulation couvre et valide le lot avant écriture.

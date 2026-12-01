@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "assetId": "TREE_WHITE_WILLOW_HERO_01",
+  "scientificName": "Salix alba",
+  "nameFr": "Saule blanc",
+  "taxonId": "salix-alba",
+  "synonyms": [],
+  "category": "02-ripisylves",
+  "origin": "historical",
+  "factorySpeciesKey": "salix_alba",
+  "atlasId": "salix-alba",
+  "historicalSource": "EVORIA_Tree_Library/05_saule_blanc/README.md",
+  "registryStatus": null,
+  "registryVariantIds": [
+    "TREE_WILLOW_RIVER_01",
+    "TREE_WILLOW_YOUNG_01",
+    "TREE_WILLOW_ERODED_BANK_01"
+  ],
+  "sourceEvidence": [
+    {
+      "kind": "botanical",
+      "url": "https://www.infoflora.ch/fr/flore/salix-alba.html"
+    }
+  ],
+  "artTarget": {
+    "heightM": 21.0,
+    "trunkDiameterM": 1.0,
+    "crownDiameterM": 15.0,
+    "status": "art-direction"
+  },
+  "availableAssets": {
+    "blend": [],
+    "fbx": [],
+    "prefab": []
+  },
+  "placement": {
+    "approved": false,
+    "profile": null,
+    "stationIntent": "Comparer berge érodée et sol plat, noter niveau d’eau et ancrage. Séparer organes et débris des colliders."
+  },
+  "requiredChecks": [
+    "T18",
+    "T20",
+    "T23",
+    "T25",
+    "T32",
+    "T34"
+  ]
+}

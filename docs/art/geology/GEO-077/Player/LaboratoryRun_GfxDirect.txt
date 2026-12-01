@@ -1,0 +1,10 @@
+6000.2.13f1 | WindowsPlayer | Direct3D12
+NVIDIA GeForce RTX 5070 Ti Laptop GPU | Intel(R) Core(TM) Ultra 7 255HX | 32168 MiB
+HDRP EvoriaHDRP | quality Ultra
+Water supported True
+SRP Batcher True | color Linear
+RG-08 fixed camera and exposure, dry/wet × two light directions.
+RG-24 fixed plunging pose, water heights +11 mm and +29 mm laboratory datum.
+GPU Recorder supported True
+Benchmark target 2560×1440, camera scaled 2560×1440
+Completed captures and benchmark.

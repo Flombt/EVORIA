@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "assetId": "TREE_LARCH_HERO_01",
+  "scientificName": "Larix decidua",
+  "nameFr": "Mélèze d'Europe",
+  "taxonId": "larix-decidua",
+  "synonyms": [],
+  "category": "03-coniferes-montagnards",
+  "origin": "historical",
+  "factorySpeciesKey": "larix_decidua",
+  "atlasId": "larix-decidua",
+  "historicalSource": "EVORIA_Tree_Library/12_meleze_europe/README.md",
+  "registryStatus": "Unity Integration",
+  "registryVariantIds": [
+    "TREE_LARCH_YOUNG_01",
+    "TREE_LARCH_SLOPE_01"
+  ],
+  "sourceEvidence": [
+    {
+      "kind": "botanical",
+      "url": "https://www.infoflora.ch/fr/flore/larix-decidua.html"
+    }
+  ],
+  "artTarget": {
+    "heightM": 29.0,
+    "trunkDiameterM": 0.75,
+    "crownDiameterM": 11.0,
+    "status": "art-direction"
+  },
+  "availableAssets": {
+    "blend": [
+      "ArtSource/Trees/Pinaceae/Larix/decidua/TREE_LARCH_HERO_01.blend"
+    ],
+    "fbx": [
+      "Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/TREE_LARCH_HERO_01.fbx"
+    ],
+    "prefab": []
+  },
+  "placement": {
+    "approved": false,
+    "profile": null,
+    "stationIntent": "Comparer été/hiver avec neige partielle. Qualifier les variantes de pente et de couvert avant placement alpin."
+  },
+  "requiredChecks": [
+    "T17",
+    "T19",
+    "T24",
+    "T35",
+    "T36",
+    "T45"
+  ]
+}

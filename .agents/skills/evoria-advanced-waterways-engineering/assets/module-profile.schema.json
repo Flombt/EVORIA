@@ -1,0 +1,1102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EVORIA Waterway module profile",
+  "description": "Contrat métrique WAT. V2 porte la preuve Blender. V1 reste lisible pour les anciens profils.",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "enum": [
+        1,
+        2
+      ]
+    },
+    "assetId": {
+      "type": "string",
+      "pattern": "^WAT-[0-9]{3}$"
+    },
+    "variantId": {
+      "type": "string",
+      "pattern": "^[A-Z0-9_]+$"
+    },
+    "kind": {
+      "enum": [
+        "Source",
+        "Reach",
+        "Transition",
+        "Junction",
+        "Fall",
+        "Reservoir",
+        "Outlet",
+        "Bank",
+        "Bed",
+        "Effect",
+        "StateProfile",
+        "FloraInterface",
+        "WetlandZone",
+        "OpticalProfile",
+        "TidalProfile",
+        "MarineSurface"
+      ]
+    },
+    "status": {
+      "enum": [
+        "Planned",
+        "Prototype",
+        "VisualReview",
+        "Approved",
+        "Retired",
+        "Blocked"
+      ]
+    },
+    "units": {
+      "const": "SI"
+    },
+    "coordinateConvention": {
+      "const": "Unity local Y-up; +Z nominal downstream"
+    },
+    "verticalDatumId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evidenceClass": {
+      "enum": [
+        "Measured",
+        "Calibrated",
+        "Illustrative",
+        "Laboratory"
+      ]
+    },
+    "lengthM": {
+      "type": "number",
+      "minimum": 0
+    },
+    "ports": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/port"
+      }
+    },
+    "crossSections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "orderedOffsetsAndBedYM": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 2,
+              "maxItems": 2
+            },
+            "minItems": 2
+          }
+        },
+        "required": [
+          "id",
+          "orderedOffsetsAndBedYM"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "operatingRanges": {
+      "type": "object",
+      "properties": {
+        "lengthM": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "widthM": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "depthM": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "slopeRatio": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "dischargeM3S": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "curvaturePerM": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        }
+      },
+      "required": [
+        "lengthM",
+        "widthM",
+        "depthM",
+        "slopeRatio",
+        "dischargeM3S",
+        "curvaturePerM"
+      ],
+      "additionalProperties": false
+    },
+    "boundaryConditions": {
+      "type": "string",
+      "minLength": 1
+    },
+    "terrainFit": {
+      "type": "string",
+      "minLength": 1
+    },
+    "requiresRevalidationAfterParameterChange": {
+      "const": true
+    },
+    "geometry": {
+      "type": "object",
+      "properties": {
+        "surfaceMethod": {
+          "type": "string",
+          "minLength": 1
+        },
+        "solidAssetIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "collisionMethod": {
+          "type": "string",
+          "minLength": 1
+        },
+        "footprint": {
+          "type": "string",
+          "minLength": 1
+        },
+        "anchors": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "required": [
+        "surfaceMethod",
+        "solidAssetIds",
+        "collisionMethod",
+        "footprint",
+        "anchors"
+      ],
+      "additionalProperties": false
+    },
+    "physics": {
+      "type": "object",
+      "properties": {
+        "densityKgM3": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "viscosityPaS": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "surfaceTensionNM": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "temperatureC": {
+          "type": "number"
+        },
+        "model": {
+          "type": "string",
+          "minLength": 1
+        },
+        "calibration": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "densityKgM3",
+        "viscosityPaS",
+        "surfaceTensionNM",
+        "temperatureC",
+        "model",
+        "calibration"
+      ],
+      "additionalProperties": false
+    },
+    "optics": {
+      "type": "object",
+      "properties": {
+        "profileId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "refractiveIndex": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "absorptionRGBPerM": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": 0
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "scatterRGBPerM": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "minimum": 0
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "dataBasis": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "profileId",
+        "refractiveIndex",
+        "absorptionRGBPerM",
+        "scatterRGBPerM",
+        "dataBasis"
+      ],
+      "additionalProperties": false
+    },
+    "environmentalStates": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "materials": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "foamAndWetnessMasks": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "audioZones": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "dependencies": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "runtimeMethod": {
+      "type": "string",
+      "minLength": 1
+    },
+    "qualityBudgetNote": {
+      "type": "string",
+      "minLength": 1
+    },
+    "preview": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": [
+            "NotProduced",
+            "Produced"
+          ]
+        },
+        "durationS": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "fps": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "loop": {
+          "enum": [
+            "Candidate",
+            "Loop",
+            "Transient"
+          ]
+        },
+        "evidence": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "status",
+        "durationS",
+        "fps",
+        "loop"
+      ],
+      "additionalProperties": false,
+      "description": "Champ historique de schéma 1, pour la lecture des lots antérieurs."
+    },
+    "validation": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": [
+            "NotTested",
+            "Pass",
+            "Fail",
+            "Blocked"
+          ]
+        },
+        "scenarioIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^T(0[1-9]|[1-5][0-9]|6[0-4])$"
+          }
+        },
+        "evidence": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "status",
+        "scenarioIds"
+      ],
+      "additionalProperties": false
+    },
+    "domain": {
+      "type": "object",
+      "properties": {
+        "hostAssetId": {
+          "type": "string",
+          "pattern": "^WAT-[0-9]{3}$"
+        },
+        "localFootprint": {
+          "type": "string",
+          "minLength": 1
+        },
+        "anchors": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "boundarySource": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "hostAssetId",
+        "localFootprint",
+        "anchors",
+        "boundarySource"
+      ],
+      "additionalProperties": false
+    },
+    "impact": {
+      "type": "object",
+      "properties": {
+        "linkedWaterbodyId": {
+          "type": "string",
+          "pattern": "^WAT-[0-9]{3}$"
+        },
+        "centerM": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "halfExtentM": {
+          "type": "array",
+          "items": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "dropM": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "inflowM3S": {
+          "type": "number",
+          "minimum": 0
+        },
+        "representation": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "linkedWaterbodyId",
+        "centerM",
+        "halfExtentM",
+        "dropM",
+        "inflowM3S",
+        "representation"
+      ],
+      "additionalProperties": false
+    },
+    "storage": {
+      "type": "object",
+      "properties": {
+        "stageVolumeSamples": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "stageYM": {
+                "type": "number"
+              },
+              "volumeM3": {
+                "type": "number",
+                "minimum": 0
+              }
+            },
+            "required": [
+              "stageYM",
+              "volumeM3"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 2
+        },
+        "nominalStageYM": {
+          "type": "number"
+        },
+        "outletCrestYM": {
+          "type": "number"
+        },
+        "nominalOutflowM3S": {
+          "type": "number",
+          "minimum": 0
+        },
+        "law": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "stageVolumeSamples",
+        "nominalStageYM",
+        "outletCrestYM",
+        "nominalOutflowM3S",
+        "law"
+      ],
+      "additionalProperties": false
+    },
+    "state": {
+      "type": "object",
+      "properties": {
+        "driver": {
+          "type": "string",
+          "minLength": 1
+        },
+        "timeDomain": {
+          "enum": [
+            "PhysicalSeconds",
+            "ScenarioTime"
+          ]
+        },
+        "numericParameters": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "value": {
+                "type": "number"
+              },
+              "unit": {
+                "type": "string",
+                "minLength": 1
+              },
+              "basis": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "value",
+              "unit",
+              "basis"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "wetnessCurve": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "elapsedS": {
+                "type": "number",
+                "minimum": 0
+              },
+              "wetnessRatio": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              }
+            },
+            "required": [
+              "elapsedS",
+              "wetnessRatio"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 2
+        },
+        "queryState": {
+          "enum": [
+            "Valid",
+            "Dry",
+            "Outside",
+            "Uninitialized",
+            "Unavailable",
+            "Stale"
+          ]
+        },
+        "hasFreeWater": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "driver",
+        "timeDomain",
+        "numericParameters"
+      ],
+      "additionalProperties": false
+    },
+    "viewport": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "frameStart",
+        "frameEnd",
+        "fps",
+        "playback"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "NotInspected",
+            "Inspected"
+          ]
+        },
+        "frameStart": {
+          "type": "integer"
+        },
+        "frameEnd": {
+          "type": "integer"
+        },
+        "fps": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "playback": {
+          "enum": [
+            "Continuous",
+            "Loop",
+            "Transient"
+          ]
+        },
+        "cacheDependencies": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^//[^/\\\\:].+"
+          }
+        },
+        "inspectionRef": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "editPolicy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "liveParameters",
+        "recomputeParameters",
+        "rebakeParameters",
+        "fixedParameters"
+      ],
+      "properties": {
+        "liveParameters": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "recomputeParameters": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "rebakeParameters": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "fixedParameters": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "assetId",
+    "variantId",
+    "kind",
+    "status",
+    "units",
+    "coordinateConvention",
+    "verticalDatumId",
+    "evidenceClass",
+    "lengthM",
+    "ports",
+    "crossSections",
+    "operatingRanges",
+    "boundaryConditions",
+    "terrainFit",
+    "requiresRevalidationAfterParameterChange",
+    "environmentalStates",
+    "materials",
+    "foamAndWetnessMasks",
+    "audioZones",
+    "dependencies",
+    "runtimeMethod",
+    "qualityBudgetNote",
+    "validation"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "port": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Z][A-Z0-9_]*$"
+        },
+        "role": {
+          "enum": [
+            "inlet",
+            "outlet",
+            "bidirectional"
+          ]
+        },
+        "connectionClass": {
+          "type": "string",
+          "minLength": 1
+        },
+        "crossSectionId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "positionM": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "outwardNormal": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "flowTangent": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "widthM": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "bedYM": {
+          "type": "number"
+        },
+        "waterYM": {
+          "type": "number"
+        },
+        "depthM": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "sectionAreaM2": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "outwardDischargeM3S": {
+          "type": "number"
+        },
+        "outwardMeanSpeedMps": {
+          "type": "number"
+        },
+        "fluxRangeM3S": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "tolerances": {
+          "type": "object",
+          "properties": {
+            "positionM": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "normalAngleDeg": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 45
+            },
+            "tangentAngleDeg": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 45
+            },
+            "stageM": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "bedM": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "widthM": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "areaM2": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "depthM": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "fluxM3S": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "speedMps": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            }
+          },
+          "required": [
+            "positionM",
+            "normalAngleDeg",
+            "tangentAngleDeg",
+            "stageM",
+            "bedM",
+            "widthM",
+            "areaM2",
+            "depthM",
+            "fluxM3S",
+            "speedMps"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "id",
+        "role",
+        "connectionClass",
+        "crossSectionId",
+        "positionM",
+        "outwardNormal",
+        "flowTangent",
+        "widthM",
+        "bedYM",
+        "waterYM",
+        "depthM",
+        "sectionAreaM2",
+        "outwardDischargeM3S",
+        "outwardMeanSpeedMps",
+        "fluxRangeM3S",
+        "tolerances"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "enum": [
+              "Reach",
+              "Transition",
+              "Junction",
+              "Fall",
+              "Outlet"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "ports": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "Approved"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "validation": {
+            "properties": {
+              "status": {
+                "const": "Pass"
+              },
+              "scenarioIds": {
+                "minItems": 1
+              }
+            },
+            "required": [
+              "evidence"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "enum": [
+              "Source",
+              "Reach",
+              "Transition",
+              "Junction",
+              "Fall",
+              "Reservoir",
+              "Outlet",
+              "MarineSurface"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "geometry"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "Fall"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "impact"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "Reservoir"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "storage"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "StateProfile"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "state",
+          "domain"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "schemaVersion": {
+            "const": 1
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "preview"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "schemaVersion": {
+            "const": 1
+          },
+          "status": {
+            "const": "Approved"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "preview": {
+            "properties": {
+              "status": {
+                "const": "Produced"
+              }
+            },
+            "required": [
+              "evidence"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "schemaVersion": {
+            "const": 2
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "viewport",
+          "editPolicy"
+        ],
+        "not": {
+          "required": [
+            "preview"
+          ]
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "schemaVersion": {
+            "const": 2
+          },
+          "status": {
+            "const": "Approved"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "viewport": {
+            "properties": {
+              "status": {
+                "const": "Inspected"
+              }
+            },
+            "required": [
+              "inspectionRef"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

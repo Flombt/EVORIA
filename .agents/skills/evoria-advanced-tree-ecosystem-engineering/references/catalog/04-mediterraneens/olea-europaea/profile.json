@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "assetId": "TREE_OLIVE_HERO_01",
+  "scientificName": "Olea europaea",
+  "nameFr": "Olivier ancien",
+  "taxonId": "olea-europaea",
+  "synonyms": [],
+  "category": "04-mediterraneens",
+  "origin": "historical",
+  "factorySpeciesKey": "olea_europaea",
+  "atlasId": "olea-europaea",
+  "historicalSource": "EVORIA_Tree_Library/10_olivier_ancien/README.md",
+  "registryStatus": "Unity Integration",
+  "registryVariantIds": [
+    "TREE_OLIVE_ADULT_01",
+    "TREE_OLIVE_WILD_01",
+    "TREE_OLIVE_MULTISTEM_01",
+    "TREE_OLIVE_DEAD_01"
+  ],
+  "sourceEvidence": [
+    {
+      "kind": "botanical",
+      "url": "https://www.infoflora.ch/fr/flore/olea-europaea.html"
+    }
+  ],
+  "artTarget": {
+    "heightM": 8.0,
+    "trunkDiameterM": 1.4,
+    "crownDiameterM": 11.0,
+    "status": "art-direction"
+  },
+  "availableAssets": {
+    "blend": [
+      "ArtSource/Trees/Oleaceae/Olea/europaea/TREE_OLIVE_HERO_01.blend"
+    ],
+    "fbx": [
+      "Assets/_Project/Environment/Trees/Oleaceae/Olea/europaea/TREE_OLIVE_HERO_01.fbx"
+    ],
+    "prefab": []
+  },
+  "placement": {
+    "approved": false,
+    "profile": null,
+    "stationIntent": "Varier terrain sec, pente ou individu cultivé documenté. Localiser fruits et creux par étendue utile."
+  },
+  "requiredChecks": [
+    "T18",
+    "T21",
+    "T22",
+    "T23",
+    "T25",
+    "T28"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "assetId": "TREE_MOUNTAIN_PINE_HERO_01",
+  "scientificName": "Pinus mugo subsp. uncinata",
+  "nameFr": "Pin à crochets",
+  "taxonId": "pinus-mugo-subsp-uncinata",
+  "synonyms": [
+    "Pinus uncinata",
+    "Pin à crochets",
+    "pin de montagne dressé"
+  ],
+  "category": "03-coniferes-montagnards",
+  "origin": "alpine-candidate",
+  "factorySpeciesKey": null,
+  "atlasId": "pinus-mugo",
+  "historicalSource": null,
+  "registryStatus": null,
+  "registryVariantIds": [],
+  "sourceEvidence": [
+    {
+      "kind": "botanical",
+      "url": "https://www.infoflora.ch/fr/flore/pinus-mugo-subsp-uncinata.html"
+    }
+  ],
+  "artTarget": {
+    "heightM": 10.0,
+    "trunkDiameterM": null,
+    "crownDiameterM": null,
+    "status": "art-direction"
+  },
+  "availableAssets": {
+    "blend": [],
+    "fbx": [],
+    "prefab": []
+  },
+  "placement": {
+    "approved": false,
+    "profile": null,
+    "stationIntent": "Comparer pinède de montagne et limite supérieure. Justifier sol, drainage, exposition et neige avec données régionales."
+  },
+  "requiredChecks": [
+    "T03",
+    "T19",
+    "T24",
+    "T36",
+    "T45"
+  ]
+}

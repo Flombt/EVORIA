@@ -6,9 +6,11 @@ description: >-
 
 # Atmosphère, astronomie et météo d’Evoria
 
+Pour les champs reçus par les surfaces naturelles, appliquer le [standard commun de production des assets naturels](../../../docs/art/ASSET_PRODUCTION_STANDARD.md) et vérifier leurs propriétaires.
+
 ## Périmètre
 
-Utilise cette compétence pour définir les données d’autorité du monde atmosphérique, calculer le ciel d’un lieu et d’une date, concevoir une météo spatiale ou rare, calibrer son optique ou éprouver ses effets cumulés. Pour régler une transition locale à partir d’états existants, utilise [météo opérationnelle](../evoria-weather-environment/SKILL.md). Pour composer la lumière d’un plan fixe, utilise [lumière et atmosphère](../evoria-lighting-atmosphere/SKILL.md).
+Utilise cette compétence pour définir les données d’autorité du monde atmosphérique, calculer le ciel d’un lieu et d’une date, concevoir une météo spatiale ou rare, calibrer son optique ou éprouver ses effets cumulés. Pour régler une transition locale à partir d’états existants, utilise [météo opérationnelle](../evoria-weather-environment/SKILL.md). Pour traduire les états météo et célestes en éclairage, ombres, reflets et réponse des surfaces, associe [éclairage avancé](../evoria-advanced-lighting-engineering/SKILL.md). Pour composer un plan fixe, utilise [la procédure courte](../evoria-lighting-atmosphere/SKILL.md).
 
 Vérifie le [jalon](../../../docs/ROADMAP.md), l’[éditeur exact](../../../ProjectSettings/ProjectVersion.txt), les [packages résolus](../../../Packages/packages-lock.json) et le [pipeline graphique](../../../docs/GRAPHICS_PIPELINE.md). Dans la Fondation, le moment de lumière fixe de la vallée reste la référence. Applique ce guide aux études, aux choix d’intégration et à la préparation du laboratoire selon le livrable demandé.
 

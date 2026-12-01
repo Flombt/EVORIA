@@ -6,6 +6,8 @@ description: >-
 
 # Météo et état environnemental partagé
 
+Pour brancher le mouillage, la neige et les autres états sur un asset naturel, suivre le [standard commun de production des assets naturels](../../../docs/art/ASSET_PRODUCTION_STANDARD.md).
+
 1. Lis le jalon et distingue les références d’éclairage fixes des variations effectivement demandées. Définis une configuration lisible par le concepteur et un propriétaire runtime minimal de l’état environnemental. Spécifie les unités et bornes des valeurs partagées, par exemple direction et vitesse du vent, intensité normalisée de pluie et humidité retenue au sol.
 2. Donne à chaque consommateur sa réponse à un même état. La direction et la phase du vent entraînent la végétation, les rides et les particules. La pluie entraîne les impacts, l’ambiance audio et l’évolution des surfaces. Ajuste la lumière diffuse, les nuages et la brume selon le scénario et les options HDRP disponibles.
 3. Interpole les états sur une durée définie. Traite l’humidité comme une accumulation et une décroissance pour conserver la cohérence à l’arrêt de la pluie. Un consommateur activé tard doit obtenir l’état courant. Planifie une mise à jour groupée pour les paramètres globaux, puis applique les variations locales seulement où elles sont observables.

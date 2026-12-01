@@ -19,6 +19,10 @@ blender --disable-autoexec --background "Sorties/flore.blend" --python-exit-code
 
 Ajuster ensuite le cadrage, le niveau de sol et la lumière au modèle. L’option `--floor-z` fixe la hauteur du plan aux coordonnées de la source. L’option `--render` écrit le PNG à côté du .blend de présentation.
 
+## Aperçu dans la vue 3D
+
+Appliquer le [configurateur d’aperçu Blender](../../evoria-advanced-lighting-engineering/references/blender-asset-preview.md) à la collection du taxon. Ouvrir à l’échelle de l’individu entier, avec l’attache lisible. Contrôler le recto, le verso et le contre-jour des organes translucides, puis les nervures et le collet à la distance utile. Utiliser un plateau uniquement si l’ombre de contact aide à interpréter l’ancrage. Conserver la liste d’export du taxon dans la scène source.
+
 ## Source métrique et graphe d’organes
 
 Relever la version et ouvrir une source isolée pour le blockout. Utiliser les unités Metric à échelle 1, Z haut et un pivot au point d’ancrage (collet, rhizome repéré, attache locale d’hôte ou plan pour flottante libre). Conserver les courbes et réglages artistiques dans une collection source. Les collections d’export gardent le même repère. Dans une vue technique dédiée, utiliser un repère métrique et un objet de test asymétrique pour vérifier les axes.

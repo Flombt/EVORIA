@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "geo_id": "GEO-077",
+  "status": "VisualReview",
+  "updated": "2026-12-01",
+  "versions": {
+    "blender": "5.2.1 LTS",
+    "unity": "6000.2.13f1",
+    "hdrp": "17.2.0",
+    "revision": "5bddc72 et modifications locales, validation isolée"
+  },
+  "paths": {
+    "blend": "ArtSource/Geology/GEO-077/GEO077_SmallSiliceousPebble.blend",
+    "exports": [
+      "Assets/_Project/Environment/Geology/RiverStones/GEO077/Models/SM_GEO077_Clasts.fbx",
+      "Assets/_Project/Environment/Geology/RiverStones/GEO077/Models/SM_GEO077_BankPatch.fbx"
+    ],
+    "materials": [
+      "Assets/_Project/Environment/Geology/RiverStones/GEO077/Materials/M_GEO077_QuartzDry.mat",
+      "Assets/_Project/Environment/Geology/RiverStones/GEO077/Materials/M_GEO077_QuartzDamp.mat",
+      "Assets/_Project/Environment/Geology/RiverStones/GEO077/Materials/M_GEO077_QuartzWet.mat",
+      "Assets/_Project/Environment/Geology/RiverStones/GEO077/Materials/M_GEO077_BankMatrix.mat",
+      "Assets/_Project/Environment/Geology/RiverStones/GEO077/Materials/M_GEO077_BankRelief.mat"
+    ],
+    "terrain_layers": [],
+    "prefabs": [
+      {
+        "path": "Assets/_Project/Environment/Geology/RiverStones/GEO077/P_GEO077_BankPatch.prefab",
+        "guid": "88861da9beb60624bacdf526babb62f9"
+      }
+    ]
+  },
+  "provenance": [
+    {
+      "type": "blender",
+      "title": "GEO-077 sculpt et cartes originaux EVORIA",
+      "author": "EVORIA",
+      "source": "ArtSource/Geology/GEO-077/GEO077_SmallSiliceousPebble.blend",
+      "accessed_on": "2026-12-01",
+      "license": "Création originale pour EVORIA, droits de redistribution à la décision du propriétaire du projet.",
+      "reuse_status": "cleared_for_project",
+      "scale": "m dans Blender, 38 × 25 × 17 mm mesurés sur le FBX réimporté.",
+      "locality": "Banc siliceux de laboratoire",
+      "observed_trait": "Bombement irrégulier, court reste de cassure, pan d’appui et patine douce.",
+      "generation": {
+        "workflow": "Tools/Blender/Geology/build_geo077.py v1.0",
+        "model": "Blender 5.2.1 LTS",
+        "seed": 770051,
+        "prompt_sha256": null
+      }
+    },
+    {
+      "type": "photo",
+      "title": "Carbis Bay Pebble, OU module rocks",
+      "author": "The Open University",
+      "source": "https://www.virtualmicroscope.org/content/carbis-bay-pebble",
+      "accessed_on": "2026-12-01",
+      "license": null,
+      "reuse_status": "reference_only",
+      "scale": "Cotes du témoin à vérifier.",
+      "locality": "Carbis Bay, Cornwall (Royaume-Uni)",
+      "observed_trait": "Référence de forme d’un claste de plage. Parent et relation à un bassin fluvial à vérifier.",
+      "generation": {
+        "workflow": null,
+        "model": null,
+        "seed": null,
+        "prompt_sha256": null
+      }
+    },
+    {
+      "type": "unity",
+      "title": "GEO-077 laboratoire HDRP",
+      "author": "EVORIA",
+      "source": "docs/art/geology/GEO-077/Player/RG24_Water_29mm.png",
+      "accessed_on": "2026-12-01",
+      "license": "Captures originales EVORIA.",
+      "reuse_status": "cleared_for_project",
+      "scale": "Unité Unity en mètres, coupon 0,62 × 0,42 m.",
+      "locality": "Laboratoire EVORIA",
+      "observed_trait": "Patch avec contact à la matrice et niveaux HDRP injectés.",
+      "generation": {
+        "workflow": "Geo077LaboratoryRun",
+        "model": "Unity 6000.2.13f1 / HDRP 17.2.0",
+        "seed": 770051,
+        "prompt_sha256": null
+      }
+    }
+  ],
+  "studio_preview": "docs/art/geology/GEO-077/GEO077_Studio.png",
+  "context_capture": "docs/art/geology/GEO-077/Player/RG24_Water_29mm.png",
+  "prefab_contents": [
+    "LODGroup",
+    "Geo077PatchLod",
+    "LOD0_Geometry/BankMatrix",
+    "LOD0_Geometry/ClastsDry",
+    "LOD0_Geometry/ClastsDamp",
+    "LOD0_Geometry/ClastsWet",
+    "LOD1_SurfaceRelief"
+  ],
+  "lods": [
+    {
+      "level": 0,
+      "triangles": 64768,
+      "screen_relative_height": 0.11861837,
+      "collider": null
+    },
+    {
+      "level": 1,
+      "triangles": 1408,
+      "screen_relative_height": 0.002,
+      "collider": null
+    }
+  ],
+  "performance": [
+    {
+      "build": "Geo077Laboratory Windows Development 6000.2.13f1",
+      "scenario": "Matrice seule",
+      "profile": "Standalone Windows Development, D3D12 Split Jobs, Ultra, HDRP 17.2.0, 2560×1440 interne et sortie, RTX 5070 Ti Laptop",
+      "cpu_ms": 8.8636,
+      "gpu_ms": null,
+      "frame_p50_ms": 8.8736,
+      "frame_p95_ms": 11.1266,
+      "texture_bytes": 1180992,
+      "mesh_bytes": 33808,
+      "draw_calls": 32,
+      "evidence": "docs/art/geology/GEO-077/Player/FrameSamples.csv"
+    },
+    {
+      "build": "Geo077Laboratory Windows Development 6000.2.13f1",
+      "scenario": "1 patch, 144 galets",
+      "profile": "Standalone Windows Development, D3D12 Split Jobs, Ultra, HDRP 17.2.0, 2560×1440 interne et sortie, RTX 5070 Ti Laptop",
+      "cpu_ms": 9.3465,
+      "gpu_ms": null,
+      "frame_p50_ms": 9.3723,
+      "frame_p95_ms": 12.8598,
+      "texture_bytes": 3542976,
+      "mesh_bytes": 1541536,
+      "draw_calls": 51,
+      "evidence": "docs/art/geology/GEO-077/Player/FrameSamples.csv"
+    },
+    {
+      "build": "Geo077Laboratory Windows Development 6000.2.13f1",
+      "scenario": "7 patches, 1 008 galets",
+      "profile": "Standalone Windows Development, D3D12 Split Jobs, Ultra, HDRP 17.2.0, 2560×1440 interne et sortie, RTX 5070 Ti Laptop",
+      "cpu_ms": 8.866,
+      "gpu_ms": null,
+      "frame_p50_ms": 8.8908,
+      "frame_p95_ms": 12.0545,
+      "texture_bytes": 3542976,
+      "mesh_bytes": 1541536,
+      "draw_calls": 126,
+      "evidence": "docs/art/geology/GEO-077/Player/FrameSamples.csv"
+    }
+  ],
+  "validation_report": "docs/art/geology/GEO-077/RAPPORT.md",
+  "limits": [
+    "Le témoin fluvial local reste à identifier et à mesurer. Le parent GEO-051 est retenu pour le coupon de laboratoire.",
+    "Dépôt, courant, humidité et niveaux HDRP proviennent de données de laboratoire. L’intégration demande les champs des fournisseurs de la vallée.",
+    "Les références comparatrices des essais RG restent à qualifier. Les essais ont été exécutés à l’échelle de GEO-077.",
+    "Les mesures isolées GPU et thread de rendu ne sont pas exploitables sur les deux configurations testées.",
+    "Validation dans la copie HDRP 17.2.0. HDRP 17.6 et l’implantation de terrain restent à qualifier.",
+    "Le Frame Debugger a renvoyé 0 événement en batch. L’attribution des draws aux passes reste à confirmer."
+  ]
+}

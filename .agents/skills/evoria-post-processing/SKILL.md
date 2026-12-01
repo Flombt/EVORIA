@@ -6,6 +6,8 @@ description: >-
 
 # Traitement final de l’image
 
+Pour comparer des assets naturels, contrôler l’exposition et les effets de caméra selon le [standard commun de production des assets naturels](../../../docs/art/ASSET_PRODUCTION_STANDARD.md).
+
 1. Fige une scène et un cadrage avec l’exposition fixe et un réglage neutre comme contrôle. Vérifie au préalable qu’éclairage, matériaux et balance des valeurs produisent les contrastes attendus. Contrôle la caméra, le masque, les priorités et les distances de mélange des Volumes.
 2. Ajuste l’exposition et sa plage d’adaptation, le tonemapping, puis la balance des blancs et le color grading. Compare ombres, tons moyens et hautes lumières sur une surface neutre et sur le paysage. Garde le bloom, le vignettage et les aberrations suffisamment discrets pour préserver les silhouettes et les couleurs.
 3. Compare TAA à résolution native sur un travelling de référence. Si une image scintille ou laisse des traînées, contrôle d’abord la résolution interne, les vecteurs de mouvement, l’alpha cutout, les détails fins et les effets temporels. Change un paramètre à la fois.

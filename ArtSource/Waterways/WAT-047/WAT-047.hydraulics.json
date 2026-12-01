@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "assetId": "WAT-047",
+  "variantId": "LOW_BEDROCK_STEP_LAB_V1",
+  "units": "SI",
+  "axes": "x transverse, y up, z downstream (Unity). Blender (x,z,y). Pivot IN horizontal datum z = 0.",
+  "gravityMps2": 9.81,
+  "durationS": 9,
+  "previewFps": 30,
+  "pulsePeriodS": 1.5,
+  "firstReleaseS": 0.55,
+  "foamDelayS": 0.045,
+  "approachStartM": -0.75,
+  "lipZM": 0.4,
+  "basinStartM": 0.61,
+  "outletZM": 1.8,
+  "outletExtensionZM": 2.55,
+  "crestBedM": -0.0645,
+  "ports": [
+    {
+      "id": "IN",
+      "direction": "In",
+      "connectionClass": "WAT047_LAB_SECTION",
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "bedM": -0.085,
+      "zM": 0
+    },
+    {
+      "id": "OUT",
+      "direction": "Out",
+      "connectionClass": "WAT047_LAB_SECTION",
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "bedM": -0.7,
+      "zM": 1.8
+    }
+  ],
+  "basinSections": [
+    {
+      "zM": 0.61,
+      "widthM": 0.52
+    },
+    {
+      "zM": 0.77,
+      "widthM": 0.77
+    },
+    {
+      "zM": 1.02,
+      "widthM": 0.95
+    },
+    {
+      "zM": 1.37,
+      "widthM": 0.89
+    },
+    {
+      "zM": 1.61,
+      "widthM": 0.71
+    },
+    {
+      "zM": 1.8,
+      "widthM": 0.6
+    }
+  ],
+  "states": [
+    {
+      "id": "nominal",
+      "dischargeM3S": 0.06,
+      "approachStageM": 0.115,
+      "outletStageM": -0.5,
+      "lipStageM": 0,
+      "portWidthM": 0.6,
+      "lipWidthM": 0.6,
+      "lipSpeedMps": 1.55,
+      "basinWidthFactor": 1
+    },
+    {
+      "id": "etiage",
+      "dischargeM3S": 0.018,
+      "approachStageM": 0.06,
+      "outletStageM": -0.525,
+      "lipStageM": -0.03,
+      "portWidthM": 0.46,
+      "lipWidthM": 0.43,
+      "lipSpeedMps": 1.22,
+      "basinWidthFactor": 0.7666666667
+    }
+  ],
+  "tolerances": {
+    "posM": 0.005,
+    "stageM": 0.005,
+    "bedM": 0.01,
+    "widthM": 0.01,
+    "sectionM2": 0.005,
+    "dischargeM3S": 0.002,
+    "speedMps": 0.04,
+    "angleDeg": 2,
+    "trajectoryM": 0.012,
+    "thicknessM": 0.004,
+    "referenceTimingS": 0.034
+  },
+  "limits": {
+    "testedDropM": [
+      0.5,
+      0.495
+    ],
+    "sensitivityDropM": [
+      0.25,
+      0.375,
+      0.5,
+      0.625,
+      0.75
+    ],
+    "hydraulicAssumption": "Steady fixture, one-way ports, no lateral inflow, Qout equals Qin at steady state; no site inference",
+    "jumpRule": "No compatible port or horizontal routing between lip and upper-sheet impact; downflow supplied by explicit fall flight",
+    "fragmentation": "Coherent sheet with edge striae, small breakup at the toe; no full-jet disintegration objective",
+    "lodNearM": 5.5,
+    "lodFarM": 12,
+    "lodBlendM": 1.5
+  }
+}
