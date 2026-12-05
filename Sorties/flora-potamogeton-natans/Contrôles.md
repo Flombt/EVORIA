@@ -1,6 +1,6 @@
 # Potamot nageant | Contrôles de la planche et de la source
 
-*Potamogeton natans* L. · Potamogetonaceae · `flora-potamogeton-natans` · Entrée EVORIA 08.114<br>
+*Potamogeton natans* L. · Potamogetonaceae · `flora-potamogeton-natans` · Entrée EVORIA 08.114  
 Étude du 30 novembre 2026 · [Planche botanique](Planche_Potamot_nageant.pdf) · [Source Blender](FLORA_POTAMOGETON_NATANS_BLOCKOUT_01.blend)
 
 ## Traits vérifiés, stades et échelles
@@ -29,17 +29,17 @@ Trois états du même pied, seed **11429**, sont accessibles aux repères **1**,
 | 50 | Floraison | 7 limbes et 1 épi fleuri | 0,562 m | 63 | 180 964 |
 
 - En floraison, les rapports longueur/largeur mesurés des sept limbes s’étendent de **2,09 à 2,33**. Le limbe témoin L02 mesure **93,7 × 43,5 mm** avec un pétiole de **141,4 mm** et une bande d’articulation de construction de **8,6 mm**. Les limbes ont une légère cambrure. Le matériau garde une transmission nulle et un reflet de surface modéré.
-- Le phyllode de la vue 07 a pour cotes de construction **165 × 2,44 mm**. L’épi de **45,3 mm** comporte **11** verticilles et **43** fleurs ou boutons figurés. Son pédoncule suit un axe de **96,0 mm**.
+- Le phyllode de la vue 07 a pour cotes de construction **165 × 2,44 mm**. L’épi de **45,3 mm** comporte **11** verticilles et **43** fleurs ou boutons figurés. Son pédoncule suit un axe de **96,0 mm**. 
 - L’axe du rhizome mesure **18,8 cm** sur sa courbe. L’étendue, les nœuds et les racines figurés gardent un statut d’hypothèse morphologique à vérifier sur coupe locale.
 
 ## Réouverture de la source Blender
 
 Fichier livré rouvert avec **Blender 5.2.1 LTS** (`9e2066aef7ef`). La scène **Potamot nageant · studio blanc** s’ouvre sur **01 · Studio trois quarts** au repère 50, unités métriques à l’échelle 1 et Z vertical. Le plan blanc mat est sous les racines à **Z = -0,064 m**. La principale diffuse de **16,2 W**, le remplissage de **5,9 W** et le contre-jour de **7,0 W** appartiennent au studio. Le compositeur produit le blanc opaque et conserve l’ombre de contact du plan.
 
-- **Ancrage.** `ANCRAGE · fond` à **(0, 0, 0) m**. Intersections de surface vérifiées à la jonction rhizome-tige et aux sept jonctions pétiole-limbe. Une translation de **(+83, -59, +24) mm** a entraîné le rhizome, la tige, le pétiole témoin et son limbe. Erreur maximale **0,02 µm**.
-- **Maillages.** Sur les trois états, zéro triangle dégénéré et zéro arête ouverte ou partagée par plus de deux faces dans les maillages évalués. Les matériaux et les données de nervation restent dans la source.
-- **Export.** Aller-retour glTF de contrôle à la pose de floraison, à partir de `POTAMOGETON NATANS · EXPORT`. Les **63** maillages réimportés correspondent aux noms du sujet évalué et sont parents du pivot à l’origine. Le plan, les appareils et les lumières appartiennent à la collection Studio. Pour reproduire cet export, sélectionner le pivot et les organes affichés, puis activer dans glTF **Selected Objects**, **Apply Modifiers** et **Use Current Frame**.
-- **Commandes d’édition.** Le texte Blender `EVORIA · Lire le blockout` repère les états, caméras et calques de vue. Choisir la caméra, le repère et la résolution de la vue. Activer son calque de vue pour le rendu et le choisir sur `Render Layers` dans le compositeur. Les vues 02 et 03 reprennent la caméra 01.
+- **Ancrage.** `ANCRAGE · fond` à **(0, 0, 0) m**. Intersections de surface vérifiées à la jonction rhizome-tige et aux sept jonctions pétiole-limbe. Une translation de **(+83, -59, +24) mm** a entraîné le rhizome, la tige, le pétiole témoin et son limbe. Erreur maximale **0,02 µm**. 
+- **Maillages.** Sur les trois états, zéro triangle dégénéré et zéro arête ouverte ou partagée par plus de deux faces dans les maillages évalués. Les matériaux et les données de nervation restent dans la source. 
+- **Export.** Aller-retour glTF de contrôle à la pose de floraison, à partir de `POTAMOGETON NATANS · EXPORT`. Les **63** maillages réimportés correspondent aux noms du sujet évalué et sont parents du pivot à l’origine. Le plan, les appareils et les lumières appartiennent à la collection Studio. Pour reproduire cet export, sélectionner le pivot et les organes affichés, puis activer dans glTF **Selected Objects**, **Apply Modifiers** et **Use Current Frame**. 
+- **Commandes d’édition.** Le texte Blender `EVORIA · Lire le blockout` repère les états, caméras et calques de vue. Choisir la caméra, le repère et la résolution de la vue. Activer son calque de vue pour le rendu et le choisir sur `Render Layers` dans le compositeur. Les vues 02 et 03 reprennent la caméra 01. 
 
 ## Champ d’eau commun aux nénuphars
 
@@ -86,5 +86,5 @@ Le taxon s’implante au fond en bassin et en eaux lentes ou tranquilles. Le por
 
 À relever sur un témoin identifié et avec une échelle dans le plan de coupe, la continuité et la profondeur du rhizome, la position des émetteurs de racines, la chronologie de coexistence, le débattement des limbes et la longueur des pétioles. Mesurer aussi la profondeur, le courant, le substrat, le pH et la température pour établir le profil de placement.
 
-Empreinte SHA-256 de la source contrôlée<br>
+Empreinte SHA-256 de la source contrôlée  
 `7cf53c3270c5c429a90d0fbe0063ec733febd62fe1d17986965d19928c49bcda`

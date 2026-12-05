@@ -1,6 +1,8 @@
 # Sapin pectiné · production et inspection
 
-La source éditable et le prefab du `TREE_SILVER_FIR_HERO_01` suivent la nomenclature `Pinaceae/Abies/alba`. Le [catalogue](catalog.json) donne les chemins et le statut. [Source Blender](../../../ArtSource/Trees/Pinaceae/Abies/alba) · [Assets Unity](../../../Assets/_Project/Environment/Trees/Pinaceae/Abies/alba)
+Cette recette documente le sapin existant. Toute création ou reprise ordinaire suit le [standard Model First](../ASSET_PRODUCTION_STANDARD.md#model-first). Utiliser les étapes d’export et Unity lorsqu’elles sont demandées.
+
+Le [catalogue](catalog.json) donne les chemins et le statut de `TREE_SILVER_FIR_HERO_01`. [Source Blender](../../../ASSETS_3D_READY/Trees/TREE_SILVER_FIR_HERO_01.blend) · [Assets Unity](../../../Assets/_Project/Environment/Trees/Pinaceae/Abies/alba)
 
 ## Source et rendus Blender
 

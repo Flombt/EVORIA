@@ -166,7 +166,7 @@ L'asset ne peut être déclaré Approved que si les vérifications indispensable
 Respecter l'arborescence existante ; à défaut utiliser :
 
 ```text
-ArtSource/Trees/chataignier/TREE_CHESTNUT_HERO_01.blend
+ASSETS_3D_READY/Trees/TREE_CHESTNUT_HERO_01.blend
 ArtSource/Textures/Trees/chataignier/
 Tools/Blender/Trees/
 Assets/Evoria/Environment/Trees/chataignier/Models/

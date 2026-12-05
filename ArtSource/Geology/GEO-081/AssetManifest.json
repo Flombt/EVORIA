@@ -10,7 +10,7 @@
     "revision": "5bddc72 et modifications locales, validation isolée"
   },
   "paths": {
-    "blend": "ArtSource/Geology/GEO-081/GEO081_QuartzVeinedPebble.blend",
+    "blend": "ASSETS_3D_READY/Rocks/GEO081_QuartzVeinedPebble.blend",
     "exports": [
       "Assets/_Project/Environment/Geology/RiverStones/GEO081/Models/SM_GEO081_QuartzVeinedPebbles.fbx"
     ],
@@ -39,7 +39,7 @@
       "type": "blender",
       "title": "GEO-081 volume de filon, clastes et atlas originaux EVORIA",
       "author": "EVORIA",
-      "source": "ArtSource/Geology/GEO-081/GEO081_QuartzVeinedPebble.blend",
+      "source": "ASSETS_3D_READY/Rocks/GEO081_QuartzVeinedPebble.blend",
       "accessed_on": "2026-12-01",
       "license": "Création originale pour EVORIA. Droits de redistribution à la décision du propriétaire.",
       "reuse_status": "cleared_for_project",

@@ -24,7 +24,7 @@ Graminée stolonifère de 0,50 à 1,20 m. Feuilles plutôt larges, panicule pyra
 
 ## Implantation et revue dans Unity
 
-Tester un peuplement de sous-bois frais et riche. Capturer panicule en profil sombre et vérifier les épillets sans longues arêtes ajoutées. [Placement](../../placement.md) · [Validation](../../validation.md)
+Pour un essai de placement, tester un sous-bois frais et riche. Observer la panicule en profil sombre et vérifier les épillets sans longues arêtes ajoutées. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

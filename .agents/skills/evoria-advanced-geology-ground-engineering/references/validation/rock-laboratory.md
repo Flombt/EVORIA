@@ -1,5 +1,7 @@
 # Rock & Ground Laboratory
 
+Utiliser les essais de laboratoire et la qualification Unity pour une validation en environnement demandée. La source Blender courante suit les [vérifications essentielles](../../../../../docs/art/ASSET_PRODUCTION_STANDARD.md#vérifications-essentielles).
+
 Préparer une scène d’essai indépendante du jeu lors des futures productions. Réutiliser les conventions de caméra et de preuves du projet et le protocole de TreeLaboratory quand compatibles. Le studio blanc reste une scène ou collection séparée. Le laboratoire de géologie constitue une procédure et une grille de scénarios à matérialiser avec les assets demandés.
 
 | Poste | Montage d’essai |
@@ -13,6 +15,6 @@ Préparer une scène d’essai indépendante du jeu lors des futures productions
 
 Utiliser les réglages réellement lus dans le projet et les états de scène distincts. Caméra du projet comme base (hauteur documentée de 1,65 m et FOV horizontal de 90° pour Fondation), repère de 1 m, test proche 10–30 cm si accessible, vue à hauteur des yeux, mi-distance, panorama. Les distances sont des points de revue. Les seuils de LOD résultent de taille à l’écran et observations. Conserver caméra ou trajet en coordonnées, profil HDRP, exposition, lumière, état d’eau/météo et version des sources.
 
-Pour chaque cas, consigner entrées, étapes, résultat attendu, défauts, preuve et statut. Choisir les scénarios utiles au type de fiche dans [RG-01 à RG-44](scenarios.md). Réutiliser les [contrats](../environment/contracts.md) et distinguer un fournisseur branché d’une entrée de test injectée. Exécuter Blender et Unity dans leurs configurations identifiées lorsque l’asset existe. Capturer les réponses du projet et du Player selon le cas. Utiliser le [rapport reproductible](../../assets/validation-report.template.md).
+Pour chaque cas, consigner entrées, étapes, résultat attendu, défauts, preuve et statut. Choisir les scénarios utiles au type de fiche dans [RG-01 à RG-44](scenarios.md). Réutiliser les [contrats](../environment/contracts.md) et distinguer un fournisseur branché d’une entrée de test injectée. Exécuter les contrôles retenus dans les outils requis et relever les versions réellement utilisées. Capturer les réponses du projet et du Player selon le cas. Utiliser le [rapport reproductible](../../assets/validation-report.template.md).
 
 Pour une revue uniquement documentaire, relever les preuves déjà présentes et garder les scénarios dépendant des futurs assets dans l’état « À exécuter ». Présenter séparément les résultats des contrôles de catalogue et de document. [Benchmarks](../unity/performance.md) · [Protocole visuel et géologique](visual-geological-audit.md)

@@ -1,5 +1,7 @@
 # Planche documentaire
 
+Utiliser ce gabarit pour une planche botanique explicitement demandée. Réutiliser les références existantes et leurs chemins.
+
 - ID de taxon et nom de travail
 - Variante, provenance, individu ou agrégat, rang et stade
 - Auteur de la planche et date

@@ -8,7 +8,7 @@
 
 **État du registre**. Unity Integration. **Présence constatée**. Source locale, prefab à résoudre. Les mesures de chaque version figurent dans son rapport.
 
-- BLEND [TREE_LARCH_HERO_01.blend](../../../../../../../ArtSource/Trees/Pinaceae/Larix/decidua/TREE_LARCH_HERO_01.blend) · 132,720,675 octets.
+- BLEND [TREE_LARCH_HERO_01.blend](../../../../../../../ASSETS_3D_READY/Trees/TREE_LARCH_HERO_01.blend) · 132,720,675 octets.
 - FBX [TREE_LARCH_HERO_01.fbx](../../../../../../../Assets/_Project/Environment/Trees/Pinaceae/Larix/decidua/TREE_LARCH_HERO_01.fbx) · 97,902,732 octets · GUID d5c1a1944174f48439ff531f70d2650a.
 
 [Inventaire avec chemins, méthodes et copies](../../../migration/inventory.md). Variantes du registre à préserver — TREE_LARCH_YOUNG_01 (Planned), TREE_LARCH_SLOPE_01 (Planned).
@@ -32,6 +32,6 @@ Les exigences historiques suivantes documentent l’intention. Vérifier les tra
 - **Références à ouvrir**. Vérifier rosettes sur rameaux courts, aiguilles isolées sur pousses longues, cônes et chute hivernale des aiguilles. Rechercher `larix_decidua` dans la base Factory pour les concepts et les métadonnées. [Index visuel](../../../evidence/reference-factory.md).
 - **Réemploi**. Garder port aéré, rameaux courts/longs et contact racinaire. Pour une variante froide, travailler asymétrie et végétation de bordure selon station. Classer chaque pièce avec sa preuve avant toute correction. [Réemploi par composant](../../../workflows/reuse-modes.md).
 - **Matériau**. Séparer pigmentation, normales, AO, rugosité, épaisseur et états. Relier la réponse au matériau et au composant vérifiés. [Contrats matériau et export](../../../workflows/asset-pipeline.md).
-- **Placement et attaches**. Comparer été/hiver avec neige partielle. Qualifier les variantes de pente et de couvert avant placement alpin. Renseigner largeur, pivot, emprise et sockets depuis l’asset mesuré. Les contraintes et budgets inconnus restent à renseigner dans le profil avant admission.
+- **Placement et attaches**. Comparer été/hiver avec neige partielle. Qualifier les variantes de pente et de couvert avant placement alpin. Renseigner largeur, pivot, emprise et sockets depuis l’asset mesuré. Les contraintes et budgets inconnus sont à renseigner lors de l’admission si elle est demandée.
 - **Validation**. T17, T19, T24, T35, T36, T45. Reproduire sur la version réellement inspectée. Relever les défauts et leur priorité. [Matrice de validation](../../../validation/scenarios.md).
-- **Fichiers de mission**. Fiche et version de base, sélection visuelle annotée, décisions de réemploi, poses et comparaisons. Pour une production autorisée, ajouter .blend éditable, export whitelisté, import/prefab et rapports réellement vérifiés. [Revue et mesure](../../../workflows/review-handoff.md).
+- **Livraison**. Pour une production autorisée, suivre le [standard Model First](../../../../../../../docs/art/ASSET_PRODUCTION_STANDARD.md#model-first). En `MODEL_ONLY`, livrer le `.blend` éditable avec aperçu, provenance utile, cotes, emprise et attaches. Pour les intégrations ou remises documentaires demandées, utiliser le [guide de revue](../../../workflows/review-handoff.md).

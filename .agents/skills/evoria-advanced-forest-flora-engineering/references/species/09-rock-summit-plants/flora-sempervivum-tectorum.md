@@ -24,7 +24,7 @@ Rosette de longues feuilles raides, glabres sur les faces et ciliées sur la mar
 
 ## Implantation et revue dans Unity
 
-Réserver aux rochers secs où le taxon est plausible régionalement. Photographier rosette de dessus et hampe de profil sans transférer un cultivar. [Placement](../../placement.md) · [Validation](../../validation.md)
+Réserver aux rochers secs où le taxon est plausible régionalement. Examiner rosette de dessus et hampe de profil sans transférer un cultivar. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

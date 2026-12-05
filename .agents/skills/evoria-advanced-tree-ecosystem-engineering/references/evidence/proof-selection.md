@@ -10,6 +10,7 @@
 |---|---|
 | Silhouette, houppier et branches | Plusieurs angles d’un individu, hauteur et regard depuis le dessous, port libre/peuplement et vue sans feuilles si possible. |
 | Racines, collet, tronc et bois | Contact, vue latérale, coupe si visible, échelle, continuité et cicatrices. Discriminer l’érosion d’une racine typique. |
+| Écorce et cavités | Vues de plusieurs hauteurs de l’axe, au même stade connu. Chercher incidence diffuse et rasante, lèvres, parois, fibres sous les ruptures et limite des colonies. Pour une mesure de profondeur, employer plusieurs angles calibrés ou une coupe. |
 | Rameaux, feuilles/aiguilles et bourgeons | Attache, phyllotaxie, recto-verso, échelle et stade. Une macro sans rameau peut masquer le nombre d’aiguilles par faisceau. |
 | Organes reproducteurs | Position sur rameau, sexe si pertinent, maturité, branches éclairées et périodes. |
 | Microhabitats, saisons et eau | Support, côté exposé, âge, station et effet du niveau/gel/pluie. Une espèce accompagnatrice garde sa propre fiche. |

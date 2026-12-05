@@ -40,7 +40,7 @@ L’arène granitique est un produit meuble local d’altération et désagréga
 
 Vérifier continuité grain-grus-roche au zoom et distinguer le sable transporté de GEO-129.
 
-Vérifier sur le [plateau blanc](../../../validation/white-stage.md) avec le cadrage d’échelle indiqué, puis en contexte selon [RG-10](../../../validation/scenarios.md#rg-10), [RG-11](../../../validation/scenarios.md#rg-11), [RG-12](../../../validation/scenarios.md#rg-12), [RG-21](../../../validation/scenarios.md#rg-21), [RG-23](../../../validation/scenarios.md#rg-23). [Standard commun](../../../shared-standards.md) · [Granulométrie et axes](../../../geology/grain-size-and-shape.md) · [Galets et granulats](../../../modeling/gravel-and-river-stones.md) · [Coûts et LOD](../../../unity/performance.md) · [Intégration Unity](../../../unity/delivery.md).
+Vérifier en vue 3D sous le profil d’aperçu adapté. Utiliser le [plateau blanc](../../../validation/white-stage.md) lorsque le contact ou le cadrage d’échelle le justifie. Pour une validation en contexte demandée, choisir les cas pertinents parmi [RG-10](../../../validation/scenarios.md#rg-10), [RG-11](../../../validation/scenarios.md#rg-11), [RG-12](../../../validation/scenarios.md#rg-12), [RG-21](../../../validation/scenarios.md#rg-21), [RG-23](../../../validation/scenarios.md#rg-23). [standard Model First](../../../../../../../docs/art/ASSET_PRODUCTION_STANDARD.md#model-first) · [Granulométrie et axes](../../../geology/grain-size-and-shape.md) · [Galets et granulats](../../../modeling/gravel-and-river-stones.md) · [Coûts et LOD](../../../unity/performance.md) · [Intégration Unity](../../../unity/delivery.md).
 
 ## Références
 

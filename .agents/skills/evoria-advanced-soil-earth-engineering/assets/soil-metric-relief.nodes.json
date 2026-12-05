@@ -1,0 +1,236 @@
+{
+  "name": "EVORIA Soil Relief v1",
+  "tree": "geometry",
+  "inputs": [
+    [
+      "Surface",
+      "GEOMETRY"
+    ],
+    [
+      "Origin Offset (m)",
+      "VECTOR",
+      [
+        0,
+        0,
+        0
+      ],
+      {
+        "description": "Translation from substrate local XY to shared metric field XY. Apply rotation and scale to the source mesh first."
+      }
+    ],
+    [
+      "Detail Size (m)",
+      "FLOAT",
+      0.045,
+      {
+        "min": 0.001,
+        "max": 0.3,
+        "description": "Characteristic relief wavelength in metres."
+      }
+    ],
+    [
+      "Relief Amplitude (m)",
+      "FLOAT",
+      0.004,
+      {
+        "min": 0,
+        "max": 0.12,
+        "description": "Maximum signed vertical displacement in metres for this band."
+      }
+    ],
+    [
+      "Structure Weight",
+      "FLOAT",
+      1,
+      {
+        "min": 0,
+        "max": 1,
+        "description": "Point field. Shared structure, compaction and transition mask."
+      }
+    ],
+    [
+      "Phase",
+      "FLOAT",
+      0,
+      {
+        "description": "Stable phase for this field. Share across adjoining parcels."
+      }
+    ]
+  ],
+  "outputs": [
+    [
+      "Surface",
+      "GEOMETRY"
+    ]
+  ],
+  "nodes": {
+    "Metric position": "GeometryNodeInputPosition",
+    "Common origin": [
+      "ShaderNodeVectorMath",
+      {
+        "operation": "ADD"
+      }
+    ],
+    "Keep XY": [
+      "ShaderNodeVectorMath",
+      {
+        "operation": "MULTIPLY"
+      },
+      {
+        "1": [
+          1,
+          1,
+          0
+        ]
+      }
+    ],
+    "Positive detail": [
+      "ShaderNodeMath",
+      {
+        "operation": "MAXIMUM"
+      },
+      {
+        "1": 0.001
+      }
+    ],
+    "Per metre": [
+      "ShaderNodeMath",
+      {
+        "operation": "DIVIDE"
+      },
+      {
+        "0": 1
+      }
+    ],
+    "Scale domain": [
+      "ShaderNodeVectorMath",
+      {
+        "operation": "SCALE"
+      }
+    ],
+    "Relief field": [
+      "ShaderNodeTexNoise",
+      {
+        "noise_dimensions": "4D",
+        "normalize": true
+      },
+      {
+        "Scale": 1,
+        "Detail": 2,
+        "Roughness": 0.6
+      }
+    ],
+    "Centre signed": [
+      "ShaderNodeMath",
+      {
+        "operation": "MULTIPLY_ADD"
+      },
+      {
+        "1": 2,
+        "2": -1
+      }
+    ],
+    "Bound weight": [
+      "ShaderNodeClamp",
+      {
+        "clamp_type": "MINMAX"
+      },
+      {
+        "Min": 0,
+        "Max": 1
+      }
+    ],
+    "Profile amplitude": [
+      "ShaderNodeMath",
+      {
+        "operation": "MULTIPLY"
+      }
+    ],
+    "Vertical height": [
+      "ShaderNodeMath",
+      {
+        "operation": "MULTIPLY"
+      }
+    ],
+    "Z offset": "ShaderNodeCombineXYZ",
+    "Shape support": "GeometryNodeSetPosition"
+  },
+  "links": [
+    [
+      "Metric position.Position",
+      "Common origin.0"
+    ],
+    [
+      "in.Origin Offset (m)",
+      "Common origin.1"
+    ],
+    [
+      "Common origin.Vector",
+      "Keep XY.0"
+    ],
+    [
+      "in.Detail Size (m)",
+      "Positive detail.0"
+    ],
+    [
+      "Positive detail.Value",
+      "Per metre.1"
+    ],
+    [
+      "Keep XY.Vector",
+      "Scale domain.0"
+    ],
+    [
+      "Per metre.Value",
+      "Scale domain.Scale"
+    ],
+    [
+      "Scale domain.Vector",
+      "Relief field.Vector"
+    ],
+    [
+      "in.Phase",
+      "Relief field.W"
+    ],
+    [
+      "Relief field.Fac",
+      "Centre signed.0"
+    ],
+    [
+      "in.Structure Weight",
+      "Bound weight.Value"
+    ],
+    [
+      "Bound weight.Result",
+      "Profile amplitude.0"
+    ],
+    [
+      "in.Relief Amplitude (m)",
+      "Profile amplitude.1"
+    ],
+    [
+      "Centre signed.Value",
+      "Vertical height.0"
+    ],
+    [
+      "Profile amplitude.Value",
+      "Vertical height.1"
+    ],
+    [
+      "Vertical height.Value",
+      "Z offset.Z"
+    ],
+    [
+      "Z offset.Vector",
+      "Shape support.Offset"
+    ],
+    [
+      "in.Surface",
+      "Shape support.Geometry"
+    ],
+    [
+      "Shape support.Geometry",
+      "out.Surface"
+    ]
+  ]
+}

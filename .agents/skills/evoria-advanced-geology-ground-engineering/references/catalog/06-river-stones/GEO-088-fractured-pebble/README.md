@@ -40,7 +40,7 @@ Ancienne peau arrondie visible à côté d’une cassure fraîche. Le type de ca
 
 Vérifier la frontière entre peau et cassure et comparer à GEO-069 en appliquant la bonne échelle.
 
-Vérifier sur le [plateau blanc](../../../validation/white-stage.md) avec le cadrage d’échelle indiqué, puis en contexte selon [RG-05](../../../validation/scenarios.md#rg-05), [RG-08](../../../validation/scenarios.md#rg-08), [RG-10](../../../validation/scenarios.md#rg-10), [RG-24](../../../validation/scenarios.md#rg-24). [Standard commun](../../../shared-standards.md) · [Granulométrie et axes](../../../geology/grain-size-and-shape.md) · [Galets et granulats](../../../modeling/gravel-and-river-stones.md) · [Eau et états de surface](../../../environment/water-weather-and-erosion.md) · [Intégration Unity](../../../unity/delivery.md).
+Vérifier en vue 3D sous le profil d’aperçu adapté. Utiliser le [plateau blanc](../../../validation/white-stage.md) lorsque le contact ou le cadrage d’échelle le justifie. Pour une validation en contexte demandée, choisir les cas pertinents parmi [RG-05](../../../validation/scenarios.md#rg-05), [RG-08](../../../validation/scenarios.md#rg-08), [RG-10](../../../validation/scenarios.md#rg-10), [RG-24](../../../validation/scenarios.md#rg-24). [standard Model First](../../../../../../../docs/art/ASSET_PRODUCTION_STANDARD.md#model-first) · [Granulométrie et axes](../../../geology/grain-size-and-shape.md) · [Galets et granulats](../../../modeling/gravel-and-river-stones.md) · [Eau et états de surface](../../../environment/water-weather-and-erosion.md) · [Intégration Unity](../../../unity/delivery.md).
 
 ## Références
 

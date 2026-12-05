@@ -2,16 +2,16 @@
 
 ## Blender 5.2.1
 
-Ouvrir [WAT-047.blend](WAT-047.blend). La vue d’ouverture cadre le plateau blanc de trois quarts. Les scènes Contexte naturel et Étiage sont dans le sélecteur. Les trois surfaces d’eau sont des maillages avec clés de forme et UV. Dans FLOW_GUIDES, contrôler la lèvre, le point d’impact et les limites de la zone de saut. Dans PORTS, vérifier le pivot et les repères IN et OUT. Afficher VALIDATION pour suivre les traceurs. Entre les marqueurs de la Timeline, l’eau passe de l’approche à la lame puis à l’écume et à l’exutoire.
+Ouvrir [WAT-047.blend](../../../ASSETS_3D_READY/Water/WAT-047.blend). La vue d’ouverture cadre le plateau blanc de trois quarts. Les scènes Contexte naturel et Étiage sont dans le sélecteur. Les trois surfaces d’eau sont des maillages avec clés de forme et UV. Dans FLOW_GUIDES, contrôler la lèvre, le point d’impact et les limites de la zone de saut. Dans PORTS, vérifier le pivot et les repères IN et OUT. Afficher VALIDATION pour suivre les traceurs. Entre les marqueurs de la Timeline, l’eau passe de l’approche à la lame puis à l’écume et à l’exutoire.
 
 Pour refaire la source et les preuves, lancer depuis ce dossier.
 
 ```powershell
-rtk proxy D:/Applications/Blender/blender.exe -b --python build_wat047.py
-rtk proxy D:/Applications/Blender/blender.exe -b WAT-047.blend --python review_wat047.py -- --output D:/WAT047Proof --audit --shots studio contexte cote profil dessus rasant etiage gris jour-a jour-b jour-c nuit jour-sans-soleil vue-b-sans-soleil
-rtk proxy D:/Applications/Blender/blender.exe -b WAT-047.blend --python review_wat047.py -- --output D:/WAT047Frames/blanc --sequence blanc --count 270 --width 1920 --height 1080 --eevee --samples 16
-rtk proxy D:/Applications/Blender/blender.exe -b WAT-047.blend --python review_wat047.py -- --output D:/WAT047Frames/nature --sequence nature --count 270 --width 1920 --height 1080 --eevee --samples 16
-rtk proxy D:/Applications/Blender/blender.exe -b WAT-047.blend --python review_wat047.py -- --output D:/WAT047Frames/ralenti --sequence ralenti --start 0.35 --slow 4 --count 120 --width 1440 --height 810 --eevee --samples 16
+rtk proxy D:/Applications/Blender/blender.exe -b --python build_wat047.py -- --output WAT-047-travail.blend
+rtk proxy D:/Applications/Blender/blender.exe -b WAT-047-travail.blend --python review_wat047.py -- --output D:/WAT047Proof --audit --shots studio contexte cote profil dessus rasant etiage gris jour-a jour-b jour-c nuit jour-sans-soleil vue-b-sans-soleil
+rtk proxy D:/Applications/Blender/blender.exe -b WAT-047-travail.blend --python review_wat047.py -- --output D:/WAT047Frames/blanc --sequence blanc --count 270 --width 1920 --height 1080 --eevee --samples 16
+rtk proxy D:/Applications/Blender/blender.exe -b WAT-047-travail.blend --python review_wat047.py -- --output D:/WAT047Frames/nature --sequence nature --count 270 --width 1920 --height 1080 --eevee --samples 16
+rtk proxy D:/Applications/Blender/blender.exe -b WAT-047-travail.blend --python review_wat047.py -- --output D:/WAT047Frames/ralenti --sequence ralenti --start 0.35 --slow 4 --count 120 --width 1440 --height 810 --eevee --samples 16
 rtk proxy ffmpeg -framerate 30 -i D:/WAT047Frames/blanc/%04d.png -framerate 30 -i D:/WAT047Frames/nature/%04d.png -filter_complex "[0:v][1:v]concat=n=2:v=1:a=0[v]" -map "[v]" -c:v libx264 -pix_fmt yuv420p D:/WAT047Proof/WAT-047-vitesse-reelle.mp4
 rtk proxy ffmpeg -framerate 30 -i D:/WAT047Frames/ralenti/%04d.png -c:v libx264 -pix_fmt yuv420p D:/WAT047Proof/WAT-047-ralenti-4x.mp4
 rtk proxy python analyse_wat047.py D:/WAT047Proof D:/WAT047Proof/Analyses

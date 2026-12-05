@@ -1,0 +1,25 @@
+# Attribuer le détail à la bonne échelle
+
+Choisir l’échelle de lecture et les repères mesurés. Fixer la profondeur réelle séparément de la taille horizontale. Les bandes ci-dessous sont des repères graphiques et se recouvrent selon le profil.
+
+| Niveau | Échelle indicative et choix |
+|---|---|
+| 1 · Relief général | De quelques décimètres à plusieurs mètres. Formes directrices, dépressions, pentes et parcours d’écoulement sur la maille portante. |
+| 2 · Structure macroscopique | Environ 3–30 cm. Mottes majeures, creux entre groupes, érosion, fissures significatives et tassement en maillage ou déplacement évalué. |
+| 3 · Agrégats intermédiaires | Environ 2 mm–5 cm. Mottes asymétriques, bords rompus et pores porteurs en structure de maillage, déplacement ou modules instanciés. |
+| 4 · Granulats minéraux | Des grains millimétriques aux clastes plus gros selon la station. Fines en groupes ou matériau à l’échelle appropriée, gravillons et cailloux enchâssés en géométrie. |
+| 5 · Microstructure de peau | Environ 0,05–3 mm. Microfissures, radicelles, fibres, pores et sables réellement visibles en macro. Géométrie locale là où la profondeur change l’ombre ou le relief en vue oblique. Normal et bump aux échelles optiques. |
+| 6 · Propriétés microscopiques | Submillimétriques. Rugosité, absorption, diffusion, minéraux et organique à l’échelle de la matière. Traiter leur réaction à l’eau et à l’éclairage. |
+
+Dimensionner la tessellation par l’ouverture réelle des creux et la taille de l’agrégat cible. Pour une première zone proche, viser plusieurs sommets sur la plus petite forme géométrique à montrer. À un pas de 10 mm, une fente de 2 mm demande un maillage local, un module ou un autre mode de représentation. Un déplacement du shader ou un bump seul reste hors du calcul d’appui. Évaluer la géométrie porteuse avant la requête. [Structures](granular-geometry-and-aggregates.md) · [Contact](vegetation-contact-and-transitions.md)
+
+## Construire la réponse optique
+
+Le matériau partagé [EVORIA Soil Surface V2](../scripts/soil_v2.py) mélange matrice, fractions minérales visibles et matière organique. Le groupe de relief publie les champs de structure, de pores, de tassement, d’érosion et d’état de surface. Une peau optique ajoute grains, une modulation de roughness et du microrelief calibré. Les arêtes et creux profonds gardent leur géométrie et leurs ombres mobiles. La couleur et la roughness utilisent des signaux différents. Les cartes et masques du fournisseur restent accessibles. [Champs et raccords](modular-surface-contract.md) · [Optique de l’humidité](moisture-and-surface-states.md)
+
+1. **Caler la matière par phases.** Distribuer les nuances selon parent, fraction visible, matière organique et état hydrique. Corréler rugosité aux grains, à la compaction et à la rétention. Les pores règlent le microrelief et la réaction locale, l’éclairage produit leur ombre. Garder Base Color indépendante des ombres, de l’AO et de la réflexion. Conserver Metallic à 0 pour la matrice, et employer un matériau distinct pour un composant métallique justifié.
+2. **Choisir une vraie source d’échelle.** Utiliser les cartes photographiques autorisées, à couverture et définition connues, sur les phases qu’elles décrivent. Isoler les motifs de feuilles et pierres qui seront reconstruits en volume. Augmenter la résolution d’un coupon ou la densité de texels si le détail est trop gros ou faiblement perceptible. Contrôler les repères visibles sous deux éclairages. Utiliser AO comme donnée séparée si une cible le demande. [Sources](sources-and-reuse.md) · [Base Color indépendante](../../../../docs/art/ASSET_PRODUCTION_STANDARD.md#base-color-sans-éclairage-incrusté)
+3. **Séparer les échelles et les canaux.** Encodage sRGB pour une image de couleur sRGB. `Non-Color` pour Normal, Roughness, Height et autres données. Normal tangent +Y avec les tangentes du même UV et une orientation contrôlée sous rasante. Pour un Height, documenter milieu, amplitude en mètres et sémantique. Employer l’optique fine en bump et le déplacement géométrique pour les profils et les appuis. [PBR Blender installé](../../public/blender-pbr-materials/SKILL.md)
+4. **Préserver l’échelle au raccord.** Les champs spatiaux prennent leur position en mètres. Pour une carte, l’UV métrique reçoit largeur et hauteur réelles de la référence ou du recadrage. Exemple, un UV de 2,3 m donne une répétition complète sur une carte représentant 2,3 m. Pour les débords ou coupes, choisir une projection adaptée indépendamment de la peau XY. Dans les deux cas, vérifier sens de normale, stabilité sur pièces jointes et répétitions à 1 m et à 50 m.
+
+La densité de texels dépend de la lecture et des mips. À titre d’ordre de grandeur, 2 048 px sur un mètre donnent 0,49 mm par texel avant mipmap. Une fréquence optique sous la résolution se choisit en fonction de la caméra, du filtre et de la cohérence de la matière. Pour la future intégration demandée, conserver surfaces, cartes, masques, unités et dépendances utiles. Les shaders HDRP et l’éclairage dynamique lisent ces données via le pipeline résolu.

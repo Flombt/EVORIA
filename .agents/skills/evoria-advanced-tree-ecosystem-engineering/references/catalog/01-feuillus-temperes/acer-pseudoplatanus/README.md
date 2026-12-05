@@ -8,7 +8,7 @@
 
 **État du registre**. HERO absent du registre au relevé. **Présence constatée**. Source locale, prefab à résoudre. Les mesures de chaque version figurent dans son rapport.
 
-- BLEND [TREE_SYCAMORE_MAPLE_HERO_01.blend](../../../../../../../ArtSource/Trees/Sapindaceae/Acer/pseudoplatanus/TREE_SYCAMORE_MAPLE_HERO_01.blend) · 117,105,871 octets.
+- BLEND [TREE_SYCAMORE_MAPLE_HERO_01.blend](../../../../../../../ASSETS_3D_READY/Trees/TREE_SYCAMORE_MAPLE_HERO_01.blend) · 117,105,871 octets.
 - FBX [TREE_SYCAMORE_MAPLE_HERO_01.fbx](../../../../../../../Assets/_Project/Environment/Trees/Sapindaceae/Acer/pseudoplatanus/Models/TREE_SYCAMORE_MAPLE_HERO_01.fbx) · 101,478,028 octets · GUID 60c8c8031579a8f4b944928d44b4714b.
 
 [Inventaire avec chemins, méthodes et copies](../../../migration/inventory.md). Les futures variantes gardent leur identifiant individuel et le même taxon.
@@ -32,6 +32,6 @@ Les exigences historiques suivantes documentent l’intention. Vérifier les tra
 - **Références à ouvrir**. Vérifier feuilles opposées à lobes palmés et samares doubles. Distinguer les plaques gris-brun du motif du platane. Rechercher `acer_pseudoplatanus` dans la base Factory pour les concepts et les métadonnées. [Index visuel](../../../evidence/reference-factory.md).
 - **Réemploi**. Préserver les rameaux opposés et la silhouette asymétrique. Échantillonner grain et plaques d’écorce par hauteur. Classer chaque pièce avec sa preuve avant toute correction. [Réemploi par composant](../../../workflows/reuse-modes.md).
 - **Matériau**. Séparer pigmentation, normales, AO, rugosité, épaisseur et états. Relier la réponse au matériau et au composant vérifiés. [Contrats matériau et export](../../../workflows/asset-pipeline.md).
-- **Placement et attaches**. Comparer ravin frais et lisière. Répartir les samares sur des attaches opposées et contrôler les racines près des rochers. Renseigner largeur, pivot, emprise et sockets depuis l’asset mesuré. Les contraintes et budgets inconnus restent à renseigner dans le profil avant admission.
+- **Placement et attaches**. Comparer ravin frais et lisière. Répartir les samares sur des attaches opposées et contrôler les racines près des rochers. Renseigner largeur, pivot, emprise et sockets depuis l’asset mesuré. Les contraintes et budgets inconnus sont à renseigner lors de l’admission si elle est demandée.
 - **Validation**. T17, T19, T21, T23, T25, T39. Reproduire sur la version réellement inspectée. Relever les défauts et leur priorité. [Matrice de validation](../../../validation/scenarios.md).
-- **Fichiers de mission**. Fiche et version de base, sélection visuelle annotée, décisions de réemploi, poses et comparaisons. Pour une production autorisée, ajouter .blend éditable, export whitelisté, import/prefab et rapports réellement vérifiés. [Revue et mesure](../../../workflows/review-handoff.md).
+- **Livraison**. Pour une production autorisée, suivre le [standard Model First](../../../../../../../docs/art/ASSET_PRODUCTION_STANDARD.md#model-first). En `MODEL_ONLY`, livrer le `.blend` éditable avec aperçu, provenance utile, cotes, emprise et attaches. Pour les intégrations ou remises documentaires demandées, utiliser le [guide de revue](../../../workflows/review-handoff.md).

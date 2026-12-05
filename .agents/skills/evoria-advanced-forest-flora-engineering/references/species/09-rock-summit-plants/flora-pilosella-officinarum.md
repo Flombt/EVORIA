@@ -24,7 +24,7 @@ Petite herbe de 0,05 à 0,30 m, longs stolons et tige nue à une tête. Feuilles
 
 ## Implantation et revue dans Unity
 
-Essayer sol maigre ouvert et sec. Photographier les stolons, revers des feuilles et des ligules, avec lumière diffuse. [Placement](../../placement.md) · [Validation](../../validation.md)
+Essayer sol maigre ouvert et sec. Examiner les stolons, revers des feuilles et des ligules, avec lumière diffuse. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

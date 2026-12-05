@@ -4,7 +4,7 @@
 
 - [Fiche du catalogue](../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/01-ferns-horsetails/flora-equisetum-sylvaticum.md)
 - [Planche botanique](FLORA_WOOD_HORSETAIL_BLOCKOUT_01_Planche.pdf)
-- [Source Blender éditable](../../../ArtSource/Vegetation/Horsetails/Equisetum/sylvaticum/FLORA_WOOD_HORSETAIL_BLOCKOUT_01.blend)
+- [Source Blender éditable](../../../ASSETS_3D_READY/Plants/FLORA_WOOD_HORSETAIL_BLOCKOUT_01.blend)
 - [Script de construction et de contrôle](../../../Tools/Blender/Vegetation/build_wood_horsetail_blockout.py)
 
 ## Traits vérifiés
@@ -66,7 +66,7 @@ Pour retoucher la colonie, sélectionner `Forest soil / Colony pivot` pour le d�
 Depuis la racine du dépôt, rejouer la réouverture, l’audit JSON et les rendus avec cette commande.
 
 ```powershell
-rtk proxy D:/Applications/Blender/blender.exe --background ArtSource/Vegetation/Horsetails/Equisetum/sylvaticum/FLORA_WOOD_HORSETAIL_BLOCKOUT_01.blend --python-exit-code 1 --python Tools/Blender/Vegetation/build_wood_horsetail_blockout.py -- --reopened --audit --render --output D:/Temp/evoria-horsetail-review
+rtk proxy D:/Applications/Blender/blender.exe --background ASSETS_3D_READY/Plants/FLORA_WOOD_HORSETAIL_BLOCKOUT_01.blend --python-exit-code 1 --python Tools/Blender/Vegetation/build_wood_horsetail_blockout.py -- --reopened --audit --render --output D:/Temp/evoria-horsetail-review
 ```
 
 ## Crédits de la planche

@@ -31,7 +31,7 @@ Consultation le 29 novembre 2026. Les liens ouvrent les photographies d’observ
 
 ## Modèle et placement
 
-Ouvrir le [fichier de production](../../../ArtSource/Trees/Sapindaceae/Acer/pseudoplatanus/TREE_SYCAMORE_MAPLE_HERO_01.blend). La scène principale contient `SOURCE_GUIDES`, `HIGH_POLY`, `GAME_LOD0–2`, les accessoires et le rig. Les feuilles de haute définition sont réutilisables depuis la collection `Sycamore lamina assets`. La collection `FOLIAGE_MODULES` expose leurs points d’implantation et le graphe Geometry Nodes. Les scènes `Sycamore Organs` et `Sycamore station Flat/Slope/Scree` permettent de revoir les organes et les contacts de terrain.
+Ouvrir le [fichier de production](../../../ASSETS_3D_READY/Trees/TREE_SYCAMORE_MAPLE_HERO_01.blend). La scène principale contient `SOURCE_GUIDES`, `HIGH_POLY`, `GAME_LOD0–2`, les accessoires et le rig. Les feuilles de haute définition sont réutilisables depuis la collection `Sycamore lamina assets`. La collection `FOLIAGE_MODULES` expose leurs points d’implantation et le graphe Geometry Nodes. Les scènes `Sycamore Organs` et `Sycamore station Flat/Slope/Scree` permettent de revoir les organes et les contacts de terrain.
 
 Dans Unity HDRP, placer le [prefab héro](../../../Assets/_Project/Environment/Trees/Sapindaceae/Acer/pseudoplatanus/Prefabs/TREE_SYCAMORE_MAPLE_HERO_01.prefab) via son pivot au collet. Au besoin, régler la hauteur du terrain autour des racines ou reprendre localement le module racinaire Blender. Les capsules et volumes de jeu tiers doivent tenir compte de la garde au sol des racines apparentes. Les prefabs de litière, feuille sèche et paire de samares sont réutilisables séparément. Une scène HDRP du projet fournit la transmission via le profil de diffusion par défaut.
 

@@ -166,7 +166,7 @@ L'asset ne peut être déclaré Approved que si les vérifications indispensable
 Respecter l'arborescence existante ; à défaut utiliser :
 
 ```text
-ArtSource/Trees/pin_sylvestre/TREE_SCOTS_PINE_HERO_01.blend
+ASSETS_3D_READY/Trees/TREE_SCOTS_PINE_HERO_01.blend
 ArtSource/Textures/Trees/pin_sylvestre/
 Tools/Blender/Trees/
 Assets/Evoria/Environment/Trees/pin_sylvestre/Models/

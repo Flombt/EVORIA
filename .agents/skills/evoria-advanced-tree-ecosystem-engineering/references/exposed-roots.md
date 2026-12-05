@@ -2,7 +2,11 @@
 
 ## Construire un passage crédible entre air et sol
 
-Depuis la section du collet, trace les axes principaux avec longueur d’arc, profil de rayon et transitions. Une racine peut apparaître, serpenter puis disparaître. Repère avec des coupes les segments noyés, affleurants et émergents. Garde un chevauchement contrôlé aux extrémités enterrées. Prévois des colonnes de sol, litière ou mousses qui lisent le changement d’humidité. Les grosses racines requièrent un volume éclairé et une silhouette. Les textures et decals complètent les petits contacts et traces.
+Pour un arbre sur pied, élargis progressivement le fût au collet avant son entrée dans le sol. Fais naître les axes d’ancrage de ce volume et distribue-les autour de la base avec des angles, des longueurs et des épaisseurs variés. Dose cet évasement (root flare) et la disposition des axes d’après le taxon, le stade et la station. Les architectures spécialisées suivent les formes et les appuis documentés. [Formes racinaires spécialisées](advanced-root-morphology.md)
+
+Donne aux axes des courbes irrégulières et des profils transversaux variés, avec de légères torsions et un diamètre qui décroît progressivement depuis le tronc. Reprends dès les guides les longues lignes droites, les tubes réguliers et les départs en rayons symétriques. Garde en général quelques portions visibles reliées au collet, qui affleurent puis replongent selon le relief. Vérifie en coupe les portions enterrées, affleurantes et émergentes. Prolonge les extrémités visibles dans le substrat avec un recouvrement progressif.
+
+Donne aux grosses racines un volume et une silhouette qui se lisent sous la lumière. Réserve les textures et decals aux petits contacts et traces. Intègre aux creux des accumulations localisées de terre, de feuilles mortes, d’humus et de microdébris lorsque le site le justifie. Place la mousse sur les appuis qui lui conviennent. [Adaptation au terrain](terrain-root-integration.md)
 
 | Situation | Règle de géométrie |
 |---|---|

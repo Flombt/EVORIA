@@ -166,7 +166,7 @@ L'asset ne peut être déclaré Approved que si les vérifications indispensable
 Respecter l'arborescence existante ; à défaut utiliser :
 
 ```text
-ArtSource/Trees/sapin_pectine/TREE_SILVER_FIR_HERO_01.blend
+ASSETS_3D_READY/Trees/TREE_SILVER_FIR_HERO_01.blend
 ArtSource/Textures/Trees/sapin_pectine/
 Tools/Blender/Trees/
 Assets/Evoria/Environment/Trees/sapin_pectine/Models/

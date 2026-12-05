@@ -1,0 +1,428 @@
+{
+  "version": 2,
+  "basis": "Cibles artistiques révisables. Densités de candidats par m² projeté. Organic cover et mineral exposure représentent des masques d’exposition au sein de la matrice. Wetness correspond à un remappage visuel 0..1.",
+  "component_columns": [
+    "component",
+    "diameter_min_m",
+    "diameter_max_m",
+    "candidate_density_per_m2",
+    "visible_fraction_min",
+    "visible_fraction_max"
+  ],
+  "profiles": {
+    "prairie": {
+      "profile_id": "SOIL-035",
+      "structure": "grumeleuse à poches compactées",
+      "geometry": {
+        "macro_size_m": 0.65,
+        "macro_relief_m": 0.017,
+        "aggregate_size_m": 0.022,
+        "aggregate_relief_m": 0.0055,
+        "pore_depth_m": 0.004,
+        "compaction": 0.24,
+        "erosion": 0.12,
+        "organic_cover": 0.22,
+        "mineral_exposure": 0.18,
+        "wetness": 0.38,
+        "edge_warp": 0.61,
+        "fragmentation": 0.67,
+        "connectedness": 0.67
+      },
+      "surface": {
+        "earth_srgb": "#604b38",
+        "organic_srgb": "#362d24",
+        "mineral_srgb": "#82715b",
+        "grain_m": 0.0014,
+        "microheight_m": 0.00025,
+        "dry_roughness": 0.84,
+        "retention": 0.55
+      },
+      "components": [
+        [
+          "crumb",
+          0.002,
+          0.005,
+          730,
+          0.18,
+          0.51
+        ],
+        [
+          "aggregate",
+          0.005,
+          0.014,
+          410,
+          0.18,
+          0.55
+        ],
+        [
+          "aggregate",
+          0.014,
+          0.038,
+          95,
+          0.2,
+          0.62
+        ],
+        [
+          "grit",
+          0.002,
+          0.006,
+          190,
+          0.16,
+          0.5
+        ],
+        [
+          "grit",
+          0.006,
+          0.018,
+          72,
+          0.19,
+          0.54
+        ],
+        [
+          "clast",
+          0.018,
+          0.056,
+          14,
+          0.18,
+          0.59
+        ],
+        [
+          "root",
+          0.00045,
+          0.0018,
+          15,
+          0.1,
+          0.53
+        ]
+      ]
+    },
+    "humus": {
+      "profile_id": "SOIL-002",
+      "structure": "grumeleuse poreuse avec restes incorporés",
+      "geometry": {
+        "macro_size_m": 0.48,
+        "macro_relief_m": 0.014,
+        "aggregate_size_m": 0.016,
+        "aggregate_relief_m": 0.006,
+        "pore_depth_m": 0.0048,
+        "compaction": 0.12,
+        "erosion": 0.1,
+        "organic_cover": 0.56,
+        "mineral_exposure": 0.065,
+        "wetness": 0.49,
+        "edge_warp": 0.79,
+        "fragmentation": 0.76,
+        "connectedness": 0.72
+      },
+      "surface": {
+        "earth_srgb": "#4a3b2e",
+        "organic_srgb": "#28251f",
+        "mineral_srgb": "#6b6555",
+        "grain_m": 0.002,
+        "microheight_m": 0.0004,
+        "dry_roughness": 0.89,
+        "retention": 0.76
+      },
+      "components": [
+        [
+          "crumb",
+          0.002,
+          0.005,
+          900,
+          0.2,
+          0.55
+        ],
+        [
+          "aggregate",
+          0.005,
+          0.013,
+          520,
+          0.17,
+          0.6
+        ],
+        [
+          "aggregate",
+          0.013,
+          0.028,
+          106,
+          0.16,
+          0.58
+        ],
+        [
+          "grit",
+          0.003,
+          0.009,
+          92,
+          0.1,
+          0.41
+        ],
+        [
+          "clast",
+          0.012,
+          0.037,
+          5,
+          0.13,
+          0.43
+        ],
+        [
+          "root",
+          0.0005,
+          0.0029,
+          27,
+          0.1,
+          0.51
+        ]
+      ]
+    },
+    "sable": {
+      "profile_id": "SOIL-003",
+      "structure": "grains libres et petites poches cohésives",
+      "geometry": {
+        "macro_size_m": 0.54,
+        "macro_relief_m": 0.009,
+        "aggregate_size_m": 0.0075,
+        "aggregate_relief_m": 0.0014,
+        "pore_depth_m": 0.0009,
+        "compaction": 0.23,
+        "erosion": 0.08,
+        "organic_cover": 0.06,
+        "mineral_exposure": 0.57,
+        "wetness": 0.2,
+        "edge_warp": 0.65,
+        "fragmentation": 0.39,
+        "connectedness": 0.19
+      },
+      "surface": {
+        "earth_srgb": "#8a765e",
+        "organic_srgb": "#5b4937",
+        "mineral_srgb": "#a59680",
+        "grain_m": 0.00066,
+        "microheight_m": 0.00012,
+        "dry_roughness": 0.8,
+        "retention": 0.28
+      },
+      "components": [
+        [
+          "crumb",
+          0.002,
+          0.005,
+          190,
+          0.13,
+          0.51
+        ],
+        [
+          "aggregate",
+          0.005,
+          0.012,
+          49,
+          0.11,
+          0.44
+        ],
+        [
+          "grit",
+          0.002,
+          0.004,
+          630,
+          0.19,
+          0.61
+        ],
+        [
+          "grit",
+          0.004,
+          0.012,
+          182,
+          0.19,
+          0.56
+        ],
+        [
+          "clast",
+          0.012,
+          0.038,
+          8,
+          0.17,
+          0.52
+        ],
+        [
+          "root",
+          0.0005,
+          0.0016,
+          5,
+          0.1,
+          0.43
+        ]
+      ]
+    },
+    "limon": {
+      "profile_id": "SOIL-006",
+      "structure": "matrice fine avec mottes subanguleuses et peau battue locale",
+      "geometry": {
+        "macro_size_m": 0.58,
+        "macro_relief_m": 0.012,
+        "aggregate_size_m": 0.018,
+        "aggregate_relief_m": 0.004,
+        "pore_depth_m": 0.0032,
+        "compaction": 0.38,
+        "erosion": 0.21,
+        "organic_cover": 0.15,
+        "mineral_exposure": 0.14,
+        "wetness": 0.39,
+        "edge_warp": 0.34,
+        "fragmentation": 0.45,
+        "connectedness": 0.69
+      },
+      "surface": {
+        "earth_srgb": "#6c5540",
+        "organic_srgb": "#45382b",
+        "mineral_srgb": "#86745e",
+        "grain_m": 0.00085,
+        "microheight_m": 0.00014,
+        "dry_roughness": 0.81,
+        "retention": 0.65
+      },
+      "components": [
+        [
+          "crumb",
+          0.002,
+          0.006,
+          485,
+          0.12,
+          0.43
+        ],
+        [
+          "aggregate",
+          0.006,
+          0.018,
+          325,
+          0.14,
+          0.53
+        ],
+        [
+          "aggregate",
+          0.018,
+          0.044,
+          44,
+          0.16,
+          0.55
+        ],
+        [
+          "grit",
+          0.002,
+          0.008,
+          126,
+          0.13,
+          0.44
+        ],
+        [
+          "clast",
+          0.011,
+          0.043,
+          11,
+          0.12,
+          0.5
+        ],
+        [
+          "root",
+          0.0005,
+          0.002,
+          11,
+          0.1,
+          0.44
+        ]
+      ]
+    },
+    "caillouteux": {
+      "profile_id": "SOIL-009",
+      "structure": "matrice persistante et secteurs à clastes enchâssés",
+      "geometry": {
+        "macro_size_m": 0.72,
+        "macro_relief_m": 0.021,
+        "aggregate_size_m": 0.027,
+        "aggregate_relief_m": 0.006,
+        "pore_depth_m": 0.0045,
+        "compaction": 0.32,
+        "erosion": 0.32,
+        "organic_cover": 0.13,
+        "mineral_exposure": 0.43,
+        "wetness": 0.31,
+        "edge_warp": 0.55,
+        "fragmentation": 0.65,
+        "connectedness": 0.42
+      },
+      "surface": {
+        "earth_srgb": "#6d5946",
+        "organic_srgb": "#433829",
+        "mineral_srgb": "#8e8272",
+        "grain_m": 0.0017,
+        "microheight_m": 0.00031,
+        "dry_roughness": 0.86,
+        "retention": 0.39
+      },
+      "components": [
+        [
+          "crumb",
+          0.002,
+          0.006,
+          520,
+          0.15,
+          0.46
+        ],
+        [
+          "aggregate",
+          0.006,
+          0.019,
+          210,
+          0.16,
+          0.52
+        ],
+        [
+          "aggregate",
+          0.019,
+          0.044,
+          57,
+          0.15,
+          0.54
+        ],
+        [
+          "grit",
+          0.002,
+          0.006,
+          625,
+          0.15,
+          0.57
+        ],
+        [
+          "grit",
+          0.006,
+          0.018,
+          260,
+          0.18,
+          0.58
+        ],
+        [
+          "clast",
+          0.018,
+          0.054,
+          56,
+          0.18,
+          0.64
+        ],
+        [
+          "clast",
+          0.054,
+          0.098,
+          2,
+          0.19,
+          0.61
+        ],
+        [
+          "root",
+          0.0006,
+          0.0023,
+          9,
+          0.09,
+          0.43
+        ]
+      ]
+    }
+  }
+}

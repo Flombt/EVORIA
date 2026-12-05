@@ -24,7 +24,7 @@ Arbuste de 1 à 5 m. Jeunes rameaux verts souvent à quatre côtes liégeuses, f
 
 ## Implantation et revue dans Unity
 
-Tester lisière fraîche et haie mixte. Photographier une capsule en ouverture et contrôler que chaque arille reste accrochée. [Placement](../../placement.md) · [Validation](../../validation.md)
+Tester lisière fraîche et haie mixte. Examiner une capsule en ouverture et contrôler que chaque arille reste accrochée. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

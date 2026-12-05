@@ -24,7 +24,7 @@ Tige souvent rougeâtre et atteint couramment 0,50 à 1,50 m. Très grandes feui
 
 ## Implantation et revue dans Unity
 
-Sol humide de clairière/mégaphorbiée. Exclure en art l’immersion continue, dont la tolérance et le seuil de vitesse restent à documenter. Photographier une aile du fruit. [Placement](../../placement.md) · [Validation](../../validation.md)
+Sol humide de clairière/mégaphorbiée. Exclure en art l’immersion continue, dont la tolérance et le seuil de vitesse restent à documenter. Examiner une aile du fruit. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

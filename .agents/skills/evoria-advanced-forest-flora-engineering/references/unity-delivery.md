@@ -1,8 +1,10 @@
 # Livraison dans Unity 6 HDRP
 
+Utiliser ce flux en `FULL_PIPELINE` pour les opérations Unity demandées. Le [standard Model First](../../../../docs/art/ASSET_PRODUCTION_STANDARD.md#model-first) définit la livraison Blender courante.
+
 ## Formats et chemins par décision
 
-Vérifier [l’état du projet et ses interfaces](project-integration.md) avant le montage. Standardiser un mètre par unité Unity, axe haut Y en scène, noms techniques anglais et namespace C# `Evoria`. Garder la source Blender et les bakes de travail sous `ArtSource/Vegetation/<groupe>/<genre>/<épithète>/` si la production future adopte cette organisation. Les fichiers utilisables dans Unity vont sous `Assets/_Project/Environment/Vegetation/`. Le [registre des assets](../../../../docs/ASSET_REGISTER.md) porte les licences et les preuves. Suivre la structure locale si elle a déjà été décidée au prochain jalon.
+Vérifier [l’état du projet et ses interfaces](project-integration.md) avant le montage. Standardiser un mètre par unité Unity, axe haut Y en scène, noms techniques anglais et namespace C# `Evoria`. Publier la source Blender vérifiée dans sa catégorie selon le [standard commun](../../../../docs/art/ASSET_PRODUCTION_STANDARD.md#bibliothèque-centrale-des-modèles-3d). Garder les bakes de travail dans leur espace de production. Les fichiers utilisables dans Unity vont sous `Assets/_Project/Environment/Vegetation/`. Le [registre des assets](../../../../docs/ASSET_REGISTER.md) porte les licences et les preuves. Suivre la structure locale si elle a déjà été décidée au prochain jalon.
 
 1. Importer un export test d’une variante. Valider l’échelle avec réglet et objet asymétrique, orientation, import des normales et tangentes, couleurs de sommets, matériaux remappés, meshes partagés, bounds et éventuelle animation. Un FBX de source peut contenir des objets de préparation. Exporter la liste voulue depuis Blender et vérifier le résultat sérialisé.
 2. Créer un prefab plaçable avec un pivot d’ancrage, une définition stable et enfants pour les niveaux de détail et organes facultatifs. Mettre les LOD dans un `LODGroup` si adapté, organiser les seuils selon taille projetée, tester fade et culling. Le pivot des LOD et le bas de la base restent alignés. Tester les deux LOD qui se chevauchent à la transition. Conserver des bounds qui couvrent le mouvement prévu.

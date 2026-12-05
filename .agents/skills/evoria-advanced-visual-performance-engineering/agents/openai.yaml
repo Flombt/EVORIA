@@ -1,0 +1,4 @@
+interface:
+  display_name: "Performance visuelle EVORIA"
+  short_description: "Préserver le détail et maîtriser le coût 3D"
+  default_prompt: "Utilise $evoria-advanced-visual-performance-engineering pour dimensionner un asset Blender avant de le multiplier."

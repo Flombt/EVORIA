@@ -2,13 +2,13 @@
 
 Tu interviens sur EVORIA, un projet Unity 6 HDRP dont l'objectif est de construire une bibliothèque d'assets naturels 3D atteignant un niveau de photoréalisme particulièrement élevé.
 
-Le fichier README joint à cette demande constitue le cahier des charges spécifique de l'arbre que tu dois maintenant produire.
+Le fichier README joint donne le cahier des charges spécifique à l’arbre. Applique le [skill arbres](../.agents/skills/evoria-advanced-tree-ecosystem-engineering/SKILL.md) et le [standard permanent du tronc, de l’écorce et des appuis](../.agents/skills/evoria-advanced-tree-ecosystem-engineering/references/workflows/trunk-bark-standard.md) dès le blockout. Le [standard Model First](../docs/art/ASSET_PRODUCTION_STANDARD.md#model-first) fixe la livraison. Applique `MODEL_ONLY` à la création ou à la reprise ordinaire. Applique `FULL_PIPELINE` aux opérations explicitement demandées, même si le README historique décrit une chaîne complète.
 
-Lis-le intégralement avant toute intervention. Analyse également AGENTS.md, les Skills existants, la documentation générale du projet, les modèles précédemment réalisés, les scripts Blender, les matériaux, les shaders, les outils de génération et le registre central des assets.
+Lis la fiche et le prompt actif de l’ID dans le [catalogue arbres V2](../.agents/skills/evoria-advanced-tree-ecosystem-engineering/references/catalog-index.md), puis ouvre les modèles, outils et références utiles au sujet.
 
 Mobilise toutes les compétences pertinentes, notamment celles consacrées aux arbres, à Blender, à la botanique, aux matériaux PBR, à la génération procédurale, aux fluides, à la météo, à HDRP, à l'optimisation et à l'audit graphique.
 
-Ta mission consiste à réaliser effectivement l'arbre décrit dans le README joint, et non simplement à proposer une méthodologie ou à produire de la documentation.
+Pour une production demandée, réalise le modèle décrit dans le README. Pour un état des lieux, ouvre les ressources existantes et applique AUDIT.
 
 Utilise Blender, Python bpy, Geometry Nodes, les outils de sculpture, les matériaux et les méthodes de génération les plus adaptés. Vérifie les outils réellement disponibles dans ton environnement avant de commencer.
 
@@ -20,25 +20,25 @@ Commence par rechercher des références botaniques et photographiques fiables. 
 
 Travaille les matériaux à plusieurs échelles, depuis la silhouette générale jusqu'aux détails visibles à quelques centimètres de la caméra.
 
-Réalise les modèles haute définition, les versions optimisées pour le jeu, les textures PBR, les UV, le baking, les niveaux de détail, les colliders et les données nécessaires aux animations environnementales.
+Travaille géométrie haute définition, UV, textures PBR, bakes et mouvement utile dans la source. Prépare les niveaux de détail et les colliders de jeu lorsque l’usage demandé les justifie.
 
 Prépare la compatibilité avec les systèmes de vent, de pluie, de neige, d'humidité, de lumière solaire et lunaire, de changement saisonnier et d'interaction avec le terrain.
 
-Produis des rendus Blender sous plusieurs angles et plusieurs éclairages. Inspecte réellement ces rendus, identifie leurs défauts, corrige-les et effectue de nouvelles vérifications.
+Vérifie le modèle sous plusieurs angles et incidences directement dans la vue 3D de Blender. Garde dans le `.blend` les poses et observations utiles, corrige les défauts dans le périmètre et rejoue les contrôles concernés. Les fichiers de rendu, images de présentation et vidéos demandent un livrable distinct.
 
 Ne considère jamais la première génération procédurale comme un résultat définitif. Le photoréalisme constitue une exigence centrale, et non une fonctionnalité secondaire.
 
-Exporte ensuite l'asset vers Unity HDRP, reconstruis correctement ses matériaux, crée son prefab indépendant et intègre-le dans le laboratoire graphique existant.
+Pour une livraison Unity demandée, exporte l’asset vers HDRP, reconstruis ses matériaux et crée son prefab indépendant. Intègre-le dans le laboratoire graphique lorsque la demande le prévoit.
 
-Le modèle final doit être directement exploitable dans Unity par glisser-déposer, sans dépendance exclusive à une scène particulière.
+Si le prefab est demandé, il doit rester plaçable indépendamment de la scène de revue.
 
-Vérifie son apparence à plusieurs distances, ses ombres, ses collisions, son feuillage, ses matériaux, ses animations, ses transitions de LOD et ses performances réelles lorsque les outils disponibles le permettent.
+Vérifie l’apparence, la matière et le mouvement à plusieurs distances dans Blender. Pour une validation en environnement demandée, vérifie les collisions, transitions et performances pertinentes.
 
 Compare la qualité obtenue avec les arbres précédemment validés. Chaque nouvelle espèce doit contribuer à améliorer progressivement le niveau général de la bibliothèque.
 
 Respecte l'architecture existante du projet. Conserve les fichiers Blender éditables, sépare les sources des exports Unity, préserve les GUID et les fichiers .meta, évite les doublons et utilise Git comme historique principal des versions.
 
-Mets à jour le catalogue des arbres, les miniatures, les caractéristiques botaniques, les informations techniques, les licences et le statut réel de validation.
+Renseigne les repères, caractéristiques et droits utiles dans la source. Actualise au besoin l’entrée existante du catalogue avec son état avéré.
 
 Ne commence pas la construction de la carte principale. Ne commence pas une autre espèce qui n'est pas demandée dans le README joint.
 
@@ -48,8 +48,8 @@ Travaille de manière autonome et méthodique, en poursuivant toutes les tâches
 
 Si une fonctionnalité, un logiciel ou une ressource indispensable n'est pas disponible, indique précisément la limitation et poursuis les opérations qui restent possibles. Ne présente jamais un placeholder, un script non exécuté ou un rendu non vérifié comme un asset terminé.
 
-À la fin de la mission, présente les fichiers réellement créés, les rendus obtenus, les caractéristiques techniques du modèle, les validations effectuées, les performances mesurées, les défauts restants et les éventuelles améliorations nécessaires.
+Livre le `.blend` éditable dans la [bibliothèque centrale](../docs/art/ASSET_PRODUCTION_STANDARD.md#bibliothèque-centrale-des-modèles-3d) et indique brièvement les contrôles faits et les limites utiles. Ajoute les seuls éléments demandés ou indispensables à la lecture de la source.
 
 L'objectif est de construire progressivement une bibliothèque botanique professionnelle, extrêmement détaillée, diversifiée, cohérente, optimisée et réutilisable dans toutes les futures cartes d'EVORIA.
 
-Commence maintenant par analyser le README joint et réaliser effectivement l'arbre qu'il décrit.
+Commence par analyser le README joint et choisir le mode d’après la demande active.

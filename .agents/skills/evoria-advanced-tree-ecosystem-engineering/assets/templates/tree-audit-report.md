@@ -1,5 +1,7 @@
 # Rapport d’audit d’un arbre ou d’un peuplement
 
+Utiliser ce gabarit pour un audit avec rapport demandé. Documenter les contrôles et les preuves du périmètre convenu.
+
 ## Conditions de comparaison
 
 | Paramètre | Valeur |

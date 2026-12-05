@@ -1,5 +1,7 @@
 # Pipeline du chêne-liège
 
+Cette recette documente le chêne-liège existant. Toute création ou reprise ordinaire suit le [standard Model First](../ASSET_PRODUCTION_STANDARD.md#model-first). Utiliser les étapes d’export et Unity lorsqu’elles sont demandées.
+
 Le [profil](../../../Tools/Blender/Trees/cork_oak_hero.json) contient la seed 410927, les points de contrôle du fût, des charpentières et des racines en mètres et les seuils LOD. Dans le fichier Blender, `SOURCE_GUIDES` rassemble les guides Bézier, avec rayon, parent, ordre, âge apparent, tangente et flexion. Reporter dans le profil les retouches d’axes à retrouver à la génération. Les modifications directes des meshes se conservent à l’export.
 
 `HIGH_POLY` contient la coque axiale et le solide fusionné à 13 mm. Une copie décimée garde le raccord du collet dans chaque LOD. `FOLIAGE_MODULES` contient cinq limbes recto verso. Le groupe Geometry Nodes du rameau fructifère utilise `LeafIndex`, `BladeEuler` et `BladeLength`. Les meshes exportés sont dans `LOD0` à `LOD2`. Les organes isolés résident dans `ACCESSORIES`. Les caméras, le sol et la litière résident dans `REVIEW`.

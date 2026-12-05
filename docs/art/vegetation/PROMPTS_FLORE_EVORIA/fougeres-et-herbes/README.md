@@ -2,7 +2,7 @@
 
 [Sommaire de la flore](../README.md) · [Prompts complémentaires](../README.md#prompts-complémentaires)
 
-**32 prompts.** Ouvre le taxon souhaité et copie son bloc de prompt.
+**32 prompts.** Ouvre le taxon souhaité et copie son bloc de prompt. Applique le [standard Model First](../../../ASSET_PRODUCTION_STANDARD.md#model-first).
 
 ## Accès aux prompts
 
@@ -20,21 +20,13 @@
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/01-ferns-horsetails/flora-dryopteris-filix-mas.md) · [Dossier Blender existant](../../FLORA_MALE_FERN_BLOCKOUT_01.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Fougère mâle
-(Dryopteris filix-mas, flora-dryopteris-filix-mas). Ouvre la fiche correspondante. Vérifie et
-crédite les références de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Fougère mâle
+(Dryopteris filix-mas, flora-dryopteris-filix-mas). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Reprends le dossier FLORA_MALE_FERN_BLOCKOUT_01 s’il est disponible.
 Travaille une couronne adulte sur rhizome bas avec stipes écailleux, rachis arqués et pennes
@@ -42,12 +34,10 @@ raccourcies à la base et près de l’apex. Préserve une fronde fertile avec s
 réniformes.
 
 Contrôles du taxon et données de placement — Vérifie la couronne en trois quarts et en vue zénithale. Compare les
-deux faces d’une même fronde à échelle égale et montre les sores en macro. Rejoue les contrôles
-FL-01 et FL-02 pertinents.
+deux faces d’une même fronde à échelle égale et montre les sores en macro. Pour un essai d’habitat demandé, sélectionner le cas FL-02.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```
 
 ### Fougère femelle — *Athyrium filix-femina*
@@ -55,21 +45,13 @@ choix de modélisation et les données à confirmer.
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/01-ferns-horsetails/flora-athyrium-filix-femina.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Fougère femelle
-(Athyrium filix-femina, flora-athyrium-filix-femina). Ouvre la fiche correspondante. Vérifie et
-crédite les références de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Fougère femelle
+(Athyrium filix-femina, flora-athyrium-filix-femina). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Regrouper les départs près du sol et préparer une crosse à stipe
 court. Les axes jeunes portent des poils claviformes signalés par la flore. Distribuer des pennes
@@ -79,9 +61,8 @@ qui restent lisibles contre le ciel.
 Contrôles du taxon et données de placement — Essayer le ravin frais hors jets. Comparer l’ajourage et la forme du
 sore à la fougère mâle depuis la même caméra.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```
 
 ### Fougère aigle — *Pteridium aquilinum*
@@ -89,21 +70,13 @@ choix de modélisation et les données à confirmer.
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/01-ferns-horsetails/flora-pteridium-aquilinum.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Fougère aigle
-(Pteridium aquilinum, flora-pteridium-aquilinum). Ouvre la fiche correspondante. Vérifie et crédite
-les références de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Fougère aigle
+(Pteridium aquilinum, flora-pteridium-aquilinum). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Positionner des émergences séparées dans une même nappe rhizomateuse
 à documenter par observation. Préparer un état végétatif et un liseré fertile facultatif. Placer les
@@ -113,9 +86,8 @@ stipe et ouverture du triangle avant de multiplier les instances.
 Contrôles du taxon et données de placement — Tester une trouée à sol pauvre en calcaire et préserver une
 interruption de nappe au chemin. Comparer silhouette latérale et marge fertile.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```
 
 ### Scolopendre — *Asplenium scolopendrium*
@@ -123,21 +95,13 @@ choix de modélisation et les données à confirmer.
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/01-ferns-horsetails/flora-asplenium-scolopendrium.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Scolopendre
-(Asplenium scolopendrium, flora-asplenium-scolopendrium). Ouvre la fiche correspondante. Vérifie et
-crédite les références de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Scolopendre
+(Asplenium scolopendrium, flora-asplenium-scolopendrium). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Placer les départs au pied d’une fissure humide. Garder la largeur
 du limbe et le resserrement de base jusqu’aux jeunes stades comparés. Construire un ruban continu
@@ -147,9 +111,8 @@ sous-face cartographiée le long des nervures.
 Contrôles du taxon et données de placement — Ancrer sur roche ombragée compatible, avec calcaire attesté dans la
 flore suisse. Vérifier le dos strié et l’absence de subdivision du limbe.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```
 
 ### Polypode commun — *Polypodium vulgare*
@@ -157,21 +120,13 @@ choix de modélisation et les données à confirmer.
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/01-ferns-horsetails/flora-polypodium-vulgare.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Polypode commun
-(Polypodium vulgare, flora-polypodium-vulgare). Ouvre la fiche correspondante. Vérifie et crédite
-les références de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Polypode commun
+(Polypodium vulgare, flora-polypodium-vulgare). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Donner au rhizome rampant un trajet suivant le substrat, avec
 nouvelles frondes au début de l’été selon la flore. Espacer les stipes suivant le trajet. Découper
@@ -181,9 +136,8 @@ le support.
 Contrôles du taxon et données de placement — Comparer écorce, roche et souche sur des niches plutôt acides.
 Contrôler les lobes confluents et les deux rangées en macro.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```
 
 ### Dryoptéris dilaté — *Dryopteris dilatata*
@@ -191,21 +145,13 @@ choix de modélisation et les données à confirmer.
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/01-ferns-horsetails/flora-dryopteris-dilatata.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Dryoptéris dilaté
-(Dryopteris dilatata, flora-dryopteris-dilatata). Ouvre la fiche correspondante. Vérifie et crédite
-les références de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Dryoptéris dilaté
+(Dryopteris dilatata, flora-dryopteris-dilatata). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Faire varier le nombre de frondes persistantes en fin de saison à
 partir de références locales. Garder un collet resserré à vérifier sur vue de profil. Élargir la
@@ -215,9 +161,8 @@ Préparer des frondes de taille inégale.
 Contrôles du taxon et données de placement — Cibler forêt fraîche ou éboulis sous couvert. Inspecter une écaille
 face à la même vue de D. carthusiana, en vérifiant le liseré sombre.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```
 
 ### Dryoptéris des Chartreux — *Dryopteris carthusiana*
@@ -225,21 +170,13 @@ choix de modélisation et les données à confirmer.
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/01-ferns-horsetails/flora-dryopteris-carthusiana.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Dryoptéris des
-Chartreux (Dryopteris carthusiana, flora-dryopteris-carthusiana). Ouvre la fiche correspondante.
-Vérifie et crédite les références de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Dryoptéris des
+Chartreux (Dryopteris carthusiana, flora-dryopteris-carthusiana). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Monter des stipes élancés depuis une base commune à confirmer.
 Laisser les stades fertile et stérile partager la silhouette. Allonger la portion de stipe nue puis
@@ -250,9 +187,8 @@ Contrôles du taxon et données de placement — Tester le sous-bois humide acid
 imposer l’immersion. Documenter en photo le stipe et le départ vert du rachis des pennes inférieures
 sur le même spécimen.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```
 
 ### Polystic à soies — *Polystichum setiferum*
@@ -260,21 +196,13 @@ choix de modélisation et les données à confirmer.
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/01-ferns-horsetails/flora-polystichum-setiferum.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Polystic à soies
-(Polystichum setiferum, flora-polystichum-setiferum). Ouvre la fiche correspondante. Vérifie et
-crédite les références de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Polystic à soies
+(Polystichum setiferum, flora-polystichum-setiferum). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Couronne de départs indépendants, avec les stipes centraux jeunes
 dressés et des frondes périphériques plus ployées comme variantes à comparer. Orienter les pinnules
@@ -284,9 +212,8 @@ peu réduite.
 Contrôles du taxon et données de placement — Tester un bois mixte doux et abrité. Documenter en photo l’attache
 d’une pinnule et tester la douceur du port face à P. aculeatum.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```
 
 ### Polystic à aiguillons — *Polystichum aculeatum*
@@ -294,21 +221,13 @@ choix de modélisation et les données à confirmer.
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/01-ferns-horsetails/flora-polystichum-aculeatum.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Polystic à
-aiguillons (Polystichum aculeatum, flora-polystichum-aculeatum). Ouvre la fiche correspondante.
-Vérifie et crédite les références de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Polystic à
+aiguillons (Polystichum aculeatum, flora-polystichum-aculeatum). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Placer des frondes persistantes en éventail autour d’un petit
 collet. Distinguer le nouveau feuillage des frondes hivernantes. Installer une pinnule basale
@@ -317,9 +236,8 @@ supérieure dominante par penne, avec profil de pennes très réduit vers le sti
 Contrôles du taxon et données de placement — Essayer une station forestière fraîche et pierreuse. En vue macro
 enfilée, comparer le rétrécissement basal et l’asymétrie de la pinnule.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```
 
 ### Doradille des murailles — *Asplenium trichomanes*
@@ -327,21 +245,13 @@ choix de modélisation et les données à confirmer.
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/01-ferns-horsetails/flora-asplenium-trichomanes.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Doradille des
-murailles (Asplenium trichomanes, flora-asplenium-trichomanes). Ouvre la fiche correspondante.
-Vérifie et crédite les références de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Doradille des
+murailles (Asplenium trichomanes, flora-asplenium-trichomanes). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Faire partir le faisceau d’une crevasse ponctuelle. Les jeunes
 extrémités d’axe peuvent rester vertes selon le stade. Poser les petites pennes sur un rachis très
@@ -351,9 +261,8 @@ fissure.
 Contrôles du taxon et données de placement — Documenter en photo rachis et paroi ensemble et vérifier le substrat
 selon le rang sous-spécifique. Contrôler qu’aucun stipe ne flotte au-dessus du joint rocheux.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```
 
 ### Osmonde royale — *Osmunda regalis*
@@ -361,21 +270,13 @@ choix de modélisation et les données à confirmer.
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/01-ferns-horsetails/flora-osmunda-regalis.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Osmonde royale
-(Osmunda regalis, flora-osmunda-regalis). Ouvre la fiche correspondante. Vérifie et crédite les
-références de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Osmonde royale
+(Osmunda regalis, flora-osmunda-regalis). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Prévoir une touffe humide dont seule une partie des frondes porte
 des axes fertiles terminaux. Étiqueter les stades de sporulation. Séparer l’architecture apicale
@@ -385,9 +286,8 @@ marges peu dentées.
 Contrôles du taxon et données de placement — Limiter aux niches humides peu acides à confirmer dans la région
 retenue. Contrôler en contre-jour que l’apex fertile reste porté par une fronde.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```
 
 ### Prêle des bois — *Equisetum sylvaticum*
@@ -395,21 +295,13 @@ choix de modélisation et les données à confirmer.
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/01-ferns-horsetails/flora-equisetum-sylvaticum.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Prêle des bois
-(Equisetum sylvaticum, flora-equisetum-sylvaticum). Ouvre la fiche correspondante. Vérifie et
-crédite les références de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Prêle des bois
+(Equisetum sylvaticum, flora-equisetum-sylvaticum). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Ancrer via un système rhizomateux souterrain documenté au niveau
 prêles. Produire un axe fertile en deux états et une petite colonie stérile ajourée. Utiliser une
@@ -419,9 +311,8 @@ courbe maître articulée et des sous-arbres verticillés. Courber chaque rameau
 Contrôles du taxon et données de placement — Tester une humidité forestière stable. Documenter en photo de profil
 un verticille entier et ses sous-ramifications pour la comparer à E. telmateia.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```
 
 ### Prêle d’hiver — *Equisetum hyemale*
@@ -429,21 +320,13 @@ choix de modélisation et les données à confirmer.
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/01-ferns-horsetails/flora-equisetum-hyemale.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Prêle d’hiver
-(Equisetum hyemale, flora-equisetum-hyemale). Ouvre la fiche correspondante. Vérifie et crédite les
-références de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Prêle d’hiver
+(Equisetum hyemale, flora-equisetum-hyemale). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Ancrer les axes en colonie. Préparer tiges hivernantes et une pointe
 sporifère distincte, sans bouquets secondaires. Créer un cylindre côtelé à nœuds vrais et cannelures
@@ -452,9 +335,8 @@ sur tangentes. Utiliser un enflement léger des entre-nœuds et varier l’espac
 Contrôles du taxon et données de placement — Essayer alluvions forestières fraîches sans assimiler la station à
 de l’eau profonde. Vérifier anneaux et sommet à 1 m sur fond clair.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```
 
 ### Grande prêle — *Equisetum telmateia*
@@ -462,21 +344,13 @@ choix de modélisation et les données à confirmer.
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/01-ferns-horsetails/flora-equisetum-telmateia.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Grande prêle
-(Equisetum telmateia, flora-equisetum-telmateia). Ouvre la fiche correspondante. Vérifie et crédite
-les références de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Grande prêle
+(Equisetum telmateia, flora-equisetum-telmateia). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Conserver deux phases séparées, les tiges fertiles dépérissant après
 sporulation. Ajuster l’extension souterraine aux suintements documentés. Construire un axe fertile
@@ -486,9 +360,8 @@ rayonnent sans former la dentelle de E. sylvaticum.
 Contrôles du taxon et données de placement — Tester pentes humides et bord calme selon le sol retenu. Comparer
 scènes fertiles et stériles avec une échelle verticale commune.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```
 
 ## Graminées, laîches et luzules
@@ -498,33 +371,24 @@ choix de modélisation et les données à confirmer.
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/02-forest-herbs/flora-luzula-sylvatica.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Luzule des bois
-(Luzula sylvatica, flora-luzula-sylvatica). Ouvre la fiche correspondante. Vérifie et crédite les
-références de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Luzule des bois
+(Luzula sylvatica, flora-luzula-sylvatica). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Ancrer une touffe forestière avec plusieurs départs basaux.
-Photographier la persistance et la base avant d’établir la variante hivernale. Poser les longs
+Examiner la persistance et la base avant d’établir la variante hivernale. Poser les longs
 limbes arqués en faisceau et isoler des axes fructifères qui émergent sans densifier toutes les
 touffes.
 
 Contrôles du taxon et données de placement — Réserver le port large aux stations fraîches associées. Comparer
 taille de limbe et profil de la touffe à L. pilosa.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```
 
 ### Luzule poilue — *Luzula pilosa*
@@ -532,21 +396,13 @@ choix de modélisation et les données à confirmer.
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/02-forest-herbs/flora-luzula-pilosa.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Luzule poilue
-(Luzula pilosa, flora-luzula-pilosa). Ouvre la fiche correspondante. Vérifie et crédite les
-références de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Luzule poilue
+(Luzula pilosa, flora-luzula-pilosa). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Garder la base en petite touffe et préparer une inflorescence mûre
 aux branches réclinées. Construire un axe subdivisé asymétriquement avec pédicelles distincts.
@@ -555,9 +411,8 @@ Ajouter cheveux marginalement en zone macro et petits tépales brunâtres.
 Contrôles du taxon et données de placement — Placer en bois clair peu calcaire si cohérent avec la mini-parcelle.
 Contrôler le dépassement du fruit et l’écart de silhouette avec la grande luzule.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```
 
 ### Mélique uniflore — *Melica uniflora*
@@ -565,21 +420,13 @@ choix de modélisation et les données à confirmer.
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/03-grasses-sedges/flora-melica-uniflora.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Mélique uniflore
-(Melica uniflora, flora-melica-uniflora). Ouvre la fiche correspondante. Vérifie et crédite les
-références de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Mélique uniflore
+(Melica uniflora, flora-melica-uniflora). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Préparer un jeune faisceau feuillé et des chaumes clairsemés seuls
 florifères. Fixer chaque chaume à la base de la touffe. Mettre peu d’épillets par rameau, avec une
@@ -588,9 +435,8 @@ fleur fertile par épillet et volumes stériles réduits. Garder une silhouette 
 Contrôles du taxon et données de placement — Tester hêtraie ou chênaie claire et fraîche. Documenter en photo une
 antiligule et un épillet latéral pour contrôler l’échelle.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```
 
 ### Millet étalé — *Milium effusum*
@@ -598,32 +444,23 @@ choix de modélisation et les données à confirmer.
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/03-grasses-sedges/flora-milium-effusum.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Millet étalé
-(Milium effusum, flora-milium-effusum). Ouvre la fiche correspondante. Vérifie et crédite les
-références de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Millet étalé
+(Milium effusum, flora-milium-effusum). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Étaler les points d’émergence et préparer les rameaux plus réfléchis
 après floraison. Distribuer les tiges d’épillets presque à angle droit autour du rachis et conserver
 la forme pyramidale allongée à demi-transparente.
 
-Contrôles du taxon et données de placement — Tester un peuplement de sous-bois frais et riche. Capturer panicule
+Contrôles du taxon et données de placement — Pour un essai de placement, tester un sous-bois frais et riche. Observer la panicule
 en profil sombre et vérifier les épillets sans longues arêtes ajoutées.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```
 
 ### Pâturin des bois — *Poa nemoralis*
@@ -631,21 +468,13 @@ choix de modélisation et les données à confirmer.
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/03-grasses-sedges/flora-poa-nemoralis.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Pâturin des bois
-(Poa nemoralis, flora-poa-nemoralis). Ouvre la fiche correspondante. Vérifie et crédite les
-références de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Pâturin des bois
+(Poa nemoralis, flora-poa-nemoralis). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Garder les chaumes divisés par gaines et nœuds. Utiliser des pousses
 feuillées plus basses dans les bordures de touffes. Monter quelques feuilles écartées proche de
@@ -654,9 +483,8 @@ l’horizontale et une inflorescence aérée au sommet, plus courte que celle de
 Contrôles du taxon et données de placement — Tester sous-bois et bord de mur sans peindre une pelouse uniforme.
 Vérifier une ligule courte et la proportion limbe/gaine sur référence.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```
 
 ### Brachypode des bois — *Brachypodium sylvaticum*
@@ -664,21 +492,13 @@ choix de modélisation et les données à confirmer.
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/03-grasses-sedges/flora-brachypodium-sylvaticum.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Brachypode des
-bois (Brachypodium sylvaticum, flora-brachypodium-sylvaticum). Ouvre la fiche correspondante.
-Vérifie et crédite les références de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Brachypode des
+bois (Brachypodium sylvaticum, flora-brachypodium-sylvaticum). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Préparer une touffe large et des tiges florifères isolées.
 Renseigner l’ancrage après contrôle du collet sur photo. Poser les épillets le long d’un axe penché,
@@ -687,9 +507,8 @@ puis les arêtes dans la direction de chaque fleur. Construire des limbes arqué
 Contrôles du taxon et données de placement — Tester bois frais ou aulnaie. Documenter en photo l’épillet au
 profil et vérifier que la souplesse ne devient pas une panicule ouverte de Milium.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```
 
 ### Canche cespiteuse — *Deschampsia cespitosa*
@@ -697,21 +516,13 @@ choix de modélisation et les données à confirmer.
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/03-grasses-sedges/flora-deschampsia-cespitosa.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Canche cespiteuse
-(Deschampsia cespitosa, flora-deschampsia-cespitosa). Ouvre la fiche correspondante. Vérifie et
-crédite les références de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Canche cespiteuse
+(Deschampsia cespitosa, flora-deschampsia-cespitosa). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Installer une base compacte faite de chaumes et de feuilles, avec
 centre plus ancien dans les variantes d’art. Courber les limbes vers l’extérieur et isoler des tiges
@@ -720,9 +531,8 @@ fertiles hautes à inflorescences très aérées. Garder quelques zones sans ép
 Contrôles du taxon et données de placement — Positionner sur sol humide en clairière ou rive au-dessus du
 courant. Vérifier à contre-jour les lignes translucides et l’espace sous les panicules.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```
 
 ### Canche flexueuse — *Avenella flexuosa*
@@ -730,21 +540,13 @@ choix de modélisation et les données à confirmer.
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/03-grasses-sedges/flora-avenella-flexuosa.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Canche flexueuse
-(Avenella flexuosa, flora-avenella-flexuosa). Ouvre la fiche correspondante. Vérifie et crédite les
-références de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Canche flexueuse
+(Avenella flexuosa, flora-avenella-flexuosa). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Placer plusieurs bouquets peu serrés et isoler la phase fructifère.
 Les organes d’ancrage restent sous le niveau de pose. Former des lames quasi filiformes à section
@@ -753,9 +555,8 @@ roulée et des rameaux coudés doux. Garder une panicule aérée jusque dans le 
 Contrôles du taxon et données de placement — Essayer un sol maigre et acide sous bois clair. Faire une vue de
 détail rameau/épillet et une comparaison de touffe avec Deschampsia.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```
 
 ### Laîche des bois — *Carex sylvatica*
@@ -763,21 +564,13 @@ choix de modélisation et les données à confirmer.
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/03-grasses-sedges/flora-carex-sylvatica.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Laîche des bois
-(Carex sylvatica, flora-carex-sylvatica). Ouvre la fiche correspondante. Vérifie et crédite les
-références de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Laîche des bois
+(Carex sylvatica, flora-carex-sylvatica). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Ancrer les feuilles sur souche et déplacer l’angle de chute des épis
 avec leur maturité, selon photos des stades. Concevoir tige à section triangulaire et penderies
@@ -786,9 +579,8 @@ distinctes, avec épis femelles fins et espacés. Faire un utricule à bec en g�
 Contrôles du taxon et données de placement — Utiliser sous-bois frais en première intention. Tester profil du bec
 et comparer la finesse des épis à C. pendula.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```
 
 ### Laîche espacée — *Carex remota*
@@ -796,21 +588,13 @@ choix de modélisation et les données à confirmer.
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/03-grasses-sedges/flora-carex-remota.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Laîche espacée
-(Carex remota, flora-carex-remota). Ouvre la fiche correspondante. Vérifie et crédite les références
-de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Laîche espacée
+(Carex remota, flora-carex-remota). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Travailler un collet souple de laîche, zones basses et axes jeunes
 séparés. Le type de sol et une résistance chiffrée à la submersion demandent une observation. Monter
@@ -821,9 +605,8 @@ Contrôles du taxon et données de placement — Tester suintements et fossés o
 rapides par réglage artistique. Documenter en photo un épillet et sa bractée dans le cadre de la
 tige entière.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```
 
 ### Laîche pendante — *Carex pendula*
@@ -831,21 +614,13 @@ choix de modélisation et les données à confirmer.
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/03-grasses-sedges/flora-carex-pendula.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Laîche pendante
-(Carex pendula, flora-carex-pendula). Ouvre la fiche correspondante. Vérifie et crédite les
-références de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Laîche pendante
+(Carex pendula, flora-carex-pendula). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Ancrer une base de feuilles longues, axes fertiles plus hauts dans
 certains plants. Prévoir une variante adulte de touffe à plusieurs hampes. Sculpter deux plis
@@ -854,9 +629,8 @@ continus par limbe et modeler le cylindre épais des épis dense près des pédo
 Contrôles du taxon et données de placement — Positionner sur berges fraîches ombragées, en retrait de l’eau
 libre. Comparer les proportions des épis à C. sylvatica.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```
 
 ### Laîche digitée — *Carex digitata*
@@ -864,21 +638,13 @@ choix de modélisation et les données à confirmer.
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/03-grasses-sedges/flora-carex-digitata.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Laîche digitée
-(Carex digitata, flora-carex-digitata). Ouvre la fiche correspondante. Vérifie et crédite les
-références de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Laîche digitée
+(Carex digitata, flora-carex-digitata). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Fixer un pied compact dont les axes s’inclinent différemment.
 Séparer pousse feuillée et hampe mature à écailles brun chaud. Construire une courte grappe
@@ -887,9 +653,8 @@ discontinue avec une bifurcation visible au sommet, et un seul pédoncule infér
 Contrôles du taxon et données de placement — Tester en sous-bois frais sur substrat cohérent. Vérifier les trois
 niveaux d’organisation sur une macro latérale et les limites des bractées.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```
 
 ### Agrostide capillaire — *Agrostis capillaris*
@@ -897,21 +662,13 @@ choix de modélisation et les données à confirmer.
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/03-grasses-sedges/flora-agrostis-capillaris.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Agrostide
-capillaire (Agrostis capillaris, flora-agrostis-capillaris). Ouvre la fiche correspondante. Vérifie
-et crédite les références de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Agrostide
+capillaire (Agrostis capillaris, flora-agrostis-capillaris). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Relier les pousses à la souche sans stolons aériens dans le modèle.
 Préparer panicules de maturité et couvert bas sans inflorescence. Utiliser des rameaux très fins
@@ -920,9 +677,8 @@ ramifiés et bien écartés, avec épillets au bout de courtes tiges plutôt qu�
 Contrôles du taxon et données de placement — Cibler prairie maigre et clairière. Contrôler que la panicule ne se
 referme pas dans la variante adulte et que l’échelle écran reste stable.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```
 
 ### Fétuque des bois — *Festuca altissima*
@@ -930,21 +686,13 @@ choix de modélisation et les données à confirmer.
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/03-grasses-sedges/flora-festuca-altissima.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Fétuque des bois
-(Festuca altissima, flora-festuca-altissima). Ouvre la fiche correspondante. Vérifie et crédite les
-références de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Fétuque des bois
+(Festuca altissima, flora-festuca-altissima). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Installer les gaines basales dont certaines dépourvues de limbe.
 Préparer des axes florifères ponctuels et laisser les feuilles régir la silhouette. Construire des
@@ -954,9 +702,8 @@ rameaux de la panicule le long de l’axe.
 Contrôles du taxon et données de placement — Choisir un bois frais plutôt montagnard si le cadrage de la vallée
 le soutient. Vérifier les proportions face à la fétuque ovine de sommet.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```
 
 ### Fétuque ovine (sens strict) — *Festuca ovina*
@@ -964,21 +711,13 @@ choix de modélisation et les données à confirmer.
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/09-rock-summit-plants/flora-festuca-ovina.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Fétuque ovine
-(sens strict) (Festuca ovina, flora-festuca-ovina). Ouvre la fiche correspondante. Vérifie et
-crédite les références de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Fétuque ovine
+(sens strict) (Festuca ovina, flora-festuca-ovina). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Conserve l’identité au sens strict. Documente la coupe du limbe et
 l’épillet du même témoin avant de conclure. Fixer une touffe compacte en pied. Préparer une variante
@@ -989,9 +728,8 @@ et un motif de touffe plus serré que les grandes graminées forestières.
 Contrôles du taxon et données de placement — Tester pelouse maigre sèche de référence. Exiger coupe de limbe et
 gros plan d’épillet par origine. Éviter l’extension à n’importe quelle fétuque filiforme.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```
 
 ## Autres herbes dressées
@@ -1001,21 +739,13 @@ choix de modélisation et les données à confirmer.
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/02-forest-herbs/flora-polygonatum-multiflorum.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Sceau-de-Salomon
-multiflore (Polygonatum multiflorum, flora-polygonatum-multiflorum). Ouvre la fiche correspondante.
-Vérifie et crédite les références de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Sceau-de-Salomon
+multiflore (Polygonatum multiflorum, flora-polygonatum-multiflorum). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Préparer départ au sol et courbe dominante. Garder une branche
 apicale souple qui porte séparément floraison puis fructification. Utiliser une courbe continue
@@ -1025,9 +755,8 @@ documentées.
 Contrôles du taxon et données de placement — Choisir un sous-bois feuillu frais. Inspecter la grappe sous la
 courbe et les deux rangées depuis un profil neutre.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```
 
 ### Ortie dioïque — *Urtica dioica*
@@ -1035,21 +764,13 @@ choix de modélisation et les données à confirmer.
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/06-meadow-edge-flowers/flora-urtica-dioica.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Ortie dioïque
-(Urtica dioica, flora-urtica-dioica). Ouvre la fiche correspondante. Vérifie et crédite les
-références de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Ortie dioïque
+(Urtica dioica, flora-urtica-dioica). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Préparer peuplement à tiges d’âges différents, état mâle ou femelle
 si organes fertiles visibles. Documenter le rhizome avant de figer l’expansion. Générer tiges et
@@ -1058,9 +779,8 @@ paires de feuilles triangulées à nervures principales, grappes discrètes en f
 Contrôles du taxon et données de placement — Tester une plage riche et perturbée, bord de chemin préservé.
 Documenter en photo inflorescence et feuille en macro.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```
 
 ### Grande oseille — *Rumex acetosa*
@@ -1068,21 +788,13 @@ choix de modélisation et les données à confirmer.
 [Fiche botanique](../../../../../.agents/skills/evoria-advanced-forest-flora-engineering/references/species/06-meadow-edge-flowers/flora-rumex-acetosa.md)
 
 ```text
-Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour réaliser la planche
-botanique, le blockout Blender éditable et les vues de contrôle du taxon suivant — Grande oseille
-(Rumex acetosa, flora-rumex-acetosa). Ouvre la fiche correspondante. Vérifie et crédite les
-références de la planche. Relève le stade et l’échelle documentés.
+Utilise $evoria-advanced-forest-flora-engineering depuis D:/EVORIA pour produire en `MODEL_ONLY` le modèle Blender éditable du taxon suivant — Grande oseille
+(Rumex acetosa, flora-rumex-acetosa). Ouvre la fiche correspondante et réutilise ses références botaniques.
+Relève leur provenance, le stade et l’échelle documentés.
 
-Rendu studio — Montre un seul sujet du taxon demandé par image sur fond blanc uni et opaque.
-Crée dans le .blend un plan blanc mat sous la base avec une ombre de contact douce. Utilise
-une grande lumière principale diffuse en trois quarts, un remplissage plus faible et un
-contre-jour subtil pour faire ressortir le relief et les reflets naturels.
-Enregistre la scène studio et sa caméra de trois quarts comme vue d’ouverture du .blend.
-Livre le PNG de présentation en haute définition, avec la silhouette entière et des détails nets.
-Garde le fond blanc dans les gros plans et réserve la géométrie exportée au sujet et à ses
-organes d’ancrage. Écarte du cadre les arbres voisins, les autres plantes, le sol naturel,
-la litière, les rochers, les cailloux, l’eau et tout décor. Consigne les indications de milieu
-comme données de placement. Réalise les essais avec habitat uniquement sur demande explicite.
+Aperçu Blender — Applique le standard du Skill d’éclairage d’EVORIA au taxon isolé.
+Rouvre le .blend et vérifie la silhouette entière, l’ancrage, les détails et la transmission
+dans la vue 3D. Conserve les indications d’habitat dans les données de placement.
 
 Forme et ancrage dans Blender — Créer base de grandes feuilles, tiges florifères sexuées selon le
 spécimen, puis quelques axes mûrs à valves. Utiliser une hampe ramifiée et des pétioles décroissants
@@ -1091,7 +803,6 @@ vers le haut. Donner aux valves de fruit leur propre profil en macro.
 Contrôles du taxon et données de placement — Tester prairie fraîche hors eau libre. Cadrer feuille de base et
 valve fructifère sans imposer un rougissement systématique.
 
-Livre la planche, le .blend et les vues rendues. Utilise le mètre et un pivot adapté au support.
-Rouvre la source Blender et consigne les contrôles réalisés. Distingue les traits vérifiés, les
-choix de modélisation et les données à confirmer.
+Livre le `.blend` avec l’aperçu interactif et les textures intégrées. Utilise le mètre et un pivot adapté au support.
+Conserve dans la source les mesures, l’ancrage, les conditions d’habitat et les réglages de mouvement utiles.
 ```

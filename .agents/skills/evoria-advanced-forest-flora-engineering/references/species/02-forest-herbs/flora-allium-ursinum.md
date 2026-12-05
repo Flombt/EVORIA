@@ -24,7 +24,7 @@ Bulbe allongé à tunique pâle, deux larges feuilles basales le plus souvent. H
 
 ## Implantation et revue dans Unity
 
-Vérifier une poche alluviale ou feuillue humide et riche. Photographier insertion du pédicelle et une base, puis comparer à Convallaria. [Placement](../../placement.md) · [Validation](../../validation.md)
+Vérifier une poche alluviale ou feuillue humide et riche. Examiner insertion du pédicelle et une base, puis comparer à Convallaria. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

@@ -2,7 +2,7 @@
 
 ## Construire l’ouverture et l’intérieur lisible
 
-Définis origine et position, par exemple ancienne insertion de branche, fissure, retrait de bois dégradé, ouverture de pic ou tronc creux. Modèle profondeur, contour, lèvre et parois, avec épaisseur de bois au raccord. Ajoute débris, fragments d’écorce ou sédiments selon la référence. Un shader peut compléter la pénombre et le relief, tandis que les ouvertures importantes demandent une silhouette et un intérieur crédibles. Garde une visibilité de repli si le LOD supprime des parois secondaires.
+Définis origine et position, par exemple ancienne insertion de branche, fissure, retrait de bois dégradé, ouverture de pic ou tronc creux. Modèle profondeur, contour, lèvre et parois avec épaisseur de bois au raccord. Ajoute débris, fragments d’écorce ou sédiments selon la référence. Garde l’ouverture et le premier retrait sur le LOD proche si la cavité est perceptible. L’éclairage et l’AO locale distincte donnent la pénombre. Documente la conservation du profil au changement de LOD. [Standard du tronc](workflows/trunk-bark-standard.md)
 
 1. Trace une coupe locale et vérifie le trajet de vue vers l’intérieur. Sculpte ou soustrais le volume utile et recrée des surfaces internes pour le rendu. Soigne les bords creusés et l’attache à la fibre de bois. Une sortie de remesh doit garder la profondeur et l’épaisseur.
 2. Expose centre, direction, diamètre utile, profondeur, type d’ouverture et état. La faune teste pour ses propres espèces une taille, une saison et un accès valides. Pics, oiseaux de cavité, petits mammifères, chauves-souris ou insectes ont des besoins distincts.

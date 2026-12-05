@@ -166,7 +166,7 @@ L'asset ne peut être déclaré Approved que si les vérifications indispensable
 Respecter l'arborescence existante ; à défaut utiliser :
 
 ```text
-ArtSource/Trees/paletuvier_rouge/TREE_RED_MANGROVE_HERO_01.blend
+ASSETS_3D_READY/Trees/TREE_RED_MANGROVE_HERO_01.blend
 ArtSource/Textures/Trees/paletuvier_rouge/
 Tools/Blender/Trees/
 Assets/Evoria/Environment/Trees/paletuvier_rouge/Models/

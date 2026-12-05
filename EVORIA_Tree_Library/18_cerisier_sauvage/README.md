@@ -166,7 +166,7 @@ L'asset ne peut être déclaré Approved que si les vérifications indispensable
 Respecter l'arborescence existante ; à défaut utiliser :
 
 ```text
-ArtSource/Trees/cerisier_sauvage/TREE_WILD_CHERRY_HERO_01.blend
+ASSETS_3D_READY/Trees/TREE_WILD_CHERRY_HERO_01.blend
 ArtSource/Textures/Trees/cerisier_sauvage/
 Tools/Blender/Trees/
 Assets/Evoria/Environment/Trees/cerisier_sauvage/Models/

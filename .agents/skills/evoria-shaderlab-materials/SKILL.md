@@ -7,7 +7,7 @@ description: >-
 # Matériaux HDRP
 
 1. Examine la surface dans la référence d’éclairage HDRP. Essaie `HDRP/Lit` pour les propriétés communes, Layered Lit si le mélange demandé y est représentable et un Shader Graph ciblé pour un calcul spécifique. Vérifie sur le shader choisi la disponibilité de Height, Detail, Emission, Thickness, Coat et le mode de surface.
-2. Contrôle les canaux, les encodages, les variantes et la réponse aux états selon le [standard commun de production des assets naturels](../../../docs/art/ASSET_PRODUCTION_STANDARD.md). Affiche chaque canal isolé quand le résultat est ambigu.
+2. Contrôle les canaux, les encodages, les variantes et la réponse aux états selon le [standard commun de production des assets naturels](../../../docs/art/ASSET_PRODUCTION_STANDARD.md). Applique les étapes HDRP aux travaux de shader, de matériau ou d’intégration Unity demandés. Affiche chaque canal isolé quand le résultat est ambigu.
 3. Règle l’échelle réelle du motif, puis ajoute du détail proche et des variations larges si la répétition reste lisible. Utilise la pente, la hauteur ou un masque peint pour le mélange. Réserve le triplanaire aux surfaces qui le justifient et évalue ses lectures supplémentaires. Fusionne les normales avec une méthode cohérente en espace tangent.
 4. Pour les végétaux, choisis un cutout cohérent entre ombres et couleur et règle épaisseur et transmission selon la feuille. Pour les sols, l’écorce, la mousse, la boue et la roche, règle la réponse diélectrique et la finesse des détails sous plusieurs angles, dont une lumière rasante.
 

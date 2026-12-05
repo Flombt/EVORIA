@@ -40,7 +40,7 @@ La transmission dépend de l’épaisseur, des inclusions et des fractures inter
 
 Vérifier réponse sous contre-jour et en ombre vraie sans émission ni bord lumineux artificiel.
 
-Vérifier sur le [plateau blanc](../../../validation/white-stage.md) avec le cadrage d’échelle indiqué, puis en contexte selon [RG-07](../../../validation/scenarios.md#rg-07), [RG-33](../../../validation/scenarios.md#rg-33), [RG-34](../../../validation/scenarios.md#rg-34), [RG-35](../../../validation/scenarios.md#rg-35). [Standard commun](../../../shared-standards.md) · [Pétrographie et familles](../../../geology/lithologies.md) · [Fractures et altération](../../../modeling/fractures-and-weathering.md) · [PBR et optique minérale](../../../materials/pbr-mineral-optics.md) · [Intégration Unity](../../../unity/delivery.md).
+Vérifier en vue 3D sous le profil d’aperçu adapté. Utiliser le [plateau blanc](../../../validation/white-stage.md) lorsque le contact ou le cadrage d’échelle le justifie. Pour une validation en contexte demandée, choisir les cas pertinents parmi [RG-07](../../../validation/scenarios.md#rg-07), [RG-33](../../../validation/scenarios.md#rg-33), [RG-34](../../../validation/scenarios.md#rg-34), [RG-35](../../../validation/scenarios.md#rg-35). [standard Model First](../../../../../../../docs/art/ASSET_PRODUCTION_STANDARD.md#model-first) · [Pétrographie et familles](../../../geology/lithologies.md) · [Fractures et altération](../../../modeling/fractures-and-weathering.md) · [PBR et optique minérale](../../../materials/pbr-mineral-optics.md) · [Intégration Unity](../../../unity/delivery.md).
 
 ## Références
 

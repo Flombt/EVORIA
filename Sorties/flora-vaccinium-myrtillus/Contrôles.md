@@ -88,3 +88,4 @@ Notices vérifiées le **1er décembre 2026**. Les vues de la planche sont issue
 ## Données à confirmer
 
 Le témoin local reste à identifier et à documenter avec une mire. Les relevés devront préciser la largeur des jeunes rameaux en section, les longueurs des boutons et grelots, la distribution réelle des départs ainsi que la profondeur et l’étendue du rhizome. La période suisse situe la floraison. Le calendrier de développement et de maturation du site EVORIA reste à établir avec les mesures de station.
+

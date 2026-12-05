@@ -24,7 +24,7 @@ Tiges de 0,10 à 0,60 m. Feuilles basses ovales à lancéolées, capitules roses
 
 ## Implantation et revue dans Unity
 
-Tester prairie mésophile localisée. Photographier l’involucre, source majeure de distinction avec C. nigra. [Placement](../../placement.md) · [Validation](../../validation.md)
+Tester prairie mésophile localisée. Examiner l’involucre, source majeure de distinction avec C. nigra. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

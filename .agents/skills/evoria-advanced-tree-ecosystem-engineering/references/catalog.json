@@ -15,7 +15,7 @@
         "TREE_OAK_DEAD_01"
       ],
       "folder": "catalog/01-feuillus-temperes/quercus-robur",
-      "availability": "Source, export et prefab locaux"
+      "availability": "Source vérifiée en MODEL_ONLY · Export et prefab historiques"
     },
     {
       "assetId": "TREE_BEECH_HERO_01",
@@ -32,7 +32,7 @@
         "TREE_BEECH_DEAD_01"
       ],
       "folder": "catalog/01-feuillus-temperes/fagus-sylvatica",
-      "availability": "Source, export et prefab locaux"
+      "availability": "Source vérifiée en MODEL_ONLY · Export et prefab historiques"
     },
     {
       "assetId": "TREE_BIRCH_HERO_01",
@@ -51,7 +51,7 @@
         "TREE_BIRCH_DEAD_01"
       ],
       "folder": "catalog/01-feuillus-temperes/betula-pendula",
-      "availability": "Fiche ou outils locaux, source HERO à résoudre"
+      "availability": "Source vérifiée en MODEL_ONLY"
     },
     {
       "assetId": "TREE_SCOTS_PINE_HERO_01",
@@ -67,7 +67,7 @@
         "TREE_PINE_RIDGE_01"
       ],
       "folder": "catalog/03-coniferes-montagnards/pinus-sylvestris",
-      "availability": "Fiche ou outils locaux, source HERO à résoudre"
+      "availability": "Source vérifiée en MODEL_ONLY"
     },
     {
       "assetId": "TREE_WHITE_WILLOW_HERO_01",
@@ -82,7 +82,7 @@
         "TREE_WILLOW_ERODED_BANK_01"
       ],
       "folder": "catalog/02-ripisylves/salix-alba",
-      "availability": "Fiche ou outils locaux, source HERO à résoudre"
+      "availability": "Source vérifiée en MODEL_ONLY"
     },
     {
       "assetId": "TREE_BLACK_ALDER_HERO_01",
@@ -97,7 +97,7 @@
         "TREE_ALDER_YOUNG_01"
       ],
       "folder": "catalog/02-ripisylves/alnus-glutinosa",
-      "availability": "Fiche ou outils locaux, source HERO à résoudre"
+      "availability": "Source reconstituée et vérifiée en MODEL_ONLY"
     },
     {
       "assetId": "TREE_SYCAMORE_MAPLE_HERO_01",
@@ -108,7 +108,7 @@
       "origin": "historical",
       "aliases": [],
       "folder": "catalog/01-feuillus-temperes/acer-pseudoplatanus",
-      "availability": "Source locale, prefab à résoudre"
+      "availability": "Source vérifiée en MODEL_ONLY"
     },
     {
       "assetId": "TREE_CHESTNUT_HERO_01",
@@ -124,7 +124,7 @@
         "TREE_CHESTNUT_YOUNG_01"
       ],
       "folder": "catalog/01-feuillus-temperes/castanea-sativa",
-      "availability": "Source locale, prefab à résoudre"
+      "availability": "Source vérifiée en MODEL_ONLY"
     },
     {
       "assetId": "TREE_CORK_OAK_HERO_01",
@@ -135,7 +135,7 @@
       "origin": "historical",
       "aliases": [],
       "folder": "catalog/04-mediterraneens/quercus-suber",
-      "availability": "Fiche ou outils locaux, source HERO à résoudre"
+      "availability": "Source vérifiée en MODEL_ONLY"
     },
     {
       "assetId": "TREE_OLIVE_HERO_01",
@@ -151,7 +151,7 @@
         "TREE_OLIVE_DEAD_01"
       ],
       "folder": "catalog/04-mediterraneens/olea-europaea",
-      "availability": "Source locale, prefab à résoudre"
+      "availability": "Source vérifiée en MODEL_ONLY"
     },
     {
       "assetId": "TREE_SILVER_FIR_HERO_01",
@@ -162,7 +162,7 @@
       "origin": "historical",
       "aliases": [],
       "folder": "catalog/03-coniferes-montagnards/abies-alba",
-      "availability": "Lot de travail distinct"
+      "availability": "Source vérifiée en MODEL_ONLY"
     },
     {
       "assetId": "TREE_LARCH_HERO_01",
@@ -176,7 +176,7 @@
         "TREE_LARCH_SLOPE_01"
       ],
       "folder": "catalog/03-coniferes-montagnards/larix-decidua",
-      "availability": "Source locale, prefab à résoudre"
+      "availability": "Source vérifiée en MODEL_ONLY"
     },
     {
       "assetId": "TREE_GIANT_SEQUOIA_HERO_01",
@@ -192,7 +192,7 @@
         "TREE_GIANT_SEQUOIA_DEAD_SNAG_01"
       ],
       "folder": "catalog/05-amerique-nord/sequoiadendron-giganteum",
-      "availability": "FBX local, source principale à résoudre"
+      "availability": "Source vérifiée en MODEL_ONLY · FBX historique"
     },
     {
       "assetId": "TREE_BANYAN_HERO_01",
@@ -203,7 +203,7 @@
       "origin": "historical",
       "aliases": [],
       "folder": "catalog/06-tropicaux/ficus-benghalensis",
-      "availability": "Lot de travail distinct"
+      "availability": "Source vérifiée en MODEL_ONLY"
     },
     {
       "assetId": "TREE_RED_MANGROVE_HERO_01",
@@ -214,7 +214,7 @@
       "origin": "historical",
       "aliases": [],
       "folder": "catalog/06-tropicaux/rhizophora-mangle",
-      "availability": "Fiche ou outils locaux, source HERO à résoudre"
+      "availability": "Source reconstituée et vérifiée en MODEL_ONLY"
     },
     {
       "assetId": "TREE_KAPOK_HERO_01",
@@ -225,7 +225,7 @@
       "origin": "historical",
       "aliases": [],
       "folder": "catalog/06-tropicaux/ceiba-pentandra",
-      "availability": "Fiche ou outils locaux, source HERO à résoudre"
+      "availability": "Source vérifiée en MODEL_ONLY"
     },
     {
       "assetId": "TREE_BAOBAB_HERO_01",
@@ -236,7 +236,7 @@
       "origin": "historical",
       "aliases": [],
       "folder": "catalog/07-forets-seches/adansonia-digitata",
-      "availability": "FBX local, source principale à résoudre"
+      "availability": "Source vérifiée en MODEL_ONLY · FBX historique"
     },
     {
       "assetId": "TREE_WILD_CHERRY_HERO_01",
@@ -252,7 +252,7 @@
         "TREE_WILD_CHERRY_OLD_01"
       ],
       "folder": "catalog/01-feuillus-temperes/prunus-avium",
-      "availability": "Source locale, prefab à résoudre"
+      "availability": "Source vérifiée en MODEL_ONLY"
     },
     {
       "assetId": "TREE_NORWAY_SPRUCE_HERO_01",
@@ -263,7 +263,7 @@
       "origin": "alpine-candidate",
       "aliases": [],
       "folder": "catalog/03-coniferes-montagnards/picea-abies",
-      "availability": "Candidat alpin à approuver"
+      "availability": "Candidat alpin, source vérifiée en MODEL_ONLY"
     },
     {
       "assetId": "TREE_SWISS_STONE_PINE_HERO_01",
@@ -274,7 +274,7 @@
       "origin": "alpine-candidate",
       "aliases": [],
       "folder": "catalog/03-coniferes-montagnards/pinus-cembra",
-      "availability": "Candidat alpin à approuver"
+      "availability": "Candidat alpin, source vérifiée en MODEL_ONLY"
     },
     {
       "assetId": "TREE_MOUNTAIN_PINE_HERO_01",
@@ -289,7 +289,7 @@
         "pin de montagne dressé"
       ],
       "folder": "catalog/03-coniferes-montagnards/pinus-mugo-subsp-uncinata",
-      "availability": "Candidat alpin à approuver"
+      "availability": "Candidat alpin, source vérifiée en MODEL_ONLY"
     }
   ]
 }

@@ -1,5 +1,7 @@
 # Import, matériaux et assemblages Unity HDRP
 
+Utiliser ce parcours pour un export ou une intégration Unity demandés selon le [standard Model First](../../../../../docs/art/ASSET_PRODUCTION_STANDARD.md#model-first).
+
 ## État des versions à rapprocher
 
 Observations du 1ᵉʳ décembre 2026 dans la copie inspectée.
@@ -33,4 +35,4 @@ Avant une production Unity, lire ces trois fichiers et le package effectif, note
 5. Créer et réimporter via l’éditeur ou les API prévues par EVORIA. Conserver chemin et `.meta` existants, vérifier GUID, références et overrides avant/après. Gérer LFS pour les sources et exports volumineux selon les attributs du dépôt. [Réimport RG-41](../validation/scenarios.md#rg-41) · [Git](../../../evoria-github-versioning/SKILL.md) · [Règles](../../../../../AGENTS.md)
 6. Ouvrir les plans studio et contexte, tester 10–30 cm lorsque pertinent, et vérifier scène/Player dans la même révision. Contrôler le tri des collections. Le prefab de jeu contient ses renderers, colliders et dépendances utiles. Les caméras, lumières et objets de studio restent dans la scène d’observation. [Contrôle RG-44](../validation/scenarios.md#rg-44) · [Plateau](../validation/white-stage.md) · [Rapport](../../assets/validation-report.template.md)
 
-Sous `Assets/_Project/`, utiliser le chemin déjà adopté par le projet. Si aucun chemin n’est encore établi, proposer `Environment/Geology/` avec sous-dossiers par famille et les binaires source sous `ArtSource/Geology/`. Mêmes conventions anglaises et IDs stables pour asset, prefab et manifeste. Documenter les droits et la capture d’admission dans le [registre d’assets](../../../../../docs/ASSET_REGISTER.md).
+Sous `Assets/_Project/`, utiliser le chemin déjà adopté par le projet. Si aucun chemin n’est encore établi, proposer `Environment/Geology/` avec sous-dossiers par famille. Publier les modèles Blender vérifiés selon le [standard commun](../../../../../docs/art/ASSET_PRODUCTION_STANDARD.md#bibliothèque-centrale-des-modèles-3d). Mêmes conventions anglaises et IDs stables pour asset, prefab et manifeste. Documenter les droits et la capture d’admission dans le [registre d’assets](../../../../../docs/ASSET_REGISTER.md).

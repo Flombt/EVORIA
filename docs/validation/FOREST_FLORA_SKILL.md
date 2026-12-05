@@ -2,7 +2,7 @@
 
 **29 novembre 2026 · EVORIA · `evoria-advanced-forest-flora-engineering`**
 
-Le skill est installé dans `D:/EVORIA/.agents/skills/evoria-advanced-forest-flora-engineering/`. `D:/EVORIA` est le dépôt Git principal qui contient les skills existants, la Fondation Unity et la Reference Factory. Le dossier `EVORIA sur le Bureau` associé au chat était vide. Codex a trouvé le skill avec une portée `repo` active depuis `D:/EVORIA`. [Skill](../../.agents/skills/evoria-advanced-forest-flora-engineering/SKILL.md) · [Chargement local dans Codex](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
+Le skill est installé dans `D:/EVORIA/.agents/skills/evoria-advanced-forest-flora-engineering/`. `D:/EVORIA` est le dépôt Git principal qui contient les skills existants, la Fondation Unity et la Reference Factory. Le dossier `C:/Users/mauba/OneDrive/Desktop/EVORIA` associé au chat était vide. Codex a trouvé le skill avec une portée `repo` active depuis `D:/EVORIA`. [Skill](../../.agents/skills/evoria-advanced-forest-flora-engineering/SKILL.md) · [Chargement local dans Codex](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
 
 ## Inventaire livré
 

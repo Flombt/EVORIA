@@ -11,6 +11,8 @@
 
 **The First Valley** est la scène d’exploration disponible sur `main`. Cette première version réunit la vallée, sa prairie interactive, son bassin et la locomotion en vue subjective. Les résultats par plateforme figurent dans le [rapport de validation](docs/VALIDATION.md).
 
+Les modèles Blender réutilisables sont dans [ASSETS_3D_READY](ASSETS_3D_READY/). Le [registre des assets](docs/ASSET_REGISTER.md#bibliothèque-blender-prête) identifie les sources par famille.
+
 `TreeLaboratory` présente le chêne pédonculé et le hêtre commun côte à côte. Le registre donne accès aux sources Blender, aux prefabs HDRP, aux captures et aux mesures. [Registre des arbres](docs/art/trees/README.md)
 
 **F6** ouvre `WildlifeLaboratory` depuis la scène d’exploration. On peut y observer le premier chevreuil articulé d’Evoria et ses réactions à la présence du joueur. [Commandes du laboratoire](docs/SETUP.md#observer-le-chevreuil)
@@ -107,6 +109,7 @@ La cible indicative reste 60 FPS à 1080p sur un PC dédié, puis un profil mesu
 ```text
 EVORIA/
 ├── .agents/skills/
+├── ASSETS_3D_READY/
 ├── Assets/
 │   ├── HDRPDefaultResources/
 │   └── _Project/

@@ -1,6 +1,6 @@
 # Scénarios du Rock & Ground Laboratory
 
-Les conditions de montage se trouvent dans le [laboratoire](rock-laboratory.md). Les mesures et captures sont à consigner dans le [modèle de rapport](../../assets/validation-report.template.md). Les statuts ci-dessous s’appliquent à la livraison initiale du skill, avant les productions.
+Les conditions de montage se trouvent dans le [laboratoire](rock-laboratory.md). Choisir les cas adaptés au périmètre et observer dans l’outil concerné. Intégrer à la source les mesures utiles en `MODEL_ONLY`. Pour un rapport demandé, employer le [gabarit](../../assets/validation-report.template.md). Les statuts ci-dessous s’appliquent à la livraison initiale du skill, avant les productions.
 
 <a id="rg-01"></a>
 

@@ -18,7 +18,7 @@ Grande luzule de 0,30 à 1 m en phase dressée, feuilles basales relativement la
 
 ## Construction et états à réaliser
 
-- **Ancrage et variantes** — Ancrer une touffe forestière avec plusieurs départs basaux. Photographier la persistance et la base avant d’établir la variante hivernale.
+- **Ancrage et variantes** — Ancrer une touffe forestière avec plusieurs départs basaux. Examiner la persistance et la base avant d’établir la variante hivernale.
 - **Blender** — Poser les longs limbes arqués en faisceau et isoler des axes fructifères qui émergent sans densifier toutes les touffes.
 - **Matériau, animation et LOD** — Placer les soies marginales seulement sur les silhouettes principales en macro, normal longeant le ruban ensuite. [Construction de la famille](../../vascular-modeling.md#herbacées-fleurs-et-capitules)
 

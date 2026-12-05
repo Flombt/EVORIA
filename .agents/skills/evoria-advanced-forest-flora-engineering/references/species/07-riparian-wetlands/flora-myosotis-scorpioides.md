@@ -24,7 +24,7 @@ Tige ascendante souvent radicante de 0,15 à 0,50 m. Feuilles sessiles étroites
 
 ## Implantation et revue dans Unity
 
-Berges peu profondes et sol saturé, pas d’implantation en courant fort dans la maquette. Tolérance à l’immersion non chiffrée. Photographier les poils du calice pour écarter des voisins. [Placement](../../placement.md) · [Validation](../../validation.md)
+Berges peu profondes et sol saturé, pas d’implantation en courant fort dans la maquette. Tolérance à l’immersion non chiffrée. Examiner les poils du calice pour écarter des voisins. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

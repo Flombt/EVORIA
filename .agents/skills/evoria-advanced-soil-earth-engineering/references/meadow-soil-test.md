@@ -1,0 +1,11 @@
+# Parcelle témoin de terre de prairie vivante
+
+Exécuter ce prompt uniquement sur demande de production. Appliquer Soil Microstructure First V2, la granulométrie en fractions continues et la comparaison de la terre à nu sous trois incidences. Il qualifie une application ciblée de [SOIL-035](catalog/SOIL-035.md) avant une reprise de prairie.
+
+> Dans Blender, construis une parcelle de 6 × 6 m avec relief doux et matrice organo-minérale d’une prairie tempérée de station compatible. Pars de [SOIL-001](catalog/SOIL-001.md), groupe les mottes de [SOIL-014](catalog/SOIL-014.md), ouvre des interstices et emploie les granulats locaux utiles avec des racines fines et fragments autorisés. Calibre la taille des grains et rares cailloux selon le témoin. Relie par transitions continues quatre zones du même support. Fais de la zone nue la référence de qualité, passe ensuite à une couverture clairsemée, à une zone d’herbe moyenne à dense et à un secteur localement plus frais. Maintiens lisibles mottes, humidité et microdépressions sur la terre exposée.
+>
+> Relie en collections séparées la surface portante, les mottes, les granulats, les débris, le couvert et l’éclairage. Réutilise les brins et quelques fleurs des [maîtres existants](sources-and-reuse.md). Implante chaque organe sur le support évalué et garde la végétation masquable indépendamment. Paramètre relief, densité et état. Configure PREVIEW_SOIL avec une collection de substrat et les couches diffus, latéral et rasant. Vérifie la terre nue en macro puis la végétation à hauteur humaine.
+>
+> Effectue les [vérifications essentielles](quality-and-performance.md#vérifications-essentielles-directement-dans-blender), en particulier au sol nu et aux limites des transitions. Livre `ASSETS_3D_READY/Ground/EVORIA_LIVING_SOIL_MEADOW_TEST_01.blend`, éditable et immédiatement prévisualisable, en `MODEL_ONLY`.
+
+Si une reprise de la grande prairie est demandée après qualification, travailler sur sa copie. Conserver références de fleurs et d’herbe, pivots d’organes, paramètres d’assemblage, animation de vent et identité des instances utiles. Évaluer les appuis touchés après connexion du nouveau sol. Suivre la convention de stockage d’EVORIA pour une éventuelle publication de cette reprise.

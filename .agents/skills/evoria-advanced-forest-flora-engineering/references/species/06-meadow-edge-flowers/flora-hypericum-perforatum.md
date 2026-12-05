@@ -24,7 +24,7 @@ La sous-espèce type présente des tiges à deux côtes et petites feuilles enti
 
 ## Implantation et revue dans Unity
 
-Tester clairière ou ourlet sec. Photographier feuille rétroéclairée et tige de profil pour écarter les congénères à quatre côtes. [Placement](../../placement.md) · [Validation](../../validation.md)
+Tester clairière ou ourlet sec. Examiner feuille rétroéclairée et tige de profil pour écarter les congénères à quatre côtes. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

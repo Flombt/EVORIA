@@ -4,7 +4,7 @@
 
 Livrer directement le `.blend` qui contient l’animation et les données de mesure. Le type détermine ce qui doit être visible, pas le nombre de livrables. Un `Reach` montre lit, courant et ports, un `Fall` montre approche, lame, impact et reprise, et un `Reservoir` montre surface, bain, niveau et sorties utiles. Les effets, profils, états et interfaces montrent leur comportement sur un support utile dans le même fichier. L’hôte peut être un témoin simple. Les modèles et matériaux des autres domaines sont réemployés lorsque l’observable l’exige.
 
-Ranger la source future sous `ArtSource/Waterways/<WAT-ID>/` et les éventuels caches nécessaires à côté, par chemin relatif. Les données de validation, l’identité et les ports s’inscrivent dans le fichier. Cataloguer l’asset via le [registre des assets](../../../../../docs/ASSET_REGISTER.md) si sa production a été demandée. Utiliser les [gabarits](../modular/ports-and-profiles.md) dans la source et le [standard WAT V2](../production/physics-first.md) pour le périmètre.
+Ranger la source vérifiée dans `ASSETS_3D_READY/Water/` et appliquer le [standard commun](../../../../../docs/art/ASSET_PRODUCTION_STANDARD.md#bibliothèque-centrale-des-modèles-3d) aux caches nécessaires. Les données de validation, l’identité et les ports s’inscrivent dans le fichier. Cataloguer l’asset via le [registre des assets](../../../../../docs/ASSET_REGISTER.md) si sa production a été demandée. Utiliser les [gabarits](../modular/ports-and-profiles.md) dans la source et le [standard WAT V2](../production/physics-first.md) pour le périmètre.
 
 ## Mission distincte d’intégration
 

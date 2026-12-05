@@ -1,0 +1,20 @@
+---
+name: evoria-advanced-natural-trails-engineering
+description: Concevoir, produire ou auditer les sentiers naturels d’EVORIA. Utiliser pour un ID TRL, un tracé forestier, un corridor de marche, ses bordures, son tassement, ses creux humides, son drainage local ou ses raccords modulaires sur un terrain.
+---
+
+# Sentiers naturels d’EVORIA
+
+Ouvrir la [fiche et le prompt TRL](references/index.md) qui correspondent à la demande. Mobiliser ce Skill pour une forêt, un terrain ou un paysage dès qu’un parcours naturel y est conçu, ajusté ou assemblé. Pour un sol nu seul, partir de [SOIL](../evoria-advanced-soil-earth-engineering/SKILL.md). Un ID GEO, NAT ou WAT conserve son [propriétaire](references/integration/ownership.md).
+
+## Produire ou reprendre un sentier
+
+Dans un lot forestier, inclure des traces de 20 à 35 cm, des passages discrets de 35 à 50 cm, des sentiers individuels de 50 à 70 cm et des sentiers forestiers de 70 à 90 cm selon la station. Reconstruire la section et replacer les composants à leur calibre. Pour les passages marqués, privilégier les [matrices compactées](references/soil/surface-and-materials.md#terres-tassées). Pour les états humides, distinguer la [rétention, la flaque et le ruissellement](references/hydrology/drainage-and-crossings.md#flaques-et-rigoles-en-source-blender). Conserver le maître existant et compléter son ID TRL par une variante ou une révision lorsque les deux géométries restent utiles.
+
+1. **Inventorier.** Confirmer le jalon, le terrain, le passage à relier, les obstacles et les ressources au [registre](../../../docs/ASSET_REGISTER.md#bibliothèque-blender-prête). Pour une production Blender, ouvrir le [coordinateur](../evoria-blender-professional-toolkit/SKILL.md) et le [Skill de performance visuelle](../evoria-advanced-visual-performance-engineering/SKILL.md) dès le choix de représentation. Une consultation utilise les fiches et les sources disponibles. Un prompt de production s’exécute dans le périmètre demandé.
+2. **Tracer et profiler.** Relier des destinations plausibles. Préserver collets, racines, rochers, chenaux et végétation structurante. Limiter les retouches au corridor. Contrôler largeur praticable, pentes, ressauts et exutoire sur le relief évalué. [Tracé et coupes](references/design/route-and-profiles.md)
+3. **Construire le sol nu d’abord.** Appliquer Soil Microstructure First V2. Coupler matrice, agrégats, vrais pores et clastes enchâssés à la lithologie et aux états SOIL. Garder leur échelle lors du raccord. Valider un mètre représentatif avec son corridor avant extension. [Substrat et PBR](references/soil/surface-and-materials.md) · [Coût et reprise](references/performance/production-gates.md)
+4. **Implanter et raccorder.** Enregistrer la courbe, les profils et les ports. Poser les appuis structurants, répartir les petits débris, puis implanter des bordures asymétriques sur la surface finale. Consommer les champs de relief, d’humidité, de végétation et de vent communs. Le générateur compose les ressources approuvées et préserve les retouches et les placements stables. [Bordures et usure](references/ecology/edges-and-wear.md) · [Drainage](references/hydrology/drainage-and-crossings.md) · [Contrat modulaire](references/modular/assembly-contract.md)
+5. **Vérifier et livrer.** Ouvrir le [.blend éditable avec aperçu automatique](references/blender/assembly-and-preview.md) en `MODEL_ONLY`. Examiner le sol nu à 5–20 cm, les contacts, le parcours à hauteur humaine et les raccords utiles sous lumière mobile. Appliquer le [standard Model First](../../../docs/art/ASSET_PRODUCTION_STANDARD.md#model-first) et la [revue d’admission](references/validation/acceptance.md) avant publication dans `ASSETS_3D_READY/Ground/`.
+
+La priorité est le passage pédestre dans un milieu déjà vivant. Le relief, l’usure et le couvert guident la marche. Les matériaux gardent une Base Color indépendante des ombres et de l’éclairage. Confier ouvrages, mobilier, signalisation, faune, insectes, véhicules, gameplay, exports et étapes Unity à leurs missions propres. [Catalogue TRL et choix des lectures](references/index.md)

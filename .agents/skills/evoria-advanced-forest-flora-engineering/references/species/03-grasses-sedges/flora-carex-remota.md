@@ -24,7 +24,7 @@ Chaume trigone très grêle de 0,10 à 0,60 m. Épillets sessiles pâles, très 
 
 ## Implantation et revue dans Unity
 
-Tester suintements et fossés ombragés, pied au substrat et hors rapides par réglage artistique. Photographier un épillet et sa bractée dans le cadre de la tige entière. [Placement](../../placement.md) · [Validation](../../validation.md)
+Tester suintements et fossés ombragés, pied au substrat et hors rapides par réglage artistique. Examiner un épillet et sa bractée dans le cadre de la tige entière. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

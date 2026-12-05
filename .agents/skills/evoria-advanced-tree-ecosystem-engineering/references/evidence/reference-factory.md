@@ -16,6 +16,8 @@ Au relevé du 1er décembre 2026, 6 893 jobs, dont 5 345 Pending sans chemin
 
 ## Indexer puis ouvrir
 
+Pour les surfaces ligneuses, filtrer `trunk` (fût et fourches), `bark` (macro, fissures, grain, cicatrices), `roots` (collet et jonction) et `branches` (charpentières). Chercher Cavities via `deadwood/cavity`, Wood via `deadwood/weathering` et `microhabitats/oldwood`, Moss et Lichen via `moss_lichen`. Les étiquettes décrivent l’intention du concept. La boucle commence par les images déjà présentes, en particulier la campagne `night`. [Sélection déjà ouverte pour le tronc](trunk-bark-review.md)
+
 Depuis la racine du skill, filtrer la base par clé Factory, structure et sous-structure. Le champ `quality` décrit le score technique Factory. `Selected` décrit la sélection Factory. La confiance taxonomique, la licence, l’échelle et l’angle restent inconnus tant que les preuves ne les établissent pas.
 
 ```powershell
@@ -26,4 +28,4 @@ rtk proxy python -X utf8 scripts/reference_index.py duplicates quercus_robur --c
 
 Le contrôle `--verify` lit le fichier et vérifie le décodage et le SHA-256 quand il est renseigné. Pillow est disponible dans le Python de la Factory. Utiliser cet interpréteur existant si le Python général n’a pas Pillow. Le mode `sheet` crée une planche légère avec les IDs, vers un chemin explicite hors Factory, et demande Pillow. Les modes d’indexation et de recherche se limitent à la bibliothèque existante et n’exécutent aucun workflow d’images. La déduplication signale correspondances exactes et proximité de pHash des enregistrements comparés. Inspecter les candidats avant de retenir un original, un recadrage ou une vue complémentaire.
 
-Pour une photo, une retouche ou un rendu hors SQLite, ajouter un enregistrement de référence local avec son origine et ses droits, puis une observation dans le relevé de sélection. Conserve les images et exports dans leurs dossiers. Joins simplement leurs IDs et chemins. [Contrats et gabarits](../workflows/data-contracts.md)
+Pour une photo, une retouche ou un rendu hors SQLite, noter dans la source les chemins ou IDs, l’origine, les droits et les observations décisives. Conserver les ressources à leur emplacement. En cas d’indexation ou de remise structurée demandée, utiliser les formats d’échange. [Contrats et gabarits](../workflows/data-contracts.md)

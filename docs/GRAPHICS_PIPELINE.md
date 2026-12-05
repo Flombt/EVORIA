@@ -1,6 +1,6 @@
 # Pipeline graphique de The First Valley
 
-Le [standard de production des assets naturels](art/ASSET_PRODUCTION_STANDARD.md) définit les entrées indépendantes des assets. Ce document porte la configuration et les preuves de rendu de la scène.
+Le [standard Model First](art/ASSET_PRODUCTION_STANDARD.md#model-first) définit la source des assets naturels et leur vérification dans Blender. Ce document s’applique aux travaux de rendu de la scène Unity et aux validations en environnement demandées.
 
 ## Référence de départ
 

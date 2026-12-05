@@ -1,0 +1,19 @@
+# Relief, cartes et érosion
+
+## Caler les grandes lignes
+
+Les [profils géologiques de la vallée](../../evoria-advanced-geology-ground-engineering/references/geology/valley-profiles.md) rapprochent le candidat de 512 × 512 m et environ 100 m de dénivelé du [jalon](../../../../docs/ROADMAP.md) qui décrit un espace explorable d’environ 256 × 256 m. Conserver l’origine de ces valeurs et déterminer emprise totale, parcours utile et relief à partir du mandat actif. Décrire le sommet unique, la résurgence, le ravin, la vallée et le bassin inférieur sur un profil longitudinal et quelques coupes transversales. Fixer crêtes, seuils et points d’intérêt avant les détails d’érosion. Séparer pente du terrain, pente du lit et pente longitudinale et transversale du chemin.
+
+Employer une hauteur par point pour les surfaces sans surplomb. Pour corniches, parois sous-cavées ou cavités, réutiliser les solides GEO dans le même repère. Partager hauteur et tangente aux marges. La résolution du maillage suit le détail visible et les raccords nécessaires. Pour une source Blender demandée, garder le champ source, les ancrages et les limites de déformation éditables. Une collision ou un import Unity relève de la phase correspondante.
+
+## Dériver les observables
+
+Calculer le gradient dans le repère horizontal métrique du raster, avec l’écartement réel en chaque axe. Transformer sa norme en pente par `atan(norm(gradient))` puis choisir degré ou %. Pour l’aspect, publier la convention d’azimut et traiter un plat comme direction indéfinie. Choisir le rayon d’analyse de courbure à l’échelle recherchée et versionner l’opérateur. Étiqueter les cellules à données manquantes, les bords traités par halo ou différences unilatérales, et le domaine de validité.
+
+Distinguer seuils naturels, retenues intentionnelles et puits dus à la discrétisation. Pour une estimation de drainage, choisir un mode de routage, par exemple la meilleure descente parmi les voisins, corrigée par distance. Appliquer le même ordre de départage partout. Résoudre un plat connecté vers son exutoire par distance stable à la sortie, avec interdiction des cycles. Une dépression fermée garde son stockage ou son bord de surverse documenté. Accumuler en cellules ou en mètres carrés avec une convention explicite. Contrôler les frontières et arrivées provenant d’une tuile voisine. Une carte d’humidité dérivée est un indicateur topographique, avec plage et données manquantes explicites.
+
+## Appliquer et contrôler l’érosion de conception
+
+Partir d’une géométrie témoin et garder graine, résolution, pas, itérations, coefficients, masque des points protégés et conditions de bord. Pour une méthode hydraulique simplifiée, utiliser la pente et le réseau pour localiser incision, transport et dépôt. Prévoir des zones de vitesse ou de capacité moindre en aval. Pour une relaxation thermique, redistribuer la matière meuble sur les pentes au-delà du seuil calibré du dépôt. Respecter les surfaces fixées et qualifier les matériaux parent avec la géologie. Vérifier la répartition des coupes et déblais et signaler les entrées et sorties de matière si le modèle conserve un bilan. Le [régime d’eau et de dépôts GEO](../../evoria-advanced-geology-ground-engineering/references/environment/water-weather-and-erosion.md) guide la diversité des supports. Les échanges et l’écoulement dynamique relèvent de WAT et des fluides.
+
+Comparer avant et après sur même résolution. Contrôler sommet unique, pente de marche, profil descendant hors retenue, hauteurs et dérivées aux coutures. Examiner un module dans `PREVIEW_ROCKS` si la mission vise Blender. Pour des cartes, tester un plan incliné, un plat drainé et une dépression, avec les paramètres retenus. Canaliser les cas de géométrie, module ou données manquants vers un diagnostic exploitable par le générateur.

@@ -12,7 +12,7 @@
     "revision": "5bddc72 avec modifications locales du lot"
   },
   "paths": {
-    "sourceBlender": "ArtSource/Waterways/WAT-047/WAT-047.blend",
+    "sourceBlender": "ASSETS_3D_READY/Water/WAT-047.blend",
     "animatedPreview": "ArtSource/Waterways/WAT-047/Previews/WAT-047-vitesse-reelle.mp4",
     "slowMotion": "ArtSource/Waterways/WAT-047/Previews/WAT-047-ralenti-4x.mp4",
     "thumbnail": "ArtSource/Waterways/WAT-047/Previews/WAT-047-studio.png",

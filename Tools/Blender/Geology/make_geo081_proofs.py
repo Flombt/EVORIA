@@ -143,7 +143,7 @@ def studio_photometry(folder):
     payload = {"ellipse_pixel_center_xy": [747, 453], "ellipse_radius_px": [282, 137],
                "sample_count_per_frame": int(roi.sum()), "results": results}
     (folder / "Studio/Photometry.json").write_text(
-        json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+        json.dumps(payload, indent=2) + "\\n", encoding="utf-8")
     print(payload)
 
 

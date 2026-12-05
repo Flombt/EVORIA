@@ -1,4 +1,5 @@
 """Build the editable WAT-057 studio and ravine, and export the allowed runtime meshes."""
+import argparse
 from math import atan, cos, exp, pi, sin, sqrt
 from pathlib import Path
 import random
@@ -861,7 +862,13 @@ def export_fbx(path,objects):
         ob.hide_viewport=value
 
 
-def build():
+def build(path=None):
+    if path is None:
+        sys.path.insert(0, str(HERE.resolve().parent))
+        from evoria_asset_output import rebuild_output
+        path = rebuild_output("Water", ROOT, SOURCE / "WAT-057-Grande-chute-verticale.blend")
+    elif path.exists():
+        raise FileExistsError(path)
     bpy.ops.wm.read_factory_settings(use_empty=True)
     studio=bpy.context.window.scene
     studio.name="01 - Plateau blanc"
@@ -953,10 +960,13 @@ def build():
                "Sélectionner la collection Lames éditables pour le mesh et ses clés de forme.\n"
                "Les variantes L1 et L2 sont masquées pour garder un seul propriétaire de la surface.\n"
                "Le panache est local. Pour les limites des calculs consulter le dossier de validation.\n")
-    path=SOURCE/"WAT-057-Grande-chute-verticale.blend"
+    path.parent.mkdir(parents=True, exist_ok=True)
     bpy.context.preferences.filepaths.save_version=0
     bpy.ops.wm.save_as_mainfile(filepath=str(path))
 
 
 if __name__=="__main__":
-    build()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output", type=Path, help="Chemin de travail du fichier Blender")
+    args = parser.parse_args(sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else [])
+    build(args.output)

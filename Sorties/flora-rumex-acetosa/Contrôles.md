@@ -1,6 +1,6 @@
 # Grande oseille | Contrôles de la planche et de la source
 
-*Rumex acetosa* L. · Polygonaceae · `flora-rumex-acetosa` · Entrée EVORIA 06.087<br>
+*Rumex acetosa* L. · Polygonaceae · `flora-rumex-acetosa` · Entrée EVORIA 06.087  
 Étude du 1er décembre 2026 · [Planche botanique](Planche_Grande_oseille.pdf) · [Source Blender](FLORA_RUMEX_ACETOSA_BLOCKOUT_01.blend)
 
 ## Traits vérifiés, stades et échelles
@@ -28,7 +28,7 @@ Un seul pied femelle relie la rosette, la hampe et les états reproducteurs au m
 | 25 | Floraison femelle | Panicule d’un pied pistillé | 0,762 m | 102 | 658 310 |
 | 50 | Fructification partielle | 84 fruits sur A1, B et D | 0,762 m | 105 | 687 882 |
 
-- **Feuille basale.** Le limbe témoin mesure **125,8 × 43,1 mm** en projection dans le repère du limbe. Les deux oreillettes s’étendent vers l’arrière à partir de l’insertion. Le bord est entier.
+- **Feuille basale.** Le limbe témoin mesure **125,8 × 43,1 mm** en projection dans le repère du limbe. Les deux oreillettes s’étendent vers l’arrière à partir de l’insertion. Le bord est entier. 
 - **Gradient caulinaire.** Pétioles mesurés de bas en haut à **51,9, 38,1, 25,4, 12,7 mm**, puis **deux limbes sessiles**. La vue 05 présente les insertions et les ocréas.
 - **Fleur et fruit.** Trois styles vérifiés sur la fleur témoin. Le fruit témoin comprend trois valves éditables, un akène trigone de **2,21 mm** et trois tépales externes rabattus. La valve témoin mesure nominalement **4,12 × 3,85 mm**. Le granule basal et la nervation s’examinent en macro sur la vue 09.
 - **Ancrage.** Rhizome de **7,9 cm** suivant l’axe modélisé et **15 racines** principales figurées avec des radicelles. Forme, profondeur, orientation et volume restent à confirmer par observation du collet et coupe du support.
@@ -39,7 +39,7 @@ Fichier livré rouvert avec **Blender 5.2.1 LTS** (`9e2066aef7ef`). Ouverture de
 
 - **Raccords.** **55** intersections de maillage vérifiées au rhizome, aux racines, aux pétioles, aux limbes et aux ramifications. Après translation de **(+75, -30, +22) mm**, le déplacement du rhizome, de la hampe, du pétiole et du limbe témoin ainsi que des valves suit le pivot à **0,03 µm** près.
 - **Maillages.** Zéro triangle dégénéré et zéro arête ouverte ou partagée par plus de deux faces dans les trois états évalués. UV, matériaux, maillages et sélection par organe restent disponibles à l’édition.
-- **Export.** Aller-retour glTF de contrôle à la pose de floraison avec valves. Les **105** maillages réimportés et le pivot correspondent au contenu évalué de `RUMEX ACETOSA · EXPORT`. Écart maximal des bornes **0,00 µm**. Pour reproduire cet export, sélectionner le sujet et son pivot, puis activer **Selected Objects**, **Apply Modifiers** et **Use Current Frame**.
+- **Export.** Aller-retour glTF de contrôle à la pose de floraison avec valves. Les **105** maillages réimportés et le pivot correspondent au contenu évalué de `RUMEX ACETOSA · EXPORT`. Écart maximal des bornes **0,00 µm**. Pour reproduire cet export, sélectionner le sujet et son pivot, puis activer **Selected Objects**, **Apply Modifiers** et **Use Current Frame**. 
 - **Vues.** Le texte `EVORIA · Lire le blockout` repère les états, caméras et calques. Pour refaire un rendu, choisir le repère et la résolution de la caméra numérotée, puis son calque de vue dans le rendu et sur `Render Layers` dans le compositeur. La vue 03 utilise la caméra 01 au repère 25.
 
 ## Test de placement en prairie fraîche
@@ -79,5 +79,5 @@ Dix PNG RGB opaques, rendus dans la source rouverte avec Cycles et OptiX. L’in
 
 Prairie fraîche ou lisière ouverte, hors eau libre. Le portrait suisse décrit les prairies grasses, de l’étage collinéen au subalpin, avec les indices Landolt **H 3w, L 4, R 3, T 3+, N 4**. Mesurer sur station l’humidité selon la saison, les périodes d’engorgement, le pH, le substrat et la température. Relever l’étendue du rhizome et dater séparément la floraison femelle et la maturation des valves. [Info Flora, écologie](https://www.infoflora.ch/fr/flore/rumex-acetosa.html#ecologie)
 
-Empreinte SHA-256 de la source contrôlée<br>
+Empreinte SHA-256 de la source contrôlée  
 `4a80f749e959f3ade8664745b9753ea80e2288a3ace59b5940b381ed9ca3e6b7`

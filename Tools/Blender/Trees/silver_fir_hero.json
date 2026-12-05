@@ -31,6 +31,6 @@
     [2.87, 1.91, 0.33, 0.062]
   ],
   "needle_mm": [15.0, 30.0, 1.5, 2.0],
-  "source_scene": "ArtSource/Trees/Pinaceae/Abies/alba/TREE_SILVER_FIR_HERO_01.blend",
+  "source_scene": "ASSETS_3D_READY/Trees/TREE_SILVER_FIR_HERO_01.blend",
   "unity_asset": "Assets/_Project/Environment/Trees/Pinaceae/Abies/alba/TREE_SILVER_FIR_HERO_01.fbx"
 }

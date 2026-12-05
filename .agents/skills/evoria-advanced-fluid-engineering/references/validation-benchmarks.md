@@ -1,8 +1,10 @@
 # Fluid Laboratory et benchmarks de validation
 
+Choisir des cas pour une étude de fluide ou une qualification en environnement demandée. La revue d’un `.blend` en `MODEL_ONLY` suit les [vérifications essentielles](../../../../docs/art/ASSET_PRODUCTION_STANDARD.md#vérifications-essentielles).
+
 ## Préparer une scène reproductible
 
-Prévois une scène d’essai Unity dédiée appelée Fluid Laboratory, avec unités en mètres et repères par station. Prépare dans chaque station une origine `O` au centre de l’interaction, `+Y` vertical et `+Z` vers l’aval ou dans le sens principal du mouvement. Enregistre les cotes, les dimensions, les transformations de caméra et le point visé dans le [rapport d’essai](../assets/templates/fluid-validation-report.md). Pour comparer des variantes, fige actifs, trajectoire, horaires, lumière, exposition, météo, seed et entrées. Les paramètres ci-dessous sont des points de départ pour un futur laboratoire. Le rapport fixe les valeurs et seuils avant capture. Les scènes du Player et de l’éditeur identifient le chemin testé.
+Si le cas nécessite un laboratoire, réutilise le Fluid Laboratory disponible ou prépare le montage minimal demandé, avec unités en mètres et repères par station. Prépare dans chaque station une origine `O` au centre de l’interaction, `+Y` vertical et `+Z` vers l’aval ou dans le sens principal du mouvement. Fige les cotes, les dimensions et les repères de caméra dans la scène. Si le relevé est demandé, renseigne le [gabarit d’essai](../assets/templates/fluid-validation-report.md). Pour comparer des variantes, fige actifs, trajectoire, horaires, lumière, exposition, météo, seed et entrées. Les paramètres ci-dessous sont des points de départ pour un futur laboratoire. Le rapport fixe les valeurs et seuils avant capture. Les scènes du Player et de l’éditeur identifient le chemin testé.
 
 Repères de caméra locaux autour de `O`, en mètres. Tous visent `O` sauf lorsque la station fixe la cible à une autre distance. Conserve le FOV horizontal de marche à 90° pour les vues de parcours et consigne le FOV des gros plans.
 
@@ -51,4 +53,4 @@ Pour un bilan de masse, exporte `time_s,mass_kg,in_kg,out_kg` avec une ligne d�
 python .agents/skills/evoria-advanced-fluid-engineering/scripts/check_mass_balance.py .agents/skills/evoria-advanced-fluid-engineering/assets/templates/fluid-mass-balance.csv --absolute-kg 0.001 --relative 0.001
 ```
 
-Vérifie aussi les critères de [qualité visuelle](visual-quality-standards.md), les interactions environnementales et les mesures en [Player](fluid-performance.md). Explique les dépendances, les unités, la capacité de changer de profil et les écarts constatés. Rejoins le [rapport de validation Evoria](../../../../docs/VALIDATION.md) avec résultats, build et conditions. Utilise les statuts Prévu, Réussi, Partiel, Échec ou Indisponible selon les preuves recueillies.
+Vérifie aussi les critères de [qualité visuelle](visual-quality-standards.md), les interactions environnementales et les mesures en [Player](fluid-performance.md). Explique les dépendances, les unités, la capacité de changer de profil et les écarts constatés. Pour une qualification projet suivie dans le [rapport de validation Evoria](../../../../docs/VALIDATION.md), renseigne résultats, build et conditions. Utilise les statuts Prévu, Réussi, Partiel, Échec ou Indisponible selon les preuves recueillies.

@@ -1,5 +1,7 @@
 # Produire et valider la végétation de la vallée
 
+Ce guide s’applique à la composition ou à la validation demandée d’une parcelle. Pour un modèle isolé, suivre le [standard Model First](../../../../docs/art/ASSET_PRODUCTION_STANDARD.md#model-first).
+
 ## Construire une parcelle de référence
 
 1. Choisis un tronçon à la jonction du sous-bois et de la clairière, traversé au rythme de la caméra. Garde une vue rasante du sol, une vue de lisière et un panorama communs à toutes les itérations. [Protocole de capture](../../../../docs/GRAPHICS_PIPELINE.md#vues-et-parcours-de-référence)

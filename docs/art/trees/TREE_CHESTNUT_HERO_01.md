@@ -26,7 +26,7 @@ Les cartes des limbes et rameaux sont originales Evoria. La microstructure haute
 ## Production et placement
 
 - Profil `chestnut_hero.json`, seed `862508`, générateur `1`, mètres. Les guides éditables contrôlent positions, rayons et orientations des axes. Les 95 226 placements foliaires sont visibles dans le groupe Geometry Nodes `Chestnut botanical leaf instances`.
-- Source `ArtSource/Trees/Fagaceae/Castanea/sativa/`. Les collections `SOURCE_GUIDES`, `HIGH_POLY`, `FOLIAGE_MODULES`, `ACCESSORIES` et les scènes de station exposent les données d’édition. `GAME_LOD` porte les trois niveaux évalués pour le jeu.
+- [Source Blender prête](../../../ASSETS_3D_READY/Trees/TREE_CHESTNUT_HERO_01.blend). Les collections `SOURCE_GUIDES`, `HIGH_POLY`, `FOLIAGE_MODULES`, `ACCESSORIES` et les scènes de station exposent les données d’édition. `GAME_LOD` porte les trois niveaux évalués pour le jeu.
 - Pivot au collet. Les stations de pente modifient les racines dans Blender en fonction du sol et conservent le fût. Examiner le contact de deux branches racinaires de chaque côté avant d’utiliser une pente avec le prefab de station plane.
 - `Anchor_Fork`, `Anchor_Perch`, `Anchor_DampBark` et `Anchor_Debris` fournissent les attaches facultatives. Le sujet sain porte un collet colonisé et une trace de branche ancienne. Le sujet ancien creux relève d’une future variante.
 

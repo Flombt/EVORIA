@@ -1,5 +1,7 @@
 # Lumière à travers les feuilles et ombres de canopée
 
+Pour la réponse du fût, de l’écorce et des racines, suivre le [standard ligneux](workflows/trunk-bark-standard.md#calibrer-lumière-et-états-locaux). Au pied, tester la même pose au soleil rasant et à l’ombre mobile de la canopée. Le matériau garde ses paramètres intrinsèques pendant ces comparaisons.
+
 ## Caler feuille et groupe optiques
 
 Observe une feuille au soleil, en ombre et sur silhouette à contre-jour. Établis des variations de teinte, densité de tissu et épaisseur selon les faces. Une feuille transmet et diffuse une part de la lumière incidente. Le fond et l’éclairage changent le contraste. Utilise un profil et une épaisseur adaptés au chemin HDRP, vérifie les nervures et la variation entre feuilles, et maintiens ombres internes et contrastes de couronne. [Leaf shaders](leaf-shaders.md) · [Diffusion Profiles HDRP 17.6](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.6/manual/diffusion-profile-reference.html)

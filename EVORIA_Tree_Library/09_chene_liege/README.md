@@ -166,7 +166,7 @@ L'asset ne peut être déclaré Approved que si les vérifications indispensable
 Respecter l'arborescence existante ; à défaut utiliser :
 
 ```text
-ArtSource/Trees/chene_liege/TREE_CORK_OAK_HERO_01.blend
+ASSETS_3D_READY/Trees/TREE_CORK_OAK_HERO_01.blend
 ArtSource/Textures/Trees/chene_liege/
 Tools/Blender/Trees/
 Assets/Evoria/Environment/Trees/chene_liege/Models/

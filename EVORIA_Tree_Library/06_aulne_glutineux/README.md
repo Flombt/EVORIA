@@ -166,7 +166,7 @@ L'asset ne peut être déclaré Approved que si les vérifications indispensable
 Respecter l'arborescence existante ; à défaut utiliser :
 
 ```text
-ArtSource/Trees/aulne_glutineux/TREE_BLACK_ALDER_HERO_01.blend
+ASSETS_3D_READY/Trees/TREE_BLACK_ALDER_HERO_01.blend
 ArtSource/Textures/Trees/aulne_glutineux/
 Tools/Blender/Trees/
 Assets/Evoria/Environment/Trees/aulne_glutineux/Models/

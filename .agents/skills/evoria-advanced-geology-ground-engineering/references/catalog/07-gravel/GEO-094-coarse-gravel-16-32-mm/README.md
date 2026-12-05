@@ -26,7 +26,7 @@ Les clastes grossiers ont des contacts visibles à faible angle, zones d’appui
 ## Construction, variation et surface
 
 - **Blender** Former une population irrégulière qui conserve masques d’enterrés. Travailler avec substrat sous-jacent dans le fichier, n’exporter que le patch utile.
-- **PBR, UV et bake** Relief vrai pour les plus saillants, atlas de normal des éclats et matrice distincte. Lumière de contact observée en Unity.
+- **PBR, UV et bake** Relief vrai pour les plus saillants, atlas de normal des éclats et matrice distincte. Pour un essai Unity demandé, observer la lumière de contact.
 - **Variantes** Amas grossier ouvert et bord de gravier tassé à demi enfoui.
 
 ## Implantation, états et rendu Unity
@@ -40,7 +40,7 @@ Les clastes grossiers ont des contacts visibles à faible angle, zones d’appui
 
 Regarder contacts, taille, apparition des mips et absence de marche d’un patch.
 
-Vérifier sur le [plateau blanc](../../../validation/white-stage.md) avec le cadrage d’échelle indiqué, puis en contexte selon [RG-11](../../../validation/scenarios.md#rg-11), [RG-12](../../../validation/scenarios.md#rg-12), [RG-14](../../../validation/scenarios.md#rg-14), [RG-37](../../../validation/scenarios.md#rg-37), [RG-39](../../../validation/scenarios.md#rg-39). [Standard commun](../../../shared-standards.md) · [Granulométrie et axes](../../../geology/grain-size-and-shape.md) · [Galets et granulats](../../../modeling/gravel-and-river-stones.md) · [Coûts et LOD](../../../unity/performance.md) · [Intégration Unity](../../../unity/delivery.md).
+Vérifier en vue 3D sous le profil d’aperçu adapté. Utiliser le [plateau blanc](../../../validation/white-stage.md) lorsque le contact ou le cadrage d’échelle le justifie. Pour une validation en contexte demandée, choisir les cas pertinents parmi [RG-11](../../../validation/scenarios.md#rg-11), [RG-12](../../../validation/scenarios.md#rg-12), [RG-14](../../../validation/scenarios.md#rg-14), [RG-37](../../../validation/scenarios.md#rg-37), [RG-39](../../../validation/scenarios.md#rg-39). [standard Model First](../../../../../../../docs/art/ASSET_PRODUCTION_STANDARD.md#model-first) · [Granulométrie et axes](../../../geology/grain-size-and-shape.md) · [Galets et granulats](../../../modeling/gravel-and-river-stones.md) · [Coûts et LOD](../../../unity/performance.md) · [Intégration Unity](../../../unity/delivery.md).
 
 ## Références
 

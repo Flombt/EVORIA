@@ -207,3 +207,4 @@ P1 = prioritaire pour la première vallée ; P2 = complément compatible sous co
 - **GEO-150 — Sol mêlé de brindilles et fragments d'écorce** (assemblage, P1). Visuel : Débris modulaires et matrice de litière. Usage : Sous-bois, Skill arbres.
 - **GEO-151 — Roche à dépôts minéraux de ruissellement** (assemblage, P2). Visuel : Traces suivant le flux, composition à vérifier. Usage : Source ou paroi compatible.
 - **GEO-152 — Patch de rive roche-gravier-végétation** (assemblage, P1). Visuel : Transition graduelle et substrat stable. Usage : Rivière, sans eau ni plantes figées dans le mesh.
+

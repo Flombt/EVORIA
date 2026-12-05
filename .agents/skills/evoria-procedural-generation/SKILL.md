@@ -6,9 +6,15 @@ description: >-
 
 # Génération procédurale d’environnements
 
+Pour les modèles Blender réutilisables, sélectionner les sources approuvées dans le [registre des assets](../../../docs/ASSET_REGISTER.md#bibliothèque-blender-prête). Filtrer les [révisions exclues](../../../docs/ASSET_REGISTER.md#révisions-exclues-du-placement-procédural) avant de résoudre le chemin dans `ASSETS_3D_READY/`. Employer les identifiants et les profils de pose de la révision approuvée.
+
 Pour un réseau d’eau, appliquer la sélection et les contraintes de gabarit et de pose du [catalogue approuvé WAT](../evoria-advanced-waterways-engineering/references/modular/assembly.md).
 
-Pour un générateur de modèles ou de surfaces naturelles, appliquer le [standard commun de production des assets naturels](../../../docs/art/ASSET_PRODUCTION_STANDARD.md) aux sorties et à leurs données d’état.
+Pour un parcours naturel, consommer le [contrat TRL](../evoria-advanced-natural-trails-engineering/references/modular/assembly-contract.md). Sélectionner des profils et sources approuvés, partager les masques de passage avec NAT-12 et conserver une seule surface et un seul propriétaire par pose à la frontière des tuiles.
+
+Les [profils de communauté](../evoria-biome-architecture/SKILL.md) portent la palette et les contraintes de station. Le [placement écologique](../evoria-ecological-placement-intelligence/SKILL.md) définit l’admissibilité locale, les emprises et les diagnostics consommés par le générateur.
+
+Pour le modèle ou le module naturel, appliquer le [standard Model First](../../../docs/art/ASSET_PRODUCTION_STANDARD.md#model-first) aux repères de placement, variantes et données d’état. Pour une composition ou une montée en densité, appliquer le [budget cumulé, les LOD et le contrat de chunks](../evoria-advanced-visual-performance-engineering/references/assemblage-et-hdrp.md). Les étapes ci-dessous répondent à une demande de développement ou de réglage du générateur.
 
 1. Sépare les entrées mesurables (hauteur, pente, humidité, ombre, proximité de l’eau) des interventions peintes (exclusions, densité locale, points imposés). Échantillonne dans un espace commun en mètres et versionne les règles avec la seed si des scènes dépendent de la sortie.
 2. Utilise le bruit Perlin ou Simplex pour les gradients et l’agrégation, le Voronoi lorsque des zones distinctes conviennent, et un échantillonnage Poisson Disk lorsque la distance minimale entre individus compte. Pèse ensuite les espèces par affinité locale et réserve de la variabilité à la taille, l’orientation et l’assemblage.

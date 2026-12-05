@@ -18,4 +18,6 @@ Sur une coupe transverse, relève croissance apparente et distribution des tissu
 2. Attribue des UV et masques distincts aux grandes faces orientées. Détaille en géométrie les éclats de silhouette et les ouvertures. Les petites fibres peuvent passer en normales et roughness à distance. Dans une cavité, laisse les parois, ombres et débris expliquer l’obscurité.
 3. Compare sec, humide et ancien sous lumière diffuse et rasante. Vérifie que texture, normal map et relief racontent le même sens de fibre. Calibre la profondeur observée sur gros plan, puis élimine répétition et grain artificiellement dilaté.
 
+[Standard du tronc et du relief multi-échelle](workflows/trunk-bark-standard.md). Au passage écorce–bois nu, vérifier la tranche, le volume des éclats et l’orientation du bois en vue tangente. La couleur et la rugosité identifient le tissu. Les parois éclairées et leurs ombres rendent la profondeur.
+
 [Troncs](trunk-generation.md) · [Cavités](tree-cavities.md) · [Décomposition](tree-decay-deadwood.md)

@@ -8,7 +8,7 @@
 
 **État du registre**. HERO absent du registre au relevé. **Présence constatée**. Fiche ou outils locaux, source HERO à résoudre. Les mesures de chaque version figurent dans son rapport.
 
-- Sources et livrables d’exécution à résoudre dans le dossier de mission.
+- Sources et ressources existantes à résoudre dans leurs emplacements.
 
 [Inventaire avec chemins, méthodes et copies](../../../migration/inventory.md). Variantes du registre à préserver — TREE_BIRCH_ADULT_01 (Planned), TREE_BIRCH_YOUNG_01 (Planned), TREE_BIRCH_CLEARING_01 (Planned), TREE_BIRCH_EDGE_01 (Planned), TREE_BIRCH_GROVE_01 (Planned), TREE_BIRCH_WIND_01 (Planned), TREE_BIRCH_DEAD_01 (Planned).
 
@@ -31,6 +31,6 @@ Les exigences historiques suivantes documentent l’intention. Vérifier les tra
 - **Références à ouvrir**. Comparer feuilles triangulaires doublement dentées, verrucosités et lenticelles horizontales. Vérifier la distinction avec Betula pubescens. Rechercher `betula_pendula` dans la base Factory pour les concepts et les métadonnées. [Index visuel](../../../evidence/reference-factory.md).
 - **Réemploi**. Conserver port aéré et rameaux grêles. Tester une pelure papyracée locale sous lumière rasante et conserver les transitions d’âge. Classer chaque pièce avec sa preuve avant toute correction. [Réemploi par composant](../../../workflows/reuse-modes.md).
 - **Matériau**. Séparer pigmentation, normales, AO, rugosité, épaisseur et états. Relier la réponse au matériau et au composant vérifiés. [Contrats matériau et export](../../../workflows/asset-pipeline.md).
-- **Placement et attaches**. Préparer clairière drainée et variante ventée. Séparer chatons et pelures en accessoires. Renseigner largeur, pivot, emprise et sockets depuis l’asset mesuré. Les contraintes et budgets inconnus restent à renseigner dans le profil avant admission.
+- **Placement et attaches**. Préparer clairière drainée et variante ventée. Séparer chatons et pelures en accessoires. Renseigner largeur, pivot, emprise et sockets depuis l’asset mesuré. Les contraintes et budgets inconnus sont à renseigner lors de l’admission si elle est demandée.
 - **Validation**. T16, T21, T23, T25, T32. Reproduire sur la version réellement inspectée. Relever les défauts et leur priorité. [Matrice de validation](../../../validation/scenarios.md).
-- **Fichiers de mission**. Fiche et version de base, sélection visuelle annotée, décisions de réemploi, poses et comparaisons. Pour une production autorisée, ajouter .blend éditable, export whitelisté, import/prefab et rapports réellement vérifiés. [Revue et mesure](../../../workflows/review-handoff.md).
+- **Livraison**. Pour une production autorisée, suivre le [standard Model First](../../../../../../../docs/art/ASSET_PRODUCTION_STANDARD.md#model-first). En `MODEL_ONLY`, livrer le `.blend` éditable avec aperçu, provenance utile, cotes, emprise et attaches. Pour les intégrations ou remises documentaires demandées, utiliser le [guide de revue](../../../workflows/review-handoff.md).

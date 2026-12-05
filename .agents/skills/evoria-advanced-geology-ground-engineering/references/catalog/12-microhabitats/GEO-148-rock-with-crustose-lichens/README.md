@@ -40,7 +40,7 @@ Les lichens crustacés adhèrent au substrat, parfois en croûte très fine. Les
 
 Vérifier que l’état désactivé restitue la roche, pas de foliacé et pas de couches opaques épaisses en bord.
 
-Vérifier sur le [plateau blanc](../../../validation/white-stage.md) avec le cadrage d’échelle indiqué, puis en contexte selon [RG-07](../../../validation/scenarios.md#rg-07), [RG-17](../../../validation/scenarios.md#rg-17), [RG-27](../../../validation/scenarios.md#rg-27), [RG-33](../../../validation/scenarios.md#rg-33). [Standard commun](../../../shared-standards.md) · [Racines et organismes](../../../ecology/biological-interfaces.md) · [Distribution et ancrage](../../../ecology/placement.md) · [Contrats de projet](../../../environment/contracts.md) · [Intégration Unity](../../../unity/delivery.md).
+Vérifier en vue 3D sous le profil d’aperçu adapté. Utiliser le [plateau blanc](../../../validation/white-stage.md) lorsque le contact ou le cadrage d’échelle le justifie. Pour une validation en contexte demandée, choisir les cas pertinents parmi [RG-07](../../../validation/scenarios.md#rg-07), [RG-17](../../../validation/scenarios.md#rg-17), [RG-27](../../../validation/scenarios.md#rg-27), [RG-33](../../../validation/scenarios.md#rg-33). [standard Model First](../../../../../../../docs/art/ASSET_PRODUCTION_STANDARD.md#model-first) · [Racines et organismes](../../../ecology/biological-interfaces.md) · [Distribution et ancrage](../../../ecology/placement.md) · [Contrats de projet](../../../environment/contracts.md) · [Intégration Unity](../../../unity/delivery.md).
 
 ## Références
 

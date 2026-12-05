@@ -1,5 +1,7 @@
 # Validation du jalon Fondation
 
+Les essais ci-dessous concernent le projet Unity, les systèmes techniques et leurs validations en environnement. La création ou la reprise ordinaire d’un modèle 3D suit les [vérifications essentielles dans Blender](art/ASSET_PRODUCTION_STANDARD.md#vérifications-essentielles). Les comptes rendus historiques restent associés à la version testée.
+
 Vérifications du 28 novembre 2026 sur Windows 11. Unity `6000.6.2f1` avec HDRP `17.6.0` et Input System `1.19.0`. La machine dispose d’une NVIDIA GeForce RTX 5070 Ti Laptop (11 944 Mo de mémoire vidéo détectés par Unity), de 32 Go de RAM et du pilote NVIDIA `32.0.16.2124`. Git `2.56.0.windows.3` et Git LFS `3.8.1` sont installés. Visual Studio Build Tools 2022 `17.14.37710.0` et Windows SDK `10.0.26100.0` ont été détectés. Le Player Windows utilise Mono.
 
 ## Démarrage de la vallée dans l’éditeur sur macOS
@@ -115,6 +117,8 @@ L’index a passé `git diff --cached --check`. Les assets et leurs `.meta` sont
 
 Contrôles du 28 novembre 2026 sur le lot de 28 compétences et ses six références. Les versions des packages graphiques, d’entrée et de test ont été recoupées avec le lock et le cache Unity. Le poste de développement a reporté le Core Ultra 7 255HX, la RTX 5070 Ti Laptop et environ 31,4 Gio de RAM utilisable. Les cibles de trame restent définies dans le [pipeline graphique](GRAPHICS_PIPELINE.md).
 
+Les contrôles de création et d’intégration des Skills Nature sont consignés dans leur [suivi central](art/nature/INTEGRATION.md#vérification-densemble).
+
 ### Métadonnées, fichiers et liens
 
 Le validateur de `skill-creator` a accepté les 28 métadonnées. Les noms correspondent aux dossiers et aux entrées de [l’index](SKILLS_INDEX.md). Les 107 liens locaux et ancres se résolvent, et les 34 nouvelles URL ont répondu avec le statut HTTP 200. Rejouer le contrôle en appliquant `scripts/quick_validate.py` à chaque dossier avec Python en UTF-8 et PyYAML disponible. Vérifier les cibles de liens dans la même révision.
@@ -152,6 +156,10 @@ L’éditeur Unity `6000.6.2f1` était absent de ce Mac. L’import de la biblio
 La [mise à niveau V2](validation/WATERWAYS_PHYSICS_FIRST.md) audite WAT-047 et WAT-057 et transfère les preuves de production dans la vue 3D Blender. Les rendus et tests du rapport initial relèvent de la V1.
 
 Le [rapport WAT](validation/WATERWAYS_SKILL.md) consigne les vérifications du catalogue, les exemples de ports et de profils, la découverte dans Codex et les tests isolés Blender 5.2.1 / Unity 6000.2.13f1 / HDRP 17.2.0. Les scénarios graphiques et de performance restent à qualifier sur les futures productions.
+
+### WAT-058 · Torrent à forte pente
+
+Le 2 décembre 2026, Blender 5.2.1 LTS a validé T04, T20, T36 et T61 sur le banc de 14 m aux deux débits, 0,42 et 0,82 m³/s. Le bloc Texte `EVORIA_WAT_INSPECTION` donne les coupes, les relevés des ports, les tests de réouverture et les conditions du contrôle à 30 i/s dans la vue 3D. Appariement aux voisins du catalogue `Blocked` en l’absence de source approuvée. Unity `NotTested`. [Source Blender](../ArtSource/Waterways/WAT-058/WAT-058-Torrent-a-forte-pente.blend)
 
 ## Compétence avancée des fluides
 

@@ -24,7 +24,7 @@ Tiges de 0,30 à 1,20 m, feuilles profondément divisées une à deux fois, sup�
 
 ## Implantation et revue dans Unity
 
-Tester pente ouverte plutôt calcaire selon catalogue, réaction locale non mesurée. Photographier une feuille médiane et l’involucre pour comparaison aux autres centaurées. [Placement](../../placement.md) · [Validation](../../validation.md)
+Tester pente ouverte plutôt calcaire selon catalogue, réaction locale non mesurée. Examiner une feuille médiane et l’involucre pour comparaison aux autres centaurées. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

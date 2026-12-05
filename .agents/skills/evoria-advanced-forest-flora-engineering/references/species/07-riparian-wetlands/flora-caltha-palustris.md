@@ -24,7 +24,7 @@ Plante de 0,15 à 0,50 m à tige ramifiée creuse. Feuilles en cœur ou en rein 
 
 ## Implantation et revue dans Unity
 
-Sol marécageux et marges de source, exposition au courant à calibrer séparément. Pas de représentation durablement immergée sans observation. Photographier les follicules au niveau du sol. [Placement](../../placement.md) · [Validation](../../validation.md)
+Sol marécageux et marges de source, exposition au courant à calibrer séparément. Pas de représentation durablement immergée sans observation. Examiner les follicules au niveau du sol. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

@@ -1,8 +1,10 @@
 # Production du saule blanc
 
+Cette recette documente le saule existant. Toute création ou reprise ordinaire suit le [standard Model First](../ASSET_PRODUCTION_STANDARD.md#model-first). Utiliser les étapes d’export et Unity lorsqu’elles sont demandées.
+
 ## Blender
 
-La source est dans [ArtSource/Trees/Salicaceae/Salix/alba](../../../ArtSource/Trees/Salicaceae/Salix/alba). Ouvrir le HERO dans Blender 5.2.1 LTS. Dans l’Outliner, `SOURCE_GUIDES` contient les axes éditables, `HIGH_POLY` le volume fusionné et la sculpture sur UV, `FOLIAGE_MODULES` les cinq limbes et un rameau réutilisable en Geometry Nodes, et `GAME_LOD` les trois sorties. L’éditeur de texte contient le profil et le graphe d’axes complets. Les caméras et éclairages de revue appartiennent à `REVIEW`.
+Retrouver le modèle dans la [bibliothèque centrale](../../../ASSETS_3D_READY/Trees/TREE_WHITE_WILLOW_HERO_01.blend). Ouvrir le HERO dans Blender 5.2.1 LTS. Dans l’Outliner, `SOURCE_GUIDES` contient les axes éditables, `HIGH_POLY` le volume fusionné et la sculpture sur UV, `FOLIAGE_MODULES` les cinq limbes et un rameau réutilisable en Geometry Nodes, et `GAME_LOD` les trois sorties. L’éditeur de texte contient le profil et le graphe d’axes complets. Les caméras et éclairages de revue appartiennent à `REVIEW`.
 
 Le fichier [willow_hero.json](../../../Tools/Blender/Trees/willow_hero.json) fixe la seed `510821`, les coordonnées en mètres, les rayons, les parents et le profil des feuilles. Le remeshing fusionne le fût, le collet, les sept racines et les charpentières avant la découpe de la fracture. Les textures s’alignent sur le fil des axes. Les rameaux fins gardent leurs attaches à leur arbre porteur. Les patches de mousse, lichens et biofilm se règlent sous `ROOT_MODULES`.
 

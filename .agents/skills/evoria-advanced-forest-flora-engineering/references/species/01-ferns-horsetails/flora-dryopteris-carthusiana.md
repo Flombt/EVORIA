@@ -24,7 +24,7 @@ Frondes vert clair de 0,15 à 0,90 m, limbe bipenné et relativement étroit, pe
 
 ## Implantation et revue dans Unity
 
-Tester le sous-bois humide acide et la lisière de marais sans imposer l’immersion. Photographier le stipe et le départ vert du rachis des pennes inférieures sur le même spécimen. [Placement](../../placement.md) · [Validation](../../validation.md)
+Tester le sous-bois humide acide et la lisière de marais sans imposer l’immersion. Examiner le stipe et le départ vert du rachis des pennes inférieures sur le même spécimen. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

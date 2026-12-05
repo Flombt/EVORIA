@@ -25,7 +25,7 @@ Mousse dressée en tapis sur substrats acides drainés. Base engainante de la fe
 
 ## Implantation et revue dans Unity
 
-Tester le sol forestier acide bien drainé et le bois dégradé. Photographier bases de feuilles et lamelles pour contrôler l’écart à P. commune. [Placement](../../placement.md) · [Validation](../../validation.md)
+Tester le sol forestier acide bien drainé et le bois dégradé. Examiner bases de feuilles et lamelles pour contrôler l’écart à P. commune. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

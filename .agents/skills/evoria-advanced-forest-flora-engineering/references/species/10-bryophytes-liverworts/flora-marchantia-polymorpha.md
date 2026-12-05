@@ -25,7 +25,7 @@ Hépatique à thalle plat lobé, corbeilles de propagules et structures sexuées
 
 ## Implantation et revue dans Unity
 
-Choisir une station nue humide. En eau temporairement montée, réserver le profil à la sous-espèce et au site documentés. Photographier dessus, écailles et structures. [Placement](../../placement.md) · [Validation](../../validation.md)
+Choisir une station nue humide. En eau temporairement montée, réserver le profil à la sous-espèce et au site documentés. Examiner dessus, écailles et structures. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

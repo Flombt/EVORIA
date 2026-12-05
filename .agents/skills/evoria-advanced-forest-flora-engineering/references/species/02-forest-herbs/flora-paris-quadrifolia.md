@@ -24,7 +24,7 @@ Tige de 0,15 à 0,30 m avec verticille typique de quatre feuilles à nervures r�
 
 ## Implantation et revue dans Unity
 
-Placer par groupes discrets en boisement frais. Photographier vue zénithale et bouton pour ne pas livrer uniquement la baie. [Placement](../../placement.md) · [Validation](../../validation.md)
+Placer par groupes discrets en boisement frais. Examiner le bouton et l’insertion des feuilles en vue zénithale, en plus de la baie. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

@@ -25,7 +25,7 @@ Grande mousse terrestre à pousses hautes dressées, touffes d’aspect étoilé
 
 ## Implantation et revue dans Unity
 
-Placer sur talus frais abrité ou bois clair de substrat compatible. Photographier port et support, enregistrer Rhytidiadelphus triquetrus comme alias documenté. [Placement](../../placement.md) · [Validation](../../validation.md)
+Placer sur talus frais abrité ou bois clair de substrat compatible. Examiner port et support, enregistrer Rhytidiadelphus triquetrus comme alias documenté. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

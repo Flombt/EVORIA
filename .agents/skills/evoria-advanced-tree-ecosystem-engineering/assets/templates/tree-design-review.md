@@ -1,5 +1,7 @@
 # Fiche de conception d’un arbre Evoria
 
+Utiliser ce gabarit pour une revue de conception demandée. En `MODEL_ONLY`, garder les données utiles dans le `.blend`.
+
 ## Identité et station
 
 | Information | Renseignement |

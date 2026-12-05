@@ -61,6 +61,11 @@ PROFILES = {
         Softbox((-1.88, 1.22, 1.05), (2.37, 2.09), 13, False),
         Softbox((-.75, -1.75, 1.53), (1.52, 1.69), 24),
         .39, 67, -.10),
+    "PREVIEW_SOIL": Profile(
+        Softbox((.45, .68, 2.24), (3.40, 2.9), 42),
+        Softbox((-1.63, -.68, .86), (1.43, 1.28), 41),
+        Softbox((1.83, .55, .28), (.76, .68), 49),
+        .36, 67, -.04),
     "PREVIEW_FLUIDS": Profile(
         Softbox((2.05, .69, 1.38), (1.17, 2.38), 33),
         Softbox((-1.98, 1.45, .80), (2.28, 1.93), 14, False),
@@ -78,6 +83,13 @@ PROFILES = {
         .43, 36, -.05),
 }
 WATER_PROFILES = {"PREVIEW_FLUIDS", "PREVIEW_WATERFALL"}
+SOIL_PROFILE = "PREVIEW_SOIL"
+VIEWPORT_SHADING = {
+    "WORK_FAST": "SOLID",
+    "QUALITY_PREVIEW": "MATERIAL",
+    # Blender reopens a saved rendered viewport in Solid mode.
+    "HERO_INSPECTION": "MATERIAL",
+}
 
 
 def scene_is_preview(scene):
@@ -193,6 +205,9 @@ def automatic_profile(source, collection, objects, max_m, transmissive):
         name = data.get("evoria_preview_profile")
         if name in PROFILES:
             return name
+    if any(data.get("evoria_soil_version") == 2 or str(data.get("profile_id", "")).startswith("SOIL-")
+           for data in (*candidates, *objects)):
+        return SOIL_PROFILE
     subject = " ".join(data.name.casefold() for data in (*candidates, *objects))
     if any(token in subject for token in ("waterfall", "cascade", "plunge pool")):
         return "PREVIEW_WATERFALL"
@@ -384,7 +399,7 @@ def configure_engine(scene, transparent, quality, exposure):
         scene.cycles.use_preview_denoising = True
 
 
-def configure_view(window, center, radius, right, forward, profile):
+def configure_view(window, center, radius, right, forward, profile, shading="MATERIAL"):
     high = .46 if profile in WATER_PROFILES else .52
     eye = .78 * right + .86 * forward + high * UP
     rotation = (-eye).to_track_quat("-Z", "Y")
@@ -395,7 +410,7 @@ def configure_view(window, center, radius, right, forward, profile):
         view.clip_start = max(radius * .002, .00001)
         view.clip_end = max(radius * 65, 2)
         view.overlay.show_overlays = False
-        view.shading.type = "MATERIAL"
+        view.shading.type = shading
         view.shading.use_scene_lights_render = True
         view.shading.use_scene_world_render = True
         view.shading.use_scene_lights = True
@@ -421,21 +436,132 @@ def remove_previous(preview, rig, source):
         for obj in list(rig.objects):
             bpy.data.objects.remove(obj, do_unlink=True)
         bpy.data.collections.remove(rig)
-    for datablocks in (bpy.data.lights, bpy.data.meshes, bpy.data.materials, bpy.data.worlds, bpy.data.images):
+    for datablocks in (bpy.data.lights, bpy.data.cameras, bpy.data.meshes, bpy.data.materials, bpy.data.worlds, bpy.data.images):
         for data in list(datablocks):
             if data.get(OWNER) and data.users == 0:
                 datablocks.remove(data)
 
 
+def soil_camera(rig, name, eye, target, metre, lens):
+    camera = bpy.data.cameras.new(name)
+    camera[OWNER] = True
+    camera.lens = lens
+    camera.clip_start = .0008 / metre
+    camera.clip_end = 200 / metre
+    camera.dof.use_dof = False
+    obj = bpy.data.objects.new(camera.name, camera)
+    obj[OWNER] = True
+    obj[PRESENTATION_ONLY] = True
+    rig.objects.link(obj)
+    obj.location = eye
+    obj.rotation_euler = (target - eye).to_track_quat("-Z", "Y").to_euler()
+    return obj
+
+
+def setup_soil_review(window, preview, subject_layer, rig, lamps, subject, soil_collection,
+                      focus_m, eye_height_m, forward, low, high):
+    solo = soil_collection if soil_collection is not None else subject
+    layers = {}
+    for title, light in (("Sol · Diffus", "Key"), ("Sol · Latéral", "Fill"), ("Sol · Rasant", "Rim")):
+        layer = preview.view_layers.new(title)
+        set_visibility(preview, layer, solo)
+        layer.layer_collection.children[rig.name].exclude = False
+        layer.update()
+        for key, lamp in lamps.items():
+            lamp.hide_set(key != light, view_layer=layer)
+        layers[title] = layer
+    cover = soil_collection is not None and soil_collection != subject
+    if cover:
+        subject_layer.name = "Ensemble · Latéral"
+        for key, lamp in lamps.items():
+            lamp.hide_set(key != "Fill", view_layer=subject_layer)
+
+    diffuse = layers["Sol · Diffus"]
+    window.view_layer = diffuse
+    depsgraph = bpy.context.evaluated_depsgraph_get()
+    metre = preview.unit_settings.scale_length
+    span = high - low
+    reach = max(1.0 / metre, span.z * 2)
+    ceiling = high.z + reach * .5
+
+    def ground_hit(x, y):
+        hit, point, normal, *_ = preview.ray_cast(depsgraph, (x, y, ceiling), -UP, distance=reach + span.z)
+        return point if hit and normal.z > .10 else None
+
+    if focus_m is not None:
+        focus = Vector(focus_m) / metre
+    else:
+        centre = (low + high) * .5
+        focus = next((point for i, j in ((0, 0), (.22, 0), (-.22, 0), (0, .22), (0, -.22),
+                                         (.22, .22), (-.22, -.22))
+                      if (point := ground_hit(centre.x + i * span.x, centre.y + j * span.y)) is not None), None)
+        if focus is None:
+            raise ValueError("Surface de revue introuvable. Indiquer un point au sol avec --soil-focus.")
+
+    offset = max(.025 / metre, min(.19 / metre, .23 * max(span.x, span.y)))
+
+    def eye_over_ground(distance, height):
+        for side in (1, -1):
+            candidate = focus + side * distance * forward
+            base = ground_hit(candidate.x, candidate.y)
+            if base is not None:
+                return base + height / metre * UP
+        return focus + height / metre * UP
+
+    macro = soil_camera(rig, "Soil · Macro", eye_over_ground(offset, eye_height_m), focus, metre, 48)
+    human = soil_camera(rig, "Soil · Human height",
+                        eye_over_ground(max(offset, min(2.4 / metre, .32 * max(span.x, span.y))), 1.68),
+                        focus, metre, 39)
+    active = human if cover else macro
+    window.view_layer = subject_layer if cover else diffuse
+    preview.camera = active
+    preview["evoria_soil_focus_m"] = tuple(focus * metre)
+    preview["evoria_soil_macro_eye_height_m"] = eye_height_m
+    for area in window.screen.areas:
+        if area.type != "VIEW_3D":
+            continue
+        view = area.spaces.active
+        view.clip_start = active.data.clip_start
+        view.clip_end = active.data.clip_end
+        view.lens = active.data.lens
+        view.region_3d.view_location = focus
+        view.region_3d.view_distance = (active.location - focus).length
+        view.region_3d.view_rotation = active.rotation_euler.to_quaternion()
+        view.region_3d.view_perspective = "PERSP"
+    preview.eevee.use_shadow_jitter_viewport = True
+
+
 def configure_preview(source, profile="AUTO", collection=None, frame=None, hdri=None,
                       background=.62, reflection_strength=None, exposure=None,
-                      quality="interactive", ground=False, forward=None):
+                      quality="interactive", ground=False, forward=None,
+                      soil_collection=None, soil_focus=None, soil_eye_height=None,
+                      viewport_profile="QUALITY_PREVIEW"):
     """Create the preview scene and activate it in the current Blender window."""
+    if viewport_profile not in VIEWPORT_SHADING:
+        raise ValueError(f"Mode de viewport EVORIA inconnu : {viewport_profile}")
+    hero = viewport_profile == "HERO_INSPECTION"
+    if hero:
+        quality = "detail"
     if scene_is_preview(source):
         raise ValueError("La configuration attend la scène source.")
     window = bpy.context.window
     if window is None:
         raise RuntimeError("Blender doit fournir un espace de travail pour enregistrer la vue d’ouverture.")
+    if soil_collection is not None or soil_focus is not None or soil_eye_height is not None:
+        if profile not in {"AUTO", SOIL_PROFILE}:
+            raise ValueError("Les réglages de sol demandent PREVIEW_SOIL.")
+        profile = SOIL_PROFILE
+    if soil_collection is not None and (soil_collection not in source.collection.children_recursive
+                                       or is_presentation(soil_collection)):
+        raise ValueError("La collection de sol doit appartenir à la source.")
+    if collection is not None and soil_collection is not None and soil_collection != collection:
+        if soil_collection not in collection.children_recursive:
+            raise ValueError("La collection de sol doit se trouver dans le sujet sélectionné.")
+    if soil_focus is not None and (len(soil_focus) != 3 or not all(map(math.isfinite, soil_focus))):
+        raise ValueError("Le point de revue doit contenir trois coordonnées finies.")
+    soil_eye_height = .12 if soil_eye_height is None else soil_eye_height
+    if not .05 <= soil_eye_height <= .20:
+        raise ValueError("La hauteur de revue du sol doit être comprise entre 0,05 et 0,20 m.")
     window.scene = source
     previous = bpy.data.scenes.get(SCENE_NAME)
     previous_rig = bpy.data.collections.get(RIG_NAME)
@@ -446,6 +572,8 @@ def configure_preview(source, profile="AUTO", collection=None, frame=None, hdri=
     preview[OWNER] = True
     preview[SOURCE_SCENE] = source.name
     preview[PRESENTATION_ONLY] = True
+    if hero:
+        preview.render.use_simplify = False
     layer = preview.view_layers.get(expected_layer) or preview.view_layers[0]
     window.view_layer = layer
     for preview_layer in preview.view_layers:
@@ -470,17 +598,22 @@ def configure_preview(source, profile="AUTO", collection=None, frame=None, hdri=
     preview.collection.children.link(rig)
     center = (low + high) * .5
     radius = extent.length * .5
+    lamps = {}
     for name, spec in settings.lamps:
         casts_shadow = spec.shadow and (quality == "detail" or profile not in WATER_PROFILES or name == "Key")
-        create_softbox(rig, name, spec, center, radius, right, forward_axis, casts_shadow)
-    if ground:
+        lamps[name] = create_softbox(rig, name, spec, center, radius, right, forward_axis, casts_shadow)
+    if ground and profile != SOIL_PROFILE:
         create_ground(rig, center, low.z, radius)
     image = load_environment(hdri)
     preview.world = preview_world(image, settings, background, reflection_strength)
     configure_engine(preview, transparent or profile in WATER_PROFILES, quality, exposure)
-    configure_view(window, center, radius, right, forward_axis, profile)
+    configure_view(window, center, radius, right, forward_axis, profile, VIEWPORT_SHADING[viewport_profile])
+    if profile == SOIL_PROFILE:
+        setup_soil_review(window, preview, layer, rig, lamps, collection, soil_collection,
+                          soil_focus, soil_eye_height, forward_axis, low, high)
     preview["evoria_preview_profile"] = profile
     preview["evoria_preview_quality"] = quality
+    preview["evoria_viewport_profile"] = viewport_profile
     preview["evoria_preview_size_m"] = size_m
     preview["evoria_preview_exposure_ev"] = exposure
     preview["evoria_preview_hdri"] = image["evoria_hdri_provenance"]
@@ -490,22 +623,45 @@ def configure_preview(source, profile="AUTO", collection=None, frame=None, hdri=
 
 def main(args):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output", required=True, type=Path, help="Nouveau fichier .blend")
+    destination = parser.add_mutually_exclusive_group(required=True)
+    destination.add_argument("--output", type=Path, help="Nouveau fichier .blend avec un chemin explicite")
+    destination.add_argument("--ready-category", help="Catégorie de la bibliothèque centrale")
+    parser.add_argument("--ready-name", help="Nom .blend stable avec --ready-category")
     parser.add_argument("--scene", help="Nom de la scène source")
     parser.add_argument("--collection", help="Collection du sujet si la scène contient plusieurs assets")
     parser.add_argument("--profile", default="AUTO", choices=("AUTO", *PROFILES))
     parser.add_argument("--quality", choices=("interactive", "detail"), default="interactive")
+    parser.add_argument("--viewport-profile", choices=VIEWPORT_SHADING, default="QUALITY_PREVIEW",
+                        help="Mode de la vue 3D à l’ouverture. HERO_INSPECTION utilise le réglage detail.")
     parser.add_argument("--frame", type=int)
     parser.add_argument("--forward", nargs=2, metavar=("X", "Y"), type=float)
     parser.add_argument("--ground", action="store_true")
+    parser.add_argument("--soil-collection", help="Collection du sol nu dans le sujet")
+    parser.add_argument("--soil-focus", type=float, nargs=3, metavar=("X", "Y", "Z"),
+                        help="Point de revue en mètres dans le repère monde")
+    parser.add_argument("--soil-eye-height", type=float, help="Hauteur macro de 0,05 à 0,20 m")
     parser.add_argument("--hdri", type=Path)
     parser.add_argument("--background", type=float, default=.62)
     parser.add_argument("--reflection-strength", type=float)
     parser.add_argument("--exposure", type=float, help="Remplacement de l’exposition automatique en EV")
     options = parser.parse_args(args)
-    output = options.output.resolve()
-    if output.suffix.casefold() != ".blend" or output.exists() or not output.parent.is_dir():
-        parser.error("--output doit désigner un nouveau .blend dans un dossier existant.")
+    if options.ready_name and not options.ready_category:
+        parser.error("--ready-name demande --ready-category.")
+    if options.ready_category:
+        tools_dir = Path(__file__).resolve().parents[4] / "Tools" / "Blender"
+        sys.path.insert(0, str(tools_dir))
+        from evoria_asset_output import ready_path
+
+        try:
+            output = ready_path(options.ready_category, options.ready_name or Path(bpy.data.filepath).name)
+        except ValueError as error:
+            parser.error(str(error))
+    else:
+        output = options.output.resolve()
+    if output.suffix.casefold() != ".blend" or output.exists():
+        parser.error("La destination doit désigner un nouveau fichier .blend.")
+    if not options.ready_category and not output.parent.is_dir():
+        parser.error("--output doit désigner un dossier existant.")
     if not 0 <= options.background <= 1:
         parser.error("--background doit appartenir à [0, 1] en espace linéaire.")
     if options.reflection_strength is not None and (not math.isfinite(options.reflection_strength)
@@ -518,14 +674,21 @@ def main(args):
     if options.collection and (collection is None or
             source.collection.children_recursive.count(collection) != 1 or is_presentation(collection)):
         parser.error("--collection doit appartenir à la scène source et contenir le sujet.")
+    soil_collection = bpy.data.collections.get(options.soil_collection) if options.soil_collection else None
+    if options.soil_collection and soil_collection is None:
+        parser.error("--soil-collection doit désigner une collection du sujet.")
     configure_preview(
         source, profile=options.profile, collection=collection, frame=options.frame,
         hdri=options.hdri, background=options.background,
         reflection_strength=options.reflection_strength, exposure=options.exposure,
         quality=options.quality, ground=options.ground, forward=options.forward,
+        soil_collection=soil_collection, soil_focus=options.soil_focus, soil_eye_height=options.soil_eye_height,
+        viewport_profile=options.viewport_profile,
     )
     if output.exists():
         raise FileExistsError(output)
+    if options.ready_category:
+        output.parent.mkdir(parents=True, exist_ok=True)
     preferences = bpy.context.preferences.filepaths
     thumbnail = preferences.file_preview_type
     try:

@@ -8,7 +8,7 @@ Fiche de proposition alpine · Vues authentiques à constituer · Rapport histor
 
 **État du registre**. Candidat, décision en attente. **Présence constatée**. Candidat alpin à approuver. Les mesures de chaque version figurent dans son rapport.
 
-- Sources et livrables d’exécution à résoudre dans le dossier de mission.
+- Sources et ressources existantes à résoudre dans leurs emplacements.
 
 [Inventaire avec chemins, méthodes et copies](../../../migration/inventory.md). Les futures variantes gardent leur identifiant individuel et le même taxon.
 
@@ -23,6 +23,6 @@ Le modèle proposé reste candidat. Les aiguilles pointues à quatre faces et le
 - **Références à ouvrir**. Comparer aiguilles isolées avec coussinet, cônes pendants, écorce et port. Utiliser le sapin comme témoin différentiel. Commencer par les photographies authentiques et les sources de station. [Index visuel](../../../evidence/reference-factory.md).
 - **Réemploi**. Après approbation, bloquer axe dominant, étages et rameaux secondaires. Relever les sources de rameaux avant création. Classer chaque pièce avec sa preuve avant toute correction. [Réemploi par composant](../../../workflows/reuse-modes.md).
 - **Matériau**. Séparer pigmentation, normales, AO, rugosité, épaisseur et états. Relier la réponse au matériau et au composant vérifiés. [Contrats matériau et export](../../../workflows/asset-pipeline.md).
-- **Placement et attaches**. Pessière ou station montagnarde mixte qualifiée. Prévoir neige, pente et ancrage documenté. Renseigner largeur, pivot, emprise et sockets depuis l’asset mesuré. Les contraintes et budgets inconnus restent à renseigner dans le profil avant admission.
+- **Placement et attaches**. Pessière ou station montagnarde mixte qualifiée. Prévoir neige, pente et ancrage documenté. Renseigner largeur, pivot, emprise et sockets depuis l’asset mesuré. Les contraintes et budgets inconnus sont à renseigner lors de l’admission si elle est demandée.
 - **Validation**. T03, T19, T24, T36, T45. Reproduire sur la version réellement inspectée. Relever les défauts et leur priorité. [Matrice de validation](../../../validation/scenarios.md).
-- **Fichiers de mission**. Fiche et version de base, sélection visuelle annotée, décisions de réemploi, poses et comparaisons. Pour une production autorisée, ajouter .blend éditable, export whitelisté, import/prefab et rapports réellement vérifiés. [Revue et mesure](../../../workflows/review-handoff.md).
+- **Livraison**. Pour une production autorisée, suivre le [standard Model First](../../../../../../../docs/art/ASSET_PRODUCTION_STANDARD.md#model-first). En `MODEL_ONLY`, livrer le `.blend` éditable avec aperçu, provenance utile, cotes, emprise et attaches. Pour les intégrations ou remises documentaires demandées, utiliser le [guide de revue](../../../workflows/review-handoff.md).

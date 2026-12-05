@@ -166,7 +166,7 @@ L'asset ne peut être déclaré Approved que si les vérifications indispensable
 Respecter l'arborescence existante ; à défaut utiliser :
 
 ```text
-ArtSource/Trees/bouleau_verruqueux/TREE_BIRCH_HERO_01.blend
+ASSETS_3D_READY/Trees/Birch_Mission.blend
 ArtSource/Textures/Trees/bouleau_verruqueux/
 Tools/Blender/Trees/
 Assets/Evoria/Environment/Trees/bouleau_verruqueux/Models/

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sols naturels avancés EVORIA"
+  short_description: "Sols physiques, raccords et ancrage végétal"
+  default_prompt: "Utilise $evoria-advanced-soil-earth-engineering pour préparer le substrat métrique et les appuis de cette parcelle EVORIA."

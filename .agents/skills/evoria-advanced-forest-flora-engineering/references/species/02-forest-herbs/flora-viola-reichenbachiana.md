@@ -24,7 +24,7 @@ Herbe de 0,05 à 0,25 m avec feuilles cordées souvent plus longues que larges, 
 
 ## Implantation et revue dans Unity
 
-Préférer un sous-bois feuillu. Photographier fleur latérale, stipule et capsule pour départager les violettes dans un audit comparatif. [Placement](../../placement.md) · [Validation](../../validation.md)
+Préférer un sous-bois feuillu. Examiner fleur latérale, stipule et capsule pour départager les violettes dans un audit comparatif. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

@@ -167,7 +167,7 @@ L'asset ne peut être déclaré Approved que si les vérifications indispensable
 Respecter l'arborescence existante ; à défaut utiliser :
 
 ```text
-ArtSource/Trees/sequoia_geant/TREE_GIANT_SEQUOIA_HERO_01.blend
+ASSETS_3D_READY/Trees/TREE_GIANT_SEQUOIA_HERO_01.blend
 ArtSource/Textures/Trees/sequoia_geant/
 Tools/Blender/Trees/
 Assets/Evoria/Environment/Trees/sequoia_geant/Models/

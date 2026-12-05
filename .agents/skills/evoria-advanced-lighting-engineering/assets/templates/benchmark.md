@@ -1,5 +1,7 @@
 # Relevé de performance lumière
 
+Utiliser ce gabarit pour une mesure en environnement demandée.
+
 - Build/révision et scène, Unity et package, API et pilote.
 - CPU/GPU, RAM/VRAM, profil d’alimentation, mode GPU et température.
 - Résolutions de sortie et interne, upscaler, VSync/cap, qualité et options par passe.

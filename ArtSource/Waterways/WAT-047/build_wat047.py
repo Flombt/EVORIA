@@ -960,6 +960,18 @@ def build(path):
 
 if __name__ == '__main__':
     args=argparse.ArgumentParser()
-    args.add_argument('--output', type=Path, default=SOURCE/'WAT-047.blend')
-    args=args.parse_args(sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else [])
-    build(args.output)
+    args.add_argument('--output', type=Path, help="Chemin de travail du fichier Blender")
+    options=args.parse_args(sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else [])
+    output=options.output
+    root=SOURCE.parents[2]
+    if output is None:
+        output=SOURCE/'WAT-047.blend'
+        helpers=root/'Tools'/'Blender'
+        if (helpers/'evoria_asset_output.py').is_file():
+            sys.path.insert(0,str(helpers))
+            from evoria_asset_output import rebuild_output
+            output=rebuild_output("Water",root,output)
+    if output.resolve().is_relative_to(root/'ASSETS_3D_READY') and output.exists():
+        raise FileExistsError(output)
+    output.parent.mkdir(parents=True,exist_ok=True)
+    build(output)

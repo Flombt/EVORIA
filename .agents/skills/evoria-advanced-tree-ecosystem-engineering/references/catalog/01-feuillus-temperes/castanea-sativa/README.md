@@ -8,7 +8,7 @@
 
 **État du registre**. Unity Integration. **Présence constatée**. Source locale, prefab à résoudre. Les mesures de chaque version figurent dans son rapport.
 
-- BLEND [TREE_CHESTNUT_HERO_01.blend](../../../../../../../ArtSource/Trees/Fagaceae/Castanea/sativa/TREE_CHESTNUT_HERO_01.blend) · 277,115,579 octets.
+- BLEND [TREE_CHESTNUT_HERO_01.blend](../../../../../../../ASSETS_3D_READY/Trees/TREE_CHESTNUT_HERO_01.blend) · 277,115,579 octets.
 - FBX [TREE_CHESTNUT_HERO_01.fbx](../../../../../../../Assets/_Project/Environment/Trees/Fagaceae/Castanea/sativa/Models/TREE_CHESTNUT_HERO_01.fbx) · 273,501,564 octets · GUID a48fd979134d09949ab45ef69e9334d0.
 
 [Inventaire avec chemins, méthodes et copies](../../../migration/inventory.md). Variantes du registre à préserver — TREE_CHESTNUT_FOREST_01 (Planned), TREE_CHESTNUT_ANCIENT_01 (Planned), TREE_CHESTNUT_COPPICE_01 (Planned), TREE_CHESTNUT_YOUNG_01 (Planned).
@@ -32,6 +32,6 @@ Les exigences historiques suivantes documentent l’intention. Vérifier les tra
 - **Références à ouvrir**. Vérifier feuilles longues à dents marquées, nervures vers les dents, chatons et bogues ouvertes ou fermées par état. Écarter le marronnier. Rechercher `castanea_sativa` dans la base Factory pour les concepts et les métadonnées. [Index visuel](../../../evidence/reference-factory.md).
 - **Réemploi**. Préserver les sillons spiralés, la hauteur du houppier et les bakes utiles. Contrôler les grandes crêtes au pied avant microfissures. Classer chaque pièce avec sa preuve avant toute correction. [Réemploi par composant](../../../workflows/reuse-modes.md).
 - **Matériau**. Séparer pigmentation, normales, AO, rugosité, épaisseur et états. Relier la réponse au matériau et au composant vérifiés. [Contrats matériau et export](../../../workflows/asset-pipeline.md).
-- **Placement et attaches**. Comparer arbre libre et variante de forêt sur terrain drainé. Garde les bogues et organes en modules détachables. Renseigner largeur, pivot, emprise et sockets depuis l’asset mesuré. Les contraintes et budgets inconnus restent à renseigner dans le profil avant admission.
+- **Placement et attaches**. Comparer arbre libre et variante de forêt sur terrain drainé. Garde les bogues et organes en modules détachables. Renseigner largeur, pivot, emprise et sockets depuis l’asset mesuré. Les contraintes et budgets inconnus sont à renseigner lors de l’admission si elle est demandée.
 - **Validation**. T18, T21, T23, T25, T35, T39. Reproduire sur la version réellement inspectée. Relever les défauts et leur priorité. [Matrice de validation](../../../validation/scenarios.md).
-- **Fichiers de mission**. Fiche et version de base, sélection visuelle annotée, décisions de réemploi, poses et comparaisons. Pour une production autorisée, ajouter .blend éditable, export whitelisté, import/prefab et rapports réellement vérifiés. [Revue et mesure](../../../workflows/review-handoff.md).
+- **Livraison**. Pour une production autorisée, suivre le [standard Model First](../../../../../../../docs/art/ASSET_PRODUCTION_STANDARD.md#model-first). En `MODEL_ONLY`, livrer le `.blend` éditable avec aperçu, provenance utile, cotes, emprise et attaches. Pour les intégrations ou remises documentaires demandées, utiliser le [guide de revue](../../../workflows/review-handoff.md).

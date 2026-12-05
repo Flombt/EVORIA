@@ -1,6 +1,6 @@
 # Standard WAT V2 · Physique du fluide
 
-Ce standard s’applique à chaque fiche et prompt WAT. Il précise la preuve aquatique du [standard des assets naturels](../../../../../docs/art/ASSET_PRODUCTION_STANDARD.md). Prioriser forme dynamique, masses, direction du transport, épaisseur, interaction, matériau et continuité temporelle. Lire le guide de famille pour les observables précis.
+Ce standard s’applique à chaque fiche et prompt WAT. Il précise les critères aquatiques du [standard Model First](../../../../../docs/art/ASSET_PRODUCTION_STANDARD.md#model-first). Prioriser forme dynamique, masses, direction du transport, épaisseur, interaction, matériau et continuité temporelle. Lire le guide de famille pour les observables précis.
 
 ## Ordre de production
 
@@ -13,7 +13,7 @@ Ce standard s’applique à chaque fiche et prompt WAT. Il précise la preuve aq
 
 ## Livrable
 
-Livrer normalement un seul `.blend` éditable qui s’ouvre sur le fluide dans la vue 3D avec timeline et paramètres visibles. Les sources (courbes, nœuds, clés, données et matériaux) nécessaires sont incluses autant que possible. S’il faut un cache de simulation, conserver les seuls fichiers effectivement requis, reliés au fichier par chemins relatifs `//`, puis tester la lecture dans une copie déplacée. Un profil de pose ou une fiche de contrôle se lit de préférence dans les propriétés personnalisées ou un bloc Texte de la source. Les formats du skill servent de gabarits de données.
+En `MODEL_ONLY`, livrer un seul `.blend` éditable qui s’ouvre sur le fluide dans la vue 3D avec timeline et paramètres visibles. Les sources (courbes, nœuds, clés, données et matériaux) nécessaires sont incluses autant que possible. S’il faut un cache de simulation, conserver les seuls fichiers effectivement requis, reliés au fichier par chemins relatifs `//`, puis tester la lecture dans une copie déplacée. Un profil de pose ou une fiche de contrôle se lit de préférence dans les propriétés personnalisées ou un bloc Texte de la source. Les formats du skill servent de gabarits pour les données internes. Utiliser `FULL_PIPELINE` pour un export ou des essais Unity explicitement demandés.
 
 Configurer l’[aperçu Blender commun](../../../evoria-advanced-lighting-engineering/references/blender-asset-preview.md) avec le profil fluide ou cascade selon le phénomène. La validation WAT V2 porte sur la vue 3D et les seuls supports hydrauliques nécessaires. Elle exclut images, séquences, vidéos, miniatures, planches, plateau blanc, décor de diorama et caméra de présentation. La réutilisation et la compatibilité HDRP se préparent par les propriétés optiques, les unités, les interfaces et la provenance dans la source. Un export, prefab ou test de Player relève d’une demande distincte. Conserver les productions et preuves historiques.
 

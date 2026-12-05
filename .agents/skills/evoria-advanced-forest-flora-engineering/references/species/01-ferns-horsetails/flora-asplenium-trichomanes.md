@@ -24,7 +24,7 @@ Frondes de 0,05 à 0,20 m le plus souvent. Axe brun rouge à noir brillant porta
 
 ## Implantation et revue dans Unity
 
-Photographier rachis et paroi ensemble et vérifier le substrat selon le rang sous-spécifique. Contrôler qu’aucun stipe ne flotte au-dessus du joint rocheux. [Placement](../../placement.md) · [Validation](../../validation.md)
+Examiner rachis et paroi ensemble et vérifier le substrat selon le rang sous-spécifique. Contrôler qu’aucun stipe ne flotte au-dessus du joint rocheux. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

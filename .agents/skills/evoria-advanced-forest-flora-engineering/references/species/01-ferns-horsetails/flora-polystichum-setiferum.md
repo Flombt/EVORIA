@@ -24,7 +24,7 @@ Limbe de 0,30 à 0,90 m, relativement large vers sa base, à pinnules courtement
 
 ## Implantation et revue dans Unity
 
-Tester un bois mixte doux et abrité. Photographier l’attache d’une pinnule et tester la douceur du port face à P. aculeatum. [Placement](../../placement.md) · [Validation](../../validation.md)
+Tester un bois mixte doux et abrité. Examiner l’attache d’une pinnule et tester la douceur du port face à P. aculeatum. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

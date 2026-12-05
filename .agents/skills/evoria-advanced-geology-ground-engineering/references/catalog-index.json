@@ -96,7 +96,7 @@
         "metamorphic-complex": "alternate",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-051",
         "GEO-054",
@@ -122,7 +122,7 @@
       "readme": "catalog/01-igneous/GEO-001-medium-grained-granite/README.md",
       "prompt": "catalog/01-igneous/GEO-001-medium-grained-granite/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-002",
@@ -147,7 +147,7 @@
         "metamorphic-complex": "alternate",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-051",
@@ -171,7 +171,7 @@
       "readme": "catalog/01-igneous/GEO-002-coarse-grained-granite/README.md",
       "prompt": "catalog/01-igneous/GEO-002-coarse-grained-granite/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-003",
@@ -196,7 +196,7 @@
         "metamorphic-complex": "alternate",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-054"
@@ -219,7 +219,7 @@
       "readme": "catalog/01-igneous/GEO-003-pink-granite/README.md",
       "prompt": "catalog/01-igneous/GEO-003-pink-granite/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-004",
@@ -244,7 +244,7 @@
         "metamorphic-complex": "alternate",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-055"
       ],
@@ -265,7 +265,7 @@
       "readme": "catalog/01-igneous/GEO-004-granodiorite/README.md",
       "prompt": "catalog/01-igneous/GEO-004-granodiorite/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-005",
@@ -290,7 +290,7 @@
         "metamorphic-complex": "alternate",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-055"
       ],
@@ -312,7 +312,7 @@
       "readme": "catalog/01-igneous/GEO-005-diorite/README.md",
       "prompt": "catalog/01-igneous/GEO-005-diorite/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-006",
@@ -337,7 +337,7 @@
         "metamorphic-complex": "excluded",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-055"
       ],
@@ -359,7 +359,7 @@
       "readme": "catalog/01-igneous/GEO-006-gabbro/README.md",
       "prompt": "catalog/01-igneous/GEO-006-gabbro/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-007",
@@ -384,7 +384,7 @@
         "metamorphic-complex": "alternate",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [],
       "guides": [
         "geology/lithologies.md",
@@ -403,7 +403,7 @@
       "readme": "catalog/01-igneous/GEO-007-tonalite/README.md",
       "prompt": "catalog/01-igneous/GEO-007-tonalite/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-008",
@@ -428,7 +428,7 @@
         "metamorphic-complex": "alternate",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-002",
@@ -454,7 +454,7 @@
       "readme": "catalog/01-igneous/GEO-008-granitic-pegmatite/README.md",
       "prompt": "catalog/01-igneous/GEO-008-granitic-pegmatite/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-009",
@@ -479,7 +479,7 @@
         "metamorphic-complex": "alternate",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-002"
@@ -502,7 +502,7 @@
       "readme": "catalog/01-igneous/GEO-009-aplite/README.md",
       "prompt": "catalog/01-igneous/GEO-009-aplite/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-010",
@@ -527,7 +527,7 @@
         "metamorphic-complex": "excluded",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-011",
         "GEO-015"
@@ -549,7 +549,7 @@
       "readme": "catalog/01-igneous/GEO-010-compact-basalt/README.md",
       "prompt": "catalog/01-igneous/GEO-010-compact-basalt/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-011",
@@ -574,7 +574,7 @@
         "metamorphic-complex": "excluded",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-010"
       ],
@@ -598,7 +598,7 @@
       "readme": "catalog/01-igneous/GEO-011-vesicular-basalt/README.md",
       "prompt": "catalog/01-igneous/GEO-011-vesicular-basalt/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-012",
@@ -623,7 +623,7 @@
         "metamorphic-complex": "excluded",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-010",
         "GEO-013"
@@ -645,7 +645,7 @@
       "readme": "catalog/01-igneous/GEO-012-andesite/README.md",
       "prompt": "catalog/01-igneous/GEO-012-andesite/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-013",
@@ -670,7 +670,7 @@
         "metamorphic-complex": "excluded",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-012",
         "GEO-014"
@@ -692,7 +692,7 @@
       "readme": "catalog/01-igneous/GEO-013-dacite/README.md",
       "prompt": "catalog/01-igneous/GEO-013-dacite/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-014",
@@ -717,7 +717,7 @@
         "metamorphic-complex": "excluded",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-013",
         "GEO-016"
@@ -739,7 +739,7 @@
       "readme": "catalog/01-igneous/GEO-014-rhyolite/README.md",
       "prompt": "catalog/01-igneous/GEO-014-rhyolite/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-015",
@@ -764,7 +764,7 @@
         "metamorphic-complex": "excluded",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-006",
         "GEO-010"
@@ -787,7 +787,7 @@
       "readme": "catalog/01-igneous/GEO-015-dolerite-diabase/README.md",
       "prompt": "catalog/01-igneous/GEO-015-dolerite-diabase/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-016",
@@ -812,7 +812,7 @@
         "metamorphic-complex": "excluded",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [],
       "guides": [
         "geology/lithologies.md",
@@ -834,7 +834,7 @@
       "readme": "catalog/01-igneous/GEO-016-obsidian/README.md",
       "prompt": "catalog/01-igneous/GEO-016-obsidian/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-017",
@@ -859,7 +859,7 @@
         "metamorphic-complex": "excluded",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-018"
       ],
@@ -883,7 +883,7 @@
       "readme": "catalog/01-igneous/GEO-017-pumice/README.md",
       "prompt": "catalog/01-igneous/GEO-017-pumice/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-018",
@@ -908,7 +908,7 @@
         "metamorphic-complex": "excluded",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-011",
         "GEO-017"
@@ -932,7 +932,7 @@
       "readme": "catalog/01-igneous/GEO-018-volcanic-scoria/README.md",
       "prompt": "catalog/01-igneous/GEO-018-volcanic-scoria/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-019",
@@ -957,7 +957,7 @@
         "metamorphic-complex": "excluded",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-020",
         "GEO-023",
@@ -980,7 +980,7 @@
       "readme": "catalog/02-sedimentary/GEO-019-compact-limestone/README.md",
       "prompt": "catalog/02-sedimentary/GEO-019-compact-limestone/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-020",
@@ -1005,7 +1005,7 @@
         "metamorphic-complex": "excluded",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-019",
         "GEO-030"
@@ -1028,7 +1028,7 @@
       "readme": "catalog/02-sedimentary/GEO-020-oolitic-limestone/README.md",
       "prompt": "catalog/02-sedimentary/GEO-020-oolitic-limestone/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-021",
@@ -1053,7 +1053,7 @@
         "metamorphic-complex": "excluded",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-019"
       ],
@@ -1074,7 +1074,7 @@
       "readme": "catalog/02-sedimentary/GEO-021-shelly-limestone/README.md",
       "prompt": "catalog/02-sedimentary/GEO-021-shelly-limestone/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-022",
@@ -1099,7 +1099,7 @@
         "metamorphic-complex": "excluded",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-019",
         "GEO-023"
@@ -1121,7 +1121,7 @@
       "readme": "catalog/02-sedimentary/GEO-022-dolomitic-limestone/README.md",
       "prompt": "catalog/02-sedimentary/GEO-022-dolomitic-limestone/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-023",
@@ -1146,7 +1146,7 @@
         "metamorphic-complex": "excluded",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-022",
         "GEO-058"
@@ -1168,7 +1168,7 @@
       "readme": "catalog/02-sedimentary/GEO-023-dolostone-dolomite-rock/README.md",
       "prompt": "catalog/02-sedimentary/GEO-023-dolostone-dolomite-rock/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-024",
@@ -1193,7 +1193,7 @@
         "metamorphic-complex": "excluded",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-062"
       ],
@@ -1214,7 +1214,7 @@
       "readme": "catalog/02-sedimentary/GEO-024-chalk/README.md",
       "prompt": "catalog/02-sedimentary/GEO-024-chalk/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-025",
@@ -1239,7 +1239,7 @@
         "metamorphic-complex": "excluded",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [],
       "guides": [
         "geology/lithologies.md",
@@ -1259,7 +1259,7 @@
       "readme": "catalog/02-sedimentary/GEO-025-marl/README.md",
       "prompt": "catalog/02-sedimentary/GEO-025-marl/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-026",
@@ -1284,7 +1284,7 @@
         "metamorphic-complex": "excluded",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-045",
         "GEO-129"
@@ -1308,7 +1308,7 @@
       "readme": "catalog/02-sedimentary/GEO-026-quartz-sandstone/README.md",
       "prompt": "catalog/02-sedimentary/GEO-026-quartz-sandstone/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-027",
@@ -1333,7 +1333,7 @@
         "metamorphic-complex": "excluded",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-026"
       ],
@@ -1355,7 +1355,7 @@
       "readme": "catalog/02-sedimentary/GEO-027-ferruginous-sandstone/README.md",
       "prompt": "catalog/02-sedimentary/GEO-027-ferruginous-sandstone/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-028",
@@ -1380,7 +1380,7 @@
         "metamorphic-complex": "excluded",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-054",
         "GEO-055",
@@ -1404,7 +1404,7 @@
       "readme": "catalog/02-sedimentary/GEO-028-arkosic-sandstone/README.md",
       "prompt": "catalog/02-sedimentary/GEO-028-arkosic-sandstone/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-029",
@@ -1429,7 +1429,7 @@
         "metamorphic-complex": "excluded",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-026",
         "GEO-028"
@@ -1452,7 +1452,7 @@
       "readme": "catalog/02-sedimentary/GEO-029-cross-bedded-sandstone/README.md",
       "prompt": "catalog/02-sedimentary/GEO-029-cross-bedded-sandstone/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-030",
@@ -1477,7 +1477,7 @@
         "metamorphic-complex": "excluded",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-031",
         "GEO-090"
@@ -1500,7 +1500,7 @@
       "readme": "catalog/02-sedimentary/GEO-030-pebble-conglomerate/README.md",
       "prompt": "catalog/02-sedimentary/GEO-030-pebble-conglomerate/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-031",
@@ -1525,7 +1525,7 @@
         "metamorphic-complex": "excluded",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-030",
         "GEO-136"
@@ -1547,7 +1547,7 @@
       "readme": "catalog/02-sedimentary/GEO-031-sedimentary-breccia/README.md",
       "prompt": "catalog/02-sedimentary/GEO-031-sedimentary-breccia/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-032",
@@ -1572,7 +1572,7 @@
         "metamorphic-complex": "excluded",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-033",
         "GEO-131"
@@ -1595,7 +1595,7 @@
       "readme": "catalog/02-sedimentary/GEO-032-siltstone/README.md",
       "prompt": "catalog/02-sedimentary/GEO-032-siltstone/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-033",
@@ -1620,7 +1620,7 @@
         "metamorphic-complex": "excluded",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-032",
         "GEO-043"
@@ -1643,7 +1643,7 @@
       "readme": "catalog/02-sedimentary/GEO-033-argillite/README.md",
       "prompt": "catalog/02-sedimentary/GEO-033-argillite/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-034",
@@ -1668,7 +1668,7 @@
         "metamorphic-complex": "excluded",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-024",
         "GEO-062"
@@ -1691,7 +1691,7 @@
       "readme": "catalog/02-sedimentary/GEO-034-flint/README.md",
       "prompt": "catalog/02-sedimentary/GEO-034-flint/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-035",
@@ -1716,7 +1716,7 @@
         "metamorphic-complex": "excluded",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-036"
       ],
@@ -1739,7 +1739,7 @@
       "readme": "catalog/02-sedimentary/GEO-035-calcareous-tufa/README.md",
       "prompt": "catalog/02-sedimentary/GEO-035-calcareous-tufa/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-036",
@@ -1764,7 +1764,7 @@
         "metamorphic-complex": "excluded",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-035"
       ],
@@ -1787,7 +1787,7 @@
       "readme": "catalog/02-sedimentary/GEO-036-travertine/README.md",
       "prompt": "catalog/02-sedimentary/GEO-036-travertine/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-037",
@@ -1812,7 +1812,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-038",
         "GEO-039"
@@ -1835,7 +1835,7 @@
       "readme": "catalog/03-metamorphic/GEO-037-banded-gneiss/README.md",
       "prompt": "catalog/03-metamorphic/GEO-037-banded-gneiss/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-038",
@@ -1860,7 +1860,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-037"
@@ -1882,7 +1882,7 @@
       "readme": "catalog/03-metamorphic/GEO-038-orthogneiss/README.md",
       "prompt": "catalog/03-metamorphic/GEO-038-orthogneiss/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-039",
@@ -1907,7 +1907,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-037",
         "GEO-054"
@@ -1929,7 +1929,7 @@
       "readme": "catalog/03-metamorphic/GEO-039-augen-gneiss/README.md",
       "prompt": "catalog/03-metamorphic/GEO-039-augen-gneiss/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-040",
@@ -1954,7 +1954,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-008",
         "GEO-037"
@@ -1976,7 +1976,7 @@
       "readme": "catalog/03-metamorphic/GEO-040-migmatite/README.md",
       "prompt": "catalog/03-metamorphic/GEO-040-migmatite/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-041",
@@ -2001,7 +2001,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-056",
         "GEO-057"
@@ -2025,7 +2025,7 @@
       "readme": "catalog/03-metamorphic/GEO-041-mica-schist/README.md",
       "prompt": "catalog/03-metamorphic/GEO-041-mica-schist/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-042",
@@ -2050,7 +2050,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-041",
         "GEO-048"
@@ -2072,7 +2072,7 @@
       "readme": "catalog/03-metamorphic/GEO-042-chlorite-schist/README.md",
       "prompt": "catalog/03-metamorphic/GEO-042-chlorite-schist/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-043",
@@ -2097,7 +2097,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-101"
       ],
@@ -2119,7 +2119,7 @@
       "readme": "catalog/03-metamorphic/GEO-043-slate/README.md",
       "prompt": "catalog/03-metamorphic/GEO-043-slate/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-044",
@@ -2144,7 +2144,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-041",
         "GEO-043"
@@ -2167,7 +2167,7 @@
       "readme": "catalog/03-metamorphic/GEO-044-phyllite/README.md",
       "prompt": "catalog/03-metamorphic/GEO-044-phyllite/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-045",
@@ -2192,7 +2192,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-026",
         "GEO-077"
@@ -2215,7 +2215,7 @@
       "readme": "catalog/03-metamorphic/GEO-045-quartzite/README.md",
       "prompt": "catalog/03-metamorphic/GEO-045-quartzite/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-046",
@@ -2240,7 +2240,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-019",
         "GEO-058"
@@ -2263,7 +2263,7 @@
       "readme": "catalog/03-metamorphic/GEO-046-marble/README.md",
       "prompt": "catalog/03-metamorphic/GEO-046-marble/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-047",
@@ -2288,7 +2288,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-055"
       ],
@@ -2310,7 +2310,7 @@
       "readme": "catalog/03-metamorphic/GEO-047-amphibolite/README.md",
       "prompt": "catalog/03-metamorphic/GEO-047-amphibolite/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-048",
@@ -2335,7 +2335,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [],
       "guides": [
         "geology/lithologies.md",
@@ -2355,7 +2355,7 @@
       "readme": "catalog/03-metamorphic/GEO-048-serpentinite/README.md",
       "prompt": "catalog/03-metamorphic/GEO-048-serpentinite/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-049",
@@ -2380,7 +2380,7 @@
         "metamorphic-complex": "conditional",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-033"
       ],
@@ -2402,7 +2402,7 @@
       "readme": "catalog/03-metamorphic/GEO-049-hornfels/README.md",
       "prompt": "catalog/03-metamorphic/GEO-049-hornfels/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-050",
@@ -2427,7 +2427,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-030"
       ],
@@ -2449,7 +2449,7 @@
       "readme": "catalog/03-metamorphic/GEO-050-metaconglomerate/README.md",
       "prompt": "catalog/03-metamorphic/GEO-050-metaconglomerate/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-051",
@@ -2474,7 +2474,7 @@
         "metamorphic-complex": "conditional",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-059",
         "GEO-077"
@@ -2496,7 +2496,7 @@
       "readme": "catalog/04-minerals-veins/GEO-051-milky-quartz/README.md",
       "prompt": "catalog/04-minerals-veins/GEO-051-milky-quartz/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-052",
@@ -2521,7 +2521,7 @@
         "metamorphic-complex": "conditional",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-051",
         "GEO-059"
@@ -2544,7 +2544,7 @@
       "readme": "catalog/04-minerals-veins/GEO-052-translucent-quartz/README.md",
       "prompt": "catalog/04-minerals-veins/GEO-052-translucent-quartz/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-053",
@@ -2569,7 +2569,7 @@
         "metamorphic-complex": "conditional",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-052",
         "GEO-059"
@@ -2591,7 +2591,7 @@
       "readme": "catalog/04-minerals-veins/GEO-053-smoky-quartz/README.md",
       "prompt": "catalog/04-minerals-veins/GEO-053-smoky-quartz/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-054",
@@ -2616,7 +2616,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-003",
@@ -2641,7 +2641,7 @@
       "readme": "catalog/04-minerals-veins/GEO-054-potassium-feldspar-k-feldspar/README.md",
       "prompt": "catalog/04-minerals-veins/GEO-054-potassium-feldspar-k-feldspar/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-055",
@@ -2666,7 +2666,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-004",
         "GEO-005",
@@ -2692,7 +2692,7 @@
       "readme": "catalog/04-minerals-veins/GEO-055-plagioclase/README.md",
       "prompt": "catalog/04-minerals-veins/GEO-055-plagioclase/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-056",
@@ -2717,7 +2717,7 @@
         "metamorphic-complex": "conditional",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-008",
         "GEO-041"
@@ -2740,7 +2740,7 @@
       "readme": "catalog/04-minerals-veins/GEO-056-muscovite/README.md",
       "prompt": "catalog/04-minerals-veins/GEO-056-muscovite/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-057",
@@ -2765,7 +2765,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-037",
@@ -2789,7 +2789,7 @@
       "readme": "catalog/04-minerals-veins/GEO-057-biotite/README.md",
       "prompt": "catalog/04-minerals-veins/GEO-057-biotite/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-058",
@@ -2814,7 +2814,7 @@
         "metamorphic-complex": "conditional",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-019",
         "GEO-046",
@@ -2838,7 +2838,7 @@
       "readme": "catalog/04-minerals-veins/GEO-058-calcite/README.md",
       "prompt": "catalog/04-minerals-veins/GEO-058-calcite/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-059",
@@ -2863,7 +2863,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-002",
@@ -2890,7 +2890,7 @@
       "readme": "catalog/04-minerals-veins/GEO-059-quartz-vein/README.md",
       "prompt": "catalog/04-minerals-veins/GEO-059-quartz-vein/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-060",
@@ -2915,7 +2915,7 @@
         "metamorphic-complex": "conditional",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-019",
         "GEO-058"
@@ -2938,7 +2938,7 @@
       "readme": "catalog/04-minerals-veins/GEO-060-calcite-vein/README.md",
       "prompt": "catalog/04-minerals-veins/GEO-060-calcite-vein/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-061",
@@ -2963,7 +2963,7 @@
         "metamorphic-complex": "conditional",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-027",
         "GEO-112"
@@ -2986,7 +2986,7 @@
       "readme": "catalog/04-minerals-veins/GEO-061-ferruginous-concretion/README.md",
       "prompt": "catalog/04-minerals-veins/GEO-061-ferruginous-concretion/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-062",
@@ -3011,7 +3011,7 @@
         "metamorphic-complex": "excluded",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-019",
         "GEO-024",
@@ -3034,7 +3034,7 @@
       "readme": "catalog/04-minerals-veins/GEO-062-cortex-bearing-flint-nodule/README.md",
       "prompt": "catalog/04-minerals-veins/GEO-062-cortex-bearing-flint-nodule/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-063",
@@ -3059,7 +3059,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-026",
@@ -3085,7 +3085,7 @@
       "readme": "catalog/05-forest-boulders/GEO-063-isolated-angular-block/README.md",
       "prompt": "catalog/05-forest-boulders/GEO-063-isolated-angular-block/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-064",
@@ -3110,7 +3110,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-063",
         "GEO-065"
@@ -3134,7 +3134,7 @@
       "readme": "catalog/05-forest-boulders/GEO-064-subangular-block/README.md",
       "prompt": "catalog/05-forest-boulders/GEO-064-subangular-block/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-065",
@@ -3159,7 +3159,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-037",
@@ -3184,7 +3184,7 @@
       "readme": "catalog/05-forest-boulders/GEO-065-subrounded-block/README.md",
       "prompt": "catalog/05-forest-boulders/GEO-065-subrounded-block/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-066",
@@ -3209,7 +3209,7 @@
         "metamorphic-complex": "conditional",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-102"
@@ -3232,7 +3232,7 @@
       "readme": "catalog/05-forest-boulders/GEO-066-spheroidally-weathered-corestone/README.md",
       "prompt": "catalog/05-forest-boulders/GEO-066-spheroidally-weathered-corestone/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-067",
@@ -3257,7 +3257,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-029",
         "GEO-043"
@@ -3280,7 +3280,7 @@
       "readme": "catalog/05-forest-boulders/GEO-067-tabular-block/README.md",
       "prompt": "catalog/05-forest-boulders/GEO-067-tabular-block/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-068",
@@ -3305,7 +3305,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-026",
@@ -3330,7 +3330,7 @@
       "readme": "catalog/05-forest-boulders/GEO-068-elongated-block/README.md",
       "prompt": "catalog/05-forest-boulders/GEO-068-elongated-block/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-069",
@@ -3355,7 +3355,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-026",
@@ -3379,7 +3379,7 @@
       "readme": "catalog/05-forest-boulders/GEO-069-split-boulder/README.md",
       "prompt": "catalog/05-forest-boulders/GEO-069-split-boulder/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-070",
@@ -3404,7 +3404,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-139"
@@ -3427,7 +3427,7 @@
       "readme": "catalog/05-forest-boulders/GEO-070-deeply-fissured-boulder/README.md",
       "prompt": "catalog/05-forest-boulders/GEO-070-deeply-fissured-boulder/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-071",
@@ -3452,7 +3452,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-037",
@@ -3478,7 +3478,7 @@
       "readme": "catalog/05-forest-boulders/GEO-071-cross-veined-block/README.md",
       "prompt": "catalog/05-forest-boulders/GEO-071-cross-veined-block/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-072",
@@ -3503,7 +3503,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-066"
@@ -3526,7 +3526,7 @@
       "readme": "catalog/05-forest-boulders/GEO-072-weathering-rind-block/README.md",
       "prompt": "catalog/05-forest-boulders/GEO-072-weathering-rind-block/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-073",
@@ -3551,7 +3551,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-063",
@@ -3579,7 +3579,7 @@
       "readme": "catalog/05-forest-boulders/GEO-073-partly-buried-block/README.md",
       "prompt": "catalog/05-forest-boulders/GEO-073-partly-buried-block/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-074",
@@ -3604,7 +3604,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-063",
         "GEO-073"
@@ -3628,7 +3628,7 @@
       "readme": "catalog/05-forest-boulders/GEO-074-root-contact-boulder/README.md",
       "prompt": "catalog/05-forest-boulders/GEO-074-root-contact-boulder/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-075",
@@ -3653,7 +3653,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-063",
         "GEO-068",
@@ -3679,7 +3679,7 @@
       "readme": "catalog/05-forest-boulders/GEO-075-interlocking-boulder-cluster/README.md",
       "prompt": "catalog/05-forest-boulders/GEO-075-interlocking-boulder-cluster/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-076",
@@ -3704,7 +3704,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-026",
@@ -3732,7 +3732,7 @@
       "readme": "catalog/05-forest-boulders/GEO-076-monumental-landmark-rock/README.md",
       "prompt": "catalog/05-forest-boulders/GEO-076-monumental-landmark-rock/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-077",
@@ -3809,7 +3809,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-045"
@@ -3833,7 +3833,7 @@
       "readme": "catalog/06-river-stones/GEO-078-medium-flattened-pebble/README.md",
       "prompt": "catalog/06-river-stones/GEO-078-medium-flattened-pebble/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-079",
@@ -3858,7 +3858,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-045"
@@ -3881,7 +3881,7 @@
       "readme": "catalog/06-river-stones/GEO-079-ovoid-pebble/README.md",
       "prompt": "catalog/06-river-stones/GEO-079-ovoid-pebble/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-080",
@@ -3906,7 +3906,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-026",
@@ -3930,7 +3930,7 @@
       "readme": "catalog/06-river-stones/GEO-080-elongated-pebble/README.md",
       "prompt": "catalog/06-river-stones/GEO-080-elongated-pebble/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-081",
@@ -4010,7 +4010,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-037",
         "GEO-038"
@@ -4034,7 +4034,7 @@
       "readme": "catalog/06-river-stones/GEO-082-banded-gneiss-pebble/README.md",
       "prompt": "catalog/06-river-stones/GEO-082-banded-gneiss-pebble/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-083",
@@ -4059,7 +4059,7 @@
         "metamorphic-complex": "conditional",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-019",
         "GEO-020"
@@ -4083,7 +4083,7 @@
       "readme": "catalog/06-river-stones/GEO-083-pale-limestone-pebble/README.md",
       "prompt": "catalog/06-river-stones/GEO-083-pale-limestone-pebble/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-084",
@@ -4108,7 +4108,7 @@
         "metamorphic-complex": "conditional",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-010",
         "GEO-032"
@@ -4133,7 +4133,7 @@
       "readme": "catalog/06-river-stones/GEO-084-compact-dark-pebble/README.md",
       "prompt": "catalog/06-river-stones/GEO-084-compact-dark-pebble/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-085",
@@ -4158,7 +4158,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-037",
@@ -4183,7 +4183,7 @@
       "readme": "catalog/06-river-stones/GEO-085-coarse-torrent-cobble/README.md",
       "prompt": "catalog/06-river-stones/GEO-085-coarse-torrent-cobble/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-086",
@@ -4208,7 +4208,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-037"
@@ -4232,7 +4232,7 @@
       "readme": "catalog/06-river-stones/GEO-086-rounded-river-boulder/README.md",
       "prompt": "catalog/06-river-stones/GEO-086-rounded-river-boulder/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-087",
@@ -4257,7 +4257,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-067",
         "GEO-086"
@@ -4280,7 +4280,7 @@
       "readme": "catalog/06-river-stones/GEO-087-natural-ford-stepping-stone/README.md",
       "prompt": "catalog/06-river-stones/GEO-087-natural-ford-stepping-stone/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-088",
@@ -4305,7 +4305,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-045",
@@ -4331,7 +4331,7 @@
       "readme": "catalog/06-river-stones/GEO-088-fractured-pebble/README.md",
       "prompt": "catalog/06-river-stones/GEO-088-fractured-pebble/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-089",
@@ -4356,7 +4356,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-077",
         "GEO-078",
@@ -4381,7 +4381,7 @@
       "readme": "catalog/06-river-stones/GEO-089-imbricated-pebble-group/README.md",
       "prompt": "catalog/06-river-stones/GEO-089-imbricated-pebble-group/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-090",
@@ -4406,7 +4406,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-077",
         "GEO-085",
@@ -4433,7 +4433,7 @@
       "readme": "catalog/06-river-stones/GEO-090-embedded-pebble-bed/README.md",
       "prompt": "catalog/06-river-stones/GEO-090-embedded-pebble-bed/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-091",
@@ -4458,7 +4458,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-051"
@@ -4481,7 +4481,7 @@
       "readme": "catalog/07-gravel/GEO-091-granules-2-4-mm/README.md",
       "prompt": "catalog/07-gravel/GEO-091-granules-2-4-mm/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-092",
@@ -4506,7 +4506,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-051",
@@ -4530,7 +4530,7 @@
       "readme": "catalog/07-gravel/GEO-092-fine-gravel-4-8-mm/README.md",
       "prompt": "catalog/07-gravel/GEO-092-fine-gravel-4-8-mm/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-093",
@@ -4555,7 +4555,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-096",
         "GEO-097"
@@ -4580,7 +4580,7 @@
       "readme": "catalog/07-gravel/GEO-093-medium-gravel-8-16-mm/README.md",
       "prompt": "catalog/07-gravel/GEO-093-medium-gravel-8-16-mm/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-094",
@@ -4605,7 +4605,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-037",
@@ -4632,7 +4632,7 @@
       "readme": "catalog/07-gravel/GEO-094-coarse-gravel-16-32-mm/README.md",
       "prompt": "catalog/07-gravel/GEO-094-coarse-gravel-16-32-mm/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-095",
@@ -4657,7 +4657,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-077",
         "GEO-078",
@@ -4683,7 +4683,7 @@
       "readme": "catalog/07-gravel/GEO-095-very-coarse-gravel-32-64-mm/README.md",
       "prompt": "catalog/07-gravel/GEO-095-very-coarse-gravel-32-64-mm/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-096",
@@ -4708,7 +4708,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-139"
@@ -4732,7 +4732,7 @@
       "readme": "catalog/07-gravel/GEO-096-local-angular-gravel/README.md",
       "prompt": "catalog/07-gravel/GEO-096-local-angular-gravel/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-097",
@@ -4757,7 +4757,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-092",
         "GEO-093",
@@ -4782,7 +4782,7 @@
       "readme": "catalog/07-gravel/GEO-097-subrounded-gravel/README.md",
       "prompt": "catalog/07-gravel/GEO-097-subrounded-gravel/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-098",
@@ -4807,7 +4807,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-092",
         "GEO-094",
@@ -4834,7 +4834,7 @@
       "readme": "catalog/07-gravel/GEO-098-gravel-mixed-with-soil/README.md",
       "prompt": "catalog/07-gravel/GEO-098-gravel-mixed-with-soil/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-099",
@@ -4859,7 +4859,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-092",
         "GEO-093",
@@ -4888,7 +4888,7 @@
       "readme": "catalog/07-gravel/GEO-099-sand-matrix-gravel/README.md",
       "prompt": "catalog/07-gravel/GEO-099-sand-matrix-gravel/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-100",
@@ -4913,7 +4913,7 @@
         "metamorphic-complex": "conditional",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-092",
         "GEO-094",
@@ -4940,7 +4940,7 @@
       "readme": "catalog/07-gravel/GEO-100-clayey-matrix-gravel/README.md",
       "prompt": "catalog/07-gravel/GEO-100-clayey-matrix-gravel/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-101",
@@ -4965,7 +4965,7 @@
         "metamorphic-complex": "conditional",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-041",
         "GEO-043"
@@ -4989,7 +4989,7 @@
       "readme": "catalog/07-gravel/GEO-101-slate-chips/README.md",
       "prompt": "catalog/07-gravel/GEO-101-slate-chips/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-102",
@@ -5014,7 +5014,7 @@
         "metamorphic-complex": "excluded",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-002",
@@ -5042,7 +5042,7 @@
       "readme": "catalog/07-gravel/GEO-102-gravelly-granitic-grus/README.md",
       "prompt": "catalog/07-gravel/GEO-102-gravelly-granitic-grus/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-103",
@@ -5067,7 +5067,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-106",
         "GEO-110"
@@ -5091,7 +5091,7 @@
       "readme": "catalog/08-forest-soils/GEO-103-fresh-broadleaf-litter/README.md",
       "prompt": "catalog/08-forest-soils/GEO-103-fresh-broadleaf-litter/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-104",
@@ -5116,7 +5116,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-105",
         "GEO-106"
@@ -5140,7 +5140,7 @@
       "readme": "catalog/08-forest-soils/GEO-104-conifer-needle-litter/README.md",
       "prompt": "catalog/08-forest-soils/GEO-104-conifer-needle-litter/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-105",
@@ -5165,7 +5165,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-103",
         "GEO-104",
@@ -5190,7 +5190,7 @@
       "readme": "catalog/08-forest-soils/GEO-105-fragmented-forest-litter/README.md",
       "prompt": "catalog/08-forest-soils/GEO-105-fragmented-forest-litter/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-106",
@@ -5215,7 +5215,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-110"
       ],
@@ -5238,7 +5238,7 @@
       "readme": "catalog/08-forest-soils/GEO-106-dark-forest-humus-rich-surface/README.md",
       "prompt": "catalog/08-forest-soils/GEO-106-dark-forest-humus-rich-surface/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-107",
@@ -5263,7 +5263,7 @@
         "metamorphic-complex": "conditional",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-103",
         "GEO-110"
@@ -5286,7 +5286,7 @@
       "readme": "catalog/08-forest-soils/GEO-107-mull-humus-form/README.md",
       "prompt": "catalog/08-forest-soils/GEO-107-mull-humus-form/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-108",
@@ -5311,7 +5311,7 @@
         "metamorphic-complex": "conditional",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-103",
         "GEO-105",
@@ -5335,7 +5335,7 @@
       "readme": "catalog/08-forest-soils/GEO-108-moder-humus-form/README.md",
       "prompt": "catalog/08-forest-soils/GEO-108-moder-humus-form/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-109",
@@ -5360,7 +5360,7 @@
         "metamorphic-complex": "conditional",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-104",
         "GEO-105",
@@ -5385,7 +5385,7 @@
       "readme": "catalog/08-forest-soils/GEO-109-mor-humus-form/README.md",
       "prompt": "catalog/08-forest-soils/GEO-109-mor-humus-form/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-110",
@@ -5410,7 +5410,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-106",
         "GEO-107"
@@ -5433,7 +5433,7 @@
       "readme": "catalog/08-forest-soils/GEO-110-organo-mineral-a-horizon/README.md",
       "prompt": "catalog/08-forest-soils/GEO-110-organo-mineral-a-horizon/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-111",
@@ -5458,7 +5458,7 @@
         "metamorphic-complex": "conditional",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-112"
       ],
@@ -5480,7 +5480,7 @@
       "readme": "catalog/08-forest-soils/GEO-111-eluvial-e-horizon/README.md",
       "prompt": "catalog/08-forest-soils/GEO-111-eluvial-e-horizon/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-112",
@@ -5505,7 +5505,7 @@
         "metamorphic-complex": "conditional",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-110",
         "GEO-111",
@@ -5529,7 +5529,7 @@
       "readme": "catalog/08-forest-soils/GEO-112-b-horizon-of-accumulation-or-alteration/README.md",
       "prompt": "catalog/08-forest-soils/GEO-112-b-horizon-of-accumulation-or-alteration/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-113",
@@ -5554,7 +5554,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-102"
@@ -5577,7 +5577,7 @@
       "readme": "catalog/08-forest-soils/GEO-113-weathered-c-horizon/README.md",
       "prompt": "catalog/08-forest-soils/GEO-113-weathered-c-horizon/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-114",
@@ -5602,7 +5602,7 @@
         "metamorphic-complex": "conditional",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-102",
         "GEO-110",
@@ -5627,7 +5627,7 @@
       "readme": "catalog/08-forest-soils/GEO-114-sandy-forest-soil/README.md",
       "prompt": "catalog/08-forest-soils/GEO-114-sandy-forest-soil/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-115",
@@ -5652,7 +5652,7 @@
         "metamorphic-complex": "conditional",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-110",
         "GEO-131"
@@ -5676,7 +5676,7 @@
       "readme": "catalog/08-forest-soils/GEO-115-silty-forest-soil/README.md",
       "prompt": "catalog/08-forest-soils/GEO-115-silty-forest-soil/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-116",
@@ -5701,7 +5701,7 @@
         "metamorphic-complex": "conditional",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-100",
         "GEO-110",
@@ -5728,7 +5728,7 @@
       "readme": "catalog/08-forest-soils/GEO-116-clayey-forest-soil/README.md",
       "prompt": "catalog/08-forest-soils/GEO-116-clayey-forest-soil/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-117",
@@ -5753,7 +5753,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-106",
         "GEO-110",
@@ -5779,7 +5779,7 @@
       "readme": "catalog/09-paths/GEO-117-compacted-earth-trail/README.md",
       "prompt": "catalog/09-paths/GEO-117-compacted-earth-trail/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-118",
@@ -5804,7 +5804,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-110",
         "GEO-114",
@@ -5830,7 +5830,7 @@
       "readme": "catalog/09-paths/GEO-118-loose-earth-trail/README.md",
       "prompt": "catalog/09-paths/GEO-118-loose-earth-trail/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-119",
@@ -5855,7 +5855,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-085",
         "GEO-094",
@@ -5884,7 +5884,7 @@
       "readme": "catalog/09-paths/GEO-119-natural-stony-trail/README.md",
       "prompt": "catalog/09-paths/GEO-119-natural-stony-trail/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-120",
@@ -5909,7 +5909,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-092",
         "GEO-093",
@@ -5937,7 +5937,7 @@
       "readme": "catalog/09-paths/GEO-120-diffuse-gravel-trail/README.md",
       "prompt": "catalog/09-paths/GEO-120-diffuse-gravel-trail/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-121",
@@ -5962,7 +5962,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-074",
         "GEO-110",
@@ -5990,7 +5990,7 @@
       "readme": "catalog/09-paths/GEO-121-trail-with-exposed-roots/README.md",
       "prompt": "catalog/09-paths/GEO-121-trail-with-exposed-roots/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-122",
@@ -6015,7 +6015,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-026",
@@ -6043,7 +6043,7 @@
       "readme": "catalog/09-paths/GEO-122-trail-over-exposed-bedrock-slab/README.md",
       "prompt": "catalog/09-paths/GEO-122-trail-over-exposed-bedrock-slab/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-123",
@@ -6068,7 +6068,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-117",
         "GEO-118",
@@ -6096,7 +6096,7 @@
       "readme": "catalog/09-paths/GEO-123-runoff-rilled-trail/README.md",
       "prompt": "catalog/09-paths/GEO-123-runoff-rilled-trail/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-124",
@@ -6121,7 +6121,7 @@
         "metamorphic-complex": "conditional",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-116",
         "GEO-133"
@@ -6147,7 +6147,7 @@
       "readme": "catalog/09-paths/GEO-124-muddy-trail/README.md",
       "prompt": "catalog/09-paths/GEO-124-muddy-trail/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-125",
@@ -6172,7 +6172,7 @@
         "metamorphic-complex": "conditional",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-117",
         "GEO-124"
@@ -6196,7 +6196,7 @@
       "readme": "catalog/09-paths/GEO-125-trail-with-weathered-footprints/README.md",
       "prompt": "catalog/09-paths/GEO-125-trail-with-weathered-footprints/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-126",
@@ -6221,7 +6221,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-110",
         "GEO-117"
@@ -6246,7 +6246,7 @@
       "readme": "catalog/09-paths/GEO-126-grass-to-earth-trail-edge/README.md",
       "prompt": "catalog/09-paths/GEO-126-grass-to-earth-trail-edge/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-127",
@@ -6271,7 +6271,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-092",
         "GEO-093",
@@ -6301,7 +6301,7 @@
       "readme": "catalog/09-paths/GEO-127-gravel-to-litter-trail-edge/README.md",
       "prompt": "catalog/09-paths/GEO-127-gravel-to-litter-trail-edge/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-128",
@@ -6326,7 +6326,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-096",
         "GEO-110",
@@ -6355,7 +6355,7 @@
       "readme": "catalog/09-paths/GEO-128-eroded-rock-to-soil-shortcut/README.md",
       "prompt": "catalog/09-paths/GEO-128-eroded-rock-to-soil-shortcut/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-129",
@@ -6380,7 +6380,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-051",
         "GEO-099"
@@ -6405,7 +6405,7 @@
       "readme": "catalog/10-sediments/GEO-129-coarse-sand/README.md",
       "prompt": "catalog/10-sediments/GEO-129-coarse-sand/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-130",
@@ -6430,7 +6430,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-129",
         "GEO-131"
@@ -6455,7 +6455,7 @@
       "readme": "catalog/10-sediments/GEO-130-fine-sand/README.md",
       "prompt": "catalog/10-sediments/GEO-130-fine-sand/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-131",
@@ -6480,7 +6480,7 @@
         "metamorphic-complex": "conditional",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-115",
         "GEO-137"
@@ -6504,7 +6504,7 @@
       "readme": "catalog/10-sediments/GEO-131-alluvial-silt-deposit/README.md",
       "prompt": "catalog/10-sediments/GEO-131-alluvial-silt-deposit/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-132",
@@ -6529,7 +6529,7 @@
         "metamorphic-complex": "conditional",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-131",
         "GEO-138"
@@ -6553,7 +6553,7 @@
       "readme": "catalog/10-sediments/GEO-132-organic-mud/README.md",
       "prompt": "catalog/10-sediments/GEO-132-organic-mud/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-133",
@@ -6578,7 +6578,7 @@
         "metamorphic-complex": "conditional",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-116",
         "GEO-124"
@@ -6603,7 +6603,7 @@
       "readme": "catalog/10-sediments/GEO-133-clay-rich-mud/README.md",
       "prompt": "catalog/10-sediments/GEO-133-clay-rich-mud/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-134",
@@ -6628,7 +6628,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-092",
         "GEO-093",
@@ -6658,7 +6658,7 @@
       "readme": "catalog/10-sediments/GEO-134-mixed-sand-and-gravel-deposit/README.md",
       "prompt": "catalog/10-sediments/GEO-134-mixed-sand-and-gravel-deposit/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-135",
@@ -6683,7 +6683,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-063",
         "GEO-096",
@@ -6710,7 +6710,7 @@
       "readme": "catalog/10-sediments/GEO-135-colluvial-deposit/README.md",
       "prompt": "catalog/10-sediments/GEO-135-colluvial-deposit/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-136",
@@ -6735,7 +6735,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-063",
         "GEO-075",
@@ -6762,7 +6762,7 @@
       "readme": "catalog/10-sediments/GEO-136-coarse-talus-scree/README.md",
       "prompt": "catalog/10-sediments/GEO-136-coarse-talus-scree/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-137",
@@ -6787,7 +6787,7 @@
         "metamorphic-complex": "conditional",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-131",
         "GEO-134",
@@ -6812,7 +6812,7 @@
       "readme": "catalog/10-sediments/GEO-137-flood-debris-deposit/README.md",
       "prompt": "catalog/10-sediments/GEO-137-flood-debris-deposit/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-138",
@@ -6837,7 +6837,7 @@
         "metamorphic-complex": "excluded",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-106",
         "GEO-109",
@@ -6864,7 +6864,7 @@
       "readme": "catalog/10-sediments/GEO-138-peat/README.md",
       "prompt": "catalog/10-sediments/GEO-138-peat/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-139",
@@ -6889,7 +6889,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-026",
@@ -6917,7 +6917,7 @@
       "readme": "catalog/11-outcrops/GEO-139-jointed-bedrock-outcrop/README.md",
       "prompt": "catalog/11-outcrops/GEO-139-jointed-bedrock-outcrop/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-140",
@@ -6942,7 +6942,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-026",
@@ -6969,7 +6969,7 @@
       "readme": "catalog/11-outcrops/GEO-140-exposed-bedrock-slab/README.md",
       "prompt": "catalog/11-outcrops/GEO-140-exposed-bedrock-slab/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-141",
@@ -6994,7 +6994,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-026",
@@ -7023,7 +7023,7 @@
       "readme": "catalog/11-outcrops/GEO-141-ravine-wall-kit/README.md",
       "prompt": "catalog/11-outcrops/GEO-141-ravine-wall-kit/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-142",
@@ -7048,7 +7048,7 @@
         "metamorphic-complex": "conditional",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-136",
         "GEO-139",
@@ -7075,7 +7075,7 @@
       "readme": "catalog/11-outcrops/GEO-142-natural-rock-overhang/README.md",
       "prompt": "catalog/11-outcrops/GEO-142-natural-rock-overhang/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-143",
@@ -7100,7 +7100,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-140",
         "GEO-141"
@@ -7125,7 +7125,7 @@
       "readme": "catalog/11-outcrops/GEO-143-waterfall-bedrock-step/README.md",
       "prompt": "catalog/11-outcrops/GEO-143-waterfall-bedrock-step/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-144",
@@ -7150,7 +7150,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-001",
         "GEO-035",
@@ -7176,7 +7176,7 @@
       "readme": "catalog/11-outcrops/GEO-144-spring-emergence-fissure/README.md",
       "prompt": "catalog/11-outcrops/GEO-144-spring-emergence-fissure/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-145",
@@ -7201,7 +7201,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-110",
         "GEO-112",
@@ -7231,7 +7231,7 @@
       "readme": "catalog/11-outcrops/GEO-145-cutbank-section/README.md",
       "prompt": "catalog/11-outcrops/GEO-145-cutbank-section/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-146",
@@ -7256,7 +7256,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "excluded"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-110",
         "GEO-113",
@@ -7284,7 +7284,7 @@
       "readme": "catalog/11-outcrops/GEO-146-rock-slope-transition-kit/README.md",
       "prompt": "catalog/11-outcrops/GEO-146-rock-slope-transition-kit/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-147",
@@ -7309,7 +7309,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-063",
         "GEO-073"
@@ -7334,7 +7334,7 @@
       "readme": "catalog/12-microhabitats/GEO-147-rock-with-patchy-moss/README.md",
       "prompt": "catalog/12-microhabitats/GEO-147-rock-with-patchy-moss/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-148",
@@ -7359,7 +7359,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-067",
         "GEO-072"
@@ -7383,7 +7383,7 @@
       "readme": "catalog/12-microhabitats/GEO-148-rock-with-crustose-lichens/README.md",
       "prompt": "catalog/12-microhabitats/GEO-148-rock-with-crustose-lichens/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-149",
@@ -7408,7 +7408,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-070",
         "GEO-110",
@@ -7433,7 +7433,7 @@
       "readme": "catalog/12-microhabitats/GEO-149-rock-with-fissure-vegetation/README.md",
       "prompt": "catalog/12-microhabitats/GEO-149-rock-with-fissure-vegetation/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-150",
@@ -7458,7 +7458,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-105",
         "GEO-106"
@@ -7482,7 +7482,7 @@
       "readme": "catalog/12-microhabitats/GEO-150-forest-floor-with-twigs-and-bark-fragments/README.md",
       "prompt": "catalog/12-microhabitats/GEO-150-forest-floor-with-twigs-and-bark-fragments/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-151",
@@ -7507,7 +7507,7 @@
         "metamorphic-complex": "conditional",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-035",
         "GEO-036",
@@ -7534,7 +7534,7 @@
       "readme": "catalog/12-microhabitats/GEO-151-rock-with-mineral-runoff-deposits/README.md",
       "prompt": "catalog/12-microhabitats/GEO-151-rock-with-mineral-runoff-deposits/PROMPT.md",
       "evidence": "référentiel consulté, spécimen individuel à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     },
     {
       "id": "GEO-152",
@@ -7559,7 +7559,7 @@
         "metamorphic-complex": "preferred",
         "peat-wetland": "conditional"
       },
-      "status": "Planned",
+      "status": "VisualReview",
       "related": [
         "GEO-086",
         "GEO-090",
@@ -7590,7 +7590,7 @@
       "readme": "catalog/12-microhabitats/GEO-152-riparian-rock-gravel-vegetation-patch/README.md",
       "prompt": "catalog/12-microhabitats/GEO-152-riparian-rock-gravel-vegetation-patch/PROMPT.md",
       "evidence": "collection ou exemple visuel indiqué, témoin local à qualifier",
-      "updated": "2026-12-01"
+      "updated": "2026-12-04"
     }
   ]
 }

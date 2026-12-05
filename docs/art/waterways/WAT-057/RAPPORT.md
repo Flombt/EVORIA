@@ -1,6 +1,6 @@
 # WAT-057 · Grande chute verticale
 
-**Prototype de laboratoire hors V1** · `TALL_VERTICAL_30M_LAB_01` · 1er décembre 2026<br>
+**Prototype de laboratoire hors V1** · `TALL_VERTICAL_30M_LAB_01` · 1er décembre 2026  
 Source Blender 5.2.1 LTS. Démonstrateur Windows Unity 6000.2.13f1 et HDRP 17.2.0 dans une copie isolée du projet.
 
 ![WAT-057 dans le ravin de laboratoire](../../../../ArtSource/Waterways/WAT-057/Previews/Ravin.png)
@@ -9,7 +9,7 @@ Source Blender 5.2.1 LTS. Démonstrateur Windows Unity 6000.2.13f1 et HDRP 17.2.
 
 | Fichier | Usage |
 | --- | --- |
-| [Source Blender](../../../../ArtSource/Waterways/WAT-057/WAT-057-Grande-chute-verticale.blend) | Scène d'ouverture sur plateau blanc, caméra trois quarts, scène de ravin séparée, calques de lames et effets éditables. |
+| [Source Blender](../../../../ASSETS_3D_READY/Water/WAT-057-Grande-chute-verticale.blend) | Scène d'ouverture sur plateau blanc, caméra trois quarts, scène de ravin séparée, calques de lames et effets éditables. |
 | [Plateau blanc](../../../../ArtSource/Waterways/WAT-057/Previews/Plateau.mp4) · [Ravin](../../../../ArtSource/Waterways/WAT-057/Previews/Ravin.mp4) | Deux prises à vitesse réelle, 240 images à 30 i/s, transitoire de 8 s. |
 | [Profil et impact animés](Evidence/Profil_Impact.mp4) | Deux vues du même transitoire, avec cotes et horloge communes. |
 | [Profil](Evidence/Profil.png) · [Dessus](Evidence/Dessus.png) · [Lèvre](Evidence/Levre.png) · [Impact](Evidence/Impact.png) · [Lointain](Evidence/Lointain.png) | Vues Blender 1920 × 1080. L'étalon est matérialisé par graduations de 1 m et repères 0, 10, 20 et 30 m. |

@@ -24,7 +24,7 @@ Arbuste pouvant atteindre 7 m. Feuilles opposées et pennées, souvent cinq foli
 
 ## Implantation et revue dans Unity
 
-Disperser en lisière riche ou trouée. Photographier inflorescence vue du dessus et fructification latérale pour contrôler la bascule. [Placement](../../placement.md) · [Validation](../../validation.md)
+Disperser en lisière riche ou trouée. Examiner inflorescence vue du dessus et fructification latérale pour contrôler la bascule. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

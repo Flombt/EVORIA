@@ -1,5 +1,7 @@
 # Pipeline du bouleau verruqueux
 
+Cette recette documente le bouleau existant. Toute création ou reprise ordinaire suit le [standard Model First](../ASSET_PRODUCTION_STANDARD.md#model-first). Utiliser les étapes d’export et Unity lorsqu’elles sont demandées.
+
 ## Modèle source
 
 Ouvrir TREE_BIRCH_HERO_01.blend avec Blender 5.2.1 LTS. La scène Hero emploie le LOD0 et montre l’été. Les scènes Botanical studies et Birch roots présentent les organes à leur échelle et les trois stations de contact. Les cartes nécessaires à la revue sont empaquetées.

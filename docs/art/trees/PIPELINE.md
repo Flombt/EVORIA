@@ -1,12 +1,12 @@
 # Pipeline du chêne de référence
 
-Pour les cartes, l’export et les preuves sous plusieurs éclairages, appliquer le [standard commun de production des assets naturels](../ASSET_PRODUCTION_STANDARD.md).
+Le [standard Model First](../ASSET_PRODUCTION_STANDARD.md#model-first) fixe la livraison d’une création ou d’une reprise. Les recettes ci-dessous décrivent le chêne existant et ses étapes de reproduction. Utiliser uniquement les étapes Unity demandées.
 
 Pour un nouvel arbre en .blend, configurer l’[aperçu Blender](../../../.agents/skills/evoria-advanced-lighting-engineering/references/blender-asset-preview.md) sur la source éditable.
 
 ## Sources et retouches
 
-Ouvrir `ArtSource/Trees/TREE_OAK_HERO_01.blend` dans Blender 5.2.1. Le fichier contient les textures empaquetées, les collections LOD0 à LOD3, les microhabitats, la sculpture, les modèles de feuilles et de pousses ainsi que les guides du tronc, des charpentières et des racines. Activer `Scaffolds`, `High definition wood` ou `Leaf and shoot studies` dans l’Outliner pour les inspecter. La sculpture conserve deux modificateurs éditables pour la subdivision et le déplacement photographique.
+Ouvrir `ASSETS_3D_READY/Trees/TREE_OAK_HERO_01.blend` dans Blender 5.2.1. Le fichier contient les textures empaquetées, les collections LOD0 à LOD3, les microhabitats, la sculpture, les modèles de feuilles et de pousses ainsi que les guides du tronc, des charpentières et des racines. Activer `Scaffolds`, `High definition wood` ou `Leaf and shoot studies` dans l’Outliner pour les inspecter. La sculpture conserve deux modificateurs éditables pour la subdivision et le déplacement photographique.
 
 Le profil `oak_hero.json` définit les axes en mètres sous la forme `[x,y,z,rayon]`, la hauteur, le diamètre, la densité, la cavité et la seed. Les points des axes sont des choix de composition. Le générateur construit les sous-axes alternes, réalise des limbes et dispose des pousses sur les axes terminaux. La seed reproduit la distribution et les UV. Les courbes de la collection `Scaffolds` servent à inspecter l’intention et à reporter un déplacement dans le profil. Une retouche du maillage dans le `.blend` se conserve à l’export direct.
 
@@ -27,9 +27,9 @@ python Tools/Blender/Trees/fetch_scans.py "$work/scans"
 `--blockout` produit les cinq poses de contrôle avant texture. Pour rejouer une preuve historique demandée séparément, `--render-only` avec le `.blend` ouvert reprend les poses nommées. Ajouter `--neutral` pour l’éclairage diffus de référence. La pose `12-leaf-study` ouvre le rameau de contrôle isolé. Le script sélectionne OptiX s’il détecte une carte compatible, puis revient au CPU si nécessaire. `--export-only` relit les collections du `.blend` ouvert et préserve les retouches. Le script écrit les FBX et l’audit dans un nouvel emplacement pour protéger les sources éditées.
 
 ```powershell
-& $blender -b ArtSource/Trees/TREE_OAK_HERO_01.blend --python-exit-code 1 `
+& $blender -b ASSETS_3D_READY/Trees/TREE_OAK_HERO_01.blend --python-exit-code 1 `
   --python Tools/Blender/Trees/produce_oak.py -- --export-only --assets "$work/reexport"
-& $blender -b ArtSource/Trees/TREE_OAK_HERO_01.blend -t 12 --python-exit-code 1 `
+& $blender -b ASSETS_3D_READY/Trees/TREE_OAK_HERO_01.blend -t 12 --python-exit-code 1 `
   --python Tools/Blender/Trees/bake_collar.py -- --output "$work/collar" --study "$work/OakCollar_Bake.blend"
 ```
 

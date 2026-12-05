@@ -1,5 +1,7 @@
 # Rapport d’audit lumière
 
+Utiliser ce gabarit pour un rapport d’étude, d’intégration ou d’audit explicitement demandé.
+
 ## Périmètre et état
 
 Indiquer le phénomène, la scène et le profil, l’autorité des entrées, les versions et l’état initial. Associer la fiche de test JSON et le [journal de capture](capture-log.md).

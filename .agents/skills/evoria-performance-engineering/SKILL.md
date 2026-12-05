@@ -6,7 +6,7 @@ description: >-
 
 # Performances du Player Unity
 
-Lors d’une optimisation d’assets naturels, reprendre les mêmes états, canaux et conditions de rendu pour vérifier le [standard commun de production des assets naturels](../../../docs/art/ASSET_PRODUCTION_STANDARD.md).
+Pour la conception, le coût d’une source Blender ou la préparation d’un assemblage, partir du [Skill de performance visuelle](../evoria-advanced-visual-performance-engineering/SKILL.md). En Player, comparer les mêmes états, canaux et conditions de rendu pour vérifier le [standard commun de production des assets naturels](../../../docs/art/ASSET_PRODUCTION_STANDARD.md).
 
 1. Reproduis le ralentissement avec un Player, une qualité, une résolution et un parcours identifiés. Pour Ultra, la cible de travail est 60 images/s en 2560 × 1440 sur le poste de référence RTX 5070 Ti Laptop 12 Go, Core Ultra 7 255HX et 32 Go de RAM. Vérifie sur quel matériel et à quelle résolution interne la mesure est faite. [Protocole de profilage](references/profiling-run.md)
 2. Compare CPU main/render, GPU et attentes de présentation. Utilise Unity Profiler, GPU Profiler et Frame Debugger selon le symptôme. Examine allocations, draw calls, SetPass, géométrie, ombres et overdraw. Pour une croissance mémoire, compare des captures Memory Profiler et contrôle le streaming. Utilise RenderDoc si l’API cible et le diagnostic d’une passe s’y prêtent.

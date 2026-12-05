@@ -166,7 +166,7 @@ L'asset ne peut être déclaré Approved que si les vérifications indispensable
 Respecter l'arborescence existante ; à défaut utiliser :
 
 ```text
-ArtSource/Trees/hetre_commun/TREE_BEECH_HERO_01.blend
+ASSETS_3D_READY/Trees/TREE_BEECH_HERO_01.blend
 ArtSource/Textures/Trees/hetre_commun/
 Tools/Blender/Trees/
 Assets/Evoria/Environment/Trees/hetre_commun/Models/

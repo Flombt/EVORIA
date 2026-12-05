@@ -24,7 +24,7 @@ Tiges raides de 0,50 à 2 m. Feuilles imparipennées à petites folioles interca
 
 ## Implantation et revue dans Unity
 
-Prairie humide ou partie supérieure de berge sans immersion prolongée par défaut de placement. Durée de crue tolérée et vitesse non établies. Photographier alternance des folioles. [Placement](../../placement.md) · [Validation](../../validation.md)
+Prairie humide ou partie supérieure de berge sans immersion prolongée par défaut de placement. Durée de crue tolérée et vitesse non établies. Examiner alternance des folioles. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

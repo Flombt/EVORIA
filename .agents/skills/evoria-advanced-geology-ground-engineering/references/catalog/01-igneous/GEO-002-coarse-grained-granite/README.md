@@ -26,7 +26,7 @@ Texture grenue à cristaux plus grands, avec joints recoupant une mosaïque min�
 ## Construction, variation et surface
 
 - **Blender** Tracer les faces de clivage de quelques feldspaths et les bords irréguliers du quartz dans un volume commun. Sculptes d’arrachement à l’échelle de grains choisis sur la cassure.
-- **PBR, UV et bake** Exporter un masque par phase avec aspérités de grain et plage de rugosité corrélée. Bake une macro où deux grains franchissent une arête sans se répéter.
+- **PBR, UV et bake** Préparer un masque par phase avec aspérités de grain et plage de rugosité corrélée. Bake une macro où deux grains franchissent une arête sans se répéter.
 - **Variantes** Domaine régulier, domaine à feldspaths saillants et cassure mixte exposée.
 
 ## Implantation, états et rendu Unity
@@ -40,7 +40,7 @@ Texture grenue à cristaux plus grands, avec joints recoupant une mosaïque min�
 
 Vérifier lignes de jonction sur trois faces et image de GEO-001 à la même échelle sans agrandir toute la texture.
 
-Vérifier sur le [plateau blanc](../../../validation/white-stage.md) avec le cadrage d’échelle indiqué, puis en contexte selon [RG-01](../../../validation/scenarios.md#rg-01), [RG-02](../../../validation/scenarios.md#rg-02), [RG-10](../../../validation/scenarios.md#rg-10). [Standard commun](../../../shared-standards.md) · [Pétrographie et familles](../../../geology/lithologies.md) · [Fractures et altération](../../../modeling/fractures-and-weathering.md) · [PBR et optique minérale](../../../materials/pbr-mineral-optics.md) · [Intégration Unity](../../../unity/delivery.md).
+Vérifier en vue 3D sous le profil d’aperçu adapté. Utiliser le [plateau blanc](../../../validation/white-stage.md) lorsque le contact ou le cadrage d’échelle le justifie. Pour une validation en contexte demandée, choisir les cas pertinents parmi [RG-01](../../../validation/scenarios.md#rg-01), [RG-02](../../../validation/scenarios.md#rg-02), [RG-10](../../../validation/scenarios.md#rg-10). [standard Model First](../../../../../../../docs/art/ASSET_PRODUCTION_STANDARD.md#model-first) · [Pétrographie et familles](../../../geology/lithologies.md) · [Fractures et altération](../../../modeling/fractures-and-weathering.md) · [PBR et optique minérale](../../../materials/pbr-mineral-optics.md) · [Intégration Unity](../../../unity/delivery.md).
 
 ## Références
 

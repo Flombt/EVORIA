@@ -24,7 +24,7 @@ Arbuste de 1 à 3 m avec rameaux sans épines et à points clairs, feuilles oval
 
 ## Implantation et revue dans Unity
 
-Préférer bois humide, aulnaie ou milieu de marais compatible. Photographier rameau entier avec repère de fruits et vérifier l’absence d’épines. [Placement](../../placement.md) · [Validation](../../validation.md)
+Préférer bois humide, aulnaie ou milieu de marais compatible. Examiner rameau entier avec repère de fruits et vérifier l’absence d’épines. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

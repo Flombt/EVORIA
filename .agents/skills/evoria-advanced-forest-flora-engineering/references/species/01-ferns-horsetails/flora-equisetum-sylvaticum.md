@@ -24,7 +24,7 @@ Tiges fertiles de 0,20 à 0,50 m, d’abord brunes et peu ramifiées puis vertes
 
 ## Implantation et revue dans Unity
 
-Tester une humidité forestière stable. Photographier de profil un verticille entier et ses sous-ramifications pour la comparer à E. telmateia. [Placement](../../placement.md) · [Validation](../../validation.md)
+Tester une humidité forestière stable. Examiner de profil un verticille entier et ses sous-ramifications pour la comparer à E. telmateia. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

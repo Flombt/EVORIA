@@ -12,9 +12,15 @@ Ouvre le [jalon actif](../../../docs/ROADMAP.md) et le [pipeline graphique](../.
 
 ## Aperçu des assets Blender
 
-Pour tout .blend d’asset à livrer, lancer le [configurateur d’aperçu](scripts/blender_asset_preview.py) et appliquer le [standard d’ouverture Blender](references/blender-asset-preview.md). Choisir le profil adapté à la matière, contrôler des vues et des instants pertinents à la réouverture et garder les réglages de présentation hors de la scène source de jeu. Préserver la source lors d’une reprise d’éclairage.
+Pour tout `.blend` d’asset à livrer selon le [standard Model First](../../../docs/art/ASSET_PRODUCTION_STANDARD.md#model-first), lancer le [configurateur d’aperçu](scripts/blender_asset_preview.py) et appliquer le [standard d’ouverture Blender](references/blender-asset-preview.md). Choisir le profil adapté à la matière, contrôler des vues et des instants pertinents à la réouverture et garder les réglages de présentation hors de la scène source de jeu. Configurer l’aperçu dans la source finale. Pour une reprise, préserver la version d’origine.
+
+Pour un substrat destiné à la macro, utiliser `PREVIEW_SOIL` et contrôler le sol nu à exposition stable sous les trois incidences. [Inspection des sols](references/blender-asset-preview.md#inspection-des-sols)
+
+Pour calibrer une vue 3D, utiliser la ligne **Aperçu 3D** du [coordinateur professionnel](../evoria-blender-professional-toolkit/SKILL.md#selon-le-sujet). Appliquer le look-dev dans `EVORIA_PREVIEW_LIGHTING` à l’aide du configurateur EVORIA.
 
 ## Études et intégration dans Unity HDRP
+
+Utiliser ce parcours pour un travail sur l’éclairage du projet ou un essai HDRP demandé.
 
 1. **Établir la configuration.** Compare l’éditeur, le manifest, le lock, le cache et le rendu effectif. Identifie la scène, le profil qualité, l’asset HDRP, les Frame Settings, le Volume et l’API cible. Utilise le [relevé local](references/compatibility.md) et le [script d’inspection](scripts/inspect_unity_project.py).
 2. **Identifier l’autorité.** L’[atmosphère et la météo](../evoria-advanced-atmosphere-weather-engineering/SKILL.md) publient heure, astres, météo et événements. Les assets fournissent géométrie et matériaux. Les systèmes d’environnement fournissent les états. L’éclairage coordonne sources, ombres, transport et reflets. La caméra possède les réglages de perception. Lis les [contrats](references/integration.md) pour connecter des consommateurs.

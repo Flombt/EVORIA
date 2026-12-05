@@ -18,7 +18,7 @@ Plante de 0,10 à 0,60 m à feuilles pennées sans rosette basale, foliole termi
 
 ## Construction et états à réaliser
 
-- **Ancrage et variantes** — Fixer le départ aux sédiments de suintement, garder capsules en fines lignes tardives. Photographier la base avant de spécifier l’organe souterrain.
+- **Ancrage et variantes** — Fixer le départ aux sédiments de suintement, garder capsules en fines lignes tardives. Examiner la base avant de spécifier l’organe souterrain.
 - **Blender** — Construire des feuilles sur un axe et des fleurs à quatre pétales. Ajouter vraies anthères au-dessus de la corolle.
 - **Matériau, animation et LOD** — Préserver les pièces violet sombre en macro et laisser la hampe conserver des intervalles transparents. Garder le port plus dressé que celui des tiges flottantes du cresson. [Construction de la famille](../../vascular-modeling.md#berges-et-marais)
 

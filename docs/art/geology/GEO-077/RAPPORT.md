@@ -1,6 +1,6 @@
 # GEO-077 · Petit galet siliceux
 
-**Rapport de production et de validation du 1ᵉʳ décembre 2026**<br>
+**Rapport de production et de validation du 1ᵉʳ décembre 2026**  
 **Statut du catalogue** `VisualReview`
 
 Trois silhouettes en quartz laiteux GEO-051 et un banc de 0,62 × 0,42 m ont été réalisés pour un dépôt siliceux de laboratoire. Le choix de quartz de filon est une hypothèse artistique pour un banc de type `valley-granitic`. Le profil garde GEO-001 comme alternative si l’échantillon local présente une texture polyminérale.
@@ -19,7 +19,7 @@ Carbis Bay documente la forme d’un claste de plage. La notice situe le claste 
 
 ## Source et import
 
-- [Blender 5.2.1 LTS](../../../../ArtSource/Geology/GEO-077/GEO077_SmallSiliceousPebble.blend) contient deux scènes et trois sculptures de 5 570 sommets. Les collections séparent sculptures, exports, banc et studio. Les sept images utilisées par les matériaux sont incorporées. [Profil](../../../../ArtSource/Geology/GEO-077/AssetProfile.json) · [Planche blanche](GEO077_Studio.png)
+- [Blender 5.2.1 LTS](../../../../ASSETS_3D_READY/Rocks/GEO077_SmallSiliceousPebble.blend) contient deux scènes et trois sculptures de 5 570 sommets. Les collections séparent sculptures, exports, banc et studio. Les sept images utilisées par les matériaux sont incorporées. [Profil](../../../../ArtSource/Geology/GEO-077/AssetProfile.json) · [Planche blanche](GEO077_Studio.png)
 - Les deux FBX ont été rouverts dans Blender et importés dans Unity. Le FBX de clastes contient trois meshes de 440 triangles. Celui du banc contient le lit et trois agrégats. Les pivots, UV et tangentes passent l’audit d’import. Le témoin asymétrique de 1 m a suivi le même preset et reste hors des deux FBX de jeu. [Inventaire Blender](../../../../ArtSource/Geology/GEO-077/ExportInventory.json) · [Inventaire Unity et GUID](UnityInventory.json)
 - Le prefab `P_GEO077_BankPatch` porte quatre renderers au LOD0, dont le lit, et un renderer au LOD1. Il totalise 64 768 triangles au LOD0 et 1 408 au LOD1. Il utilise cinq matériaux HDRP/Lit et zéro collider. La scène de laboratoire fournit un collider pour le lit et un pour l’aire de test. [Prefab](../../../../Assets/_Project/Environment/Geology/RiverStones/GEO077/P_GEO077_BankPatch.prefab) · [Manifeste](../../../../ArtSource/Geology/GEO-077/AssetManifest.json)
 - Les cartes maîtres incluent couleur intrinsèque sRGB, normale tangentielle +Y, roughness, AO et hauteur 16 bits. Le bake de couleur échantillonne une matière 3D sans contribution d’éclairage. Les îlots séparent le dessus et le dessous. Le Player utilise des textures à 512 px avec mipmaps, BC7 pour la couleur et le masque, BC5 pour les normales. Le masque HDRP est linéaire et encode métallique à 0, AO, détail à 0 et smoothness. Le mouillage réduit la teinte et la roughness, avec un Coat à 0. [Cartes maîtres](../../../../ArtSource/Geology/GEO-077/Bakes/) · [Cartes Unity](../../../../Assets/_Project/Environment/Geology/RiverStones/GEO077/Textures/) · [Unity, encodage HDRP](https://docs.unity3d.com/Packages/com.unity.render-pipelines.high-definition@17.2/manual/Mask-Map-and-Detail-Map.html)

@@ -8,7 +8,7 @@
 
 **État du registre**. HERO absent du registre au relevé. **Présence constatée**. Fiche ou outils locaux, source HERO à résoudre. Les mesures de chaque version figurent dans son rapport.
 
-- Sources et livrables d’exécution à résoudre dans le dossier de mission.
+- Sources et ressources existantes à résoudre dans leurs emplacements.
 
 [Inventaire avec chemins, méthodes et copies](../../../migration/inventory.md). Variantes du registre à préserver — TREE_PINE_ADULT_01 (Planned), TREE_PINE_YOUNG_01 (Planned), TREE_PINE_FOREST_01 (Planned), TREE_PINE_RIDGE_01 (Planned).
 
@@ -31,6 +31,6 @@ Les exigences historiques suivantes documentent l’intention. Vérifier les tra
 - **Références à ouvrir**. Ouvrir une photo d’une pousse et de cônes. Contrôler deux aiguilles par faisceau à la base et la silhouette ouverte d’un arbre âgé. Rechercher `pinus_sylvestris` dans la base Factory pour les concepts et les métadonnées. [Index visuel](../../../evidence/reference-factory.md).
 - **Réemploi**. Réutiliser axes et tissus du pin. Revoir pousses si attaches incohérentes et délimiter le passage à l’orange en haut du fût. Classer chaque pièce avec sa preuve avant toute correction. [Réemploi par composant](../../../workflows/reuse-modes.md).
 - **Matériau**. Séparer pigmentation, normales, AO, rugosité, épaisseur et états. Relier la réponse au matériau et au composant vérifiés. [Contrats matériau et export](../../../workflows/asset-pipeline.md).
-- **Placement et attaches**. Comparer rocher drainé et peuplement fermé. Limiter les sockets de résine aux blessures documentées. Renseigner largeur, pivot, emprise et sockets depuis l’asset mesuré. Les contraintes et budgets inconnus restent à renseigner dans le profil avant admission.
+- **Placement et attaches**. Comparer rocher drainé et peuplement fermé. Limiter les sockets de résine aux blessures documentées. Renseigner largeur, pivot, emprise et sockets depuis l’asset mesuré. Les contraintes et budgets inconnus sont à renseigner lors de l’admission si elle est demandée.
 - **Validation**. T16, T21, T24, T35, T39, T45. Reproduire sur la version réellement inspectée. Relever les défauts et leur priorité. [Matrice de validation](../../../validation/scenarios.md).
-- **Fichiers de mission**. Fiche et version de base, sélection visuelle annotée, décisions de réemploi, poses et comparaisons. Pour une production autorisée, ajouter .blend éditable, export whitelisté, import/prefab et rapports réellement vérifiés. [Revue et mesure](../../../workflows/review-handoff.md).
+- **Livraison**. Pour une production autorisée, suivre le [standard Model First](../../../../../../../docs/art/ASSET_PRODUCTION_STANDARD.md#model-first). En `MODEL_ONLY`, livrer le `.blend` éditable avec aperçu, provenance utile, cotes, emprise et attaches. Pour les intégrations ou remises documentaires demandées, utiliser le [guide de revue](../../../workflows/review-handoff.md).

@@ -8,7 +8,7 @@
 
 **État du registre**. Visual Review. **Présence constatée**. Source, export et prefab locaux. Les mesures de chaque version figurent dans son rapport.
 
-- BLEND [TREE_BEECH_HERO_01.blend](../../../../../../../ArtSource/Trees/Fagaceae/Fagus/sylvatica/TREE_BEECH_HERO_01.blend) · 124,208,200 octets.
+- BLEND [TREE_BEECH_HERO_01.blend](../../../../../../../ASSETS_3D_READY/Trees/TREE_BEECH_HERO_01.blend) · 124,208,200 octets.
 - FBX [TREE_BEECH_HERO_01.fbx](../../../../../../../Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/TREE_BEECH_HERO_01.fbx) · 76,920,764 octets · GUID b9012ce26206c464e8293e5e0242c8aa.
 - PREFAB [TREE_BEECH_HERO_01.prefab](../../../../../../../Assets/_Project/Environment/Trees/Fagaceae/Fagus/sylvatica/TREE_BEECH_HERO_01.prefab) · 272,681 octets · GUID a446949a8c4917944bde6e540c8f0a4f.
 
@@ -33,6 +33,6 @@ Les exigences historiques suivantes documentent l’intention. Vérifier les tra
 - **Références à ouvrir**. Comparer cils et nervures du jeune limbe, bourgeon fuselé et faîne triangulaire dans sa cupule. Rechercher `fagus_sylvatica` dans la base Factory pour les concepts et les métadonnées. [Index visuel](../../../evidence/reference-factory.md).
 - **Réemploi**. Garder fût élancé et rameaux en éventails si les vues d’hiver le confirment. Traiter localement cicatrices et liaison d’une racine apparente. Classer chaque pièce avec sa preuve avant toute correction. [Réemploi par composant](../../../workflows/reuse-modes.md).
 - **Matériau**. Séparer pigmentation, normales, AO, rugosité, épaisseur et états. Relier la réponse au matériau et au composant vérifiés. [Contrats matériau et export](../../../workflows/asset-pipeline.md).
-- **Placement et attaches**. Comparer sol profond et pente à trois racines du projet. Attaches des faînes et litière hors collider. Renseigner largeur, pivot, emprise et sockets depuis l’asset mesuré. Les contraintes et budgets inconnus restent à renseigner dans le profil avant admission.
+- **Placement et attaches**. Comparer sol profond et pente à trois racines du projet. Attaches des faînes et litière hors collider. Renseigner largeur, pivot, emprise et sockets depuis l’asset mesuré. Les contraintes et budgets inconnus sont à renseigner lors de l’admission si elle est demandée.
 - **Validation**. T17, T18, T21, T23, T25, T31, T35. Reproduire sur la version réellement inspectée. Relever les défauts et leur priorité. [Matrice de validation](../../../validation/scenarios.md).
-- **Fichiers de mission**. Fiche et version de base, sélection visuelle annotée, décisions de réemploi, poses et comparaisons. Pour une production autorisée, ajouter .blend éditable, export whitelisté, import/prefab et rapports réellement vérifiés. [Revue et mesure](../../../workflows/review-handoff.md).
+- **Livraison**. Pour une production autorisée, suivre le [standard Model First](../../../../../../../docs/art/ASSET_PRODUCTION_STANDARD.md#model-first). En `MODEL_ONLY`, livrer le `.blend` éditable avec aperçu, provenance utile, cotes, emprise et attaches. Pour les intégrations ou remises documentaires demandées, utiliser le [guide de revue](../../../workflows/review-handoff.md).

@@ -166,7 +166,7 @@ L'asset ne peut être déclaré Approved que si les vérifications indispensable
 Respecter l'arborescence existante ; à défaut utiliser :
 
 ```text
-ArtSource/Trees/saule_blanc/TREE_WHITE_WILLOW_HERO_01.blend
+ASSETS_3D_READY/Trees/TREE_WHITE_WILLOW_HERO_01.blend
 ArtSource/Textures/Trees/saule_blanc/
 Tools/Blender/Trees/
 Assets/Evoria/Environment/Trees/saule_blanc/Models/

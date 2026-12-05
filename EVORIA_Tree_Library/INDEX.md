@@ -1,5 +1,7 @@
 # EVORIA — Bibliothèque des 17 prochains arbres
 
+Ce sommaire conserve les fiches historiques de l’annexe. Pour une nouvelle mission, ouvrir le [catalogue arbres V2](../.agents/skills/evoria-advanced-tree-ecosystem-engineering/references/catalog-index.md) et le prompt de l’ID concerné. Le [standard Model First](../docs/art/ASSET_PRODUCTION_STANDARD.md#model-first) fixe la livraison.
+
 Ordre de production proposé. Le chêne (01) est déjà réalisé selon ton retour ; sa validation indépendante reste à confirmer. Un seul HERO à la fois, puis les variantes après validation. Les espèces tropicales et méditerranéennes sont destinées aux biomes appropriés, pas toutes à la première vallée.
 
 | N° | Espèce | README | Statut initial |

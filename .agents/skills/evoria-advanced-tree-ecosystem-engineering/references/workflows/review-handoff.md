@@ -1,6 +1,10 @@
 # Comparer, profiler et transmettre une mission
 
+Pour une création ou une correction ordinaire, livrer le `.blend` selon le [standard Model First](../../../../../docs/art/ASSET_PRODUCTION_STANDARD.md#model-first). Les contrôles Unity, mesures Player et remises documentaires de ce guide s’appliquent aux opérations demandées.
+
 ## Plan de revue
+
+Pour le tronc, les racines et les charpentières, utiliser les poses à quelques centimètres et les rasantes du [standard du tronc](trunk-bark-standard.md). La validation courante se fait dans Blender, dans la vue 3D. Conserver dans le `.blend` les poses ou caméras, le profil lumineux et les observations ou mesures utiles. Les images historiques gardent leur provenance et leur version. Les rendus fichier, miniatures, images de présentation et vidéos relèvent d’une demande distincte.
 
 - Garder le dossier du modèle et la preuve d’ouverture. Ouvrir la fiche, une sélection authentique/art et des rendus de référence. Configurer l’[aperçu Blender commun](../../../evoria-advanced-lighting-engineering/references/blender-asset-preview.md) pour l’arbre. Garder tout étalon de mesure dans la scène de revue. [Standard de production](../../../../../docs/art/ASSET_PRODUCTION_STANDARD.md) · [Calibration](../../../evoria-advanced-lighting-engineering/references/asset-calibration.md)
 - Inspecter face, profil, arrière, trois quarts, dessous de couronne, collet, feuille et écorce en vue 3D. Ajouter un contrôle en Solide ou filaire. Figer unités, distance, projection, pose, exposition et gestion couleur pour les comparaisons. Pour la correction, garder A/B à scène, inventaire et éclairage comparables. Un rendu existant sans empreinte est une preuve historique attribuée à sa version documentée.
@@ -13,8 +17,8 @@
 
 Performance réduit d’abord les détails distants et zones de shadow. High qualifie le trajet courant. Ultra maximise la qualité utile à mesure égale. Cinematic autorise des options de capture compatibles. Évaluer RT dans un profil séparé avec repli raster. Les 60 i/s QHD/QHD+ (~16,7 ms par trame toutes passes comprises) sont une cible de travail sur le portable de référence. [Mesures lumière](../../../evoria-advanced-lighting-engineering/references/quality-performance.md) · [Performance des arbres](../tree-performance.md)
 
-## Remise locale à Claude ou à une autre session
+## Remise documentaire demandée
 
-Créer un dossier de travail par asset et révision avec la fiche et le prompt, le profil, le manifeste des sources et fichiers, la sélection d’images, les décisions KEEP/ADAPT/REBUILD/MISSING/BLOCKED, les vues A/B, les résultats et le reste à faire. Pointer vers les exports et planches autorisés déjà présents. Inclure les paramètres de génération, les entrées/sorties nommées, les corrections autorisées, la baseline et comment revenir à la référence. Utiliser [HANDOFF.md](../../assets/templates/HANDOFF.md) et [handoff.json](../../assets/templates/handoff.json).
+Relier la source, la fiche et les ressources existantes. Relever les décisions KEEP/ADAPT/REBUILD/MISSING/BLOCKED, le périmètre, la version de référence et les contrôles utiles à la reprise. Sélectionner le [gabarit Markdown](../../assets/templates/HANDOFF.md) ou le [contrat JSON](../../assets/templates/handoff.json) selon la forme demandée.
 
 Convertir chaque retour en tâche localisée et retestable. Décrire ce qui est autorisé pour le prochain intervenant. Le responsable choisit les ressources et la portée d’un éventuel partage externe. Le workflow prépare uniquement un dossier local.

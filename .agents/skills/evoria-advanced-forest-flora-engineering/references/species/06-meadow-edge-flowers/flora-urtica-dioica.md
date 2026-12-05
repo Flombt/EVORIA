@@ -25,7 +25,7 @@ Subcosmopolite · étagement du portrait suisse, collinéen à subalpin( à alpi
 
 ## Implantation et revue dans Unity
 
-Tester une plage riche et perturbée, bord de chemin préservé. Photographier inflorescence et feuille en macro. [Placement](../../placement.md) · [Validation](../../validation.md)
+Tester une plage riche et perturbée, bord de chemin préservé. Examiner inflorescence et feuille en macro. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

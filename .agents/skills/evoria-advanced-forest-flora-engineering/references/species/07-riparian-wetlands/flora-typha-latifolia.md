@@ -24,7 +24,7 @@ Plante de 1 à 2,50 m à longues feuilles larges dressées. Deux épis superpos�
 
 ## Implantation et revue dans Unity
 
-Mieux adapté à eaux tranquilles peu profondes dans le catalogue, pied inondable dans l’habitat. Seuil de vitesse et durée de submersion à mesurer. Photographier l’épi en deux âges. [Placement](../../placement.md) · [Validation](../../validation.md)
+Mieux adapté à eaux tranquilles peu profondes dans le catalogue, pied inondable dans l’habitat. Seuil de vitesse et durée de submersion à mesurer. Examiner l’épi en deux âges. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

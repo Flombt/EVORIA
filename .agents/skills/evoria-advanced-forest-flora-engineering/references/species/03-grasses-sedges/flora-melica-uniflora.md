@@ -24,7 +24,7 @@ Chaumes de 0,30 à 0,50 m, limbes plans de 3 à 8 mm, panicule très ouverte por
 
 ## Implantation et revue dans Unity
 
-Tester hêtraie ou chênaie claire et fraîche. Photographier une antiligule et un épillet latéral pour contrôler l’échelle. [Placement](../../placement.md) · [Validation](../../validation.md)
+Tester hêtraie ou chênaie claire et fraîche. Examiner une antiligule et un épillet latéral pour contrôler l’échelle. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

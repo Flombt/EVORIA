@@ -1,5 +1,7 @@
 # Rapport d’essai d’un fluide
 
+Utiliser ce gabarit si un relevé d’essai structuré est demandé. Sélectionner les scénarios utiles au phénomène et au périmètre.
+
 ## Configuration reproductible
 
 | Élément | Valeur |

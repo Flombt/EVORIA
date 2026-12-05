@@ -24,7 +24,7 @@ Petite succulente de 0,08 à 0,20 m, rejets stériles couchés, feuilles alterne
 
 ## Implantation et revue dans Unity
 
-Tester roches sèches et exposées avec zones de pierre nue. Photographier section des feuilles et un rejet sans fleurs pour distinguer S. acre. [Placement](../../placement.md) · [Validation](../../validation.md)
+Tester roches sèches et exposées avec zones de pierre nue. Examiner section des feuilles et un rejet sans fleurs pour distinguer S. acre. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

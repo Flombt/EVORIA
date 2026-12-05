@@ -25,7 +25,7 @@ Mousse à longues tiges souples de plusieurs dizaines de centimètres dans l’e
 
 ## Implantation et revue dans Unity
 
-Tester rocher immergé en rivière avec un champ de courant partagé. La vitesse seuil reste inconnue. Photographier profil de carène et fixation au support, puis vérifier un arrêt du flux. [Placement](../../placement.md) · [Validation](../../validation.md)
+Tester rocher immergé en rivière avec un champ de courant partagé. La vitesse seuil reste inconnue. Examiner profil de carène et fixation au support, puis vérifier un arrêt du flux. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

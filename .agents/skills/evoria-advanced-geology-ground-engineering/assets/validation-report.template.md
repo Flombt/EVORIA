@@ -1,12 +1,14 @@
 # Rapport de production et de validation GEO
 
+Utiliser ce gabarit si un rapport est demandé. Renseigner les rubriques liées à la phase de production et aux contrôles exécutés.
+
 ## Identification
 
 Renseigner GEO et variante, fiche utilisée, demande, matière parent, profil de carte et source de chaque valeur mesurée ou artistique. Inscrire date, version Blender, version Unity, package HDRP effectivement résolu, scène/révision, API et machine.
 
 ## Livraison et provenance
 
-Joindre .blend, chemins de bakes maîtres, exports, prefab ou Terrain Layer, GUID, preuve de réimport et inventaire séparé du studio. Relier les [preuves de provenance](../references/sources.md) au [manifeste](asset-manifest.template.json), avec droit d’usage, droits de redistribution, échelle et type de média.
+Relier les ressources réellement contrôlées. Indiquer le `.blend` et, pour les étapes Unity demandées, l’export, la ressource importée, son GUID et le résultat de réimport. Relier les [preuves de provenance](../references/sources.md) au [manifeste](asset-manifest.template.json), avec droit d’usage, droits de redistribution, échelle et type de média.
 
 ## Observations et résultats
 
@@ -14,7 +16,7 @@ Joindre .blend, chemins de bakes maîtres, exports, prefab ou Terrain Layer, GUI
 |---|---|---|---|---|---|
 | À renseigner | Asset, test réel ou injecté | Caméra, lumière, version, action | Cible mesurable | Réussi, Échec, Bloqué ou À exécuter | Capture, rapport ou mesure |
 
-Inclure les vues trois quarts, face, profil, arrière, dessus, dessous utile, macro(s), clay, wireframe et jeu. Relever taille, matériaux, points d’appui, preuves de continuité, état humide et absence d’objets de studio dans l’export. Appliquer les [scénarios](../references/validation/scenarios.md) pertinents.
+Indiquer les vues et diagnostics utilisés. Relier les captures si le rapport les prévoit. Relever taille, matériaux, points d’appui, preuves de continuité, état humide et absence d’objets de studio dans l’export. Appliquer les [scénarios](../references/validation/scenarios.md) pertinents.
 
 ## Mesures
 

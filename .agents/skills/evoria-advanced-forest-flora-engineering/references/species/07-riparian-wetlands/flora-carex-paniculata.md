@@ -24,7 +24,7 @@ Tiges trigones robustes de 0,30 à 1 m selon la flore, feuilles luisantes, panic
 
 ## Implantation et revue dans Unity
 
-Tester bord de marais ou groupement de source. Les zones d’eau rapide et le noyage continu sont écartés en art tant que les seuils restent inconnus. Photographier la jonction dôme/sol. [Placement](../../placement.md) · [Validation](../../validation.md)
+Tester bord de marais ou groupement de source. Les zones d’eau rapide et le noyage continu sont écartés en art tant que les seuils restent inconnus. Examiner la jonction dôme/sol. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

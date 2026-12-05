@@ -1,5 +1,7 @@
 # Journal de capture lumière
 
+Utiliser ce gabarit lorsqu’une demande comprend des captures. Les poses d’aperçu d’un modèle 3D restent dans la source Blender.
+
 - Scène, commit ou build, éditeur et package, moteur de capture et API.
 - ID LGT, essai T, provenance de l’état, instant et révision, zone et seed.
 - ID asset et version de l’export, mode qualité, résolution de sortie/interne et historique.

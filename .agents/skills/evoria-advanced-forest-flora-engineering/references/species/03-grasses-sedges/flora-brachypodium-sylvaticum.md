@@ -24,7 +24,7 @@ Feuilles vert foncé de 7 à 14 mm de large, inflorescence souple inclinée, ép
 
 ## Implantation et revue dans Unity
 
-Tester bois frais ou aulnaie. Photographier l’épillet au profil et vérifier que la souplesse ne devient pas une panicule ouverte de Milium. [Placement](../../placement.md) · [Validation](../../validation.md)
+Tester bois frais ou aulnaie. Examiner l’épillet au profil et vérifier que la souplesse ne devient pas une panicule ouverte de Milium. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

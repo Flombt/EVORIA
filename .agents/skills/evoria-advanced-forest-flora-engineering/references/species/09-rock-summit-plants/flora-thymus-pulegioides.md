@@ -24,7 +24,7 @@ Sous-espèce type documentée avec tige à quatre angles aigus sous l’inflores
 
 ## Implantation et revue dans Unity
 
-Tester pelouse sèche ouverte avec contact réel sur sédiment. Photographier les faces et angles des tiges florales pour valider le motif pileux. [Placement](../../placement.md) · [Validation](../../validation.md)
+Tester pelouse sèche ouverte avec contact réel sur sédiment. Examiner les faces et angles des tiges florales pour valider le motif pileux. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

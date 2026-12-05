@@ -24,7 +24,7 @@ Tiges très ramifiées de 0,03 à 0,15 m, petites feuilles ovoïdes triangulaire
 
 ## Implantation et revue dans Unity
 
-Tester fissure sèche ouverte. Photographier l’insertion débordante de la feuille et opposer le port compact à S. album. [Placement](../../placement.md) · [Validation](../../validation.md)
+Tester fissure sèche ouverte. Examiner l’insertion débordante de la feuille et opposer le port compact à S. album. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

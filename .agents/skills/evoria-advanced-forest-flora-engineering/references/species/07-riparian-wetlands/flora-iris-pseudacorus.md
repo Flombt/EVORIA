@@ -24,7 +24,7 @@ Tiges de 0,50 à 1 m, feuilles distiques en glaive à nervure marquée. Fleurs j
 
 ## Implantation et revue dans Unity
 
-Emergent de marge vaseuse à eau peu profonde selon habitat. Choisir zone lumineuse abritée du courant rapide. Documenter durée/niveau de submersion avant de paramétrer. Photographier collet/niveau et le motif brun. [Placement](../../placement.md) · [Validation](../../validation.md)
+Emergent de marge vaseuse à eau peu profonde selon habitat. Choisir zone lumineuse abritée du courant rapide. Documenter durée/niveau de submersion avant de paramétrer. Examiner collet/niveau et le motif brun. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

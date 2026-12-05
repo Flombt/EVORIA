@@ -70,3 +70,4 @@ Le scénario retient un **sous-bois frais et drainé**. Les aulnaies restent un 
 ## Données à confirmer
 
 Un témoin local avec mire permettrait de relever la largeur du collet vivant, l’étendue et la profondeur des racines, ainsi que la chronologie de la floraison. Le pH, l’humidité, le drainage et la température du site EVORIA restent à mesurer avant de calibrer le placement. Les indices du portrait suisse situent le milieu régional.
+

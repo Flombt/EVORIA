@@ -2183,7 +2183,7 @@
       "kind": "Reach",
       "priority": "V2",
       "description": "Séquence de rapides et seuils, courant rapide contrôlé par pente et débit; pas de simulation intégrale particulaire.",
-      "status": "Planned",
+      "status": "Prototype",
       "readme": "catalog/04-waterfalls/WAT-058-steep-mountain-torrent/README.md",
       "prompt": "catalog/04-waterfalls/WAT-058-steep-mountain-torrent/PROMPT.md",
       "guide": "modeling/waterfalls.md",

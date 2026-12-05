@@ -1,5 +1,7 @@
 # Fiche de conception d’un fluide
 
+Utiliser ce gabarit pour une étude de système ou une revue de conception demandée. En `MODEL_ONLY`, conserver les paramètres du phénomène dans le `.blend`.
+
 ## Besoin dans le paysage
 
 - Jalon, scène, biome, responsable et identifiant du profil

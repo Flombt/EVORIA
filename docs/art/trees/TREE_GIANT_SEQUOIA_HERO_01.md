@@ -33,7 +33,7 @@ Références consultées le 29 novembre 2026. Les liens mènent aux photographie
 Le profil fixe la seed `65130523` et les axes principaux en mètres. `SOURCE_GUIDES` contient les courbes de la tige, des charpentes, des racines et des secondes ramifications. Les courbes indiquent parent, ordre, rayon, tangente de départ, âge apparent et flexibilité. Les maillages déjà évalués restent éditables dans les collections dédiées. Les positions de la distribution Geometry Nodes peuvent être retouchées dans `Sequoia_SprayPlacementPoints` pour la prévisualisation 3D. Les LOD du jeu utilisent les meshes exportés depuis `EXPORT`.
 
 - [Profil botanique et axes](../../../Tools/Blender/Trees/sequoia_hero.json)
-- [Source Blender](../../../ArtSource/Trees/Cupressaceae/Sequoiadendron/giganteum/TREE_GIANT_SEQUOIA_HERO_01.blend)
+- [Source Blender](../../../ASSETS_3D_READY/Trees/TREE_GIANT_SEQUOIA_HERO_01.blend)
 - [Photo d’écorce source](../../../ArtSource/Textures/Trees/Cupressaceae/Sequoiadendron/giganteum/MammutRinde.jpg)
 - [Prefab HDRP](../../../Assets/_Project/Environment/Trees/Cupressaceae/Sequoiadendron/giganteum/TREE_GIANT_SEQUOIA_HERO_01.prefab)
 - [Mesures, captures et reproduction](../../validation/trees/TREE_GIANT_SEQUOIA_HERO_01.md)

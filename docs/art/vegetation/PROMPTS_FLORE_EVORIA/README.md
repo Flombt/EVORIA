@@ -2,9 +2,9 @@
 
 **152 prompts prêts à copier, un par entrée du skill de flore d’EVORIA.**
 
-Ouvre `D:/EVORIA` dans Codex. Choisis une catégorie, puis copie le bloc du taxon à produire. Chaque bloc demande une planche botanique sourcée, un blockout Blender éditable et des vues de contrôle adaptées.
+Ouvre `D:/EVORIA` dans Codex. Choisis une catégorie, puis copie le bloc du taxon à produire. Chaque bloc suit le [standard Model First](../../ASSET_PRODUCTION_STANDARD.md#model-first) en `MODEL_ONLY`.
 
-Présente chaque taxon seul sur fond blanc. Dans Blender, installe un plan blanc mat sous la base et prépare un éclairage studio qui révèle le relief et les reflets. Ouvre le .blend sur la caméra de trois quarts et livre le PNG de cette vue. [Rendu de référence de la fougère mâle](../media/FLORA_MALE_FERN_BLOCKOUT_01_Crown.png)
+Présente le taxon seul dans la vue 3D préparée avec le [standard d’aperçu Blender](../../../../.agents/skills/evoria-advanced-lighting-engineering/references/blender-asset-preview.md). Réutilise les planches et les références disponibles. [Rendu historique de la fougère mâle](../media/FLORA_MALE_FERN_BLOCKOUT_01_Crown.png)
 
 ## Sommaire
 
@@ -51,16 +51,14 @@ ouvertes et les critères de revue du futur modèle.
 Ajoute ce bloc au prompt du taxon pour demander le modèle détaillé.
 
 ```text
-Poursuis la production du taxon en partant de sa planche et de son blockout. Développe la
+Poursuis la production du taxon à partir du modèle et des références disponibles. Développe la
 silhouette, les organes en macro, les variantes du taxon et les matériaux PBR. Prépare les UV, les
 bakes et les niveaux de détail. Préserve les caractères diagnostiques et le point d’ancrage à chaque
 niveau.
 
-Installe un plan blanc mat sous la base. Utilise une lumière principale diffuse, un remplissage
-doux et un contre-jour subtil pour mettre en valeur relief, matière et reflets. Enregistre le
-.blend sur la caméra studio de trois quarts et produis le PNG haute définition. Inspecte le
-contact au sol, les reflets, la silhouette et les macros du taxon isolé sur fond blanc.
-Livre le .blend éditable, les cartes et exports utiles et les preuves de vérification.
+Applique le standard d’aperçu Blender du Skill éclairage au taxon isolé. Vérifie le contact,
+les reflets, la transmission et les macros sous plusieurs angles dans la vue 3D.
+Livre le `.blend` éditable avec ses cartes incorporées et son aperçu interactif.
 ```
 
 ### Reprise et contrôle du modèle
@@ -70,21 +68,20 @@ Ajoute ce bloc pour retravailler un modèle présent dans EVORIA.
 ```text
 Inspecte les sources, la planche et les rendus déjà disponibles pour ce taxon. Conserve la première
 version et ses réglages de revue. Corrige les écarts constatés avec la fiche. Pour comparer les deux
-versions, présente le sujet seul sur fond blanc à échelle et lumière constantes.
-Livre la révision éditable ouverte sur la caméra studio de trois quarts, avec le plan blanc et
-l’éclairage dans le .blend, ainsi que le PNG de présentation et les preuves de vérification.
+versions, observe le sujet isolé en vue 3D à échelle et lumière constantes.
+Livre la révision éditable ouverte sur l’aperçu Blender et précise les contrôles exécutés.
 ```
 
 ### Intégration Unity HDRP
 
-Ajoute ce bloc pour intégrer un modèle dont la revue Blender est terminée.
+Ajoute ce bloc pour demander l’intégration Unity après la revue Blender, en `FULL_PIPELINE`.
 
 ```text
 Vérifie les versions de Unity et HDRP résolues dans la copie de travail. Intègre ce taxon comme
 prefab indépendant, avec matériaux, LOD, pivot et données de placement. Branche les réactions utiles
 aux systèmes existants selon le milieu et préserve les GUID.
 
-Dans une scène d’essai, vérifie l’échelle, l’ancrage et les transitions de LOD. Présente les vues de
-référence avec le taxon seul sur fond blanc. Mesure le coût si la scène ou le Player de référence
-sont disponibles. Livre le prefab et le relevé des vérifications réellement effectuées.
+Vérifie l’échelle, l’ancrage et les transitions de LOD dans la scène d’intégration disponible.
+Pour une validation en environnement demandée, vérifie les interactions et mesure le coût si pertinent.
+Livre le prefab et indique les vérifications effectuées.
 ```

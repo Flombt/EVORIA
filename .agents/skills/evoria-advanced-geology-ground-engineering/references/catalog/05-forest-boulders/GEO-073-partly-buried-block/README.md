@@ -26,7 +26,7 @@ L’enterré peut être un résidu en place ou un bloc dans un dépôt. Le colle
 ## Construction, variation et surface
 
 - **Blender** Construire le corps entier et un pivot à plan de pose documenté. Préparer un masque de contact basé sur la hauteur réelle et interfaces irrégulières, garder une surface enterrable.
-- **PBR, UV et bake** Baker patine de roche, exporter masques de raccord hauteur, terre et ombre séparés. Vérifier échelle UV du sol dans un patch adjacent.
+- **PBR, UV et bake** Baker patine de roche, garder séparés les masques de raccord de hauteur, de terre et d’ombre. Vérifier échelle UV du sol dans un patch adjacent.
 - **Variantes** Témoin enterré bas, volume plus émergent en pente et bord à litière.
 
 ## Implantation, états et rendu Unity
@@ -40,7 +40,7 @@ L’enterré peut être un résidu en place ou un bloc dans un dépôt. Le colle
 
 Rechercher halo, lévitation et vraie intersection au rasant à 10–30 cm. Contrôle du contact avant/après LOD.
 
-Vérifier sur le [plateau blanc](../../../validation/white-stage.md) avec le cadrage d’échelle indiqué, puis en contexte selon [RG-09](../../../validation/scenarios.md#rg-09), [RG-14](../../../validation/scenarios.md#rg-14), [RG-15](../../../validation/scenarios.md#rg-15), [RG-21](../../../validation/scenarios.md#rg-21), [RG-35](../../../validation/scenarios.md#rg-35). [Standard commun](../../../shared-standards.md) · [Construction des blocs](../../../modeling/rock-shapes.md) · [Distribution et ancrage](../../../ecology/placement.md) · [PBR et optique minérale](../../../materials/pbr-mineral-optics.md) · [Intégration Unity](../../../unity/delivery.md).
+Vérifier en vue 3D sous le profil d’aperçu adapté. Utiliser le [plateau blanc](../../../validation/white-stage.md) lorsque le contact ou le cadrage d’échelle le justifie. Pour une validation en contexte demandée, choisir les cas pertinents parmi [RG-09](../../../validation/scenarios.md#rg-09), [RG-14](../../../validation/scenarios.md#rg-14), [RG-15](../../../validation/scenarios.md#rg-15), [RG-21](../../../validation/scenarios.md#rg-21), [RG-35](../../../validation/scenarios.md#rg-35). [standard Model First](../../../../../../../docs/art/ASSET_PRODUCTION_STANDARD.md#model-first) · [Construction des blocs](../../../modeling/rock-shapes.md) · [Distribution et ancrage](../../../ecology/placement.md) · [PBR et optique minérale](../../../materials/pbr-mineral-optics.md) · [Intégration Unity](../../../unity/delivery.md).
 
 ## Références
 

@@ -25,7 +25,7 @@ Touffes jaune vert solides et feuilles le plus souvent toutes recourbées du mê
 
 ## Implantation et revue dans Unity
 
-Tester terre ou bois de station. Photographier une touffe et un limbe en section si le port est peu courbe, pour éviter les ressemblances. [Placement](../../placement.md) · [Validation](../../validation.md)
+Tester terre ou bois de station. Examiner une touffe et un limbe en section si le port est peu courbe, pour éviter les ressemblances. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

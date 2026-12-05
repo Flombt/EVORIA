@@ -25,7 +25,7 @@ Thalle foliacé gris à blanc glauque, lobes recouvrants et lignes pâles de pse
 
 ## Implantation et revue dans Unity
 
-Disperser sur branches et écorces documentées. Photographier lignes claires et granulations, vérifier le profil face à P. saxatilis. [Placement](../../placement.md) · [Validation](../../validation.md)
+Disperser sur branches et écorces documentées. Examiner lignes claires et granulations, vérifier le profil face à P. saxatilis. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

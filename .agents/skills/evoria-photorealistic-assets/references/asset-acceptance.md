@@ -1,5 +1,7 @@
 # Admettre un asset dans Evoria
 
+Appliquer la [validation minimale du `.blend`](../../../../docs/art/ASSET_PRODUCTION_STANDARD.md#vérifications-essentielles) à une mission `MODEL_ONLY`. La grille de résolution reste utilisable dans Blender. Les mesures d’import et de Player qualifient les opérations Unity demandées.
+
 ## Résolution des textures
 
 | Résolution candidate | Usage à vérifier dans le Player |
@@ -24,4 +26,4 @@ Estime les texels utiles selon la surface UV occupée et les mètres couverts. U
 
 1. Renseigne provenance et droits avant import. Lorsque le produit peut être utilisé mais que ses sources sont restreintes, documente la récupération légitime et applique les conditions au dépôt.
 2. Fais vérifier l’échelle, les normales, les coutures du baking et les textures sous un éclairage neutre puis le ciel cible. Inspecte l’asset au sol dans la scène prévue et au franchissement de ses LOD.
-3. Compare la plus petite résolution valable et une plus détaillée au même cadrage et avec le même niveau de qualité. Joins les différences visibles et les mesures à la fiche de production, puis note les éléments pérennes dans le [registre des assets](../../../../docs/ASSET_REGISTER.md).
+3. Compare la plus petite résolution valable et une plus détaillée au même cadrage et avec le même niveau de qualité. Relève les différences utiles dans la source ou la réponse de livraison. Actualise au besoin le [registre des assets](../../../../docs/ASSET_REGISTER.md).

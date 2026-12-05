@@ -476,9 +476,17 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("root", type=Path)
     parser.add_argument("--render", action="store_true")
+    parser.add_argument("--blend-output", type=Path, help="Chemin de travail du fichier Blender")
     args = parser.parse_args(sys.argv[sys.argv.index("--") + 1:])
     root = args.root
     source = root / "ArtSource/Geology/GEO-081"
+    output = args.blend_output
+    if output is None:
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+        from evoria_asset_output import rebuild_output
+        output = rebuild_output("Rocks", root, source / "GEO081_QuartzVeinedPebble.blend")
+    elif output.exists():
+        parser.error("--blend-output doit désigner un fichier neuf.")
     game = root / "Assets/_Project/Environment/Geology/RiverStones/GEO081"
     proofs = root / "docs/art/geology/GEO-081"
     control = json.loads((source / "ProductionSettings.json").read_text(encoding="utf-8"))
@@ -568,7 +576,8 @@ def main():
     bpy.data.orphans_purge(do_recursive=True)
     bpy.ops.file.pack_all()
     bpy.context.preferences.filepaths.save_version = 0
-    bpy.ops.wm.save_as_mainfile(filepath=str(source / "GEO081_QuartzVeinedPebble.blend"), compress=True)
+    output.parent.mkdir(parents=True, exist_ok=True)
+    bpy.ops.wm.save_as_mainfile(filepath=str(output), compress=True)
     if args.render:
         render_proofs(stage, configure, cameras, proofs / "Studio")
 

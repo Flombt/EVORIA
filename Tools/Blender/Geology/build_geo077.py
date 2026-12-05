@@ -445,7 +445,7 @@ def section_evidence(stones, layout):
                           "segments_xz_m": segments})
     xs = np.linspace(-layout["width_m"] / 2, layout["width_m"] / 2, 501)
     return {
-        "section_y_m": y, "axes": "Blender X / Z in meters",
+        "section_y_m": y, "axes": "Blender X / Z in meters", 
         "bed_xz_m": np.stack((xs, exported_bed_height(xs, y, layout)), axis=-1).tolist(),
         "clasts": lines,
     }
@@ -898,10 +898,18 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("root", type=Path)
     parser.add_argument("--render", action="store_true")
+    parser.add_argument("--blend-output", type=Path, help="Chemin de travail du fichier Blender")
     parser.add_argument("--evidence", type=Path)
     args = parser.parse_args(sys.argv[sys.argv.index("--") + 1:])
     root = args.root
     source = root / "ArtSource/Geology/GEO-077"
+    output = args.blend_output
+    if output is None:
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+        from evoria_asset_output import rebuild_output
+        output = rebuild_output("Rocks", root, source / "GEO077_SmallSiliceousPebble.blend")
+    elif output.exists():
+        parser.error("--blend-output doit désigner un fichier neuf.")
     masters = source / "Bakes"
     game = root / "Assets/_Project/Environment/Geology/RiverStones/GEO077"
     evidence = args.evidence or root / "docs/art/geology/GEO-077/Studio"
@@ -994,7 +1002,7 @@ def main():
     bpy.data.orphans_purge(do_recursive=True)
     bpy.ops.file.pack_all()
     bpy.context.preferences.filepaths.save_version = 0
-    output = source / "GEO077_SmallSiliceousPebble.blend"
+    output.parent.mkdir(parents=True, exist_ok=True)
     bpy.ops.wm.save_as_mainfile(filepath=str(output), compress=True)
     if args.render:
         render_studio(stage, frame, cameras, evidence)

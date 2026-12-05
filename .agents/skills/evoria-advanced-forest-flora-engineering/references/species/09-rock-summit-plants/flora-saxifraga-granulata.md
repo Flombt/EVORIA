@@ -24,7 +24,7 @@ Tige de 0,20 à 0,50 m, souvent rougeâtre à sa base, petites feuilles vers le 
 
 ## Implantation et revue dans Unity
 
-Préférer talus ou pelouse fraîche et ouverte, fissure seulement si substrat terreux approprié. Photographier un bulbille documenté et la taille relative des feuilles. [Placement](../../placement.md) · [Validation](../../validation.md)
+Préférer talus ou pelouse fraîche et ouverte, fissure seulement si substrat terreux approprié. Examiner un bulbille documenté et la taille relative des feuilles. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

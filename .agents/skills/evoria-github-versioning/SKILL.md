@@ -6,7 +6,7 @@ description: >-
 
 # Versionnement Unity sur GitHub
 
-Pour une livraison d’assets naturels, joindre les preuves et conserver les références Unity décrites dans le [standard commun de production des assets naturels](../../../docs/art/ASSET_PRODUCTION_STANDARD.md).
+Pour une livraison d’asset naturel, prendre les fichiers définis par le [standard Model First](../../../docs/art/ASSET_PRODUCTION_STANDARD.md#model-first). Préserver les références Unity des ressources concernées.
 
 1. Inspecte l’arbre de travail et l’index avant intégration. Identifie les changements déjà préparés par le propriétaire et l’état de la branche distante concernée. Utilise le point de comparaison du dépôt et vérifie le diff à la portée de la tâche. L’historique Git suit les jalons et versions.
 2. Vérifie les paires asset–`.meta` sous `Assets` et les réglages nécessaires de `Packages` et `ProjectSettings`. Déplace via Unity ou conserve le `.meta` d’origine au déplacement pour préserver le GUID. En conflit, garde les références cohérentes, puis rouvre scènes et prefabs concernés dans l’éditeur exact pour les changements de contenu Unity.

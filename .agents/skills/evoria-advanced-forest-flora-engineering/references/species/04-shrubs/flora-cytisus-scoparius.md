@@ -24,7 +24,7 @@ Arbuste dressé de 1 à 2 m. Rameaux verts anguleux, feuilles basses trifoliolé
 
 ## Implantation et revue dans Unity
 
-Placer côté talus ouvert pauvre en calcaire. Photographier section du rameau et fleur de trois quarts, puis inspecter la pilosité marginale de la gousse. [Placement](../../placement.md) · [Validation](../../validation.md)
+Placer côté talus ouvert pauvre en calcaire. Examiner section du rameau et fleur de trois quarts, puis inspecter la pilosité marginale de la gousse. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

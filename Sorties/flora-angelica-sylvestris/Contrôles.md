@@ -1,6 +1,6 @@
 # Angélique des bois — Contrôles de la planche et de la source
 
-*Angelica sylvestris* L. · Apiaceae · `flora-angelica-sylvestris` · catégorie 07, entrée 096<br>
+*Angelica sylvestris* L. · Apiaceae · `flora-angelica-sylvestris` · catégorie 07, entrée 096  
 Étude EVORIA du **30 novembre 2026** · [Planche botanique](Planche_Angelique_des_bois.pdf) · [Source Blender](FLORA_ANGELICA_SYLVESTRIS_BLOCKOUT_01.blend)
 
 ## Références et échelle documentées

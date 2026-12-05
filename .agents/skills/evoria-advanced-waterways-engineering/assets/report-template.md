@@ -1,5 +1,7 @@
 # Notes à intégrer à la source WAT
 
+En `MODEL_ONLY`, intégrer les rubriques utiles dans un bloc Texte ou les propriétés du `.blend`.
+
 Utiliser un bloc Texte `EVORIA_WAT_INSPECTION` ou l’information équivalente dans les propriétés du fichier. Garder une note courte.
 
 - **Cas.** ID, variante, version Blender, date, objet de l’essai, dimensions, repère, scène et hypothèses.

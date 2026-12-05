@@ -10,7 +10,7 @@
     "revision": "5bddc72 et modifications locales, validation isolée"
   },
   "paths": {
-    "blend": "ArtSource/Geology/GEO-077/GEO077_SmallSiliceousPebble.blend",
+    "blend": "ASSETS_3D_READY/Rocks/GEO077_SmallSiliceousPebble.blend",
     "exports": [
       "Assets/_Project/Environment/Geology/RiverStones/GEO077/Models/SM_GEO077_Clasts.fbx",
       "Assets/_Project/Environment/Geology/RiverStones/GEO077/Models/SM_GEO077_BankPatch.fbx"
@@ -35,7 +35,7 @@
       "type": "blender",
       "title": "GEO-077 sculpt et cartes originaux EVORIA",
       "author": "EVORIA",
-      "source": "ArtSource/Geology/GEO-077/GEO077_SmallSiliceousPebble.blend",
+      "source": "ASSETS_3D_READY/Rocks/GEO077_SmallSiliceousPebble.blend",
       "accessed_on": "2026-12-01",
       "license": "Création originale pour EVORIA, droits de redistribution à la décision du propriétaire du projet.",
       "reuse_status": "cleared_for_project",

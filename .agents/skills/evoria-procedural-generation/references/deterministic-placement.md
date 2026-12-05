@@ -1,5 +1,7 @@
 # Placement déterministe avec retouches artistiques
 
+Pour une parcelle à substrat naturel, lire le [contact SOIL](../../evoria-advanced-soil-earth-engineering/references/vegetation-contact-and-transitions.md) et le [raccord métrique SOIL](../../evoria-advanced-soil-earth-engineering/references/modular-surface-contract.md). Consommer le support évalué et sa révision avant la pose. Conserver la graine et les IDs de candidats avec un propriétaire unique aux frontières.
+
 ## Entrées et règles
 
 | Entrée | Origine et interprétation |

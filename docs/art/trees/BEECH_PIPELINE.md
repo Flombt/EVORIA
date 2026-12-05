@@ -1,8 +1,10 @@
 # Production du hêtre commun
 
+Cette recette documente la production historique du hêtre. Pour une reprise courante, appliquer le [standard Model First](../ASSET_PRODUCTION_STANDARD.md#model-first) à la source. Les étapes d’export et Unity sont prévues pour les demandes correspondantes.
+
 ## Retoucher et réexporter
 
-Ouvrir le [fichier Blender](../../../ArtSource/Trees/Fagaceae/Fagus/sylvatica/TREE_BEECH_HERO_01.blend) dans Blender 5.2.1. Les quatre collections `Beech LOD` forment les niveaux de jeu. `High definition wood` contient la coque fusionnée et la sculpture subdivisée avec déplacement. Activer `Editable axis guides` pour retoucher les courbes du tronc, des charpentières et des racines. Maintenir les points de départ dans le bois parent. Réexporter directement depuis le fichier édité pour conserver les retouches de maillage et de matériaux.
+Ouvrir le [fichier Blender](../../../ASSETS_3D_READY/Trees/TREE_BEECH_HERO_01.blend) dans Blender 5.2.1. Les quatre collections `Beech LOD` forment les niveaux de jeu. `High definition wood` contient la coque fusionnée et la sculpture subdivisée avec déplacement. Activer `Editable axis guides` pour retoucher les courbes du tronc, des charpentières et des racines. Maintenir les points de départ dans le bois parent. Réexporter directement depuis le fichier édité pour conserver les retouches de maillage et de matériaux.
 
 Les scènes `Fagus Botanical Studies`, `Fagus Shoot Studies` et `Fagus Reproductive Structures` donnent accès aux huit limbes de 6 à 8,7 cm, aux huit pousses alternes et aux six structures florales ou fruitières. Elles contiennent des objets réutilisables marqués comme assets. Le second FBX expose ces pièces dans Unity. Les cinq modules de collet sont dans `Root stations`. Le module préparatoire de cavité possède un booléen modifiable et un matériau de bois interne dans `Future cavity trunk module`. Les ancres sont conservées à l’import.
 
@@ -51,7 +53,7 @@ Le prefab consomme `SetWind(Vector3)` en m/s dans le repère monde et `SetSurfac
 Cycles a transféré les normales tangentes, l’occlusion, la hauteur et la courbure depuis 129 852 faces du haut maillage vers 10 051 triangles extraits du LOD0. L’atlas de 1 024 × 1 024 couvre 27,46 m² à environ 100 texels par mètre en moyenne. Le déplacement sculpté va de −2,59 à +1,99 mm. Les UV `BakeUV` de l’étude utilisent une cage de 38 mm, une portée de 100 mm et une marge de 12 pixels. La carte de hauteur code une plage totale de 10 mm autour de 0,5. Le matériau HDRP du prefab échantillonne ses cartes répétables sur `SurfaceUV`. [Étude Blender](../../../ArtSource/Trees/Fagaceae/Fagus/sylvatica/BeechCollar_Bake.blend) · [Cartes du bake](../../../ArtSource/Textures/Trees/Fagaceae/Fagus/sylvatica/CollarBake) · [Audit](../../validation/trees/beech/CollarBakeAudit.json)
 
 ```powershell
-rtk proxy $blender -b 'ArtSource/Trees/Fagaceae/Fagus/sylvatica/TREE_BEECH_HERO_01.blend' -t 6 --python-exit-code 1 `
+rtk proxy $blender -b 'ASSETS_3D_READY/Trees/TREE_BEECH_HERO_01.blend' -t 6 --python-exit-code 1 `
   --python Tools/Blender/Trees/bake_collar.py -- --tree beech `
   --output "$work/collar" --study "$work/BeechCollar_Bake.blend"
 ```

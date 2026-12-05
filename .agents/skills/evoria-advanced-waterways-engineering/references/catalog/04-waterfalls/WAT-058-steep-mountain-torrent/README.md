@@ -6,7 +6,7 @@ english_alias: "Steep mountain torrent"
 source_type: "segment/chute"
 kind: Reach
 priority: V2
-status: Planned
+status: Prototype
 ---
 
 # WAT-058 — Torrent à forte pente
@@ -16,6 +16,10 @@ status: Planned
 Séquence de rapides et seuils, courant rapide contrôlé par pente et débit; pas de simulation intégrale particulaire.
 
 [Standard WAT V2](../../../production/physics-first.md) · [Inspection dans la vue 3D](../../../validation/viewport.md)
+
+## Source Blender
+
+[WAT-058 · Torrent à forte pente](../../../../../../../ASSETS_3D_READY/Water/WAT-058-Torrent-a-forte-pente.blend) · Prototype WAT V2 sur banc Laboratory. Les états 0,42 et 0,82 m³/s sont vérifiés sur 14 m. Consulter le bloc Texte `EVORIA_WAT_INSPECTION` et les profils de ports intégrés. T04, T20, T36 et T61 passent sur le banc. La pose en vallée et Unity restent `NotTested`.
 
 ## Gabarit, comportement et conditions de pose
 

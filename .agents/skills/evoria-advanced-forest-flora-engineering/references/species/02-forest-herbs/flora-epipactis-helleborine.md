@@ -24,7 +24,7 @@ Orchidée de forêt et ourlets, tépales externes de 7 à 15 mm et labelle cordi
 
 ## Implantation et revue dans Unity
 
-Placer ponctuellement sur clairières forestières documentées. Photographier une fleur de face et de profil pour contrôler le labelle et la colonne. [Placement](../../placement.md) · [Validation](../../validation.md)
+Placer ponctuellement sur clairières forestières documentées. Examiner une fleur de face et de profil pour contrôler le labelle et la colonne. [Placement](../../placement.md) · [Validation](../../validation.md)
 
 ## Inconnues avant admission
 

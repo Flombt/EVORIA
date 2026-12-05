@@ -1,8 +1,10 @@
 # Production du pin sylvestre
 
+Cette recette documente le pin sylvestre existant. Toute création ou reprise ordinaire suit le [standard Model First](../ASSET_PRODUCTION_STANDARD.md#model-first). Utiliser les étapes d’export et Unity lorsqu’elles sont demandées.
+
 ## Fichiers et retouches
 
-- Source éditable empaquetée sous [`ArtSource/Trees/Pinaceae/Pinus/sylvestris/`](../../../ArtSource/Trees/Pinaceae/Pinus/sylvestris/). `SOURCE_GUIDES` contient les courbes éditables, leur parent anatomique, leur tangente, leur ordre et leur flexion. La coordonnée `radius` des points représente un rayon en mètres.
+- Ouvrir la [source éditable empaquetée](../../../ASSETS_3D_READY/Trees/TREE_SCOTS_PINE_HERO_01.blend). `SOURCE_GUIDES` contient les courbes éditables, leur parent anatomique, leur tangente, leur ordre et leur flexion. La coordonnée `radius` des points représente un rayon en mètres.
 - `HIGH_POLY` réunit le bois sculpté et les cinq distributions de pousses en Geometry Nodes. `FOLIAGE_MODULES` expose les géométries et gaines à l’unité. `ROOT_MODULES` contient l’étude adaptée à la pente. `REVIEW` contient les stations, le repère de prises de vue et les éclairages.
 - `GAME_LOD0` à `GAME_LOD2` et le rig sont sous `TREE_SCOTS_PINE_HERO_01`. L’export sélectionne cette collection et les accessoires individuels. Les caméras et le décor sont dans la collection de revue. [Modèle et prefab Unity](../../../Assets/_Project/Environment/Trees/Pinaceae/Pinus/sylvestris/)
 
