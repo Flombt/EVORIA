@@ -13,7 +13,7 @@ from oak_habitats import moss_sprig, thallus
 from pine_canopy import needles
 
 
-def scale(mesh, position, axis, horizontal, depth, width, height, material=0):
+def scale(mesh, position, axis, horizontal, depth, width, height, material=0, *, hook=0.0, root_depth=None):
     lateral = axis.cross(horizontal)
     base = len(mesh.vertices)
     # Overlapping woody scales have a rounded diamond-shaped apophysis and a raised umbo.
@@ -22,8 +22,16 @@ def scale(mesh, position, axis, horizontal, depth, width, height, material=0):
              (0.51, 0.52, 0.26), (0.59, 0.24, 0.09), (0.53, -0.03, 0.01), (0.25, -0.27, -0.11)]
     count = len(shape)
     raised = [(x * 0.57, (z - 0.38) * 0.6 + 0.38, y * 0.6 + 0.38) for x, z, y in shape]
-    points = [*shape, *raised, (0.02, 0.46, 0.76), (0.025, 0.23, -0.33)]
-    mesh.vertices.extend(position + lateral * (x * width) + horizontal * (y * depth) + axis * (z * height) for x, z, y in points)
+    crown = (0.02, 0.46, 0.76)
+    if hook:
+        # Leave a broad woody plate below the projecting umbo, with its lower end seated in the cone.
+        shape = [(x, z * 1.06 - .045, y * .50 - .24 + .21 * max(z, 0)) for x, z, y in shape]
+        raised = [(x * .80, z * .68 + .086, .46 + .25 * max(0, z) + .16 * y) for x, z, y in shape]
+        crown = (0.045, 0.39, .87)
+    root = -0.33 if root_depth is None else -root_depth / depth
+    points = [*shape, *raised, crown, (0.025, 0.23, root)]
+    mesh.vertices.extend(position + lateral * (x * width) + horizontal * (y * depth)
+                         + axis * ((z - hook * max(0, y) ** 2) * height) for x, z, y in points)
     mesh.colors.extend([(0, 0, 0, 0)] * len(points))
     uv = [(0.50 + 0.66 * x, 0.29 + 0.79 * z) for x, z, _ in points]
     for j in range(count):

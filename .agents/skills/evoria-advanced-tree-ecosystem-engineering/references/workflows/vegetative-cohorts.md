@@ -1,0 +1,11 @@
+# Cohortes végétatives et changement de saison
+
+Pour un modèle éditable du printemps à l’été, partir des organes photographiés à âge et exposition connus. Relever les points d’émergence, la géométrie, l’épaisseur, la souplesse, le pigment et l’état de surface des nouveaux tissus. Les proportions dépendent de l’individu, du taxon, de la station et du stade observé.
+
+1. **Implanter.** Partir des bourgeons et des axes de l’année. Faire varier l’activation des rameaux selon l’exposition, la vigueur et la zone de couronne. Conseiller un rang commun au prolongement et à ses organes lorsque leur évolution doit rester liée.
+2. **Différencier.** Modéliser les dimensions, l’orientation et la courbure propres aux jeunes feuilles ou aiguilles. Donner au rameau et à sa cuticule des matières du même stade. Chercher plusieurs cohortes dans les volumes, notamment les parties établies plus sombres au cœur.
+3. **Faire évoluer.** Placer le pivot de croissance à l’insertion. Lorsqu’un prolongement s’allonge, transporter chaque organe et son attache ensemble. Modifier sa géométrie selon la croissance observée. La palette peut évoluer par cohorte avec une commande distincte de l’allongement. Garder les références et les réglages dans le maître.
+4. **Densifier.** Couvrir les volumes par les ordres réels de bois et leurs pousses. Obliger la revue du couvert dès la première version pour tout sujet sain de printemps ou d’été. En contrôle, choisir plusieurs orientations horizontales, une vue plongeante, une vue sous la couronne et deux distances d’approche. Qualifier les ouvertures selon l’anatomie. [Couronnes de conifères](dense-conifer-crowns.md) · [Couronnes de feuillus](dense-broadleaf-crowns.md)
+5. **Éprouver le réglage.** Suivre les extrêmes et le retour au réglage auteur à exposition fixe, sous lumière neutre et en contre-jour. Mesurer la longueur des organes et contrôler les attaches au cours du changement. Vérifier les instances, le partage des maillages et la variation effective des matières après réouverture et ajout par collection.
+
+Le [cas de l’épicéa commun](../../../../../docs/art/trees/picea-hd/CAPITALISATION.md) applique cette méthode aux pousses terminales vert tendre, aux aiguilles isolées sur stérigmates et aux rameaux retombants.

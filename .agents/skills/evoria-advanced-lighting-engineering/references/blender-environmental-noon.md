@@ -1,0 +1,21 @@
+# Éclairage environnemental de midi dans Blender
+
+## Diagnostiquer le voile
+
+1. Repars de la dernière scène approuvée. Fige caméra, image de l’animation, moteur, qualité, exposition et traitement colorimétrique. Sur une copie locale, bascule le volume d’air seul, puis teste sa densité et isole les contributions du monde. Contrôle les troncs arrière, les ombres proches et le reflet de la mare dans le même cadre. [Caméra et affichage](camera-and-display.md)
+2. Examine l’épaisseur traversée et le profil de densité en unités de scène. Pour une parcelle de quelques mètres, compare le premier plan et le dernier rideau d’arbres à densité constante, puis à densité réduite. Contrôle à nouveau avec le volume coupé pour révéler les limites du terrain et les défauts de contact. Laisse l’absorption de l’eau dans son propre matériau. [Atmosphère](atmospheric-light.md)
+
+## Calibrer les sources
+
+- Documente la hauteur du soleil choisie et la provenance de cette direction. Sans date ni latitude, une hauteur plausible relève de la direction artistique. Aligne le ciel physique sur le `Sun` et règle l’angle du disque d’après les pénombres observées dans le feuillage. Si le `Sun` porte le rayonnement direct, coupe le disque du nœud de ciel et vérifie l’extraction automatique d’une source par le monde. [Ciel physique Blender](https://docs.blender.org/manual/en/5.2/render/shader_nodes/textures/sky.html)
+- Sur un HDRI d’éclairage, vérifie les pics de luminance et leur direction avant de le combiner au `Sun`. Si une image sert au fond de la parcelle, réserve-la aux rayons caméra et contrôle séparément le diffus et les reflets. Une rotation temporaire du soleil et du ciel ensemble doit déplacer les ombres projetées par le houppier.
+- Dans le calque naturel, vérifie les lampes actives jusque dans les collections instanciées. Regroupe les sources du décor dans `EVORIA_ENVIRONMENT_LIGHTING`. Les profils de présentation restent dans `EVORIA_PREVIEW_LIGHTING`, exclu du calque naturel. Garde un profil neutre pour inspecter les matériaux. [Aperçu des assets](blender-asset-preview.md)
+- En aperçu EEVEE, relève les contributions que la sonde de volume a effectivement capturées. Avec `capture_world` désactivé, un changement de ciel seul ne requiert pas de recalcul de cette contribution indirecte. Recontrôle la sonde dès que les sources ou la géométrie qu’elle capture changent. Sur la mare, vérifie le plan de réflexion à la cote de l’eau. [Sondes de volume EEVEE](https://docs.blender.org/manual/en/5.2/render/eevee/light_probes/volume.html)
+
+## Contrôler dans Blender
+
+Pour une forêt, fixe des vues reproductibles à hauteur humaine et conserve une vue vers les couronnes ainsi qu’un détail au niveau du sol. Compare les pixels d’ombre, de transition et de plein soleil à exposition fixe avec les volumes et matériaux évalués. Vérifie la transmission des feuilles et aiguilles et la lecture des écorces et pousses de l’année. Ajuste le profil environnemental si les ombres perdent les attaches ou si les zones éclairées écrasent les nuances. La vérification réelle de l’éclairage dans Blender précède l’admission de la parcelle.
+
+- Vérifie le mode réellement affiché à la réouverture. Sur la parcelle 12 × 12 m dans Blender 5.2, un fichier sauvegardé en mode Rendu s’est rouvert en mode Solide. L’Aperçu du matériau avec monde et lampes de la scène présente la parcelle dès l’ouverture. Utilise le mode Rendu Cycles pour juger la lumière indirecte et la réfraction.
+- Rouvre le fichier dans son profil d’ouverture et contrôle le rendu Cycles au cadrage principal, à hauteur humaine sur le sentier, en détail sur le tronc et à deux incidences sur l’eau. Vérifie la visibilité aux rayons d’ombre des feuilles, les pénombres au sol, les reflets hors champ, la réfraction de rive et les couleurs des fleurs en lumière et à l’ombre. Compare aussi à deux images de l’animation lorsqu’elle existe. [Récepteurs naturels](natural-receivers.md) · [Optique de l’eau](water-optics.md)
+- Avant d’attribuer un résultat à `GPU Compute`, vérifie que Cycles utilise un périphérique disponible dans cette session. Relève le moteur, le débruitage et la qualité réelle de l’inspection. La validation Blender couvre ce moteur et les vues inspectées. [GPU Cycles](https://docs.blender.org/manual/en/5.2/render/cycles/gpu_rendering.html)

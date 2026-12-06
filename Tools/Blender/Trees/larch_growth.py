@@ -160,7 +160,7 @@ class LarchMesh(MeshData):
 
 
 def sweep(data, axis, sides, spacing, material=0, branch=-2, flexibility=0, relief=None,
-          start_cap=True, distance_offset=0.0):
+          start_cap=True, distance_offset=0.0, tip_fracture=0.0):
     """Radius-varying closed tube with transported frames and axially oriented UVs."""
     count = max(2, math.ceil(axis.lengths[-1] / spacing))
     start = len(data.vertices)
@@ -191,6 +191,10 @@ def sweep(data, axis, sides, spacing, material=0, branch=-2, flexibility=0, reli
                 du += (float(relief[int(v * h) % h, int(u * w) % w]) - 0.48) * amplitude
             squash = 0.81 if axis.root else 1.0
             co = p + (right * math.cos(angle) + up * (squash * math.sin(angle))) * du
+            if tip_fracture:
+                notch = (.57 * math.sin(2 * angle + axis.phase * 4.1) +
+                         .30 * math.sin(5 * angle - .51) + .13 * math.cos(8 * angle + .76))
+                co += tangent * (tip_fracture * notch * t**11)
             data.point(co, branch, weight, axis.phase)
     for row in range(count):
         a = start + row * sides
@@ -216,41 +220,12 @@ def sweep(data, axis, sides, spacing, material=0, branch=-2, flexibility=0, reli
     return list(range(start, start + sides)), uvs[:sides]
 
 
-def fused_bole(crown, collection, material, voxel, relief, sides, spacing):
-    """Fuse the collar and stitch its open contour to the swept upper bole."""
-    cut_index = 5
-    lower = Axis.make("Trunk", 0, crown.trunk.guides[:cut_index + 2])
-    cut_z = crown.trunk.guides[cut_index][2]
-    envelope = LarchMesh()
-    axes = [lower, *crown.roots]
-    for axis in axes:
-        sweep(envelope, axis, 36 if axis is lower else 24, 0.067)
-    surface = envelope.object("CollarFusion", [material], collection)
-    bpy.context.view_layer.objects.active = surface
-    surface.data.remesh_voxel_size = voxel
-    surface.data.use_remesh_fix_poles = True
-    bpy.ops.object.voxel_remesh()
-    smooth = surface.modifiers.new("Relax local root junctions", "SMOOTH")
-    smooth.factor = 0.66
-    smooth.iterations = 5
-    apply(surface, smooth)
-    # Cut the junction above any roots and connect to a matching upper tube with a rim.
-    import bmesh
-    bm = bmesh.new()
-    bm.from_mesh(surface.data)
-    plane = Vector((0, 0, cut_z))
-    bmesh.ops.bisect_plane(bm, geom=[*bm.verts, *bm.edges, *bm.faces], dist=1e-6,
-                          plane_co=plane, plane_no=UP, clear_outer=True)
-    bm.to_mesh(surface.data)
-    bm.free()
+def project_bole_uv(surface, envelope, result, cut_z, relief):
     # Attribute the fused vertices to the nearest original axially unwrapped surface.
     tree = BVHTree.FromPolygons(envelope.vertices, envelope.faces)
     offsets = [0]
     for face in envelope.faces:
         offsets.append(offsets[-1] + len(face))
-    points = [v.co.copy() for v in surface.data.vertices]
-    center = Vector(crown.trunk.guides[cut_index][:3])
-    result = LarchMesh()
     uvs = []
     for vertex in surface.data.vertices:
         source, _, index, _ = tree.find_nearest(vertex.co)
@@ -287,6 +262,50 @@ def fused_bole(crown, collection, material, voxel, relief, sides, spacing):
         origin = local_uv[0][0]
         local_uv = tuple((u - round(u - origin), v) for u, v in local_uv)
         result.face(face, local_uv)
+    return uvs
+
+
+def fused_bole(crown, collection, material, voxel, relief, sides, spacing, *,
+               cut_index=5, collars=(), bole_sides=36, transfer_uv=True):
+    """Fuse roots and optional branch collars, then stitch the swept leader."""
+    if relief is not None and not transfer_uv:
+        raise ValueError("Mapped relief requires transferred UVs")
+    lower = Axis.make("Trunk", 0, crown.trunk.guides[:cut_index + 2])
+    cut_z = crown.trunk.guides[cut_index][2]
+    envelope = LarchMesh()
+    axes = [lower, *crown.roots, *collars]
+    for axis in axes:
+        sweep(envelope, axis, bole_sides if axis is lower else 24, 0.067)
+    surface = envelope.object("CollarFusion", [material], collection)
+    bpy.context.view_layer.objects.active = surface
+    surface.data.remesh_voxel_size = voxel
+    surface.data.use_remesh_fix_poles = True
+    bpy.ops.object.voxel_remesh()
+    smooth = surface.modifiers.new("Relax local root junctions", "SMOOTH")
+    smooth.factor = 0.66
+    smooth.iterations = 5
+    apply(surface, smooth)
+    # Use the actual cut boundary. Nearby interior vertices must not enter the zipper.
+    import bmesh
+    bm = bmesh.new()
+    bm.from_mesh(surface.data)
+    plane = Vector((0, 0, cut_z))
+    bmesh.ops.bisect_plane(bm, geom=[*bm.verts, *bm.edges, *bm.faces], dist=1e-6,
+                          plane_co=plane, plane_no=UP, clear_outer=True)
+    bm.verts.index_update()
+    boundary = {v.index for e in bm.edges if e.is_boundary and all(abs(v.co.z - cut_z) < 1e-5 for v in e.verts)
+                for v in e.verts}
+    bm.to_mesh(surface.data)
+    bm.free()
+    center = Vector(crown.trunk.guides[cut_index][:3])
+    result = LarchMesh()
+    if transfer_uv:
+        uvs = project_bole_uv(surface, envelope, result, cut_z, relief)
+    else:
+        for vertex in surface.data.vertices:
+            result.point(vertex.co.copy())
+        for polygon in surface.data.polygons:
+            result.face(tuple(polygon.vertices), ())
 
     before, _ = along_trunk(crown.trunk, cut_z - 0.035)
     after, _ = along_trunk(crown.trunk, cut_z + 0.035)
@@ -294,8 +313,7 @@ def fused_bole(crown, collection, material, voxel, relief, sides, spacing):
     def angle(co):
         delta = co - center
         return math.atan2(delta.dot(up), delta.dot(right)) % math.tau
-    rim = sorted((v.index for v in surface.data.vertices if abs(v.co.z - cut_z) < 1e-5),
-                 key=lambda i: angle(points[i]))
+    rim = sorted(boundary, key=lambda i: angle(surface.data.vertices[i].co))
     if len(rim) < 12:
         raise ValueError("Incomplete collar fusion rim")
     target_z = cut_z + 0.098
@@ -309,7 +327,7 @@ def fused_bole(crown, collection, material, voxel, relief, sides, spacing):
         entries = sorted((angle(result.vertices[i]), i, uv) for i, uv in zip(indices, texcoords))
         first = entries[0]
         return [*entries, (first[0] + math.tau, first[1], first[2])]
-    lower_entries = ordered(rim, (uvs[i] for i in rim))
+    lower_entries = ordered(rim, (uvs[i] for i in rim) if transfer_uv else [(0.0, 0.0)] * len(rim))
     upper_entries = ordered(upper_rim, upper_uv)
     a, b = 0, 0
     while a < len(rim) or b < len(upper_rim):
@@ -324,6 +342,8 @@ def fused_bole(crown, collection, material, voxel, relief, sides, spacing):
         result.face(tuple(item[1] for item in entries),
                     tuple((uv[0] - round(uv[0] - origin), uv[1]) for _, _, uv in entries))
     bpy.data.objects.remove(surface, do_unlink=True)
+    if not transfer_uv:
+        result.uvs.clear()
     return result
 
 
