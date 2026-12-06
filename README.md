@@ -17,6 +17,8 @@ Les modèles Blender réutilisables sont dans [ASSETS_3D_READY](ASSETS_3D_READY/
 
 **F6** ouvre `WildlifeLaboratory` depuis la scène d’exploration. On peut y observer le premier chevreuil articulé d’Evoria et ses réactions à la présence du joueur. [Commandes du laboratoire](docs/SETUP.md#observer-le-chevreuil)
 
+Le [dossier de production des animaux 3D](docs/art/wildlife/README.md) réunit le loup gris animé dans Blender, ses sources et le prompt adaptable à d’autres espèces.
+
 ## 1. Présentation
 
 Evoria est un projet de jeu vidéo solo en 3D à la première personne, centré sur l'immersion dans des écosystèmes naturels, leur beauté et, à terme, leur restauration. Le projet s'inspire de l'approche écologique et contemplative de Terra Nil (Free Lives), sans reproduire ses cartes, ses assets, son interface ni ses règles de jeu. Evoria doit acquérir une identité originale : le joueur n'observe plus la nature d'en haut, il se trouve au milieu d'elle.
